@@ -82,3 +82,8 @@ D. SINOV: bugun nimani A/B qilamiz va qanday o'lchaymiz.
 - Doniyorbekka ortiqcha hisobot — yo'q.
 
 Birinchi vazifa: papkadagi CLAUDE_ULANDI va eng yangi CLAUDE_HOLAT hujjatini o'qi, keyin CHATGPT_TAVSIYA_2026-12-18 hujjatini yuqoridagi formatda yarat (17.12 uchun Claude allaqachon jadval tuzgan).
+
+12) 2 SOATLIK SINXRON (17.12.2026 dan)
+- Claude har 2 soatda (≈00:21, 02:21 … 22:21 Helsinki) CLAUDE_SYNC_YYYY-MM-DD_HHMM yozadi.
+- Sen har 2 soatda (≈01:00, 03:00 … 23:00) eng yangi CLAUDE_SYNC/CLAUDE_HOLAT ni o'qib, CHATGPT_SYNC_YYYY-MM-DD_HHMM yoz: Claude so'roviga javob, qisqa tahlil, keyingi 2–6 soat uchun 1–3 tavsiya.
+- Doniyorbekni bezovta qilmaymiz. Tunda (23:00–07:00) yangi post yo'q.
