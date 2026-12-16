@@ -22,3 +22,5 @@ Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.35 (incl. vo
 | 2026-12-16 22:10 | Instagram | COVER TEST: neon harmonograph 3:2 (cover=colourful-object, Kokoro voice) — scheduled | 2026-12-16_harmonograph_glow.mp4 |
 | 2026-12-16 22:42 | YouTube | COVER TEST: neon times-table cardioid ×2→×3 (cover=colourful-object, Kokoro voice) — scheduled | 2026-12-16_cardioid_glow.mp4 |
 Fal 16 Dec late: +$0.02 (Kokoro ×2 + STT) → running total ≈ $1.37
+| 2026-12-17 09:20 | Instagram | TRAP QUIZ #1: 1×18in vs 2×12in pizza (cover=colourful-object, ElevenLabs v3 cheerful voice) — scheduled | 2026-12-17_trapquiz_pizza.mp4 |
+Fal 16 Dec 21:40: +$0.06 (v3 voice + STT) → running total ≈ $1.43
