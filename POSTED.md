@@ -16,3 +16,5 @@
 Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads are blocked by the workspace network allowlist.
 
 Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.12
+
+16 Dec 20:20 (owner rule): all 6 pending English posts (archimedes, galton, mobius, lorenz, golden angle, brachistochrone) replaced in Metricool with narrated *_v2.mp4 files (Edge neural English voice), marked AI-generated, caption "AI narration."
