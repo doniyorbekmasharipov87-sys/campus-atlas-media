@@ -41,7 +41,14 @@ def make(out, pal="ocean", wd="/tmp"):
         ctext(d, y + 70, "over 2,200 years ago.", fM, fg, bg, a3)
         ctext(d, 1810, "@campusatlaseurope", font("Medium", 32), dim, bg, 0.8)
         return im
+    placed, vend = voice_cues([(0.2, "A ball that fits perfectly inside a can. Which takes more space?"),
+            (5.1, "The ball fills exactly two thirds of the can's volume."),
+            (11.3, "And its surface area? Also two thirds, counting the top and bottom."),
+            (16.7, "Archimedes proved this more than two thousand two hundred years ago, and was so proud of it, it was reportedly carved on his tomb."),
+            (16.7 + 8.5, "Would you have guessed two thirds?")], wd)
+    DUR = max(DUR, vend + 1.2)
     audio = synth(DUR, [(2.0, 330, 0.18), (5.0, 440, 0.2), (11.2, 494, 0.2)], chord_at=16.6, base=110, path=f"{wd}/ar.wav")
+    audio = mix_voice(audio, placed, f"{wd}/ar_mix.wav")
     encode(frame, DUR, audio, out, stills=(1.0, 7, 13, 19))
     return dict(
         title="A ball in a can: the 2/3 rule #Shorts",
