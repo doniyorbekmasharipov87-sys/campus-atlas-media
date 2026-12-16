@@ -14,6 +14,18 @@ and without sending him reports. He only has a phone.
    Metricool copies the file itself; the workspace cannot open raw.githubusercontent.com, that's fine.
 5. Append each post to `POSTED.md`.
 
+## Language, voice and quality (owner's rule, 16 Dec 2026)
+- Each page only in its own language: Instagram + YouTube @campusatlaseurope = English; TikTok @evropa_hayoti_2026 = Uzbek (Latin).
+- EVERY video must have high-quality narration, high-quality visuals and design. No silent/text-only videos.
+- Voice: ElevenLabs Eleven v3 on fal (`fal-ai/elevenlabs/tts/eleven-v3`, ~$0.10 per 1,000 characters, input {"text": ...}).
+  Same voice per page for brand consistency. Fallback for English only: `fal-ai/kokoro/american-english`.
+  If the owner says the Uzbek voice sounds bad, switch TikTok to the best alternative and note it here.
+- Build the video around the narration: measure the audio length with ffprobe, time on-screen text/animation to it,
+  burn in readable captions, keep music/pings quiet under the voice (duck ~ -18 dB), loudness about -14 LUFS.
+- AI voice must be disclosed: add "AI narration" (EN) / "Ovoz sun'iy intellekt yordamida" (UZ) to the caption,
+  and set YouTube isAiGeneratedContent / TikTok isAigc / Instagram isAiGenerated to true.
+- Daily fal budget (voice + Kling together): at most $1.30. Voice has priority over Kling clips.
+
 ## Rules
 - Never post the same video to both Instagram and YouTube. Never repeat a topic from POSTED.md.
 - Instagram: REEL, showReelOnFeed true. YouTube: type short, public, madeForKids false, title ends with #Shorts.
