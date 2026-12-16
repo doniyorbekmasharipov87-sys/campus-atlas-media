@@ -11,10 +11,11 @@
 | 2026-12-16 22:50 | Instagram | Golden angle 137.5°, sunflower seed packing | 2026-12-16_golden_angle.mp4 |
 | 2026-12-16 23:25 | YouTube | Brachistochrone race: line vs arc vs cycloid | 2026-12-16_brachistochrone.mp4 |
 | 2026-12-17 13:40 | Instagram | (reschedule) owner's Dec 15 Kaamos/Nuorgam reel that failed with ERROR (expired IG token), marked AI (narration) | Metricool media |
-| 2026-12-16 21:20 | TikTok @evropa_hayoti_2026 | Finlyandiyada eng kam ish haqi va TES (uz) | tiktok/2026-12-16_uz_minimum_wage.mp4 |
+| 2026-12-16 21:20 | TikTok @evropa_hayoti_2026 | (silent version, moved to draft — not published) | tiktok/2026-12-16_uz_minimum_wage.mp4 |
+| 2026-12-16 22:05 | TikTok @evropa_hayoti_2026 | Finlyandiyada eng kam ish haqi va TES (uz, ElevenLabs v3 voice, STT check passed) — scheduled | tiktok/2026-12-16_uz_minimum_wage_voiced.mp4 |
 
 Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads are blocked by the workspace network allowlist.
 
-Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.12
+Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.35 (incl. voice samples + TikTok voice + STT)
 
 16 Dec 20:20 (owner rule): all 6 pending English posts (archimedes, galton, mobius, lorenz, golden angle, brachistochrone) replaced in Metricool with narrated *_v2.mp4 files (Edge neural English voice), marked AI-generated, caption "AI narration."

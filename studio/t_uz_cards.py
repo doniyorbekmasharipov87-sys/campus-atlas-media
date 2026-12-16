@@ -3,13 +3,13 @@ import sys, math, json
 from PIL import Image, ImageDraw
 from studio import *
 
-def make(out, pal, wd, slides, footer="@evropa_hayoti_2026", kicker=None):
+def make(out, pal, wd, slides, footer="@evropa_hayoti_2026", kicker=None, t0=0.4, tail=0.6):
     P = PALETTES[pal]; bg, fg, dim, acc, cols = P["bg"], P["fg"], P["dim"], P["acc"], P["c"]
     fH, fB, fK, fN = font("Bold", 74), font("Medium", 52), font("Bold", 36), font("Bold", 30)
-    starts, t = [], 0.4
+    starts, t = [], t0
     for s in slides:
         starts.append(t); t += s[2]
-    DUR = t + 0.6
+    DUR = t + tail
     def frame(tt):
         im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
         # moving background bands
@@ -17,15 +17,15 @@ def make(out, pal, wd, slides, footer="@evropa_hayoti_2026", kicker=None):
             y = (i * 380 + tt * 40) % (H + 380) - 380
             d.rectangle([0, y, W, y + 160], fill=mix(bg, cols[i % len(cols)], 0.06))
         if kicker:
-            ctext(d, 110, kicker, fK, acc, bg, 1.0)
+            ctext(d, 300, kicker, fK, acc, bg, 1.0)
         k = max(i for i, s0 in enumerate(starts) if tt >= s0) if tt >= starts[0] else 0
         s0 = starts[k]; head, body, dur = slides[k]
-        a_in = fade(tt, s0, s0 + 0.45)
+        a_in = 1.0 if (k == 0 and s0 <= 0.01) else fade(tt, s0, s0 + 0.45)
         a_out = 1 - fade(tt, s0 + dur - 0.3, s0 + dur) if k < len(slides) - 1 else 1
         a = a_in * a_out
         dy = (1 - a_in) * 60
         # card
-        cx0, cy0, cx1 = 70, 470 + dy, W - 70
+        cx0, cy0, cx1 = 70, 400 + dy, W - 70
         lines_h = wrap(d, head, fH, cx1 - cx0 - 100); lines_b = wrap(d, body, fB, cx1 - cx0 - 100) if body else []
         hgt = 100 + len(lines_h) * fH.size * 1.2 + (40 + len(lines_b) * fB.size * 1.3 if body else 0) + 60
         card = mix(bg, fg, 0.07 * a)
@@ -41,8 +41,8 @@ def make(out, pal, wd, slides, footer="@evropa_hayoti_2026", kicker=None):
         n = len(slides); gap = 34; x0 = W / 2 - (n - 1) * gap / 2
         for i in range(n):
             r = 9 if i == k else 6
-            d.ellipse([x0 + i * gap - r, 1700 - r, x0 + i * gap + r, 1700 + r], fill=acc if i <= k else mix(bg, dim, 0.5))
-        ctext(d, 1790, footer, fN, dim, bg, 0.9)
+            d.ellipse([x0 + i * gap - r, 1440 - r, x0 + i * gap + r, 1440 + r], fill=acc if i <= k else mix(bg, dim, 0.5))
+        ctext(d, 1480, footer, fN, dim, bg, 0.9)
         return im
     pings = [(s0, 392 * 2 ** ((i % 8) * 2 / 12), 0.12) for i, s0 in enumerate(starts)]
     audio = synth(DUR, pings, chord_at=starts[-1], base=110, pad_level=0.02, path=f"{wd}/uz.wav")
