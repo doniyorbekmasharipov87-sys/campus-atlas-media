@@ -32,3 +32,18 @@ so cover colour is a hypothesis to test, not proven. New rule: colourful first f
 Galton board (cream background, peg triangle that looks like a Christmas tree) 640 views — far above the rest (33–154).
 Owner's reading: season signal — it matches New Year / Christmas. Action: Christmas-tree-shaped, bright, festive covers and topics
 until ~6 Jan (Finnish loppiainen), one per page per day, tracked as cover=xmas-tree. Also note: this cover was light/cream, not dark.
+
+## 2026-12-16 23:02 — owner's Instagram dashboard screenshot (views / age → views per hour, indicative)
+| Reel | Cover | Age | Views | ≈ views/h | Likes | Comments |
+|---|---|---|---|---|---|---|
+| Galton board | light cream, tree-shaped pegs | 2 h | 1 200 | 600 | 16 | 1 |
+| Two swings (harmonograph) | neon colourful | 52 min | 148 | 170 | 3 | 1 |
+| Archimedes sphere | red on cream | 2 h | 154 | 77 | 4 | 1 (4 sends) |
+| Xmas Pascal tree | colourful tree | 26 min | 26 | 60 | 4 | 2 |
+| Keep adding halves | dark, empty first frame | 4 h | 149 | 37 | 7 | 1 |
+| QR damage | dark UI | 4 h | 122 | 30 | 5 | 1 |
+| Golden angle (v2) | dark, empty first frame | 12 min | 3 | – | 2 | 0 |
+Reading (still small sample): bright/colourful or light covers are gaining views 2–5× faster per hour than dark covers;
+Galton (Christmas-tree-like + satisfying physics) is a clear outlier. Two reels went out with EMPTY dark first frames
+(halves, golden angle v2) — breaks the cover rule; never again: render-check frame 0 and set videoCoverMilliseconds.
+Next: more "satisfying physics with a tree/triangle silhouette" (Galton-style), festive covers; compare at 24 h.
