@@ -19,3 +19,6 @@ Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads 
 Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.35 (incl. voice samples + TikTok voice + STT)
 
 16 Dec 20:20 (owner rule): all 6 pending English posts (archimedes, galton, mobius, lorenz, golden angle, brachistochrone) replaced in Metricool with narrated *_v2.mp4 files (Edge neural English voice), marked AI-generated, caption "AI narration."
+| 2026-12-16 22:10 | Instagram | COVER TEST: neon harmonograph 3:2 (cover=colourful-object, Kokoro voice) — scheduled | 2026-12-16_harmonograph_glow.mp4 |
+| 2026-12-16 22:42 | YouTube | COVER TEST: neon times-table cardioid ×2→×3 (cover=colourful-object, Kokoro voice) — scheduled | 2026-12-16_cardioid_glow.mp4 |
+Fal 16 Dec late: +$0.02 (Kokoro ×2 + STT) → running total ≈ $1.37
