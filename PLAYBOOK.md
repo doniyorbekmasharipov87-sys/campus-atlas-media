@@ -38,8 +38,8 @@ and without sending him reports. He only has a phone.
   visuals that are satisfying to watch (style of Gemi, MathPulse, MerlinoMaths, physicszenA, Chiong Lab,
   Drop Frame, Alpine Reasoning Challenge).
 - Paid generation (fal.ai Kling): owner's total monthly budget is 50 including his 22 € Claude subscription. He tops up fal
-  himself: balance ~$28.37 on 16 Dec 2026, plus $11 he will add on 25 Dec 2026. Never top up. At most $1.20 per day
-  (1–2 clips). Keep a running total of fal spend in POSTED.md. Stop paid generation when the running total reaches $26
+  himself: balance ~$28.37 on 16 Dec 2026, plus $11 he will add on 25 Dec 2026. Never top up. At most $1.30 per day
+  for voice + clips together. Keep a running total of fal spend in POSTED.md. Stop paid generation when the running total reaches $26
   before 25 Dec, or $37 from 25 Dec on, or when the API reports insufficient balance. Then continue with the free studio pipeline only.
   Key lives only in ~/.secrets/fal_key (from the Drive doc FAL_KEY). Model used: `fal-ai/kling-video/v3/turbo/standard/text-to-video`
   ($0.112/s, 5 s = $0.56). 16 Dec 2026: queue.fal.run works, but result files on *.fal.media are BLOCKED by the workspace
@@ -55,8 +55,8 @@ Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA, Chiong Lab, Drop 
 - 1 Uzbek video per day (Latin script, o‘/g‘), 40–60 s, for Central Asians: work, study and careers in Europe/Finland.
 - Every legal/visa/work-permit/salary claim must be checked the same day on an official source (migri.fi, tyosuojelu.fi,
   stm.fi, valtioneuvosto.fi, finlex.fi, studyinfo.fi, EU sites); list sources in the caption. If unsure, choose another topic.
-- No AI voice (the last AI-voiced Uzbek project sounded artificial and was not published). Use on-screen text
-  (`studio/t_uz_cards.py`, configs like `studio/configs_uz_minwage.json`) or new designs.
+- Narration in Uzbek with ElevenLabs v3 (see voice rules above; an older, weaker AI voice once sounded artificial).
+  Combine with on-screen text designs such as `studio/t_uz_cards.py` or new ones.
 - Files go in `videos/tiktok/`.
 
 ## Never
