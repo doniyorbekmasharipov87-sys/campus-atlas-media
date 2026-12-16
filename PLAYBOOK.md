@@ -1,0 +1,32 @@
+# Campus Atlas daily playbook
+
+Owner gave full permission (16 Dec 2026): make and publish original English shorts daily for
+Instagram @campusatlaseurope and YouTube @campusatlaseurope, 3–4 per page per day, without asking him
+and without sending him reports. He only has a phone.
+
+## Pipeline
+1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
+   `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
+2. Check 3–4 stills of every video by eye before publishing (cropping, overlap, readability, correctness).
+3. Commit to `videos/YYYY-MM-DD_slug.mp4` and push to `main`.
+4. Schedule in Metricool (brand 7574875, tz Europe/Helsinki) with media
+   `https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/<file>`.
+   Metricool copies the file itself; the workspace cannot open raw.githubusercontent.com, that's fine.
+5. Append each post to `POSTED.md`.
+
+## Rules
+- Never post the same video to both Instagram and YouTube. Never repeat a topic from POSTED.md.
+- Instagram: REEL, showReelOnFeed true. YouTube: type short, public, madeForKids false, title ends with #Shorts.
+- Mark isAiGenerated / isAiGeneratedContent true only if AI-generated imagery or AI voice is used.
+- Facts must be correct; when unsure, check a reliable source or drop the topic. No copied music, footage or text
+  from the reference accounts — inspiration only.
+- Vary palette, layout, template, length (12–35 s) and posting times (spread 08:00–23:30 Helsinki, not on the hour).
+- Strong first-second hook, on-screen text readable without sound, ending that invites a comment or replay.
+- Write at least one NEW template per day so the feed keeps getting new designs; prefer 3D and physics/maths
+  visuals that are satisfying to watch (style of Gemi, MathPulse, MerlinoMaths, physicszenA, Chiong Lab,
+  Drop Frame, Alpine Reasoning Challenge).
+- Paid generation (fal.ai Kling) only if the network allows it and the monthly limit of 50 € is respected.
+- Once a week, read Metricool analytics (views, watch time, saves, shares) and shift topics toward what works.
+
+## Reference accounts (owner's examples)
+Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA, Chiong Lab, Drop Frame, Alpine Reasoning Challenge.
