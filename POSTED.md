@@ -12,7 +12,7 @@
 | 2026-12-16 23:25 | YouTube | Brachistochrone race: line vs arc vs cycloid | 2026-12-16_brachistochrone.mp4 |
 | 2026-12-17 13:40 | Instagram | (reschedule) owner's Dec 15 Kaamos/Nuorgam reel that failed with ERROR (expired IG token), marked AI (narration) | Metricool media |
 | 2026-12-16 21:20 | TikTok @evropa_hayoti_2026 | (silent version, moved to draft — not published) | tiktok/2026-12-16_uz_minimum_wage.mp4 |
-| 2026-12-16 22:05 | TikTok @evropa_hayoti_2026 | Finlyandiyada eng kam ish haqi va TES (uz, ElevenLabs v3 voice, STT check passed) — scheduled | tiktok/2026-12-16_uz_minimum_wage_voiced.mp4 |
+| 2026-12-16 22:05 | TikTok @evropa_hayoti_2026 | Finlyandiyada eng kam ish haqi va TES (uz, ElevenLabs v3 voice, STT check passed) — PUBLISHED https://www.tiktok.com/@evropa_hayoti_2026/video/7719995901216869665 | tiktok/2026-12-16_uz_minimum_wage_voiced.mp4 |
 
 Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads are blocked by the workspace network allowlist.
 
@@ -24,6 +24,6 @@ Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.35 (incl. vo
 Fal 16 Dec late: +$0.02 (Kokoro ×2 + STT) → running total ≈ $1.37
 | 2026-12-17 09:20 | Instagram | TRAP QUIZ #1: 1×18in vs 2×12in pizza (cover=colourful-object, ElevenLabs v3 cheerful voice) — scheduled | 2026-12-17_trapquiz_pizza.mp4 |
 Fal 16 Dec 21:40: +$0.06 (v3 voice + STT) → running total ≈ $1.43
-| 2026-12-17 11:20 | YouTube | LIVE LAB #1 v2: Kling real-look opening + colourful sky dashboard, 490 m vs 345 m (cover=realistic-photo) — scheduled | 2026-12-17_livelab_skydive_v2.mp4 |
+| 2026-12-16 22:08 | YouTube | LIVE LAB #1 v2: Kling real-look opening + colourful sky dashboard, 490 m vs 345 m (cover=realistic-photo) — PUBLISHED https://www.youtube.com/shorts/u3u_zj4Z75g (owner will run paid ads on it; exclude from organic comparisons) | 2026-12-17_livelab_skydive_v2.mp4 |
 Fal 16 Dec 21:50: +$0.02 (v3 voice ×2) → running total ≈ $1.45
 Fal 16 Dec 21:55: +$0.35 (Kling 2.6 Pro 5 s) → running total ≈ $1.80
