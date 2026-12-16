@@ -42,3 +42,9 @@ Applied as format "LIVE LAB" (test from 17 Dec, @campusatlaseurope):
 - Owner's voice rule: open with a 2–3 s spoken question (natural voice), then let the simulation run with light sound design.
 - Physics must be computed correctly from stated assumptions (write the model in code, not by hand).
 - Track: average watch time vs length (loops), saves, comments.
+
+## R3 — "formula Christmas tree" greeting reel (@tcozelogretimkursu, owner's screenshot 16 Dec 2026)
+2 336 likes, 7 comments, 283 reposts, 1 295 sends. Golden glowing formulas stacked into a tree, star, falling snow, Christmas music.
+Why it works: it is a GREETING people forward ("sends" ≈ half of likes) — shareability beats comments for festive posts.
+Applied: our own "equation tree" (different formulas and layout, own rendering, voice + "send it to a friend who survived maths class").
+Track sends/shares above all for festive posts.
