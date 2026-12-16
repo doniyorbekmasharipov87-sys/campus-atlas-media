@@ -91,6 +91,9 @@ The owner noticed that on the profile grid and channel page the videos whose sti
   precise fact at the end. Plain words, no jargon without a picture. Family-friendly, nothing that excludes an age group.
 - Quick check before publishing: would a 10-year-old stop scrolling? Would an engineer learn something? If either is no, rework it.
 
+## Formats library
+See REFERENCES.md. New format "TRAP QUIZ" (from R1) goes into the test plan from 17 Dec: at least 1 per page per day for 3 days, then decide by data.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
