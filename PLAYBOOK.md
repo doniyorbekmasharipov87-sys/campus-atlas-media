@@ -1,5 +1,11 @@
 # Campus Atlas daily playbook
 
+## Term of the arrangement (owner, 16 Dec 2026 22:00)
+Runs daily without reports until 31 Dec 2027 inclusive. The owner watches the pages himself, tops up fal himself and will say
+when something should change. From 1 Jan 2028 the daily task must stop (disable it) unless he has extended it.
+Budget from January 2027 on: fal spend max $1.30/day and max $35 per calendar month (track a monthly total in POSTED.md);
+if fal reports insufficient balance, skip paid generation and tell him once in one short Uzbek line.
+
 # Owner's brief (16 Dec 2026, 20:38) — overrides anything below that conflicts
 
 Role: creative + analytical executor for his social pages. Follow PLAYBOOK.md, POSTED.md and repo rules strictly.
