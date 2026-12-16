@@ -35,3 +35,15 @@ and without sending him reports. He only has a phone.
 
 ## Reference accounts (owner's examples)
 Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA, Chiong Lab, Drop Frame, Alpine Reasoning Challenge.
+
+## TikTok @evropa_hayoti_2026 (same Metricool brand)
+- 1 Uzbek video per day (Latin script, o‘/g‘), 40–60 s, for Central Asians: work, study and careers in Europe/Finland.
+- Every legal/visa/work-permit/salary claim must be checked the same day on an official source (migri.fi, tyosuojelu.fi,
+  stm.fi, valtioneuvosto.fi, finlex.fi, studyinfo.fi, EU sites); list sources in the caption. If unsure, choose another topic.
+- No AI voice (the last AI-voiced Uzbek project sounded artificial and was not published). Use on-screen text
+  (`studio/t_uz_cards.py`, configs like `studio/configs_uz_minwage.json`) or new designs.
+- Files go in `videos/tiktok/`.
+
+## Never
+- Do not post Hidden Finland / @doniyorbek_finlandiya (Finnish-place, FI/EN) content to Campus Atlas pages.
+  Those old pages are not in Metricool any more; the owner must add them as a separate Metricool brand first.
