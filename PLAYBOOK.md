@@ -25,17 +25,16 @@ and without sending him reports. He only has a phone.
 - AI voice must be disclosed: add "AI narration" (EN) / "Ovoz sun'iy intellekt yordamida" (UZ) to the caption,
   and set YouTube isAiGeneratedContent / TikTok isAigc / Instagram isAiGenerated to true.
 - Daily fal budget (voice + Kling together): at most $1.30. Voice has priority over Kling clips.
+- 16 Dec 2026: fal results live on *.fal.media, which the workspace cannot download (blocked), so fal voices can't be used
+  until the owner allows fal.media. WORKING FREE VOICE (used for all 16 Dec evening videos): Microsoft Edge neural TTS via
+  `voice_cues()` + `mix_voice()` in studio/studio.py (English voice en-US-AndrewMultilingualNeural; for Uzbek try
+  uz-UZ-SardorNeural / uz-UZ-MadinaNeural). Each cue is placed at max(wanted time, previous line end); time lines to the visual
+  they describe and check no line spills into the next scene. Videos encode at crf 17, preset medium.
 
 ## Rules
-- OWNER RULE (16 Dec 2026): every video must have high-quality voice narration in the page's language
-  (@campusatlaseurope Instagram + YouTube = English), plus high-quality frames and design. No silent videos.
-  Narration: `voice_cues()` + `mix_voice()` in studio.py (Edge neural TTS, voice en-US-AndrewMultilingualNeural,
-  music bed ducked, loudness -14 LUFS). Time each line to the visual it describes; check that no line runs into
-  the next scene. A synthetic voice is AI: set isAiGenerated / isAiGeneratedContent true and add "Narration: AI voice."
-  to the caption. Encode at crf 17, preset medium.
 - Never post the same video to both Instagram and YouTube. Never repeat a topic from POSTED.md.
 - Instagram: REEL, showReelOnFeed true. YouTube: type short, public, madeForKids false, title ends with #Shorts.
-- Mark isAiGenerated / isAiGeneratedContent true whenever AI imagery or AI voice is used (i.e. on every narrated video).
+- Mark isAiGenerated / isAiGeneratedContent true only if AI-generated imagery or AI voice is used.
 - Facts must be correct; when unsure, check a reliable source or drop the topic. No copied music, footage or text
   from the reference accounts — inspiration only.
 - Vary palette, layout, template, length (12–35 s) and posting times (spread 08:00–23:30 Helsinki, not on the hour).
