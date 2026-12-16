@@ -73,6 +73,16 @@ Growth tactics:
 Budget note: the owner also states a 50 € monthly limit for Campus Atlas. The stricter rule wins: spend only the existing fal balance
 as set in the budget section (no top-ups by us; daily cap; stop thresholds).
 
+## Cover / first-frame rule (owner's signal, 16 Dec 2026 21:18)
+The owner noticed that on the profile grid and channel page the videos whose still cover looks colourful get more views.
+- Every video's first frame AND cover must be bright, colourful, high-contrast, with one clear object and at most 3–5 big words
+  (the question). Never a dark/empty first frame, never a fade-in from black.
+- Set the cover explicitly in Metricool: `videoCoverMilliseconds` = the most colourful, readable frame (usually 300–1500 ms);
+  for YouTube a custom thumbnail only works if the channel is verified, so the first frame must already work as the cover.
+- Log a `cover` tag for every post in POSTED.md: colourful-object / dark / realistic-photo / text-card. In every analysis,
+  compare views, skip rate and watch time by cover type (same age, 24 h/72 h). Treat it as a hypothesis until there are
+  ≥5 posts per cover type.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.

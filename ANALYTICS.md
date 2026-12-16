@@ -19,3 +19,11 @@ Notes (only 3 posts with data, so not conclusions yet):
 - Formats to compare: comparison question (A or B?), physics/chaos simulation, visual proof, logic puzzle.
 - Every opening: question or contrast on screen in the first second; check the first frame is never empty.
 - Re-check at 24 h and 72 h after each post; compare videos at the same age.
+
+## 2026-12-16 21:18 — owner's grid screenshot (views at that moment; ages differ, so only indicative)
+YouTube @campusatlaseurope Shorts: 15 pendulums (colourful balls on dark) 258 · Make the total even (bright digit tiles) 237 ·
+Fold then turn 67 · Prediction "Everything is fine" 40 · Guess the midpoint 27.
+Instagram @campusatlaseurope Reels: dark near-empty cover 142 · Archimedes red sphere on cream 117 · 80% vs 70% (realistic AI photo) 114 ·
+QR "Can it still scan?" 108 · 99% accurate (realistic AI photo) 95 · −20% price 29.
+Reading: on YouTube the two most colourful covers lead clearly. On Instagram the spread is smaller and a dark cover still did fine,
+so cover colour is a hypothesis to test, not proven. New rule: colourful first frame + explicit cover on every post; track `cover` type.
