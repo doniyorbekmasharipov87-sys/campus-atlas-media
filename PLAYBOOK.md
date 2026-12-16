@@ -122,6 +122,8 @@ lights, snow, gifts, New Year — tied to each page's own topic, with a beautifu
 - After the run: create CLAUDE_HOLAT_YYYY-MM-DD in that folder: what was published yesterday (links), key numbers,
   errors, today's schedule, which ChatGPT suggestions were used/rejected and why, fal running total. No secrets.
 - Only Claude publishes. If no ChatGPT doc exists, continue with our own plan.
+- Owner (17 Dec 00:21): sync with ChatGPT every 2 hours via the folder (CLAUDE_SYNC_* / CHATGPT_SYNC_*), separate 2-hourly task;
+  daily quotas unchanged; no new posts 23:00–07:00; never disturb the owner.
 
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
