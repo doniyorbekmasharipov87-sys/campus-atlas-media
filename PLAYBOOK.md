@@ -30,7 +30,8 @@ Pages:
 - @doniyorbek_finlandiya (Instagram): NOT connected in Metricool — never try to publish; preparing into
   videos/doniyorbek_finlandiya/ is allowed.
 
-Daily analysis (every run), written to ANALYTICS.md and summarised to the owner in a short Uzbek report:
+Daily analysis (every run), written to ANALYTICS.md (owner, 16 Dec 20:48: no reports needed; take full charge.
+Message him only for something only he can fix):
 1. Which time windows get more views and better completion / average watch time / lower skip rate.
 2. Which format (visual proof, physics simulation, puzzle, comparison) brings more saves, shares, followers.
 3. Update the next 24–72 h test plan: cut weak topics/times, do more of strong formats, check for overlapping text or
@@ -54,7 +55,8 @@ Uzbek voice gate (TikTok): if the voice sounds artificial, do NOT publish. You c
 has approved (see "Approved voices" below); (2) transcribe each generated Uzbek narration back to text (e.g. ElevenLabs Scribe
 on fal) and compare with the script; if words are wrong or garbled, regenerate once, otherwise keep the video unpublished in
 videos/tiktok/ and tell the owner.
-Approved voices: (none yet — awaiting the owner's verdict on the ElevenLabs v3 Uzbek sample sent 16 Dec 2026)
+Approved voices: ElevenLabs Eleven v3 on fal, default voice — owner gave blanket approval on 16 Dec 2026 20:48
+("barchasiga ruxsat"). The transcribe-back check still applies before every TikTok publish.
 
 Published vs scheduled: a prepared video is not published; a scheduled one is not published either. Every run must check the
 previous day's posts in getScheduledPosts: status PUBLISHED with a public URL. Record "scheduled" and "published (URL)"
