@@ -117,3 +117,32 @@ def encode(frame_fn, dur, audio, out, stills=()):
     for s in stills:
         frame_fn(s).save(out.replace(".mp4", f"_still{int(s*10)}.png"))
     return out
+
+PALETTES.update({
+    "ember": dict(bg=(20, 10, 14), fg=(255, 240, 230), dim=(180, 140, 140), acc=(255, 120, 60), c=[(255,120,60),(80,200,255),(255,210,90),(240,80,120),(150,230,180)]),
+    "sand":  dict(bg=(236, 226, 206), fg=(40, 32, 28), dim=(120, 105, 90), acc=(30, 110, 140), c=[(30,110,140),(210,90,50),(90,140,70),(200,150,40),(120,70,120)]),
+})
+
+# ---------- AI clip helpers ----------
+def load_clip(path, dur=None):
+    """Decode a video into a list of 1080x1920 RGB uint8 arrays at FPS (scaled to fill, centre-cropped)."""
+    cmd = ["ffmpeg", "-loglevel", "error", "-i", path]
+    if dur: cmd += ["-t", str(dur)]
+    cmd += ["-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
+    n = len(raw) // (W * H * 3)
+    return [np.frombuffer(raw, np.uint8, W * H * 3, k * W * H * 3).reshape(H, W, 3) for k in range(n)]
+
+def clip_frame(frames, t, darken=0.0):
+    """Frame of a decoded clip at time t (holds the last frame), optionally darkened toward black."""
+    if not frames: return None
+    f = frames[min(int(t * FPS), len(frames) - 1)]
+    if darken > 0: f = (f.astype(np.float32) * (1 - darken)).astype(np.uint8)
+    return Image.fromarray(f)
+
+def shadow_text(d, y, s, f, col, a=1.0, x=None):
+    """Centered text with a dark outline so it stays readable over video."""
+    if a <= 0: return
+    tw = d.textlength(s, font=f); xx = (W - tw) / 2 if x is None else x
+    sw = max(3, f.size // 14)
+    d.text((xx, y), s, font=f, fill=tuple(int(c * a) for c in col), stroke_width=sw, stroke_fill=(0, 0, 0))
