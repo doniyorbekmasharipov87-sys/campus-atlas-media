@@ -26,6 +26,11 @@ and without sending him reports. He only has a phone.
   visuals that are satisfying to watch (style of Gemi, MathPulse, MerlinoMaths, physicszenA, Chiong Lab,
   Drop Frame, Alpine Reasoning Challenge).
 - Paid generation (fal.ai Kling) only if the network allows it and the monthly limit of 50 € is respected.
+  Key lives only in ~/.secrets/fal_key (from the Drive doc FAL_KEY). Model used: `fal-ai/kling-video/v3/turbo/standard/text-to-video`
+  ($0.112/s, 5 s = $0.56). 16 Dec 2026: queue.fal.run works, but result files on *.fal.media are BLOCKED by the workspace
+  network allowlist, so clips cannot be downloaded. BEFORE submitting any paid job, test `curl -sI https://v3b.fal.media/`
+  (or any fal.media URL); if it returns 000/403, skip paid clips (don't waste money). Templates t_lorenz / t_phyllotaxis
+  accept an optional hook clip path as 4th argument for when downloads work.
 - Once a week, read Metricool analytics (views, watch time, saves, shares) and shift topics toward what works.
 
 ## Reference accounts (owner's examples)
