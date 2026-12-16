@@ -11,5 +11,6 @@
 | 2026-12-16 22:50 | Instagram | Golden angle 137.5°, sunflower seed packing | 2026-12-16_golden_angle.mp4 |
 | 2026-12-16 23:25 | YouTube | Brachistochrone race: line vs arc vs cycloid | 2026-12-16_brachistochrone.mp4 |
 | 2026-12-17 13:40 | Instagram | (reschedule) owner's Dec 15 Kaamos/Nuorgam reel that failed with ERROR (expired IG token), marked AI (narration) | Metricool media |
+| 2026-12-16 21:20 | TikTok @evropa_hayoti_2026 | Finlyandiyada eng kam ish haqi va TES (uz) | tiktok/2026-12-16_uz_minimum_wage.mp4 |
 
 Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads are blocked by the workspace network allowlist.
