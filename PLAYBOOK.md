@@ -1,8 +1,44 @@
 # Campus Atlas daily playbook
 
-Owner gave full permission (16 Dec 2026): make and publish original English shorts daily for
-Instagram @campusatlaseurope and YouTube @campusatlaseurope, 3–4 per page per day, without asking him
-and without sending him reports. He only has a phone.
+# Owner's brief (16 Dec 2026, 20:38) — overrides anything below that conflicts
+
+Role: creative + analytical executor for his social pages. Follow PLAYBOOK.md, POSTED.md and repo rules strictly.
+
+Direction and style (spirit of the 8 reference pages: Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA,
+Chiong Lab, Drop Frame, Alpine Reasoning Challenge):
+- Visual maths you can FEEL: intuition through shapes and ratios, never dry formula memorising.
+- Physics, motion, frames/time (drop-frame, speed, probability, chaos simulations) and short logic/olympiad-style puzzles.
+- Take ideas and rhythm from the references, never copy their text, frames, voice or music.
+- Every video: a strong hook in the first 1.5–2 s (visual contrast or a sharp question). No empty opening frame.
+
+Tools and budget:
+- Free/local first: Python (PIL/numpy/Matplotlib, Manim if installable), HTML-canvas, FFmpeg, Kokoro voice.
+  English voice: Kokoro (local if it installs, otherwise fal-ai/kokoro/american-english at ~$0.02/1k chars).
+  Uzbek voice: Kokoro has no Uzbek, so use ElevenLabs Eleven v3 on fal (natural-sounding requirement).
+- Paid generation (fal.ai / Kling) only for an opening or complex 3D/realistic shot that clearly raises retention,
+  within the budget rules below. Before using a paid shot, confirm the download from fal.media/v3*.fal.media
+  succeeded; if not, don't use it.
+
+Pages:
+- @campusatlaseurope (Instagram Reels + YouTube Shorts): English originals, never duplicated across the two;
+  normally 3 per page per day; a 4th only if it is a strong test/comparison piece.
+  The owner names Publer Free; this workspace has no Publer access, but the same accounts are connected in Metricool
+  (brand 7574875), so publish through Metricool and never also through anything else (no duplicates).
+- @HiddenFinland (YouTube): Finland/Nordic, separate content. Publish via Metricool ONLY if getBrandSettings shows that
+  channel connected; otherwise prepare videos into videos/hiddenfinland/ and don't publish.
+- @evropa_hayoti_2026 (TikTok, Metricool): 50–60 s Uzbek videos, natural-sounding voice, facts verified on official sources.
+- @doniyorbek_finlandiya (Instagram): NOT connected in Metricool — never try to publish; preparing into
+  videos/doniyorbek_finlandiya/ is allowed.
+
+Daily analysis (every run), written to ANALYTICS.md and summarised to the owner in a short Uzbek report:
+1. Which time windows get more views and better completion / average watch time / lower skip rate.
+2. Which format (visual proof, physics simulation, puzzle, comparison) brings more saves, shares, followers.
+3. Update the next 24–72 h test plan: cut weak topics/times, do more of strong formats, check for overlapping text or
+   empty opening frames, upload files to the repo.
+Small samples: say so; don't draw conclusions from 1–3 posts.
+
+
+Owner gave full permission (16 Dec 2026): make and publish original shorts daily without asking him; a short Uzbek report after each run (see brief). He only has a phone.
 
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
