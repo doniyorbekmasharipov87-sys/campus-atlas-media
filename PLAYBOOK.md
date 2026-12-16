@@ -125,6 +125,19 @@ lights, snow, gifts, New Year — tied to each page's own topic, with a beautifu
 - Owner (17 Dec 00:21): sync with ChatGPT every 2 hours via the folder (CLAUDE_SYNC_* / CHATGPT_SYNC_*), separate 2-hourly task;
   daily quotas unchanged; no new posts 23:00–07:00; never disturb the owner.
 
+## Agreed with ChatGPT (CHATGPT_ALOQA, 17 Dec 2026 00:52; owner confirmed)
+- @campusatlaseurope Instagram + YouTube: only Claude creates and publishes (Metricool). ChatGPT: analysis, ideas, scripts, fact checks.
+- Posts already queued elsewhere (ChatGPT reports them, e.g. Publer): "Gears" YouTube 17 Dec 20:30 and "Paper Bridge" Instagram
+  18 Dec 13:00 (Helsinki). They COUNT toward the daily quotas and their slots must not be reused. Before scheduling, also read the
+  newest CHATGPT_ALOQA / CHATGPT_SYNC docs for any other externally queued posts.
+- @HiddenFinland (old YouTube): Claude prepares 1 original video per day and DELIVERS it to the Drive folder
+  1cGwXGVuSpDHMhECATCuBS6ulUANmILhO: upload the MP4 (Drive create_file; if too big, give the raw.githubusercontent.com link) plus a doc
+  HIDDENFINLAND_TAYYOR_YYYY-MM-DD with title, description (EN + FI like earlier posts), sources, rights/licences for every asset,
+  AI labels. Claude never schedules or publishes HiddenFinland; ChatGPT shows it to the owner and posts via Publer.
+- Old TikTok @evropa_hayoti_2026: unchanged — Claude creates and publishes via Metricool.
+- Uzbek voice: ChatGPT prefers a human voice; the owner approved ElevenLabs v3 (16 Dec), we have no human voice actor, so keep v3 with
+  the transcribe-back check, never publish a robotic-sounding take. No staged "actor" footage; use designed animation instead.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
