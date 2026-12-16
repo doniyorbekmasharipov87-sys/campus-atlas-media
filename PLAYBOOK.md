@@ -109,6 +109,9 @@ page per day for 3 days (TRAP QUIZ also on TikTok), then decide by data. Cover t
 - Paid realism counts toward the daily cap ($1.30/day total); at most 1–2 real shots per day, used where retention matters most.
 - Always label AI footage (platform AI flags + "AI-generated footage" in the caption).
 
+## Seasonal (owner signal 16 Dec 2026): until 6 Jan 2027 at least one festive video per page per day — Christmas tree shapes,
+lights, snow, gifts, New Year — tied to each page's own topic, with a beautiful tree-like colourful cover. Track cover=xmas-tree.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.

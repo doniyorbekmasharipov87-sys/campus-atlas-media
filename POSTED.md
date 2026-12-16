@@ -27,3 +27,5 @@ Fal 16 Dec 21:40: +$0.06 (v3 voice + STT) → running total ≈ $1.43
 | 2026-12-16 22:08 | YouTube | LIVE LAB #1 v2: Kling real-look opening + colourful sky dashboard, 490 m vs 345 m (cover=realistic-photo) — PUBLISHED https://www.youtube.com/shorts/u3u_zj4Z75g (owner will run paid ads on it; exclude from organic comparisons) | 2026-12-17_livelab_skydive_v2.mp4 |
 Fal 16 Dec 21:50: +$0.02 (v3 voice ×2) → running total ≈ $1.45
 Fal 16 Dec 21:55: +$0.35 (Kling 2.6 Pro 5 s) → running total ≈ $1.80
+| 2026-12-16 22:36 | Instagram | XMAS: Pascal odd numbers → fractal Christmas tree (cover=colourful tree, v3 cheerful voice) — scheduled | 2026-12-16_xmas_pascal_tree.mp4 |
+Fal 16 Dec 22:25: +$0.06 → running total ≈ $1.86

@@ -27,3 +27,8 @@ Instagram @campusatlaseurope Reels: dark near-empty cover 142 · Archimedes red 
 QR "Can it still scan?" 108 · 99% accurate (realistic AI photo) 95 · −20% price 29.
 Reading: on YouTube the two most colourful covers lead clearly. On Instagram the spread is smaller and a dark cover still did fine,
 so cover colour is a hypothesis to test, not proven. New rule: colourful first frame + explicit cover on every post; track `cover` type.
+
+## 2026-12-16 22:18 — owner's second grid screenshot (Instagram, indicative)
+Galton board (cream background, peg triangle that looks like a Christmas tree) 640 views — far above the rest (33–154).
+Owner's reading: season signal — it matches New Year / Christmas. Action: Christmas-tree-shaped, bright, festive covers and topics
+until ~6 Jan (Finnish loppiainen), one per page per day, tracked as cover=xmas-tree. Also note: this cover was light/cream, not dark.
