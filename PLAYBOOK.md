@@ -83,6 +83,14 @@ The owner noticed that on the profile grid and channel page the videos whose sti
   compare views, skip rate and watch time by cover type (same age, 24 h/72 h). Treat it as a hypothesis until there are
   ≥5 posts per cover type.
 
+## Look and audience (owner, 16 Dec 2026 21:20)
+- Bright, beautiful colours; rich, detailed, "wow" visuals (glow, depth, smooth motion, many small moving parts, 3D lighting).
+  No flat, grey or sparse frames.
+- Every video must surprise: an everyday thing that behaves unexpectedly, or a result nobody would guess.
+- For everyone, any age: an ordinary person gets the hook with no maths knowledge; an educated viewer gets one deeper,
+  precise fact at the end. Plain words, no jargon without a picture. Family-friendly, nothing that excludes an age group.
+- Quick check before publishing: would a 10-year-old stop scrolling? Would an engineer learn something? If either is no, rework it.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
