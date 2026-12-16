@@ -27,9 +27,15 @@ and without sending him reports. He only has a phone.
 - Daily fal budget (voice + Kling together): at most $1.30. Voice has priority over Kling clips.
 
 ## Rules
+- OWNER RULE (16 Dec 2026): every video must have high-quality voice narration in the page's language
+  (@campusatlaseurope Instagram + YouTube = English), plus high-quality frames and design. No silent videos.
+  Narration: `voice_cues()` + `mix_voice()` in studio.py (Edge neural TTS, voice en-US-AndrewMultilingualNeural,
+  music bed ducked, loudness -14 LUFS). Time each line to the visual it describes; check that no line runs into
+  the next scene. A synthetic voice is AI: set isAiGenerated / isAiGeneratedContent true and add "Narration: AI voice."
+  to the caption. Encode at crf 17, preset medium.
 - Never post the same video to both Instagram and YouTube. Never repeat a topic from POSTED.md.
 - Instagram: REEL, showReelOnFeed true. YouTube: type short, public, madeForKids false, title ends with #Shorts.
-- Mark isAiGenerated / isAiGeneratedContent true only if AI-generated imagery or AI voice is used.
+- Mark isAiGenerated / isAiGeneratedContent true whenever AI imagery or AI voice is used (i.e. on every narrated video).
 - Facts must be correct; when unsure, check a reliable source or drop the topic. No copied music, footage or text
   from the reference accounts — inspiration only.
 - Vary palette, layout, template, length (12–35 s) and posting times (spread 08:00–23:30 Helsinki, not on the hour).

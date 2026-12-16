@@ -14,7 +14,7 @@ def make(out, pal="forest", wd="/tmp", hook=None):
     PH = [(90.0, "90°", "4 straight spokes. Huge gaps."), (135.0, "135°", "8 spokes. Still wasted space."),
           (GOLD, "137.5°", "No spokes, no gaps. Perfect packing.")]
     T0 = HOOK + (1.6 if hook else 0.5)
-    PLEN = [4.2, 4.2, 6.5]
+    PLEN = [7.0, 5.2, 8.8]
     starts = [T0, T0 + PLEN[0], T0 + PLEN[0] + PLEN[1]]
     END = starts[2] + PLEN[2]
     DUR = END + 5.5
@@ -70,8 +70,16 @@ def make(out, pal="forest", wd="/tmp", hook=None):
         ctext(d, 1830, "@campusatlaseurope", font("Medium", 32), dim, bg, 0.8)
         return im
 
+    placed, vend = voice_cues([(0.1, "One rule. Each new seed turns by the same angle."),
+            (starts[0] + 3.4, "Ninety degrees? Four spokes, huge gaps."),
+            (starts[1] + 0.2, "A hundred and thirty-five? Eight spokes. Still wasted space."),
+            (starts[2] + 0.1, "Now, one hundred thirty-seven point five degrees."),
+            (starts[2] + 3.6, "No spokes. No gaps. Perfect packing, just like a sunflower."),
+            (END + 0.2, "That's the golden angle: three sixty divided by phi squared. Count the spirals, and you'll often find Fibonacci numbers.")], wd)
+    DUR = max(DUR, vend + 1.2)
     audio = synth(DUR, [(starts[0], 392, .15), (starts[1], 440, .15), (starts[2], 523, .2), (END, 659, .2)],
                   chord_at=END, base=110, path=f"{wd}/ph.wav")
+    audio = mix_voice(audio, placed, f"{wd}/ph_mix.wav")
     encode(frame, DUR, audio, out, stills=(0.8, starts[0] + 3.4, starts[1] + 3.4, starts[2] + 5.5, DUR - 1))
     return dict(
         title="Why sunflowers use 137.5° #Shorts",
@@ -80,7 +88,7 @@ def make(out, pal="forest", wd="/tmp", hook=None):
                  "the pattern you see in sunflower heads, with spiral counts that are often Fibonacci numbers.\n\n"
                  + ("Opening sunflower clip is AI-generated; the seed animation is real maths.\n\n" if hook else "") +
                  "Which angle surprised you most?\n\n#math #goldenratio #fibonacci #nature #mathvisualized"),
-        tags=["golden angle", "fibonacci", "phyllotaxis", "math"], category="EDUCATION")
+        tags=["golden angle", "fibonacci", "phyllotaxis", "math"], category="EDUCATION", ai_voice=True)
 
 if __name__ == "__main__":
     print(make(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "forest", sys.argv[3] if len(sys.argv) > 3 else "/tmp",

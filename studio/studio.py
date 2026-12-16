@@ -109,8 +109,8 @@ def synth(dur, pings=(), chord_at=None, base=130.81, sr=44100, pad_level=0.025, 
 def encode(frame_fn, dur, audio, out, stills=()):
     N = int(dur * FPS)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-i", audio, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                          "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+                          "-i", audio, "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p",
+                          "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for k in range(N):
         p.stdin.write(frame_fn(k / FPS).tobytes())
     p.stdin.close(); p.wait()
@@ -146,3 +146,54 @@ def shadow_text(d, y, s, f, col, a=1.0, x=None):
     tw = d.textlength(s, font=f); xx = (W - tw) / 2 if x is None else x
     sw = max(3, f.size // 14)
     d.text((xx, y), s, font=f, fill=tuple(int(c * a) for c in col), stroke_width=sw, stroke_fill=(0, 0, 0))
+
+
+# ---------- narration (Microsoft Edge neural TTS, free; counts as AI voice -> mark posts AI-generated) ----------
+VOICE = "en-US-AndrewMultilingualNeural"
+
+def _tts(text, path, voice=VOICE, rate="+0%"):
+    import asyncio, certifi, os
+    if os.path.exists("/root/.ccr/ca-bundle.crt"):
+        certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
+    import edge_tts
+    async def go():
+        await edge_tts.Communicate(text, voice, rate=rate).save(path)
+    for _ in range(3):
+        try:
+            asyncio.run(go()); return path
+        except Exception as e:
+            err = e
+    raise err
+
+def _decode(path, sr=44100):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(sr), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+def voice_cues(cues, wd, voice=VOICE, rate="+0%", gap=0.15, sr=44100):
+    """cues: [(wanted_start_s, text)]. Each line starts at max(wanted, previous end + gap).
+    Returns (list of (start, end, samples), end_time_of_last_line)."""
+    placed, t_end = [], 0.0
+    for i, (t0, text) in enumerate(cues):
+        a = _decode(_tts(text, f"{wd}/vo_{i}.mp3", voice, rate), sr)
+        st = max(t0, t_end + gap if placed else t0)
+        placed.append((st, st + len(a) / sr, a)); t_end = st + len(a) / sr
+    return placed, t_end
+
+def mix_voice(music_wav, placed, out_wav, music_gain=0.45, sr=44100):
+    """Mix narration over the music bed (bed ducked under speech) and loudness-normalise to -14 LUFS."""
+    with wave.open(music_wav) as w:
+        m = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    v = np.zeros_like(m); duck = np.ones_like(m)
+    for st, en, a in placed:
+        i = int(st * sr); j = min(len(m), i + len(a))
+        v[i:j] += a[:j - i]
+        k0, k1 = max(0, i - int(0.15 * sr)), min(len(m), j + int(0.3 * sr)); duck[k0:k1] = 0.45
+    k = int(0.12 * sr); duck = np.convolve(duck, np.ones(k) / k, mode="same")
+    y = m * music_gain * duck + v
+    y = np.clip(y / max(1e-9, np.abs(y).max()) * 0.9, -1, 1)
+    tmp = out_wav.replace(".wav", "_raw.wav")
+    with wave.open(tmp, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((y * 32767).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(sr), out_wav], check=True)
+    return out_wav

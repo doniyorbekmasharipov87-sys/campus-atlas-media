@@ -89,8 +89,15 @@ def make(out, pal="ember", wd="/tmp", hook=None):
 
     k_split = int(np.argmax(dist > 1.0))
     t_split = RUN0 + k_split / n * (RUN1 - RUN0)
+    placed, vend = voice_cues([(0.2, "Two points start just one hundred-thousandth apart."),
+            (3.2, "Same equations. Same rules. For a while, they move as one."),
+            (t_split - 0.3, "Then the tiny gap explodes. Completely different paths."),
+            (RUN1 + 0.1, "That's chaos. Fully determined, yet impossible to predict far ahead."),
+            (RUN1 + 4.2, "It's why Edward Lorenz asked if a butterfly's wings could change the weather.")], wd)
+    DUR = max(DUR, vend + 1.2)
     audio = synth(DUR, [(HOOK, 330, .15), (t_split, 247, .25), (t_split + 0.25, 220, .2), (RUN1, 440, .18)],
                   chord_at=RUN1, base=82.41, path=f"{wd}/lz.wav")
+    audio = mix_voice(audio, placed, f"{wd}/lz_mix.wav")
     encode(frame, DUR, audio, out, stills=(0.5, HOOK + 2, t_split - 2, t_split + 2.5, DUR - 1.5))
     return dict(
         title="0.00001 apart… then total chaos #Shorts",
@@ -100,7 +107,7 @@ def make(out, pal="ember", wd="/tmp", hook=None):
                  "and why weather forecasts can't reach far into the future.\n\n"
                  + ("Opening butterfly clip is AI-generated; the simulation is real maths.\n\n" if hook else "") +
                  "#chaos #butterflyeffect #lorenzattractor #math #physics #shorts"),
-        tags=["chaos theory", "butterfly effect", "lorenz attractor", "math", "physics"], category="SCIENCE_TECHNOLOGY")
+        tags=["chaos theory", "butterfly effect", "lorenz attractor", "math", "physics"], category="SCIENCE_TECHNOLOGY", ai_voice=True)
 
 if __name__ == "__main__":
     print(make(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "ember", sys.argv[3] if len(sys.argv) > 3 else "/tmp",
