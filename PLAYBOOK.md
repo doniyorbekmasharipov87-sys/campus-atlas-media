@@ -92,7 +92,8 @@ The owner noticed that on the profile grid and channel page the videos whose sti
 - Quick check before publishing: would a 10-year-old stop scrolling? Would an engineer learn something? If either is no, rework it.
 
 ## Formats library
-See REFERENCES.md. New format "TRAP QUIZ" (from R1) goes into the test plan from 17 Dec: at least 1 per page per day for 3 days, then decide by data.
+See REFERENCES.md. New formats "TRAP QUIZ" (from R1) and "LIVE LAB" (from R2) go into the test plan from 17 Dec: at least 1 of each per Campus Atlas
+page per day for 3 days (TRAP QUIZ also on TikTok), then decide by data. Cover test: colourful vs dense-detailed covers.
 
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
