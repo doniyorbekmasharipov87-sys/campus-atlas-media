@@ -33,7 +33,7 @@ def make(out, pal="ocean", wd="/tmp"):
     times = [curve_times(xy) for _, xy, _ in tracks]
     T = [tm[-1] for tm in times]
     SLOW = 6.0
-    RACE = 3.2
+    RACE = 5.0
     FIN = [RACE + SLOW * x for x in T]
     END = max(FIN) + 0.6
     DUR = END + 7.0
@@ -116,8 +116,15 @@ def make(out, pal="ocean", wd="/tmp"):
         ctext(d, 1830, "@campusatlaseurope", font("Medium", 32), dim, bg, 0.8)
         return im
 
+    placed, vend = voice_cues([(0.2, "Three beads. No friction. Which one wins? Pick now!"),
+            (RACE + 0.1, "The straight line is the shortest path..."),
+            (FIN[2] - 0.3, "but the cycloid wins!"),
+            (END + 0.2, "It drops steeply first, gains speed early, and keeps it. The shortest path is not the fastest."),
+            (END + 6.0, "Johann Bernoulli posed this puzzle in 1696. Did you pick right?")], wd)
+    DUR = max(DUR, vend + 1.2)
     audio = synth(DUR, [(RACE, 330, .15)] + [(f, 523 + 90 * i, .2) for i, f in enumerate(sorted(FIN))],
                   chord_at=END, base=110, path=f"{wd}/br.wav")
+    audio = mix_voice(audio, placed, f"{wd}/br_mix.wav")
     encode(frame, DUR, audio, out, stills=(1.0, RACE + 2.5, FIN[2] + 0.1, DUR - 1))
     return dict(
         title="The fastest path isn't the shortest #Shorts",
@@ -127,7 +134,7 @@ def make(out, pal="ocean", wd="/tmp"):
                  "Finding this curve was Johann Bernoulli's famous brachistochrone challenge of 1696.\n\n"
                  "(Times for a drop of about 1.7 m, computed from energy conservation, shown 6× slower.)\n\n"
                  "Did you pick the winner?\n\n#physics #math #brachistochrone #cycloid #science"),
-        tags=["physics", "brachistochrone", "cycloid", "math", "calculus of variations"], category="SCIENCE_TECHNOLOGY")
+        tags=["physics", "brachistochrone", "cycloid", "math", "calculus of variations"], category="SCIENCE_TECHNOLOGY", ai_voice=True)
 
 if __name__ == "__main__":
     print(make(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "ocean", sys.argv[3] if len(sys.argv) > 3 else "/tmp"))

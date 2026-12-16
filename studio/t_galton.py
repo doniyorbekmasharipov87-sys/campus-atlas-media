@@ -86,7 +86,14 @@ def make(out, pal="sand", wd="/tmp", nballs=360, seed=7):
         return im
 
     pings = [(float(land[i]), 600 + 40 * final[i], 0.05) for i in range(0, nballs, 6)]
+    placed, vend = voice_cues([(0.2, "Every ball flips a coin twelve times. Left, or right."),
+            (3.6, "Each single path is equally likely. But watch where they pile up."),
+            (9.5, "Many paths lead to the middle. Only one path reaches each edge."),
+            (float(land.max()) + 0.6, "Nine hundred and twenty-four paths reach the centre. Pure randomness builds a bell curve."),
+            (float(land.max()) + 6.0, "Would you bet on the middle, or the edges?")], wd)
+    DUR = max(DUR, vend + 1.2)
     audio = synth(DUR, pings, chord_at=float(land.max() + 0.5), base=146.83, path=f"{wd}/gb.wav")
+    audio = mix_voice(audio, placed, f"{wd}/gb_mix.wav")
     encode(frame, DUR, audio, out, stills=(1.2, 6, 12, float(land.max() - 0.5), DUR - 1))
     return dict(
         title="12 coin flips make a bell curve #Shorts",
@@ -94,7 +101,7 @@ def make(out, pal="sand", wd="/tmp", nballs=360, seed=7):
                  "Each single path is equally likely, but 924 different paths lead to the middle bin and only 1 leads to each edge. "
                  "So randomness piles up into a bell curve: the binomial distribution, close to the normal curve.\n\n"
                  "Would you bet on the middle or the edges?\n\n#math #probability #statistics #galtonboard #satisfying"),
-        tags=["probability", "galton board", "bell curve", "statistics"], category="EDUCATION")
+        tags=["probability", "galton board", "bell curve", "statistics"], category="EDUCATION", ai_voice=True)
 
 if __name__ == "__main__":
     print(make(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "sand", sys.argv[3] if len(sys.argv) > 3 else "/tmp"))
