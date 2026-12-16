@@ -25,10 +25,10 @@ and without sending him reports. He only has a phone.
 - Write at least one NEW template per day so the feed keeps getting new designs; prefer 3D and physics/maths
   visuals that are satisfying to watch (style of Gemi, MathPulse, MerlinoMaths, physicszenA, Chiong Lab,
   Drop Frame, Alpine Reasoning Challenge).
-- Paid generation (fal.ai Kling): owner's total monthly budget is 50 including his 22 € Claude subscription, so NO fal top-ups.
-  Only the existing fal balance (~$28 on 16 Dec 2026) may be used: at most $0.90 per day (1, rarely 2 clips), keep a running
-  total of fal spend in POSTED.md, and stop all paid generation when the running total reaches $26 or the API reports
-  insufficient balance. Then continue with the free studio pipeline only.
+- Paid generation (fal.ai Kling): owner's total monthly budget is 50 including his 22 € Claude subscription. He tops up fal
+  himself: balance ~$28.37 on 16 Dec 2026, plus $11 he will add on 25 Dec 2026. Never top up. At most $1.20 per day
+  (1–2 clips). Keep a running total of fal spend in POSTED.md. Stop paid generation when the running total reaches $26
+  before 25 Dec, or $37 from 25 Dec on, or when the API reports insufficient balance. Then continue with the free studio pipeline only.
   Key lives only in ~/.secrets/fal_key (from the Drive doc FAL_KEY). Model used: `fal-ai/kling-video/v3/turbo/standard/text-to-video`
   ($0.112/s, 5 s = $0.56). 16 Dec 2026: queue.fal.run works, but result files on *.fal.media are BLOCKED by the workspace
   network allowlist, so clips cannot be downloaded. BEFORE submitting any paid job, test `curl -sI https://v3b.fal.media/`
