@@ -40,6 +40,37 @@ Small samples: say so; don't draw conclusions from 1–3 posts.
 
 Owner gave full permission (16 Dec 2026): make and publish original shorts daily without asking him; a short Uzbek report after each run (see brief). He only has a phone.
 
+## Owner's brief, part 2 (16 Dec 2026, 20:45) — also binding
+Quality control on every video:
+- No breaks between shots, no empty first frame, no cut-off objects, no overlapping text.
+- Captions short and readable, inside the safe zone: keep text between y=250 and y=1500 on 1080×1920 and 60 px from the
+  sides (platform UI covers the top bar, the right-hand buttons and the bottom caption area).
+- Voice with natural pauses, correct stress and pace. Normalise loudness with FFmpeg
+  (`loudnorm=I=-14:TP=-1.5:LRA=11`), music ducked under the voice.
+- Set AI labels where needed and check rights for every image/clip/music used (own work, CC with attribution, or licensed).
+- One clear question, paradox or problem per video; hook in the first 1.5–2 s (contrast, motion or a short precise question).
+
+Uzbek voice gate (TikTok): if the voice sounds artificial, do NOT publish. You can't listen, so: (1) only use a voice the owner
+has approved (see "Approved voices" below); (2) transcribe each generated Uzbek narration back to text (e.g. ElevenLabs Scribe
+on fal) and compare with the script; if words are wrong or garbled, regenerate once, otherwise keep the video unpublished in
+videos/tiktok/ and tell the owner.
+Approved voices: (none yet — awaiting the owner's verdict on the ElevenLabs v3 Uzbek sample sent 16 Dec 2026)
+
+Published vs scheduled: a prepared video is not published; a scheduled one is not published either. Every run must check the
+previous day's posts in getScheduledPosts: status PUBLISHED with a public URL. Record "scheduled" and "published (URL)"
+separately in POSTED.md.
+
+Growth tactics:
+- Now and then test the same strong idea with two different hooks (on different days/pages, never the same video twice on one page).
+- For puzzles, races and probability: ask viewers to guess, state the question clearly and hold the answer to the end.
+- Keep each page's own face:
+  * @campusatlaseurope — dark "night" base with one bright accent, clean Inter type, calm precise voice, maths/physics visuals.
+  * @evropa_hayoti_2026 — warm green/teal cards, practical Uzbek, sources on screen at the end.
+  * @HiddenFinland / @doniyorbek_finlandiya — real places and archive photos (licensed), Nordic palette.
+
+Budget note: the owner also states a 50 € monthly limit for Campus Atlas. The stricter rule wins: spend only the existing fal balance
+as set in the budget section (no top-ups by us; daily cap; stop thresholds).
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
