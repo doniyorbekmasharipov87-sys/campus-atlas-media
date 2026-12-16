@@ -95,6 +95,14 @@ The owner noticed that on the profile grid and channel page the videos whose sti
 See REFERENCES.md. New formats "TRAP QUIZ" (from R1) and "LIVE LAB" (from R2) go into the test plan from 17 Dec: at least 1 of each per Campus Atlas
 page per day for 3 days (TRAP QUIZ also on TikTok), then decide by data. Cover test: colourful vs dense-detailed covers.
 
+## More colour + natural realism (owner, 16 Dec 2026 21:51)
+- Even more colourful: colour backgrounds (sky gradients, warm gradients), colour-coded panels and numbers; no plain paper/grey.
+- Natural, real-looking details and events: where it helps, open with a short REAL-looking shot (Kling 2.6 Pro text-to-video on fal,
+  9:16, 5 s, audio off, ~$0.35) of the real event (skydiver leaving a plane, car braking, ball hitting water…), then cut to the
+  simulation/explanation. Add natural details in drawings too (clouds, ground, textures, shadows, motion trails).
+- Paid realism counts toward the daily cap ($1.30/day total); at most 1–2 real shots per day, used where retention matters most.
+- Always label AI footage (platform AI flags + "AI-generated footage" in the caption).
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
