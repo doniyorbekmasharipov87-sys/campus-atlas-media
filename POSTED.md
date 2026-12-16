@@ -6,3 +6,10 @@
 | 2026-12-16 19:40 | YouTube | 3D pendulum wave, 15 pendulums | 2026-12-16_pendulum_wave.mp4 |
 | 2026-12-16 20:35 | Instagram | Archimedes sphere in cylinder, 2/3 | 2026-12-16_archimedes.mp4 |
 | 2026-12-16 21:50 | YouTube | Möbius strip, one side | 2026-12-16_mobius.mp4 |
+| 2026-12-16 21:15 | Instagram | Galton board, 12 rows → bell curve | 2026-12-16_galton_board.mp4 |
+| 2026-12-16 22:20 | YouTube | Lorenz attractor, butterfly effect / chaos | 2026-12-16_lorenz_chaos.mp4 |
+| 2026-12-16 22:50 | Instagram | Golden angle 137.5°, sunflower seed packing | 2026-12-16_golden_angle.mp4 |
+| 2026-12-16 23:25 | YouTube | Brachistochrone race: line vs arc vs cycloid | 2026-12-16_brachistochrone.mp4 |
+| 2026-12-17 13:40 | Instagram | (reschedule) owner's Dec 15 Kaamos/Nuorgam reel that failed with ERROR (expired IG token), marked AI (narration) | Metricool media |
+
+Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads are blocked by the workspace network allowlist.
