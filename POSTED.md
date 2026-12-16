@@ -14,3 +14,5 @@
 | 2026-12-16 21:20 | TikTok @evropa_hayoti_2026 | Finlyandiyada eng kam ish haqi va TES (uz) | tiktok/2026-12-16_uz_minimum_wage.mp4 |
 
 Paid fal clips 2026-12-16: 2 generated (~$1.12), 0 used — fal.media downloads are blocked by the workspace network allowlist.
+
+Fal running total (since 16 Dec 2026, balance ~$28.37 at start): $1.12
