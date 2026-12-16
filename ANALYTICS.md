@@ -47,3 +47,13 @@ Reading (still small sample): bright/colourful or light covers are gaining views
 Galton (Christmas-tree-like + satisfying physics) is a clear outlier. Two reels went out with EMPTY dark first frames
 (halves, golden angle v2) — breaks the cover rule; never again: render-check frame 0 and set videoCoverMilliseconds.
 Next: more "satisfying physics with a tree/triangle silhouette" (Galton-style), festive covers; compare at 24 h.
+
+## 7-day plan from 17 Dec 2026 (owner's second-opinion PDF + our data agree)
+- 3 Galton-board-style videos (Instagram first, then YouTube), each a different twist, e.g.:
+  1) "Christmas Galton tree": coloured ornament balls through a tree-shaped peg board → bell curve of gifts;
+  2) "Where will 1,000 balls land? Most people say evenly" (TRAP QUIZ mechanics on a Galton board);
+  3) "Tilt one peg / change probability 50→70 %": the bell curve shifts (LIVE LAB numbers live).
+- 3 other science videos (paradox, probability, physics experiment) as the control group.
+- Length test: 15–25 s versions vs our 30–50 s ones.
+- Every post: hook question in the first 2 s, question at the end ("comment your guess").
+- Compare each at 2 h and 24 h (same age): views, avg watch time, retention, saves, shares, non-follower reach. Log in this file.
