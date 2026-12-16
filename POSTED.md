@@ -33,3 +33,5 @@ Fal 16 Dec 22:25: +$0.06 → running total ≈ $1.86
 Fal 16 Dec 22:40: +$0.05 → running total ≈ $1.91
 | 2026-12-17 18:20 | TikTok @evropa_hayoti_2026 | XMAS: Finlyandiyada Rojdestvo/Yangi yil bayram kunlari (uz, v3 voice, STT check passed; sources almanakka.helsinki.fi, timeanddate) — scheduled; this is the TikTok video for 17 Dec | tiktok/2026-12-17_uz_xmas_holidays.mp4 |
 Fal 16 Dec 22:45: +$0.08 → running total ≈ $1.99
+| 2026-12-17 13:20 | Instagram | XMAS: equation tree greeting, "send it to a friend" (cover=xmas-tree, 16 s, v3 voice) — scheduled | 2026-12-17_xmas_equation_tree.mp4 |
+Fal 16 Dec 23:20: +$0.02 → running total ≈ $2.01
