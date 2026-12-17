@@ -65,3 +65,9 @@ its 17 Dec 13:40 copy stays DRAFT (Finnish content, not for Campus Atlas). YT br
 | prepared | HiddenFinland (Drive delivery, not scheduled) | Korvatunturi "Ear Fell", Santa's legendary home (drawn animation, 44 s, v3 voice) — Drive: HIDDENFINLAND_2026-12-17_korvatunturi.mp4 + HIDDENFINLAND_TAYYOR_2026-12-17 | hiddenfinland/2026-12-17_hf_korvatunturi.mp4 |
 17 Dec quotas now full: IG 3 (09:20 pizza, 13:20 equation tree, 19:40 Galton twin), YT 3 (11:20 xmas lights, 17:40 percent, 20:30 Gears external), TikTok 1 (18:20 xmas holidays).
 Fal 17 Dec: v3 voices ×4 (one lost to a missing folder) + Scribe ×3 ≈ $0.26 → running total ≈ $2.27 (cap $26 until 25 Dec). Day spend ≈ $0.26 / $1.30.
+
+## Sync 2026-12-17 06:21 (Helsinki) — night run, steps 1–4 only
+Metricool (16 Dec 04:00 → 19 Dec): no change since the 05:52 daily run. No new PUBLISHED, no new ERROR (23 posts: 13 PUBLISHED, 8 PENDING, 2 DRAFT).
+Pending: IG 09:20 pizza, YT 11:20 xmas lights, IG 13:20 equation tree, YT 17:40 percent, TikTok 18:20 xmas holidays, IG 19:40 Galton twin,
+YT 20:30 Gears (external), IG 18 Dec 13:00 Paper Bridge (external), YT 18 Dec 15:40 brachistochrone. Drafts unchanged (Kaamos IG, silent TikTok).
+Fal: no spend → running total ≈ $2.27; day ≈ $0.26 / $1.30.
