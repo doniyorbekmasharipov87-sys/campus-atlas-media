@@ -190,3 +190,9 @@ Metricool analytics unchanged since 18:21: IG reels of 16 Dec show the same numb
 halves 160, golden angle 144) → Metricool hasn't refreshed (now ≈22–24 h old, not a new same-age reading). TikTok min wage still 113 views / avg 3 s.
 17 Dec posts (IG pizza 16:25, Galton twin 19:40; YT percent 17:40, roll race 19:05; TikTok contract 14:40, xmas 18:20): still 0 analytics rows → "2 h: no data", not zero.
 The 2 h windows passed without data; use owner screenshots (19:11–19:40) as the only early read. Next real same-age read: 24 h marks tomorrow 14:40–20:30 (±1 h).
+
+## 2026-12-17 22:21 sync — 2 h / 24 h check
+24 h mark for the 16 Dec evening posts (20:35–22:50): Metricool still returns the SAME snapshot as 18:21/20:21 (IG Pascal 1 181 views / skip 18.2% / 3 saves,
+Galton 1 260 / 42.7%, golden angle 144 / 59.1%, harmonograph 262 / 57.8%, sphere 155 / 4 shares; TikTok min wage 113 / avg 3 s; YT rows have no numbers)
+→ not a fresh 24 h reading; Metricool analytics lag > 4 h. 2 h mark: Gears 20:30 (≈1 h 50) and beam/lifts/reflector (≈1 h) have no rows yet → "no data", not zero.
+Sample too small / stale for any new conclusion; rules in PLAYBOOK "FINAL RULES" stay. Next read: 18 Dec 24 h marks (14:40–21:35 ±1 h).
