@@ -113,3 +113,7 @@ Metricool 16 Dec 12:00 → 19 Dec: no new PUBLISHED, no new ERROR; old 11:20/13:
 First post after the owner's plan upgrade = TikTok 14:40 contract (still PENDING at check time). Drafts unchanged (IG Kaamos, silent TikTok).
 17 Dec targets met (IG 3, YT 4, TikTok 3; next TikTok slot ≥3 h after 21:35 would be night) → no new video this sync.
 Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
+
+## 2026-12-17 15:00 — Metricool plan check (after owner's upgrade)
+New plan works: TikTok 14:40 contract PUBLISHED https://www.tiktok.com/@evropa_hayoti_2026/video/7720251999043718433 ·
+IG 14:55 equation tree PUBLISHED https://www.instagram.com/reel/DhDOh0IB99o/ · YT 15:35 xmas lights pending.
