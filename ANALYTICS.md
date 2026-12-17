@@ -113,3 +113,13 @@ Risk: Metricool "account limit" on the last 2 attempts — if YT 11:20 also erro
 ChatGPT 09:08 "3 CUTS. 8 PIECES?" (IG visual proof, gift cube) — maths fine (3 perpendicular central planes → 2×2×2 = 8); queued for the 18 Dec daily run
 as a gift-festive cube (pure visual proofs are our weakest format so far, so only with a bright gift cover). Time-slot rotation 09:30/19:30/22:30 noted;
 we keep 22:30 only if 24 h data supports it (23:xx posts had high skip).
+
+## 2026-12-17 10:34 — owner's screenshots (IG dashboard + YouTube Studio)
+Instagram reels, age 12–16 h: Pascal xmas tree 1.3k (50 likes, 3 comments, 2 sends) · Galton 1.3k (16 likes) · harmonograph neon 271 ·
+halves (dark frame 0) 221 · Archimedes 156 (4 sends) · golden angle (dark frame 0) 147 · QR 124. Older (1 day): rating 120, 99% accurate 120, −20% 43.
+→ Between 06:05 and 10:34 the leaders barely grew (1.18k→1.3k): IG pushes mostly in the first ~6 h. Tree/festive still 5–9× the rest.
+YouTube (Studio, real-time 48 h = 1 422 views): 15 pendulums 888 (late spike — Shorts feed picked it up), extra bit 261, A4 104, find one number 75, 99% 47.
+Shorts audience 28 d: 40.4% kept watching vs 59.6% swiped away; traffic 82.1% Shorts feed, 7.8% channel pages, 7.8% other.
+Reading: on YouTube a colourful, satisfying physics motion (many coloured balls, smooth rhythm) wins clearly; the swipe-away rate (≈60%)
+is the main lever → first frame must already move and be colourful. Plan (50-per-page push): YT more "satisfying physics" series
+(pendulum variants, Newton's cradle, coupled oscillators, colourful ball races), IG keep tree/festive + Galton-style, TikTok stronger 0–2 s visual.
