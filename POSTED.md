@@ -35,3 +35,17 @@ Fal 16 Dec 22:40: +$0.05 → running total ≈ $1.91
 Fal 16 Dec 22:45: +$0.08 → running total ≈ $1.99
 | 2026-12-17 13:20 | Instagram | XMAS: equation tree greeting, "send it to a friend" (cover=xmas-tree, 16 s, v3 voice) — scheduled | 2026-12-17_xmas_equation_tree.mp4 |
 Fal 16 Dec 23:20: +$0.02 → running total ≈ $2.01
+
+## Sync 2026-12-17 02:22 (Helsinki) — Metricool status, last 26 h
+PUBLISHED: IG halves https://www.instagram.com/reel/DhBEGIihKu0/ · YT pendulum https://www.youtube.com/shorts/-FjB86fnuSQ ·
+IG archimedes https://www.instagram.com/reel/DhBQp4PgSIj/ · IG galton https://www.instagram.com/reel/DhBVP5vIkUK/ ·
+YT mobius https://www.youtube.com/shorts/k7__I4JsZtY · IG harmonograph https://www.instagram.com/reel/DhBbhlyB6Cv/ ·
+YT lorenz https://www.youtube.com/shorts/WKpcwy0VJYo · IG pascal tree https://www.instagram.com/reel/DhBefSFuyS4/ ·
+YT cardioid https://www.youtube.com/shorts/Tz9h9Qau9Qo · IG golden angle https://www.instagram.com/reel/DhBgGNVBCUU/ ·
+YT skydive (ads) https://www.youtube.com/shorts/u3u_zj4Z75g · TikTok min wage (see above).
+ERROR: YT brachistochrone 16 Dec 23:25 — "You have reached your Metricool account limit." Fixed once: rescheduled same post to
+YouTube 2026-12-18 15:40 (new id 472071024). If it errors again, don't retry; the limit is on Metricool's side.
+Scheduled 17 Dec: IG 09:20 pizza, IG 13:20 equation tree, YT 11:20 xmas lights, YT 20:30 Gears (external), TikTok 18:20 xmas holidays.
+Quota 17 Dec left: IG 1, YT 1, TikTok 0. 18 Dec: IG 13:00 Paper Bridge (external), YT 15:40 brachistochrone.
+Draft (won't publish): IG 13:40 Kaamos/Nuorgam (Finnish content; must stay draft on Campus Atlas), TikTok silent min-wage.
+Fal: no spend this sync → running total ≈ $2.01.
