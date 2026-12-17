@@ -49,3 +49,9 @@ Scheduled 17 Dec: IG 09:20 pizza, IG 13:20 equation tree, YT 11:20 xmas lights, 
 Quota 17 Dec left: IG 1, YT 1, TikTok 0. 18 Dec: IG 13:00 Paper Bridge (external), YT 15:40 brachistochrone.
 Draft (won't publish): IG 13:40 Kaamos/Nuorgam (Finnish content; must stay draft on Campus Atlas), TikTok silent min-wage.
 Fal: no spend this sync → running total ≈ $2.01.
+
+## Sync 2026-12-17 04:21 (Helsinki) — night run, steps 1–4 only
+Metricool (16 Dec 02:00 → 18 Dec): no change since 02:22. No new PUBLISHED, no new ERROR. Pending as listed above
+(IG 09:20 pizza, YT 11:20 xmas lights, IG 13:20 equation tree, TikTok 18:20 xmas holidays, YT 20:30 Gears, IG 18 Dec 13:00 Paper Bridge,
+YT 18 Dec 15:40 brachistochrone). Equation-tree frame 0 checked: tree + question visible, not empty (cover 0 ms OK).
+Fal: no spend → running total ≈ $2.01.
