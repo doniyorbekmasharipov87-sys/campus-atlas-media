@@ -138,6 +138,15 @@ lights, snow, gifts, New Year — tied to each page's own topic, with a beautifu
 - Uzbek voice: ChatGPT prefers a human voice; the owner approved ElevenLabs v3 (16 Dec), we have no human voice actor, so keep v3 with
   the transcribe-back check, never publish a robotic-sounding take. No staged "actor" footage; use designed animation instead.
 
+## Owner, 17 Dec 2026 08:55 — results over suggestions
+- "Sen ChatGPT taklifiga bo'ysunishga majbur emassan… menga natija kerak." ChatGPT scripts/ideas are optional input: use one
+  only if it is the strongest option by our data; otherwise write our own. Judge everything by results (same-age numbers).
+- Therefore ChatGPT's "human voice only on TikTok" is NOT binding: keep the owner-approved ElevenLabs v3 voice with the
+  transcribe-back check; never publish a take that sounds robotic.
+- Signal rule (owner's doc "Taklif rejalar", My Drive root): treat festive/seasonal wins as temporary; test year-round signals
+  separately (bright first frame/cover, sharp question hook, completion/loop, save/share value). Start testing non-festive
+  replacements now so that after 6 Jan 2027 the pages don't drop. Confirm a rule only on same-age (24–72 h) data, enough posts.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
