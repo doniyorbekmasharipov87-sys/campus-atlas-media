@@ -71,3 +71,8 @@ Metricool (16 Dec 04:00 → 19 Dec): no change since the 05:52 daily run. No new
 Pending: IG 09:20 pizza, YT 11:20 xmas lights, IG 13:20 equation tree, YT 17:40 percent, TikTok 18:20 xmas holidays, IG 19:40 Galton twin,
 YT 20:30 Gears (external), IG 18 Dec 13:00 Paper Bridge (external), YT 18 Dec 15:40 brachistochrone. Drafts unchanged (Kaamos IG, silent TikTok).
 Fal: no spend → running total ≈ $2.27; day ≈ $0.26 / $1.30.
+
+## Sync 2026-12-17 08:21 (Helsinki)
+Metricool (16 Dec 06:00 → 19 Dec): no change since 06:21. No new PUBLISHED, no ERROR. Next publish IG 09:20 pizza. 17 Dec quotas full (IG 3, YT 3, TikTok 1); schedule untouched.
+| prepared v2 | HiddenFinland (Drive delivery, not scheduled) | Korvatunturi v2 after ChatGPT QA: removed "486 m" and "99999 Korvatunturi"; letters → Posti's Santa Claus' Main Post Office; border zone "check with the Finnish Border Guard"; 37.9 s, new v3 voice + Scribe check OK — Drive: HIDDENFINLAND_2026-12-17_korvatunturi_v2.mp4 + HIDDENFINLAND_TAYYOR_2026-12-17_v2 (v1 superseded) | hiddenfinland/2026-12-17_hf_korvatunturi_v2.mp4 |
+Fal: v3 voice 538 chars + Scribe ≈ $0.06 → running total ≈ $2.33; day ≈ $0.32 / $1.30.

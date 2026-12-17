@@ -101,3 +101,7 @@ Plan next 24–72 h (acting on it):
 No post at the 2 h or 24 h mark (newest published 16 Dec 22:50 ≈ 7.5 h; oldest 18:45 ≈ 11.5 h; next publish 09:20) → no same-age entry.
 First 24 h readings due: halves 18:45, Archimedes 20:35, Galton 21:15, harmonograph 22:10, Pascal tree 22:36 (all today, at the 18:21/20:21/22:21 syncs).
 First 2 h reading: pizza quiz at ≈11:20 (the 10:21 sync is too early; 12:21 sync reads it at 3 h — note the age).
+
+## 2026-12-17 08:21 sync
+No post at the 2 h or 24 h mark (newest published 16 Dec 22:50 ≈ 9.5 h; next publish IG 09:20) → no same-age entry.
+Due: pizza quiz 2 h ≈ 11:20 (10:21 sync too early; 12:21 sync = 3 h, note age); 24 h readings for 16 Dec IG reels from the 18:21 sync.
