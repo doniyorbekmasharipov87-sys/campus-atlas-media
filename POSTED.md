@@ -163,3 +163,4 @@ Fal: no spend → running total ≈ $3.23; day ≈ $1.22 / $1.30.
 Note: beam topic is close to ChatGPT's IG "Paper Bridge" (18 Dec 13:00) — different page and material; owner wanted it today.
 Fal 17 Dec 21:00: v3 voice 640 chars + Scribe ≈ $0.07 → running total ≈ $3.30; day ≈ $1.29 / $1.30 (beam used the free voice).
 December count after these publish: IG 18 · YT 10.
+21:28 check: PUBLISHED YT 21:20 beam https://www.youtube.com/shorts/P6gZZ5Wr2iE · IG 21:25 lifts https://www.instagram.com/reel/DhD7ORbsJ-r/ → December: IG 18 · YT 10 (Gears 20:30 to confirm next sync) · TikTok 5 (+21:35 pending).
