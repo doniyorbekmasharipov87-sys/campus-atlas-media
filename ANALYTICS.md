@@ -129,3 +129,10 @@ No post at the 2 h or 24 h mark (nothing published since 16 Dec 22:50 ≈ 13.5 h
 Metricool: YT 11:20 also hit "account limit" → every queued post is at risk until the owner upgrades; data for 17 Dec posts may be missing.
 Acting on YT data (colourful satisfying physics wins, ~60% swipe-away): new YT short opens with 4 colourful objects already on ramps + question in frame 0.
 TikTok (n=3, 3–4 s avg watch): new reflector video puts the contrast (dark walker vs glowing walker, 50 m vs 300+ m) in frame 0.
+
+## 2026-12-17 14:21 sync
+No post at the 2 h or 24 h mark (nothing published since 16 Dec 22:50 ≈ 15.5 h) → no same-age entry.
+Due: 2 h reads for TikTok 14:40 / IG 14:55 / YT 15:35 at the 16:21 sync (≈1.5 h — note age); 24 h reads for 16 Dec IG reels from 18:21.
+ChatGPT 14:00 ideas logged for the daily run (physics checked): YT Atwood "SAME GAP. SAME SPEED?" 1–3 kg vs 3–5 kg, a=Δm·g/Σm → g/2 vs g/4 ✔;
+YT "WHICH CUP RISES?" ice with floating bead (level unchanged) vs 7.8 g steel ball (level drops ≈6.8 ml worth) ✔ (pure water, no air inside);
+TikTok winter tyres (cars, 1 Nov–31 Mar when conditions require, tread ≥3 mm — verify on liikenneturva.fi/finlex before use).
