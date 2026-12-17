@@ -162,3 +162,10 @@ TikTok min wage (16 Dec 22:05, ≈20 h): 113 views, avg 3 s, full-watch ≈0%, 9
 2 h mark: IG pizza 16:25 (≈2 h), YT percent 17:40, TikTok xmas 18:20 — 17 Dec posts still not in Metricool analytics (0 rows) → read at the 20:21 sync, note real age.
 ChatGPT 18:00 ideas checked: YT "HEAVIER SWINGS FASTER?" 0.75 m → T=2π√(0.75/9.81)=1.74 s ✔ mass cancels ✔; YT "THREE BALLS. WHO MOVES?" equal-mass elastic chain ✔;
 TikTok OPH diploma recognition + CV wording → usable after same-day check of oph.fi / infofinland.fi. Human-voice demand rejected (owner 08:55: v3 + STT check).
+
+## 2026-12-17 19:11 — owner's Instagram screenshot (views at that moment)
+Pizza TRAP QUIZ (bright orange cover, 3 h) 1.3k · equation xmas tree (DARK cover, 4 h) 165 · Pascal tree (21 h) 1.4k · Galton (22 h) 1.5k ·
+harmonograph 281 · halves 284 · Archimedes 156 · golden angle 147 · QR 124 · rating 120.
+Reading: a bright warm-gradient TRAP QUIZ ("Most people pick…" + A/B/C + countdown) reached 1.3k in 3 h — fastest start so far; a festive topic on a
+DARK cover failed (165 in 4 h). So the signal is "bright cover + trap question", not "Christmas" by itself. Action: next IG/YT posts = bright TRAP QUIZ
+style (first: rope around the Earth, IG 18 Dec 09:35); never a dark first frame, even for festive topics.

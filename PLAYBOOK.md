@@ -166,6 +166,10 @@ statistikani tekshiringlar va algoritmga tushinglar." Counting (owner chose): De
   (this overrides "don't retry"). If by 20 Dec posts still fail with the limit, tell the owner once in one short Uzbek line.
 - Repo size: keep each MP4 ≤ 8 MB (crf 20–23 if needed) so ~150 videos fit in the repo.
 
+## Owner, 17 Dec 2026 19:11 — full responsibility
+"Barchasini o'z qo'lingga ol, sen javobgarsan sifatli video, ovoz va qiziqarli mavzular yaratish uchun." Claude owns quality, voice and topic choice end to end.
+Write to the owner in Uzbek ("o'zbekcha yoz menga"). Strongest signal so far: bright warm cover + TRAP QUIZ (pizza 1.3k in 3 h); dark covers fail even when festive.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
