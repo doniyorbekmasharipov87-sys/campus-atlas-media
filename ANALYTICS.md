@@ -96,3 +96,8 @@ Plan next 24–72 h (acting on it):
 - Length test running: Galton twin 25 s (IG) vs TRAP QUIZ percent 36 s (YT) vs pizza quiz; compare at 24 h.
 - TikTok: open with a moving visual + the question in 0–2 s, keep 50–55 s, put the key number on screen in the first second.
 - Re-check at 24 h: Pascal tree/Galton (tonight 21–23), 17 Dec posts tomorrow at the same hour.
+
+## 2026-12-17 06:21 sync
+No post at the 2 h or 24 h mark (newest published 16 Dec 22:50 ≈ 7.5 h; oldest 18:45 ≈ 11.5 h; next publish 09:20) → no same-age entry.
+First 24 h readings due: halves 18:45, Archimedes 20:35, Galton 21:15, harmonograph 22:10, Pascal tree 22:36 (all today, at the 18:21/20:21/22:21 syncs).
+First 2 h reading: pizza quiz at ≈11:20 (the 10:21 sync is too early; 12:21 sync reads it at 3 h — note the age).
