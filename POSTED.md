@@ -164,3 +164,14 @@ Note: beam topic is close to ChatGPT's IG "Paper Bridge" (18 Dec 13:00) — diff
 Fal 17 Dec 21:00: v3 voice 640 chars + Scribe ≈ $0.07 → running total ≈ $3.30; day ≈ $1.29 / $1.30 (beam used the free voice).
 December count after these publish: IG 18 · YT 10.
 21:28 check: PUBLISHED YT 21:20 beam https://www.youtube.com/shorts/P6gZZ5Wr2iE · IG 21:25 lifts https://www.instagram.com/reel/DhD7ORbsJ-r/ → December: IG 18 · YT 10 (Gears 20:30 to confirm next sync) · TikTok 5 (+21:35 pending).
+
+## Sync 2026-12-17 22:21 (Helsinki)
+December count (published / queued, Metricool): IG 18 / 2 (18 Dec 09:35 rope, 13:00 Paper Bridge ext.) ·
+YouTube 11 / 2 (18 Dec 11:25 pendulum, 15:40 brachistochrone) · TikTok 6 / 3 (18 Dec 08:40 gift, 12:10 tax card, 16:20 deductions).
+Still to make for 50 (queue counted): IG 30 · YT 37 · TikTok 41 (taxnum 18 Dec 19:35 planned → 40). TikTok furthest behind.
+Since 20:21: PUBLISHED YT 20:30 Gears https://www.youtube.com/shorts/1ks5_DEl-eE · YT 21:20 beam https://www.youtube.com/shorts/P6gZZ5Wr2iE ·
+IG 21:25 lifts https://www.instagram.com/reel/DhD7ORbsJ-r/ · TikTok 21:35 reflector https://www.tiktok.com/@evropa_hayoti_2026/video/7720358935646981409 . No ERROR, no disconnected network.
+Drafts unchanged (IG Kaamos 17 Dec 13:40, TikTok 16 Dec 21:20 silent duplicate).
+CONFLICT to resolve: CHATGPT_ALOQA says the owner CANCELLED beam + lifts at 21:01; Claude's live session logged the owner's request at 21:00 and both were
+already published at 21:20/21:25. Not deleted (irreversible, unverified) — left live; owner informed in the final one-line note; ChatGPT asked for the source.
+After 21:00 → no new video this sync (night rule). Fal: no spend → running total ≈ $3.30; day ≈ $1.29 / $1.30.
