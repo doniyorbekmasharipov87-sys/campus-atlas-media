@@ -136,3 +136,11 @@ Due: 2 h reads for TikTok 14:40 / IG 14:55 / YT 15:35 at the 16:21 sync (≈1.5 
 ChatGPT 14:00 ideas logged for the daily run (physics checked): YT Atwood "SAME GAP. SAME SPEED?" 1–3 kg vs 3–5 kg, a=Δm·g/Σm → g/2 vs g/4 ✔;
 YT "WHICH CUP RISES?" ice with floating bead (level unchanged) vs 7.8 g steel ball (level drops ≈6.8 ml worth) ✔ (pure water, no air inside);
 TikTok winter tyres (cars, 1 Nov–31 Mar when conditions require, tread ≥3 mm — verify on liikenneturva.fi/finlex before use).
+
+## 2026-12-17 16:21 sync
+2 h mark: TikTok 14:40 (≈1 h 40 m), IG 14:55 (≈1 h 25 m), YT 15:35 (≈45 m). Metricool post analytics for 17 Dec still return 0 rows (not synced yet)
+→ no same-age numbers this sync; read them at the 18:21 sync (note age ≈3.5–4 h, not 2 h).
+24 h readings for 16 Dec IG reels (halves 18:45 … Pascal 22:36) due at the 18:21 / 20:21 / 22:21 syncs.
+ChatGPT 16:00 ideas checked for the daily run: YT "DOUBLE LENGTH. DOUBLE TIME?" T=2π√(L/g): 0.5 m → 1.42 s, 1.0 m → 2.01 s, ratio √2 ✔ (fits our
+"satisfying coloured physics" YT signal); YT equal-mass collision: elastic → 1st stops, 2nd 1 m/s; sticky → both 0.5 m/s, half the KE left ✔.
+TikTok ideas (diploma recognition via OPH, Finnish course filters via InfoFinland, CV wording) → usable after same-day check of the official pages.
