@@ -140,3 +140,6 @@ Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
 Fal 17 Dec 19:15: v3 voice 587 chars + Scribe ≈ $0.07 → running total ≈ $2.79; day ≈ $0.78 / $1.30.
 | 2026-12-18 11:25 | YouTube | TRAP QUIZ: double the string → only √2 ≈ 1.41× time (0.5 m 1.42 s, 1 m 2.01 s, 4× length = 2× time), real-time pendulums (cover=colourful-object teal/lemon, 43.6 s, v3 voice, Scribe exact) — scheduled id 473230148 | 2026-12-18_trapquiz_pendulum.mp4 |
 Fal 17 Dec 19:30: v3 voice 560 chars + Scribe ≈ $0.07 → running total ≈ $2.86; day ≈ $0.85 / $1.30.
+| 2026-12-18 08:40 | TikTok @evropa_hayoti_2026 | Ishxona sovg‘asi soliqsizmi? ≤100 €/yil, 3 shart (Vero Henkilökuntaedut verotuksessa 3.4.2, checked 17 Dec) — gift box opens, emotional v3 voice ([surprised]/[excited]), Scribe exact, 53.9 s, cover=gift colourful-object — scheduled id 473244568 | tiktok/2026-12-18_uz_gift_tax.mp4 |
+Fal 17 Dec 19:40: v3 uz ×2 (621 + 764 chars) + Scribe ×2 ≈ $0.16 → running total ≈ $3.02; day ≈ $1.01 / $1.30.
+18 Dec already queued: TikTok 08:40 gift · IG 09:35 rope · YT 11:25 pendulum · IG 13:00 Paper Bridge (ext.) · YT 15:40 brachistochrone. Next TikTok ≥ 11:40.

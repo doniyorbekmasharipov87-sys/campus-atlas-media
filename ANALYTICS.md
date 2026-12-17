@@ -180,3 +180,7 @@ TikTok @evropa_hayoti_2026: Rojdestvo cards 53 / ~1 h · contract 82 / ~5 h · m
 → static text-card covers are weak on TikTok; next TikToks must open with a moving visual + one big number/question in frame 0 (not a list).
 Owner's @HiddenFinland YouTube shows DRAFTS with Campus Atlas content (pendulums, A4 paper, bit flips) — not uploaded by Claude (we never touch HiddenFinland);
 must not be published there (wrong channel / duplicates). Flagged to the owner.
+
+## 2026-12-17 19:40 — owner's YT channel grid + Studio
+−20% (GIFT on cover) 305–306 / 1 h · 38 m lights 555–567 / 4 h · roll race (busy pink cover, many small labels) 6–8 / 26 min.
+→ gift object + short question = fastest start per hour on YT. Busy multi-row covers start weakly even when bright. Rules consolidated in PLAYBOOK "FINAL RULES".
