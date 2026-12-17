@@ -104,3 +104,12 @@ Fal: v3 voices (769 + 612 + 459 chars) + Scribe ×3 ≈ $0.22 → running total 
 Before the upgrade two more posts failed with "account limit": YT 11:20 xmas lights, IG 13:20 equation tree. Rescheduled (per PLAYBOOK rule):
 IG equation tree → 17 Dec 14:55 (id 472695622) · YT xmas lights → 17 Dec 15:35 (id 472695654). First live test of the new plan: TikTok 14:40 contract.
 Metricool API shows no plan field; confirmation = the 14:40/14:55 posts reaching PUBLISHED.
+
+## Sync 2026-12-17 14:21 (Helsinki)
+December count (published / queued, Metricool): IG 14 / 4 (14:55 equation tree, 16:25 pizza, 19:40 Galton twin, 18 Dec 13:00 Paper Bridge ext.) ·
+YouTube 6 / 5 (15:35 xmas lights, 17:40 percent, 19:05 roll race, 20:30 Gears ext., 18 Dec 15:40 brachistochrone) · TikTok 3 / 3 (14:40, 18:20, 21:35).
+Still to make for 50: IG 32 · YT 39 · TikTok 44 (TikTok furthest behind → priority in tomorrow's runs).
+Metricool 16 Dec 12:00 → 19 Dec: no new PUBLISHED, no new ERROR; old 11:20/13:20 ERROR entries are gone (replaced by the 15:35/14:55 reschedules).
+First post after the owner's plan upgrade = TikTok 14:40 contract (still PENDING at check time). Drafts unchanged (IG Kaamos, silent TikTok).
+17 Dec targets met (IG 3, YT 4, TikTok 3; next TikTok slot ≥3 h after 21:35 would be night) → no new video this sync.
+Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
