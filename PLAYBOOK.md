@@ -170,6 +170,21 @@ statistikani tekshiringlar va algoritmga tushinglar." Counting (owner chose): De
 "Barchasini o'z qo'lingga ol, sen javobgarsan sifatli video, ovoz va qiziqarli mavzular yaratish uchun." Claude owns quality, voice and topic choice end to end.
 Write to the owner in Uzbek ("o'zbekcha yoz menga"). Strongest signal so far: bright warm cover + TRAP QUIZ (pizza 1.3k in 3 h); dark covers fail even when festive.
 
+## FINAL RULES from all data + owner signals (17 Dec 2026 19:45) — apply to EVERY video, every page
+Evidence (same day, owner screenshots + Metricool): IG pizza TRAP QUIZ bright orange 1.3k/3 h; YT "−20% then +20%" with a big GIFT 306/1 h;
+YT "38 m lights" bright tree 567/4 h; IG Pascal tree skip 18% vs 43–59% for others; dark covers dead (YT cardioid 8, Lorenz 10, Möbius 16 / 20 h;
+IG equation tree on dark 165/4 h); busy small-text cover (YT roll race) 8 / 26 min; TikTok static text-card covers 53–245.
+Owner signal 19:45: a GIFT image works; very attractive, colourful cover; natural, emotional, SURPRISED voice; start interesting.
+1. Cover/frame 0 = ONE big, glossy, colourful object (gift box, pizza, globe, ball, tree) + a short question (3–5 big words) on a bright warm
+   gradient. No dark bases, no dense charts, no small text on the cover. A gift box is our strongest prop until 6 Jan (opening lid + sparkles).
+2. Hook format = TRAP QUIZ: "Most people say X…" → A/B/C cards → 3-2-1 countdown → reveal + one precise fact → "comment your letter / send to a friend".
+3. Voice: ElevenLabs v3 with emotion tags ([surprised], [excited], [curious]) at the start and at the reveal; speak like a friend telling a secret;
+   Scribe check that tags are not read aloud. EN tempo ≤1.3×, UZ 1.0×.
+4. Motion in frame 0 (wiggle, swing, sparkles, falling snow) — never a still first second.
+5. Design: depth (shading, glow, shadows), 2–3 saturated colours, white rounded cards, karaoke captions y≈1350, everything inside y 250–1500.
+6. TikTok (uz): same rules — a big object + one big number/question in frame 0, not a list; 50–60 s; official source card at the end.
+7. Year-round test (for after 6 Jan): keep the same bright-object + trap-question formula with non-festive objects (pizza, globe, pendulum, coins).
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
