@@ -1,0 +1,12 @@
+# TikTok tax series (uz) — owner order 17 Dec 2026 19:55: 4 × ~1 min, very useful for immigrants, natural voice
+Facts checked on vero.fi 17 Dec 2026 (Wages/tax card; Tax number; Pre-completed tax return; Tax refund dates; What will change in 2026;
+Commuting expenses; Production of income). Owner chose: 2 made on 17 Dec, 2 on 18 Dec (daily fal cap).
+Commuting threshold: vero.fi pages disagree (€800 vs €900 for 2026) → script says "aniq summani Vero saytidan tekshiring".
+
+## Ep 1 card (DONE 17 Dec) · Ep 4 deduct (DONE 17 Dec) — scripts in the session scratch, published files in videos/tiktok/
+
+## Ep 2 taxnum (make 18 Dec after 07:00) — on screen: phone 029 497 070, ID badge with tax number, MyTax path
+[surprised] Qurilishda ishlaysizmi? Unda sizga yana bitta raqam kerak! Finlyandiyada qurilish maydonida, montaj ishida yoki kemasozlik zavodida ishlaydigan har bir kishida soliq raqami, ya’ni veronumero bo‘lishi shart. [curious] Va bu raqam suratli ish guvohnomangizda ko‘rinib turishi kerak. Raqamingizni soliq kartangizda yoki OmaVero’da topasiz. Chet ellik ishchi avval Finlyandiya shaxsiy kodini oladi: buning uchun xizmat nuqtasiga shaxsan borish kerak. Hujjatlar to‘liq bo‘lsa, bir-uch ish kunida tayyor bo‘ladi. [surprised] Yana muhim narsa: raqam ochiq reyestrga o‘zidan-o‘zi tushmaydi! OmaVero’da uni o‘zingiz qo‘shishingiz mumkin: Aloqa bo‘limi, soliq to‘lovchi ma’lumotlari, soliq raqami. Ish beruvchingiz ham reyestrga kiritishni so‘rashi mumkin. Soliq raqami xizmati telefoni ekranda. [excited] Ishga chiqishdan oldin tekshiring va videoni qurilishdagi do‘stlaringizga yuboring!
+
+## Ep 3 return (make 18 Dec after 07:00)
+[curious] Finlyandiyada soliq deklaratsiyasini noldan to‘ldirish shart emas. Lekin tekshirish shart! Har bahorda, mart oxirigacha OmaVero’da oldindan to‘ldirilgan deklaratsiya paydo bo‘ladi, pochta orqali ham keladi. Unda ish beruvchilar, bank va soliq kartangiz ma’lumotlari bor. Hammasi to‘g‘ri bo‘lsa, hech narsa qilmaysiz. [surprised] Lekin xato yoki unutilgan chegirma bo‘lsa, muddatgacha tuzating! Bu yil muddatlar aprelda edi: birinchi, o‘n to‘rtinchi, yigirma birinchi yoki yigirma sakkizinchi aprel. Sizning sanangiz deklaratsiyada yoziladi. OmaVero’da muddat kuni soat yigirma uch ellik to‘qqizgacha tuzatish mumkin. Keyin soliq qarori keladi. Ortiqcha soliq to‘lagan bo‘lsangiz, pul qaytadi: iyuldan dekabrgacha, har kimga o‘z sanasida. Kam to‘lagan bo‘lsangiz, qo‘shimcha soliq to‘laysiz. [excited] Bank hisob raqamingizni OmaVero’ga kiritib qo‘ying va videoni bahorgacha saqlang!
