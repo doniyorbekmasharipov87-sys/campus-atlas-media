@@ -156,3 +156,10 @@ Still to make for 50: IG 31 · YT 38 · TikTok 41 (+ taxnum 18 Dec 19:35 planned
 Since 18:21: PUBLISHED YT 19:05 roll race https://www.youtube.com/shorts/oj6onGe3iDc · IG 19:40 Galton twin https://www.instagram.com/reel/DhDvJ7zhje8/ . No ERROR, no disconnected network.
 Drafts unchanged (IG Kaamos, silent TikTok). 17 Dec targets met (IG 3, YT 4, TikTok 3) and fal day ≈ $1.22 / $1.30 → no new video this sync; schedule untouched.
 Fal: no spend → running total ≈ $3.23; day ≈ $1.22 / $1.30.
+
+## Owner live request 17 Dec 21:00 — "bugun tayyorla, 21:30 gacha joyla" (ideas from his/ChatGPT brief, Claude's fixes applied)
+| 2026-12-17 21:20 | YouTube | LIVE LAB: flat vs folded steel strip (100×0.5 mm, 300 mm span): 1.4 kg → 37 mm vs 0.09 mm, I 1.0 → 418 mm⁴ ≈ 400× stiffer (brief's "3–10×" corrected), true-scale sag, graph-paper cream/peach, free Edge voice (fal cap) — scheduled id 473362050, cover 10.5 s | 2026-12-17_livelab_beam.mp4 |
+| 2026-12-17 21:25 | Instagram | TRAP QUIZ: 1 big lift vs 2 together vs 2 spread → 30/30/15 s, avg wait = gap ÷ 2 (brief's "1 big is faster" replaced by the true bunching trap; new hook, not the pizza line), v3 voice, Scribe exact, 42.6 s — scheduled id 473358145, cover 0.5 s | 2026-12-17_trapquiz_lifts.mp4 |
+Note: beam topic is close to ChatGPT's IG "Paper Bridge" (18 Dec 13:00) — different page and material; owner wanted it today.
+Fal 17 Dec 21:00: v3 voice 640 chars + Scribe ≈ $0.07 → running total ≈ $3.30; day ≈ $1.29 / $1.30 (beam used the free voice).
+December count after these publish: IG 18 · YT 10.
