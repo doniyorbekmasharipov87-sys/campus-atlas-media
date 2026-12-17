@@ -169,3 +169,14 @@ harmonograph 281 · halves 284 · Archimedes 156 · golden angle 147 · QR 124 �
 Reading: a bright warm-gradient TRAP QUIZ ("Most people pick…" + A/B/C + countdown) reached 1.3k in 3 h — fastest start so far; a festive topic on a
 DARK cover failed (165 in 4 h). So the signal is "bright cover + trap question", not "Christmas" by itself. Action: next IG/YT posts = bright TRAP QUIZ
 style (first: rope around the Earth, IG 18 Dec 09:35); never a dark first frame, even for festive topics.
+
+## 2026-12-17 19:15–19:22 — owner's YouTube Studio + TikTok screenshots
+YouTube Shorts (views/age): −20% TRAP QUIZ (bright gift cover) 256 / 1 h · 38 m lights (bright tree) 541 / 3 h · 15 pendulums 888 / 23 h ·
+extra bit 264 / 1 d · A4 111 · find number 77 · 99% 47 · skydive (ads) 26 · Möbius 16 · Lorenz 10 · cardioid (dark neon) 8 / 20 h.
+→ YouTube CONFIRMS the cover rule strongly: bright question covers start 25–60× faster than dark neon ones. Dark covers = dead on YT. Every YT post:
+bright gradient, A/B/C trap question, coloured moving objects in frame 0. Satisfying coloured physics (pendulums) is the second lever → combined in
+"Double the string" (YT 18 Dec 11:25).
+TikTok @evropa_hayoti_2026: Rojdestvo cards 53 / ~1 h · contract 82 / ~5 h · min wage 245 / ~21 h · older hovuz 254, Finnish VIHJE 254, road 297.
+→ static text-card covers are weak on TikTok; next TikToks must open with a moving visual + one big number/question in frame 0 (not a list).
+Owner's @HiddenFinland YouTube shows DRAFTS with Campus Atlas content (pendulums, A4 paper, bit flips) — not uploaded by Claude (we never touch HiddenFinland);
+must not be published there (wrong channel / duplicates). Flagged to the owner.

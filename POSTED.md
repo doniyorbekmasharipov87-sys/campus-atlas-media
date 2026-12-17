@@ -138,3 +138,5 @@ TikTok 18:20 xmas holidays https://www.tiktok.com/@evropa_hayoti_2026/video/7720
 Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
 | 2026-12-18 09:35 | Instagram | TRAP QUIZ: rope around the Earth +1 m → gap 1/(2π) ≈ 16 cm, same for football/Sun (cover=colourful-object sky+globe, 41.6 s, v3 voice, Scribe exact) — scheduled id 473204859 | 2026-12-18_trapquiz_rope.mp4 |
 Fal 17 Dec 19:15: v3 voice 587 chars + Scribe ≈ $0.07 → running total ≈ $2.79; day ≈ $0.78 / $1.30.
+| 2026-12-18 11:25 | YouTube | TRAP QUIZ: double the string → only √2 ≈ 1.41× time (0.5 m 1.42 s, 1 m 2.01 s, 4× length = 2× time), real-time pendulums (cover=colourful-object teal/lemon, 43.6 s, v3 voice, Scribe exact) — scheduled id 473230148 | 2026-12-18_trapquiz_pendulum.mp4 |
+Fal 17 Dec 19:30: v3 voice 560 chars + Scribe ≈ $0.07 → running total ≈ $2.86; day ≈ $0.85 / $1.30.
