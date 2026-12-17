@@ -117,3 +117,13 @@ Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
 ## 2026-12-17 15:00 — Metricool plan check (after owner's upgrade)
 New plan works: TikTok 14:40 contract PUBLISHED https://www.tiktok.com/@evropa_hayoti_2026/video/7720251999043718433 ·
 IG 14:55 equation tree PUBLISHED https://www.instagram.com/reel/DhDOh0IB99o/ · YT 15:35 xmas lights pending.
+
+## Sync 2026-12-17 16:21 (Helsinki)
+December count (published / queued, Metricool): IG 15 / 3 (16:25 pizza, 19:40 Galton twin, 18 Dec 13:00 Paper Bridge ext.) ·
+YouTube 7 / 4 (17:40 percent, 19:05 roll race, 20:30 Gears ext., 18 Dec 15:40 brachistochrone) · TikTok 4 / 2 (18:20 xmas holidays, 21:35 reflector).
+Still to make for 50: IG 32 · YT 39 · TikTok 44 (TikTok furthest behind → priority in the 18 Dec runs).
+Since 14:21: PUBLISHED TikTok 14:40 contract https://www.tiktok.com/@evropa_hayoti_2026/video/7720251999043718433 ·
+IG 14:55 equation tree https://www.instagram.com/reel/DhDOh0IB99o/ · YT 15:35 xmas lights https://www.youtube.com/shorts/KRUd8ZF6X0k . No ERROR.
+All December "account limit" posts are now handled (equation tree + xmas lights published; pizza 16:25 and brachistochrone 18 Dec pending).
+17 Dec targets met (IG 3, YT 4, TikTok 3; next TikTok slot ≥3 h after 21:35 is night) → no new video this sync.
+Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
