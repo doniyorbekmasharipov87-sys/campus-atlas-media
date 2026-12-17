@@ -83,3 +83,9 @@ YT brachistochrone 16 Dec 23:25). Fixed once: same post moved to IG 17 Dec 16:25
 December so far: 23 PUBLISHED, then both later attempts hit the limit → likely a Metricool plan/monthly cap; only the owner can change it. YT 11:20 xmas lights
 is the next test of the limit. No new PUBLISHED. 17 Dec quotas unchanged (IG 3 incl. pizza, YT 3, TikTok 1). No new video made (quota full + limit).
 Fal: no spend → running total ≈ $2.33; day ≈ $0.32 / $1.30.
+
+## Live session 2026-12-17 10:30–11:00 (owner present)
+Owner order: 50 videos per page in December (see PLAYBOOK). Owner will upgrade Metricool himself (Free plan = 20 published/month, used up).
+December count (Metricool, published / queued): IG 14 / 4 · YouTube 6 / 4 · TikTok 3 / 2 → still to make: IG 32, YT 40, TikTok 45.
+| 2026-12-17 14:40 | TikTok @evropa_hayoti_2026 | Imzodan oldin 3 joy: ish shartnomasi (uz, v3 voice, regenerated once, Scribe check exact; sources infofinland.fi, migri.fi; 56.9 s; cover 500 ms, cover=text-card colourful) — scheduled id 472473902 | tiktok/2026-12-17_uz_contract_3_checks.mp4 |
+Fal: v3 voice ×2 (734 chars) + Scribe ×2 ≈ $0.17 → running total ≈ $2.50; day ≈ $0.49 / $1.30.
