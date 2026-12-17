@@ -136,3 +136,5 @@ Since 16:21: PUBLISHED IG 16:25 pizza TRAP QUIZ https://www.instagram.com/reel/D
 TikTok 18:20 xmas holidays https://www.tiktok.com/@evropa_hayoti_2026/video/7720308674052246823 . No ERROR. All "account limit" posts now resolved (brachistochrone pending 18 Dec).
 17 Dec targets met (IG 3, YT 4, TikTok 3) → no new video this sync.
 Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
+| 2026-12-18 09:35 | Instagram | TRAP QUIZ: rope around the Earth +1 m → gap 1/(2π) ≈ 16 cm, same for football/Sun (cover=colourful-object sky+globe, 41.6 s, v3 voice, Scribe exact) — scheduled id 473204859 | 2026-12-18_trapquiz_rope.mp4 |
+Fal 17 Dec 19:15: v3 voice 587 chars + Scribe ≈ $0.07 → running total ≈ $2.79; day ≈ $0.78 / $1.30.
