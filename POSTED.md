@@ -143,3 +143,8 @@ Fal 17 Dec 19:30: v3 voice 560 chars + Scribe ≈ $0.07 → running total ≈ $2
 | 2026-12-18 08:40 | TikTok @evropa_hayoti_2026 | Ishxona sovg‘asi soliqsizmi? ≤100 €/yil, 3 shart (Vero Henkilökuntaedut verotuksessa 3.4.2, checked 17 Dec) — gift box opens, emotional v3 voice ([surprised]/[excited]), Scribe exact, 53.9 s, cover=gift colourful-object — scheduled id 473244568 | tiktok/2026-12-18_uz_gift_tax.mp4 |
 Fal 17 Dec 19:40: v3 uz ×2 (621 + 764 chars) + Scribe ×2 ≈ $0.16 → running total ≈ $3.02; day ≈ $1.01 / $1.30.
 18 Dec already queued: TikTok 08:40 gift · IG 09:35 rope · YT 11:25 pendulum · IG 13:00 Paper Bridge (ext.) · YT 15:40 brachistochrone. Next TikTok ≥ 11:40.
+| 2026-12-18 12:10 | TikTok @evropa_hayoti_2026 | SOLIQ 1/4: soliq kartasi yo‘q → 60% ushlanadi; OmaVero, oylik × 12,5 (vero.fi Tax card for wages) — payslip + 60% stamp, v3 voice, Scribe OK, 61.5 s — scheduled id 473268344 | tiktok/2026-12-18_uz_tax_card.mp4 |
+| 2026-12-18 16:20 | TikTok @evropa_hayoti_2026 | SOLIQ 2/4: 3 chegirma 2026 (ishga borish, työttömyyskassa ✓, kasaba uyushmasi ✗ 2026, 750 € avtomatik) — coins, v3 voice, Scribe OK (captions corrected to script), 62.7 s — scheduled id 473268373 | tiktok/2026-12-18_uz_tax_deductions.mp4 |
+Owner order 17 Dec 19:55: 4 tax videos; owner chose 2 today + 2 on 18 Dec (fal cap). Ep 3 (veronumero) and Ep 4 (deklaratsiya/qaytim) scripts: scripts/tax_series_uz.md → make 18 Dec after 07:00, TikTok 19:35 (taxnum) and 19 Dec (return).
+18 Dec TikTok already: 08:40 gift, 12:10 tax card, 16:20 deductions, 19:35 taxnum (planned) = 4 → the daily run should NOT add more TikToks on 18 Dec.
+Fal 17 Dec 20:00: v3 uz ×2 (947 + 951 chars) + Scribe ×2 ≈ $0.21 → running total ≈ $3.23; day ≈ $1.22 / $1.30.
