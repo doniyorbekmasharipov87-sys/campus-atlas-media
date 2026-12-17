@@ -99,3 +99,8 @@ No new PUBLISHED since 16 Dec 22:50.
 | 2026-12-17 19:05 | YouTube | XMAS TRAP QUIZ: rolling race bauble/marble/log/ring, spin share k/(1+k), 1.29–1.54 s (cover=colourful-object, 36.3 s, v3 voice ×1.15 tempo) — scheduled id 472584804 | 2026-12-17_roll_race_xmas.mp4 |
 17 Dec now: IG 3 (13:20, 16:25, 19:40) · YT 3 (17:40, 19:05, 20:30) · TikTok 3 (14:40, 18:20, 21:35).
 Fal: v3 voices (769 + 612 + 459 chars) + Scribe ×3 ≈ $0.22 → running total ≈ $2.72; day ≈ $0.71 / $1.30.
+
+## 2026-12-17 13:52 — owner: "tarif sotib oldim" (Metricool plan upgraded)
+Before the upgrade two more posts failed with "account limit": YT 11:20 xmas lights, IG 13:20 equation tree. Rescheduled (per PLAYBOOK rule):
+IG equation tree → 17 Dec 14:55 (id 472695622) · YT xmas lights → 17 Dec 15:35 (id 472695654). First live test of the new plan: TikTok 14:40 contract.
+Metricool API shows no plan field; confirmation = the 14:40/14:55 posts reaching PUBLISHED.

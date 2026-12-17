@@ -160,7 +160,7 @@ statistikani tekshiringlar va algoritmga tushinglar." Counting (owner chose): De
 - Quality is NOT lowered: every PLAYBOOK quality rule still applies; a video that fails a check is fixed or dropped, never posted.
   Algorithm: post in the best windows from ANALYTICS.md, never on the hour, 07:00–23:00 only; vary formats; reply-bait question at the end.
 - Budget unchanged ($1.30/day fal cap). Use the free Edge/Kokoro English voice where v3 would break the cap; v3 priority = TikTok Uzbek.
-- Metricool: the Free plan publishes only 20 posts/month and that limit was hit (pizza + brachistochrone ERROR "account limit").
+- Metricool: owner upgraded the plan on 17 Dec 13:50 (was Free = 20 published/month; limit was hit (pizza + brachistochrone ERROR "account limit").
   The owner said he will upgrade the plan himself. Until posts publish again, keep creating and scheduling anyway (they show as
   pending/ERROR); once a post publishes OK after the upgrade, reschedule every "account limit" ERROR post of December once more
   (this overrides "don't retry"). If by 20 Dec posts still fail with the limit, tell the owner once in one short Uzbek line.
