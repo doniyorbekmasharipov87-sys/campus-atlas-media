@@ -106,3 +106,10 @@ First 2 h reading: pizza quiz at ≈11:20 (the 10:21 sync is too early; 12:21 sy
 No post at the 2 h or 24 h mark (newest published 16 Dec 22:50 ≈ 9.5 h; next publish IG 09:20) → no same-age entry.
 Due: pizza quiz 2 h ≈ 11:20 (10:21 sync too early; 12:21 sync = 3 h, note age); 24 h readings for 16 Dec IG reels from the 18:21 sync.
 ChatGPT 08:00 ideas queued for the 18 Dec daily run (maths checked): IG LIVE LAB 'Spot the fake shadow' (45° → 2 m; 3.46 m = 30°, L=h/tanα); YT TRAP QUIZ 'missing piece' trees 1+3+5=9 (8 shown) and 1+3+5+7=16 (14 shown), (n+1)²−n²=2n+1.
+
+## 2026-12-17 10:21 sync
+No post at the 2 h or 24 h mark (nothing published since 16 Dec 22:50 ≈ 11.5 h; IG 09:20 pizza errored, moved to 16:25) → no same-age entry.
+Risk: Metricool "account limit" on the last 2 attempts — if YT 11:20 also errors, every queued post is at risk until the owner changes the plan.
+ChatGPT 09:08 "3 CUTS. 8 PIECES?" (IG visual proof, gift cube) — maths fine (3 perpendicular central planes → 2×2×2 = 8); queued for the 18 Dec daily run
+as a gift-festive cube (pure visual proofs are our weakest format so far, so only with a bright gift cover). Time-slot rotation 09:30/19:30/22:30 noted;
+we keep 22:30 only if 24 h data supports it (23:xx posts had high skip).
