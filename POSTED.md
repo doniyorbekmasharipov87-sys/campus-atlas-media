@@ -148,3 +148,11 @@ Fal 17 Dec 19:40: v3 uz ×2 (621 + 764 chars) + Scribe ×2 ≈ $0.16 → running
 Owner order 17 Dec 19:55: 4 tax videos; owner chose 2 today + 2 on 18 Dec (fal cap). Ep 3 (veronumero) and Ep 4 (deklaratsiya/qaytim) scripts: scripts/tax_series_uz.md → make 18 Dec after 07:00, TikTok 19:35 (taxnum) and 19 Dec (return).
 18 Dec TikTok already: 08:40 gift, 12:10 tax card, 16:20 deductions, 19:35 taxnum (planned) = 4 → the daily run should NOT add more TikToks on 18 Dec.
 Fal 17 Dec 20:00: v3 uz ×2 (947 + 951 chars) + Scribe ×2 ≈ $0.21 → running total ≈ $3.23; day ≈ $1.22 / $1.30.
+
+## Sync 2026-12-17 20:21 (Helsinki)
+December count (published / queued, Metricool): IG 17 / 2 (18 Dec 09:35 rope, 13:00 Paper Bridge ext.) ·
+YouTube 9 / 3 (20:30 Gears ext., 18 Dec 11:25 pendulum, 15:40 brachistochrone) · TikTok 5 / 4 (21:35 reflector, 18 Dec 08:40 gift, 12:10 tax card, 16:20 deductions).
+Still to make for 50: IG 31 · YT 38 · TikTok 41 (+ taxnum 18 Dec 19:35 planned → 40). TikTok furthest behind → priority in the 18 Dec runs.
+Since 18:21: PUBLISHED YT 19:05 roll race https://www.youtube.com/shorts/oj6onGe3iDc · IG 19:40 Galton twin https://www.instagram.com/reel/DhDvJ7zhje8/ . No ERROR, no disconnected network.
+Drafts unchanged (IG Kaamos, silent TikTok). 17 Dec targets met (IG 3, YT 4, TikTok 3) and fal day ≈ $1.22 / $1.30 → no new video this sync; schedule untouched.
+Fal: no spend → running total ≈ $3.23; day ≈ $1.22 / $1.30.
