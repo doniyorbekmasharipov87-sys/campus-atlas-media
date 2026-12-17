@@ -76,3 +76,10 @@ Fal: no spend → running total ≈ $2.27; day ≈ $0.26 / $1.30.
 Metricool (16 Dec 06:00 → 19 Dec): no change since 06:21. No new PUBLISHED, no ERROR. Next publish IG 09:20 pizza. 17 Dec quotas full (IG 3, YT 3, TikTok 1); schedule untouched.
 | prepared v2 | HiddenFinland (Drive delivery, not scheduled) | Korvatunturi v2 after ChatGPT QA: removed "486 m" and "99999 Korvatunturi"; letters → Posti's Santa Claus' Main Post Office; border zone "check with the Finnish Border Guard"; 37.9 s, new v3 voice + Scribe check OK — Drive: HIDDENFINLAND_2026-12-17_korvatunturi_v2.mp4 + HIDDENFINLAND_TAYYOR_2026-12-17_v2 (v1 superseded) | hiddenfinland/2026-12-17_hf_korvatunturi_v2.mp4 |
 Fal: v3 voice 538 chars + Scribe ≈ $0.06 → running total ≈ $2.33; day ≈ $0.32 / $1.30.
+
+## Sync 2026-12-17 10:21 (Helsinki)
+Metricool (16 Dec 08:00 → 19 Dec): new ERROR — IG 09:20 pizza TRAP QUIZ: "You have reached your Metricool account limit." (2nd post with this error after
+YT brachistochrone 16 Dec 23:25). Fixed once: same post moved to IG 17 Dec 16:25 (new id 472437114, cover 300 ms). If it errors again, don't retry.
+December so far: 23 PUBLISHED, then both later attempts hit the limit → likely a Metricool plan/monthly cap; only the owner can change it. YT 11:20 xmas lights
+is the next test of the limit. No new PUBLISHED. 17 Dec quotas unchanged (IG 3 incl. pizza, YT 3, TikTok 1). No new video made (quota full + limit).
+Fal: no spend → running total ≈ $2.33; day ≈ $0.32 / $1.30.
