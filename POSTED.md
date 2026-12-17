@@ -89,3 +89,13 @@ Owner order: 50 videos per page in December (see PLAYBOOK). Owner will upgrade M
 December count (Metricool, published / queued): IG 14 / 4 · YouTube 6 / 4 · TikTok 3 / 2 → still to make: IG 32, YT 40, TikTok 45.
 | 2026-12-17 14:40 | TikTok @evropa_hayoti_2026 | Imzodan oldin 3 joy: ish shartnomasi (uz, v3 voice, regenerated once, Scribe check exact; sources infofinland.fi, migri.fi; 56.9 s; cover 500 ms, cover=text-card colourful) — scheduled id 472473902 | tiktok/2026-12-17_uz_contract_3_checks.mp4 |
 Fal: v3 voice ×2 (734 chars) + Scribe ×2 ≈ $0.17 → running total ≈ $2.50; day ≈ $0.49 / $1.30.
+
+## Sync 2026-12-17 12:21 (Helsinki)
+December count (published / queued, Metricool): IG 14 / 4 (13:20, 16:25, 19:40, 18 Dec 13:00) · YouTube 6 / 4 (17:40, 19:05 new, 20:30, 18 Dec 15:40) · TikTok 3 / 3 (14:40, 18:20, 21:35 new).
+New ERROR: YT 11:20 xmas lights cone — "You have reached your Metricool account limit" (3rd limit error; 24 h YT count was only 5, so it is the monthly Free cap, not the 10/24 h rule).
+Per PLAYBOOK owner order: not retried now; reschedule once after the first post publishes OK following the owner's upgrade (list: brachistochrone→18 Dec 15:40 pending, pizza→16:25 pending, xmas lights 11:20 ERROR).
+No new PUBLISHED since 16 Dec 22:50.
+| 2026-12-17 21:35 | TikTok @evropa_hayoti_2026 | Qorong‘ida reflektor: ≈50 m vs 300+ m, TLL 13 §, tizza balandligi, telefon chirog‘i testi (uz, v3 voice, Scribe check exact; sources liikenneturva.fi, finlex.fi, If/Moottori; 56.6 s; cover 600 ms, cover=colourful-object night scene) — scheduled id 472579255 | tiktok/2026-12-17_uz_reflector.mp4 |
+| 2026-12-17 19:05 | YouTube | XMAS TRAP QUIZ: rolling race bauble/marble/log/ring, spin share k/(1+k), 1.29–1.54 s (cover=colourful-object, 36.3 s, v3 voice ×1.15 tempo) — scheduled id 472584804 | 2026-12-17_roll_race_xmas.mp4 |
+17 Dec now: IG 3 (13:20, 16:25, 19:40) · YT 3 (17:40, 19:05, 20:30) · TikTok 3 (14:40, 18:20, 21:35).
+Fal: v3 voices (769 + 612 + 459 chars) + Scribe ×3 ≈ $0.22 → running total ≈ $2.72; day ≈ $0.71 / $1.30.

@@ -123,3 +123,9 @@ Shorts audience 28 d: 40.4% kept watching vs 59.6% swiped away; traffic 82.1% Sh
 Reading: on YouTube a colourful, satisfying physics motion (many coloured balls, smooth rhythm) wins clearly; the swipe-away rate (≈60%)
 is the main lever → first frame must already move and be colourful. Plan (50-per-page push): YT more "satisfying physics" series
 (pendulum variants, Newton's cradle, coupled oscillators, colourful ball races), IG keep tree/festive + Galton-style, TikTok stronger 0–2 s visual.
+
+## 2026-12-17 12:21 sync
+No post at the 2 h or 24 h mark (nothing published since 16 Dec 22:50 ≈ 13.5 h; first 24 h readings from the 18:21 sync) → no same-age entry.
+Metricool: YT 11:20 also hit "account limit" → every queued post is at risk until the owner upgrades; data for 17 Dec posts may be missing.
+Acting on YT data (colourful satisfying physics wins, ~60% swipe-away): new YT short opens with 4 colourful objects already on ramps + question in frame 0.
+TikTok (n=3, 3–4 s avg watch): new reflector video puts the contrast (dark walker vs glowing walker, 50 m vs 300+ m) in frame 0.
