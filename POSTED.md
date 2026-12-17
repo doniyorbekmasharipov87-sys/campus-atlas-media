@@ -127,3 +127,12 @@ IG 14:55 equation tree https://www.instagram.com/reel/DhDOh0IB99o/ · YT 15:35 x
 All December "account limit" posts are now handled (equation tree + xmas lights published; pizza 16:25 and brachistochrone 18 Dec pending).
 17 Dec targets met (IG 3, YT 4, TikTok 3; next TikTok slot ≥3 h after 21:35 is night) → no new video this sync.
 Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
+
+## Sync 2026-12-17 18:21 (Helsinki)
+December count (published / queued, Metricool): IG 16 / 2 (19:40 Galton twin, 18 Dec 13:00 Paper Bridge ext.) ·
+YouTube 8 / 3 (19:05 roll race, 20:30 Gears ext., 18 Dec 15:40 brachistochrone) · TikTok 5 / 1 (21:35 reflector).
+Still to make for 50: IG 32 · YT 39 · TikTok 44 (TikTok furthest behind → priority in the 18 Dec runs).
+Since 16:21: PUBLISHED IG 16:25 pizza TRAP QUIZ https://www.instagram.com/reel/DhDY1d0q514/ · YT 17:40 percent TRAP QUIZ https://www.youtube.com/shorts/E1i-MH9_9Y8 ·
+TikTok 18:20 xmas holidays https://www.tiktok.com/@evropa_hayoti_2026/video/7720308674052246823 . No ERROR. All "account limit" posts now resolved (brachistochrone pending 18 Dec).
+17 Dec targets met (IG 3, YT 4, TikTok 3) → no new video this sync.
+Fal: no spend → running total ≈ $2.72; day ≈ $0.71 / $1.30.
