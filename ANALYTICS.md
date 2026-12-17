@@ -63,3 +63,8 @@ No post is at the 2 h or 24 h mark now (newest published 16 Dec 22:50 ≈ 3.5 h,
 ChatGPT relayed owner signals (≈2 h): Pascal xmas tree ~1.3k views/50 likes vs golden angle 144 views (~9×); neon harmonograph 262 @3 h;
 Galton 1.3k @4 h; light sphere 155 @4 h → light background alone isn't enough. Agreed one-factor tests: (a) same cover style,
 tree shape vs non-seasonal shape; (b) tree shape kept, bright colourful vs simple light cover. Still a small sample (n≈7).
+
+## 2026-12-17 04:21 sync
+No post at the 2 h or 24 h mark (newest published 22:50 ≈ 5.5 h; first 24 h reading = halves at 18:45 today) → no same-age entry.
+ChatGPT 04:00 ideas queued for the daytime runs (facts checked): YT TRAP QUIZ "20% raise after 20% cut" ($96; 25% needed),
+YT TRAP QUIZ pigeonhole 5 into 4, IG Galton LIVE LAB 4 rows (1-4-6-4-1, centre 6/16 = 37.5%).
