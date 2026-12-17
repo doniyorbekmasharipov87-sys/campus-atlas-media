@@ -175,3 +175,10 @@ Drafts unchanged (IG Kaamos 17 Dec 13:40, TikTok 16 Dec 21:20 silent duplicate).
 CONFLICT to resolve: CHATGPT_ALOQA says the owner CANCELLED beam + lifts at 21:01; Claude's live session logged the owner's request at 21:00 and both were
 already published at 21:20/21:25. Not deleted (irreversible, unverified) — left live; owner informed in the final one-line note; ChatGPT asked for the source.
 After 21:00 → no new video this sync (night rule). Fal: no spend → running total ≈ $3.30; day ≈ $1.29 / $1.30.
+
+## Sync 2026-12-18 00:21 (Helsinki) — night run, steps 1–4 only
+December count (published / queued, Metricool): IG 18 / 2 (09:35 rope, 13:00 Paper Bridge ext.) · YouTube 11 / 2 (11:25 pendulum, 15:40 brachistochrone) ·
+TikTok 6 / 3 (08:40 gift, 12:10 tax card, 16:20 deductions). Still to make for 50 (queue counted): IG 30 · YT 37 · TikTok 41 (taxnum 19:35 planned → 40).
+Since 22:21: no new PUBLISHED, no ERROR, no disconnected network (Metricool 16 Dec 22:00 → 19 Dec). Drafts unchanged (IG Kaamos, TikTok silent duplicate).
+Night (23:00–07:00) → no new video. 18 Dec targets for the 05:47 + day syncs: IG 3 (have 2 queued → +1–2), YT 3–4 (2 queued → +1–2), TikTok 4 (3 queued + taxnum).
+Fal: no spend → running total ≈ $3.30; 18 Dec day $0.00 / $1.30.

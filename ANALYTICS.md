@@ -196,3 +196,8 @@ The 2 h windows passed without data; use owner screenshots (19:11–19:40) as th
 Galton 1 260 / 42.7%, golden angle 144 / 59.1%, harmonograph 262 / 57.8%, sphere 155 / 4 shares; TikTok min wage 113 / avg 3 s; YT rows have no numbers)
 → not a fresh 24 h reading; Metricool analytics lag > 4 h. 2 h mark: Gears 20:30 (≈1 h 50) and beam/lifts/reflector (≈1 h) have no rows yet → "no data", not zero.
 Sample too small / stale for any new conclusion; rules in PLAYBOOK "FINAL RULES" stay. Next read: 18 Dec 24 h marks (14:40–21:35 ±1 h).
+
+## 2026-12-18 00:21 sync — 2 h / 24 h check
+2 h mark: no post published 21:35–23:59 → nothing at 2 h. 24 h mark (16 Dec 22:xx posts, now ≈26 h): Metricool returns the identical snapshot again
+(IG Pascal 1 181 / skip 18.2% / 3 saves · Galton 1 260 / 42.7% · golden angle 144 / 59.1% · harmonograph 262 / 57.8% · sphere 155 / 4 shares; TikTok min wage 113 / avg 3 s);
+17 Dec posts still have 0 rows → "no data", not zero. Metricool analytics frozen since ≈18:00 on 17 Dec; no new conclusion. Next read: 18 Dec 14:40–21:35 (24 h marks).
