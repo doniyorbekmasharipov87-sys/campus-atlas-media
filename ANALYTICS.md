@@ -105,3 +105,4 @@ First 2 h reading: pizza quiz at ≈11:20 (the 10:21 sync is too early; 12:21 sy
 ## 2026-12-17 08:21 sync
 No post at the 2 h or 24 h mark (newest published 16 Dec 22:50 ≈ 9.5 h; next publish IG 09:20) → no same-age entry.
 Due: pizza quiz 2 h ≈ 11:20 (10:21 sync too early; 12:21 sync = 3 h, note age); 24 h readings for 16 Dec IG reels from the 18:21 sync.
+ChatGPT 08:00 ideas queued for the 18 Dec daily run (maths checked): IG LIVE LAB 'Spot the fake shadow' (45° → 2 m; 3.46 m = 30°, L=h/tanα); YT TRAP QUIZ 'missing piece' trees 1+3+5=9 (8 shown) and 1+3+5+7=16 (14 shown), (n+1)²−n²=2n+1.
