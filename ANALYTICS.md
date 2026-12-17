@@ -184,3 +184,9 @@ must not be published there (wrong channel / duplicates). Flagged to the owner.
 ## 2026-12-17 19:40 — owner's YT channel grid + Studio
 −20% (GIFT on cover) 305–306 / 1 h · 38 m lights 555–567 / 4 h · roll race (busy pink cover, many small labels) 6–8 / 26 min.
 → gift object + short question = fastest start per hour on YT. Busy multi-row covers start weakly even when bright. Rules consolidated in PLAYBOOK "FINAL RULES".
+
+## 2026-12-17 20:21 sync — 2 h / 24 h check
+Metricool analytics unchanged since 18:21: IG reels of 16 Dec show the same numbers (Pascal 1 181 / skip 18.2%, Galton 1 260 / 42.7%, harmonograph 262, Archimedes 155 + 4 shares,
+halves 160, golden angle 144) → Metricool hasn't refreshed (now ≈22–24 h old, not a new same-age reading). TikTok min wage still 113 views / avg 3 s.
+17 Dec posts (IG pizza 16:25, Galton twin 19:40; YT percent 17:40, roll race 19:05; TikTok contract 14:40, xmas 18:20): still 0 analytics rows → "2 h: no data", not zero.
+The 2 h windows passed without data; use owner screenshots (19:11–19:40) as the only early read. Next real same-age read: 24 h marks tomorrow 14:40–20:30 (±1 h).
