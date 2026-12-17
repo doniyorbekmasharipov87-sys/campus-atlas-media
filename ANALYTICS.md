@@ -144,3 +144,21 @@ TikTok winter tyres (cars, 1 Nov–31 Mar when conditions require, tread ≥3 mm
 ChatGPT 16:00 ideas checked for the daily run: YT "DOUBLE LENGTH. DOUBLE TIME?" T=2π√(L/g): 0.5 m → 1.42 s, 1.0 m → 2.01 s, ratio √2 ✔ (fits our
 "satisfying coloured physics" YT signal); YT equal-mass collision: elastic → 1st stops, 2nd 1 m/s; sticky → both 0.5 m/s, half the KE left ✔.
 TikTok ideas (diploma recognition via OPH, Finnish course filters via InfoFinland, CV wording) → usable after same-day check of the official pages.
+
+## 2026-12-17 18:21 sync — first ~24 h readings (Instagram reels; Metricool, ages 20–24 h, so not exactly same-age)
+| Reel (16 Dec, Helsinki) | Cover | Age | Views | Avg watch | Skip <3 s | Likes | Saves | Shares |
+|---|---|---|---|---|---|---|---|---|
+| Pascal xmas tree 22:36 | xmas-tree colourful | ≈20 h | 1 181 | 15.1 s | **18.2%** | 45 | 3 | 0 |
+| Galton 21:16 | light/tree-shaped | ≈21 h | 1 260 | 12.9 s | 42.7% | 16 | 0 | 0 |
+| Harmonograph 22:10 | neon colourful-object | ≈20 h | 262 | 6.1 s | 57.8% | 4 | 0 | 0 |
+| Archimedes 20:35 | red on cream | ≈22 h | 155 | 7.1 s | 55.3% | 4 | 0 | 4 |
+| Halves 18:46 | dark, empty frame 0 | ≈23.6 h | 160 | 7.6 s | 56.6% | 7 | 0 | 0 |
+| Golden angle 22:50 | dark, empty frame 0 | ≈19.5 h | 144 | 10.8 s | 59.1% | 3 | 0 | 0 |
+Reading (n=6, indicative): the two tree-silhouette reels get 7–8× the views; the colourful xmas-tree cover has by far the lowest skip (18% vs 43–59%)
+and the longest watch → keep ≥1 tree-shaped colourful first frame per page per day. Neon "colourful-object" alone did NOT beat dark covers (262 vs 144–160):
+colour helps only with a recognisable shape + question. Cover counts: xmas-tree 2, colourful-object 1, dark 2, light 1 → still < 5 per type.
+TikTok min wage (16 Dec 22:05, ≈20 h): 113 views, avg 3 s, full-watch ≈0%, 97% For You → the first 3 s are the problem; next TikToks need a moving visual
++ the key number in frame 0. YouTube: Metricool returns no per-video numbers yet (nulls) → use Studio screenshots when the owner sends them.
+2 h mark: IG pizza 16:25 (≈2 h), YT percent 17:40, TikTok xmas 18:20 — 17 Dec posts still not in Metricool analytics (0 rows) → read at the 20:21 sync, note real age.
+ChatGPT 18:00 ideas checked: YT "HEAVIER SWINGS FASTER?" 0.75 m → T=2π√(0.75/9.81)=1.74 s ✔ mass cancels ✔; YT "THREE BALLS. WHO MOVES?" equal-mass elastic chain ✔;
+TikTok OPH diploma recognition + CV wording → usable after same-day check of oph.fi / infofinland.fi. Human-voice demand rejected (owner 08:55: v3 + STT check).
