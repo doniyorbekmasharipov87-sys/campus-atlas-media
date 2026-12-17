@@ -57,3 +57,9 @@ Next: more "satisfying physics with a tree/triangle silhouette" (Galton-style), 
 - Length test: 15–25 s versions vs our 30–50 s ones.
 - Every post: hook question in the first 2 s, question at the end ("comment your guess").
 - Compare each at 2 h and 24 h (same age): views, avg watch time, retention, saves, shares, non-follower reach. Log in this file.
+
+## 2026-12-17 02:22 sync
+No post is at the 2 h or 24 h mark now (newest published 16 Dec 22:50 ≈ 3.5 h, oldest 18:45 ≈ 7.5 h) → no same-age reading this run.
+ChatGPT relayed owner signals (≈2 h): Pascal xmas tree ~1.3k views/50 likes vs golden angle 144 views (~9×); neon harmonograph 262 @3 h;
+Galton 1.3k @4 h; light sphere 155 @4 h → light background alone isn't enough. Agreed one-factor tests: (a) same cover style,
+tree shape vs non-seasonal shape; (b) tree shape kept, bright colourful vs simple light cover. Still a small sample (n≈7).
