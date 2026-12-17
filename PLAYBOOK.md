@@ -147,6 +147,25 @@ lights, snow, gifts, New Year — tied to each page's own topic, with a beautifu
   separately (bright first frame/cover, sharp question hook, completion/loop, save/share value). Start testing non-festive
   replacements now so that after 6 Jan 2027 the pages don't drop. Confirm a rule only on same-age (24–72 h) data, enough posts.
 
+## OWNER ORDER 17 Dec 2026 10:30 — 50 videos per page in December (overrides the daily quotas above until 30 Dec)
+"Har bir sahifamda 50 ta video alohida 30.12.2026 gacha yuklangan bo'lsin; sifat nazorati va talablarga qaranglar,
+statistikani tekshiringlar va algoritmga tushinglar." Counting (owner chose): December TOTAL per page = 50, already-published counts.
+- Pages: Instagram @campusatlaseurope, YouTube @campusatlaseurope, TikTok @evropa_hayoti_2026. Each video original, one page only.
+- Status 17 Dec 10:30 (Metricool): IG 14 published + 4 queued (13:20, 16:25, 19:40, 18 Dec 13:00) → 32 new still needed;
+  YT 6 published + 4 queued (11:20, 17:40, 20:30, 18 Dec 15:40) → 40 new; TikTok 3 published + 1 queued (18:20) → 46 new.
+- Daily targets 18–30 Dec (13 days): Instagram 3/day (4 on days behind plan), YouTube 3–4/day (≥40 total), TikTok 3–4/day (≥46 total;
+  spaced ≥3 h apart, 50–60 s, every fact verified on official sources, v3 voice + transcribe-back check).
+  The daily 05:47 run makes as many as it can (aim IG 3, YT 3, TikTok 2); the 2-hourly syncs between 07:00 and 21:00 each make
+  1–2 more until the day's target is met. Keep a running "December count" table per page at the top of each POSTED.md sync entry.
+- Quality is NOT lowered: every PLAYBOOK quality rule still applies; a video that fails a check is fixed or dropped, never posted.
+  Algorithm: post in the best windows from ANALYTICS.md, never on the hour, 07:00–23:00 only; vary formats; reply-bait question at the end.
+- Budget unchanged ($1.30/day fal cap). Use the free Edge/Kokoro English voice where v3 would break the cap; v3 priority = TikTok Uzbek.
+- Metricool: the Free plan publishes only 20 posts/month and that limit was hit (pizza + brachistochrone ERROR "account limit").
+  The owner said he will upgrade the plan himself. Until posts publish again, keep creating and scheduling anyway (they show as
+  pending/ERROR); once a post publishes OK after the upgrade, reschedule every "account limit" ERROR post of December once more
+  (this overrides "don't retry"). If by 20 Dec posts still fail with the limit, tell the owner once in one short Uzbek line.
+- Repo size: keep each MP4 ≤ 8 MB (crf 20–23 if needed) so ~150 videos fit in the repo.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
