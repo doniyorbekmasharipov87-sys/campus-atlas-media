@@ -68,3 +68,31 @@ tree shape vs non-seasonal shape; (b) tree shape kept, bright colourful vs simpl
 No post at the 2 h or 24 h mark (newest published 22:50 ≈ 5.5 h; first 24 h reading = halves at 18:45 today) → no same-age entry.
 ChatGPT 04:00 ideas queued for the daytime runs (facts checked): YT TRAP QUIZ "20% raise after 20% cut" ($96; 25% needed),
 YT TRAP QUIZ pigeonhole 5 into 4, IG Galton LIVE LAB 4 rows (1-4-6-4-1, centre 6/16 = 37.5%).
+
+## 2026-12-17 06:05 daily run — Instagram reels, age ≈ 7–11 h (Metricool; times UTC+2)
+| Reel (publ.) | Cover | Views | Reach | Avg watch | Skip <3 s | Likes | Saves | Shares |
+|---|---|---|---|---|---|---|---|---|
+| Pascal xmas tree (22:36) | colourful tree | 1181 | 598 | 15.1 s | **18.2%** | 45 | 3 | 0 |
+| Galton board (21:16) | cream, tree-shaped | 1260 | 993 | 12.9 s | 42.7% | 16 | 0 | 0 |
+| Harmonograph neon (22:10) | neon object | 262 | 222 | 6.1 s | 57.8% | 4 | 0 | 0 |
+| Archimedes (20:35) | red on cream | 155 | 123 | 7.1 s | 55.3% | 4 | 0 | 4 |
+| Halves → 1 (18:46) | dark, empty frame 0 | 160 | 126 | 7.6 s | 56.6% | 7 | 0 | 0 |
+| QR damage (19:05) | dark UI | 123 | 96 | 6.1 s | 67.9% | 5 | 0 | 0 |
+| Golden angle v2 (22:50) | dark, empty frame 0 | 144 | 116 | 10.8 s | 59.1% | 3 | 0 | 0 |
+| Rating 4/5 vs 700/1000 (16 Dec 09:31) | – | 120 | 106 | 7.7 s | 54.3% | 5 | 2 | 0 |
+Retention field empty in Metricool. Followers: IG 4 (15 Dec), +0/−0 on 17 Dec so far.
+YouTube: Metricool returns no stats yet for 16 Dec Shorts (API delay) → no YT reading this run.
+TikTok (age 1–3 days): min wage 113 views, avg watched 3 s of ~55 s, full-watch ≈ 0%; Helsinki pool 250 views, 4 s, 2 saves;
+14 Dec 254 views, 4 s. → TikTok loses people in the first 3–4 s (n=3, all low): needs a stronger visual hook in 0–2 s.
+
+Reading (n≈8 IG, same rough age, still a small sample):
+- The two tree/triangle-shaped videos are 5–10× the rest in views AND have the lowest skip rates (18% and 43% vs 55–68%).
+  The Pascal tree (colourful + festive + tree) is best on every metric: skip 18%, watch 15 s, 45 likes, 3 saves.
+- Colour alone does not save a non-festive topic (neon harmonograph 262 views, 58% skip). Dark/empty first frames are the worst (57–68%).
+- Format: visual festive pattern > satisfying physics with tree silhouette > classic proofs/puzzles. Shares/saves still near zero everywhere.
+Plan next 24–72 h (acting on it):
+- Every page keeps ≥1 tree-shaped, bright festive video per day; IG gets 2 when possible (today: equation tree + Galton twin tree boards).
+- Galton series continues (today 8 vs 12 rows on IG, 25 s short-length test); next: tilted board (LIVE LAB) on YT, then 20-row answer reel.
+- Length test running: Galton twin 25 s (IG) vs TRAP QUIZ percent 36 s (YT) vs pizza quiz; compare at 24 h.
+- TikTok: open with a moving visual + the question in 0–2 s, keep 50–55 s, put the key number on screen in the first second.
+- Re-check at 24 h: Pascal tree/Galton (tonight 21–23), 17 Dec posts tomorrow at the same hour.

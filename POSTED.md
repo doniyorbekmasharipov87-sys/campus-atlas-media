@@ -55,3 +55,13 @@ Metricool (16 Dec 02:00 → 18 Dec): no change since 02:22. No new PUBLISHED, no
 (IG 09:20 pizza, YT 11:20 xmas lights, IG 13:20 equation tree, TikTok 18:20 xmas holidays, YT 20:30 Gears, IG 18 Dec 13:00 Paper Bridge,
 YT 18 Dec 15:40 brachistochrone). Equation-tree frame 0 checked: tree + question visible, not empty (cover 0 ms OK).
 Fal: no spend → running total ≈ $2.01.
+
+## Daily run 2026-12-17 05:52 (Helsinki)
+Metricool check (15 Dec → 19 Dec): no new PUBLISHED/ERROR since 04:21. Published links unchanged (see 02:22 sync). TikTok 15 Dec
+"Helsinki hovuz" PUBLISHED https://www.tiktok.com/@evropa_hayoti_2026/video/7719637339957513494. Old ERROR: IG Kaamos 15 Dec (expired token) —
+its 17 Dec 13:40 copy stays DRAFT (Finnish content, not for Campus Atlas). YT brachistochrone still pending 18 Dec 15:40.
+| 2026-12-17 17:40 | YouTube | TRAP QUIZ: −20% then +20% → $96, need +25% (gift + 10×10 coin grid, cover=colourful-object/xmas-gift, 35.6 s, v3 voice) — scheduled id 472233611 | 2026-12-17_trapquiz_percent.mp4 |
+| 2026-12-17 19:40 | Instagram | GALTON TWIN: 8 vs 12 rows, middle share 27.3% vs 22.6% (tree-shaped boards, cover=xmas-tree colourful, 25.3 s, v3 voice) — scheduled id 472233594 | 2026-12-17_galton_twin.mp4 |
+| prepared | HiddenFinland (Drive delivery, not scheduled) | Korvatunturi "Ear Fell", Santa's legendary home (drawn animation, 44 s, v3 voice) — Drive: HIDDENFINLAND_2026-12-17_korvatunturi.mp4 + HIDDENFINLAND_TAYYOR_2026-12-17 | hiddenfinland/2026-12-17_hf_korvatunturi.mp4 |
+17 Dec quotas now full: IG 3 (09:20 pizza, 13:20 equation tree, 19:40 Galton twin), YT 3 (11:20 xmas lights, 17:40 percent, 20:30 Gears external), TikTok 1 (18:20 xmas holidays).
+Fal 17 Dec: v3 voices ×4 (one lost to a missing folder) + Scribe ×3 ≈ $0.26 → running total ≈ $2.27 (cap $26 until 25 Dec). Day spend ≈ $0.26 / $1.30.
