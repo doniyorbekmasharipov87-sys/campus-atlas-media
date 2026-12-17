@@ -1,4 +1,5 @@
-"""HiddenFinland (prepared, delivered via Drive; NOT scheduled by Claude): Korvatunturi, 'Ear Fell', Santa's legendary home.
+"""v2 17 Dec 08:30 (ChatGPT QA): no height / postcode claims; letters -> Posti's Santa Claus' Main Post Office (my.posti.fi).
+HiddenFinland (prepared, delivered via Drive; NOT scheduled by Claude): Korvatunturi, 'Ear Fell', Santa's legendary home.
 New template 17 Dec 2026: animated aurora (numpy curtains), illustrated three-peak fell, border line, permit badge, flying letter.
 Facts (fi/en Wikipedia 'Korvatunturi', checked 17 Dec 2026): 486 m; three peaks, Finland-Russia border through the middle peak;
 restricted border zone, written permission from the Finnish Border Guard; legend spread by Markus Rautio on Yle radio 1927;
@@ -21,9 +22,9 @@ def at(tok, nth=1):
             k += 1
             if k == nth: return w["start"]
     raise KeyError(tok)
-T = dict(fin=at("finnish"), korva=at("korvatunturi"), m486=at("486"), border=at("border"), three=at("three"),
+T = dict(fin=at("finnish"), korva=at("korvatunturi"), m486=at("lapland"), border=at("border"), three=at("three"),
          radio=at("radio"), but=at("but"), border2=at("border", 2), perm=at("permission"), letters=at("letters"),
-         n99=at("99999"), roi=at("rovaniemi", 2), would=at("would"))
+         n99=at("posti"), roi=at("rovaniemi"), would=at("would"))
 DUR = words[-1]["end"] + 1.5
 
 rnd = random.Random(11)
@@ -113,7 +114,7 @@ def frame(t):
     if T["m486"] <= t < T["three"]:
         pk = ridge(np.array([560]))[0]
         d.line([140, pk, 520, pk], fill=(255, 255, 255, 200), width=3)
-        ct(d, pk - 70, "486 m", font("Black", 64), (120, 255, 190), x=230)
+        ct(d, pk - 70, "LAPLAND", font("Black", 60), (120, 255, 190), x=250)
     # titles
     if t < T["korva"]:
         ct(d, 255, "WHERE DOES SANTA", font("Black", 86), (255, 255, 255))
@@ -137,15 +138,15 @@ def frame(t):
             d.rounded_rectangle([110, 540, 970, 760], radius=34, fill=(255, 255, 255, int(235 * s)))
             d.rounded_rectangle([150, 600, 250, 700], radius=14, fill=(255, 70, 80)); d.arc([168, 555, 232, 625], 180, 360, fill=(255, 70, 80), width=14)
             d.text((285, 580), "Border zone:", font=font("Black", 56), fill=(20, 30, 70))
-            d.text((285, 655), "written permit from the", font=font("Bold", 40), fill=(20, 30, 70))
+            d.text((285, 655), "permission from the", font=font("Bold", 40), fill=(20, 30, 70))
             d.text((285, 700), "Finnish Border Guard", font=font("Bold", 40), fill=(20, 30, 70))
     else:
         ct(d, 260, "Letters to Santa?", font("Black", 86), (255, 220, 80))
         # envelope flying from fell to Rovaniemi sign
         u = ease((t - T["n99"]) / 3.0) if t >= T["n99"] else 0
-        ex, ey = 560 - 280 * u, 860 - 300 * math.sin(math.pi * u) + 120 * u
+        ex, ey = 560 - 280 * u, 860 - 300 * math.sin(math.pi * u) - 40 * u
         d.rectangle([ex - 120, ey - 75, ex + 120, ey + 75], fill=(255, 250, 240)); d.line([ex - 120, ey - 75, ex, ey + 5, ex + 120, ey - 75], fill=(200, 60, 60), width=5)
-        d.text((ex - 100, ey + 15), "99999", font=font("Black", 46), fill=(200, 50, 60))
+        d.text((ex - 100, ey + 15), "SANTA", font=font("Black", 46), fill=(200, 50, 60))
         if t >= T["roi"] - 0.3:
             d.rounded_rectangle([90, 1000, 520, 1090], radius=18, fill=(40, 160, 90)); ct(d, 1012, "→ Rovaniemi", font("Black", 56), (255, 255, 255), x=305, sh=(10, 60, 30))
     if t >= T["would"]:
