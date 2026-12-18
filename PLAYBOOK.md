@@ -227,6 +227,14 @@ Status 18 Dec: 5 subscribers, no Community Guidelines strikes, 2-step verificati
 - Keep publishing at least once per 6 months after joining YPP (we publish daily).
 - Sources: support.google.com/youtube/answer/1311392 (monetization policies), /72851 (YPP), /14328491 (AI disclosure).
 
+## ChatGPT 18 Dec 22:35 review of the YouTube PDF — accepted refinements (suggestions, checked by Claude)
+- 5–8 s must add REAL new information (first gear starts turning, part of the calculation opens); a zoom or colour flash alone is not a hint.
+- End: answer + a one-line "why" readable on screen (≤1.5 s), then "Next: <the real next episode question>" teaser, hard cut to frame 0 (no black, no silent pause).
+- No invented percentages in titles/captions ("Which would you pick: A or B?" instead of "90% get this wrong").
+- Units: SI first with a small equivalent where useful ("10 m (≈33 ft)"); money puzzles use one currency only.
+- Testing: change ONE variable per original pair (end card OR 5–8 s hint, later 15–22 vs 24–36 s); read Studio at 24 h and 72 h: stayed to watch, avg % viewed, subs per 1 000 views; missing number = N/A.
+- Backlog (maths checked): Strong Shapes #1 "Can it hang that far?" 4 equal blocks off a table edge, ideal overhang L/2·(1+1/2+1/3+1/4)=25L/24 (theory, show centre of mass at 5–8 s) · π blocks 1 kg vs 10 000 kg → 314 collisions (ideal elastic, frictionless; mark sped-up time) · clock hands meet again after 65 5/11 min ≈ 1:05:27 · HiddenFinland: Market Square → Suomenlinna ferry ≈15 min, public transport ticket, free area entry (suomenlinna.fi, backup only).
+
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 
