@@ -217,6 +217,16 @@ YouTube Shorts: 24–36 s; title = a short question with plain search keywords +
 - Outlier formula: action from frame 0, 10–18 s (max 22), number/choice question, answer in the last second with no explanation after (explanation goes in the description).
 - Next topics in this order: 4-gear chain direction/speed; which support saves the structure (2–3 options); 30 metronomes chaos→sync; block collisions counting π (own design, not a copy); flat vs triangle vs arch with a load number; +50%/−50%; birthday paradox.
 
+## Monetization safety (YouTube Studio AI + YPP policy, 18 Dec 2026) — protect the channel as it grows
+Status 18 Dec: 5 subscribers, no Community Guidelines strikes, 2-step verification on. YPP thresholds not met yet.
+- "Inauthentic/repetitive content" (YPP rule, tightened 16 Jul 2026): channels whose videos come from one base template, look interchangeable back-to-back and add little value are demonetized/removed from YPP — AI or not.
+  → Series are allowed ONLY if every episode has a new problem, a NEW visual scene (new objects, layout, palette, motion), and its own explanation/insight. Never re-use a script with swapped numbers. Same intro/outro card + series tag is fine.
+  → Before each publish, compare with the last 5 Campus Atlas shorts: if a viewer could swap them without noticing, redesign.
+- AI disclosure: YouTube requires "altered/synthetic" only for REALISTIC content that could mislead (realistic people/events, AI music, realistic footage). Our code animations don't require it; we still keep "AI narration" in captions and the flag on for AI voice/realistic Kling shots — disclosure does not reduce reach or monetization.
+- Never: re-uploads/compilations of others' videos, reading other sites' text, third-party music/footage without rights, AI likeness of real people, any bought views/subs/likes, misleading titles (state only verified facts: e.g. no invented "only 1% get this").
+- Keep publishing at least once per 6 months after joining YPP (we publish daily).
+- Sources: support.google.com/youtube/answer/1311392 (monetization policies), /72851 (YPP), /14328491 (AI disclosure).
+
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 
