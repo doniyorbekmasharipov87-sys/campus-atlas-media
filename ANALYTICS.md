@@ -296,3 +296,10 @@ Subscribers: gears, Christmas race, heart — 1 each. Likes/1000 (≥500 views):
 Search terms: "mobius strip" 6, "shorts" 4, "size of paper" 2, "tesseract" 2 (search volume tiny). YT suggests exact object names in titles: pendulum, gear ratio, moment of inertia, A4 paper, probability, Möbius strip + physics/math/puzzle/paradox.
 Posting time: YouTube has too little data; feed views spread through the day → keep regular daily slots, keep testing windows.
 Reading: concrete A-or-B physics questions with a real object (gears, lights, beam, A4) keep people best; abstract topology/coding (Möbius, extra bit, heart cardioid) lose most in the first seconds. Small samples (<1k views each) — direction, not proof.
+
+## 2026-12-18 21:38 — YouTube Studio AI, round 3 (owner screenshots)
+First-24 h Shorts-feed views: gears 1 044 · −20%/+20% 1 036 · lights 858 · 15 pendulums 832 · Christmas race 690 · extra bit 209 · A4 63 · heart 2 · chaos 1.
+YouTube: reach in the feed depends first on "stayed to watch" (leaders >52%), then average % viewed (71.9% best), rewatches help but don't offset early swipes. No short above 100% yet → 15–20 s with a looped ending / last-second reveal would get there.
+Concrete advice: (1) speed up the move to the core at 5–8 s; (2) visual question in the first 2 s; (3) length 20–28 s (24–29 s shorts already ~70% viewed); (4) quick reveal at the very end; (5) keywords in titles (physics, math, geometry, pendulum, gear).
+Topic list from YouTube: Monty Hall · two pendulums syncing · doubling side → area/volume · rope round the Earth (done IG) · brachistochrone (done) · birthday paradox · 3–4 gear train · +50%/−50% percent · triangles/arches hold more · rotation patterns (cardioid done, dark — redo bright).
+Audience/before-after channels: not enough data yet.

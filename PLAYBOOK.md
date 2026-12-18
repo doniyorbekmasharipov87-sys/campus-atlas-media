@@ -198,6 +198,11 @@ Owner signal 19:45: a GIFT image works; very attractive, colourful cover; natura
 ## YouTube data rule (18 Dec 2026, Studio insights)
 YouTube Shorts: 24–36 s; title = a short question with plain search keywords + emoji + #Shorts (e.g. "Can a skater spin 2× faster without a push? ⛸️ #Shorts"); keywords again in the first line of the description; answer revealed at the end. Retention leak is at 5–8 s: the full question + options/visual contrast must be on screen by ~4 s, and a visual change (zoom, new object, colour flip) must happen between 5 and 8 s. Prefer concrete everyday objects (gears, lights, paper, beams, dice, pendulums) over abstract topics (topology, bits, cardioids). 93% of views come from the Shorts feed and 99% are new viewers, so the first 1–2 s (question + visual contrast) matter most.
 
+## OWNER 18 Dec 2026 21:38 — "start working by this" (YouTube Studio AI insights; applies to YT and IG Shorts/Reels)
+1. 0–2 s: the visual question on screen (choice/contrast, big objects), no intro. 2. By 4 s the full problem + options; between 5–8 s a visual change (door opens, zoom, new object) — this is where viewers leave.
+3. Length 20–28 s (YT); reveal fast at the very end; last frame loops back to the first (rewatch). 4. Title = question + exact keywords (physics/math/geometry/probability + object name) + #Shorts.
+5. Priority topics (from YouTube): Monty Hall, birthday paradox (23 → 50.7%), double side → 4× area / 8× volume, 3–4 gear train, +50% then −50%, triangles/arches, two pendulums syncing (Huygens), bright rotation patterns. Concrete objects beat abstract topics.
+
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 
