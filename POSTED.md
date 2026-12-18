@@ -257,3 +257,13 @@ Owner 18 Dec ~11:45: "emotsiya qo'sh, jonli, quvnoq qiz gapirib bergandek" → 3
 v3 (lively Madina) replaces media in: 16:20 deductions (48.4 s) · 19:35 tax number (52.1 s) · 19 Dec 12:25 tax return (53.8 s) — files *_v3.mp4.
 Owner 18 Dec ~13:45: "ora-orada kulib qo'ysin yoki ajablansin" → v4 with [kulgi] giggles (2 AI SFX, fal ElevenLabs sound-effects ≈ $0.01) + "Voy!/Vau!" interjections: 16:20 deductions v4 (55.0 s) · 19:35 tax number v4 (58.3 s) · 19 Dec 12:25 tax return v4 (59.2 s).
 Fal: SFX ×3 + Scribe ×7 ≈ $0.08 → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
+
+## Sync 2026-12-18 14:21 (Helsinki)
+December count (published / queued, Metricool): IG 20 / 1 (18:50 snowflake) · YouTube 12 / 3 (15:40 brachistochrone, 17:35 dice, 20:05 skater) ·
+TikTok 8 / 3 (16:20 deductions v4, 19:35 tax number v4, 19 Dec 12:25 tax return v4). Still to make for 50 (queue counted): IG 29 · YT 35 · TikTok 39.
+Since 12:21: PUBLISHED IG 13:00 Paper Bridge (ext.) https://www.instagram.com/reel/DhFmueeB-S- .
+YT 15:40 brachistochrone (id 472071024, created 17 Dec 02:22 during the old plan limit) still PENDING at 16:21 (41 min late), no ERROR → not touched now (re-posting could duplicate);
+if still PENDING at the 16:21 sync, move it once to a later YT slot. No other ERROR, no disconnected network. Drafts unchanged (IG Kaamos 17 Dec 13:40).
+18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
+CHATGPT_ALOQA 14:00: YT gears idea REJECTED (Gears published 17 Dec 20:30 — repeat topic); "which jar fills first" ✓ added to YT backlog; "TikTok 1/day" + human voice again rejected (owner rules 17–18 Dec). Their pendulum link has a typo (…BnlXo; correct …BnIXo).
+Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
