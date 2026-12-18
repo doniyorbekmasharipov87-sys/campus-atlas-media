@@ -215,3 +215,6 @@ TikTok 6 / 4 (08:40 gift, 12:10 tax card, 16:20 deductions, 19:35 tax number). S
 Since the 05:50 daily run: no new PUBLISHED, no ERROR, no disconnected network (Metricool 17 Dec 04:00 → 19 Dec). Drafts unchanged (IG Kaamos 17 Dec 13:40).
 CHATGPT_ALOQA 06:00: no new external queue; "human voice only" / "TikTok 1/day" again REJECTED (owner rules 17 Dec 08:55 and OWNER ORDER 17 Dec 10:30 in PLAYBOOK); 2 h read times 10:40 / 11:35 agreed.
 Night (23:00–07:00) → no new video. Fal: no spend → running total ≈ $3.69; 18 Dec day ≈ $0.39 / $1.30.
+| 2026-12-19 12:25 | TikTok @evropa_hayoti_2026 | SOLIQ 4/4: oldindan to‘ldirilgan deklaratsiya — tekshirish, 2026 muddatlar 1/14/21/28-aprel, OmaVero 23:59, qaytim iyul–dekabr, bank raqami (vero.fi checked 17 Dec) — tax-return paper + coin, v3 voice, Scribe matches script, 59.1 s — scheduled id 473950086 | tiktok/2026-12-19_uz_tax_return.mp4 |
+Owner's 4-video tax series complete (1 card 18 Dec 12:10 · 2 deductions 16:20 · 3 tax number 19:35 · 4 return 19 Dec 12:25). 19 Dec: next TikTok ≥ 15:25 or ≤ 09:25.
+Fal 18 Dec 07:12: v3 uz 937 chars + Scribe ≈ $0.11 → running total ≈ $3.80; day ≈ $0.50 / $1.30.
