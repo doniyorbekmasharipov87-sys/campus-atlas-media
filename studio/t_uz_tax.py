@@ -20,7 +20,7 @@ def at(token, nth=1, default=None):
             if k == nth: return w["start"]
     if default is not None: return default
     raise KeyError(token)
-FIX = {"Finlandiyada": "Finlyandiyada", "OmaVeroda": "OmaVero‘da", "Saliqni": "Soliqni", "chegirmanni": "chegirmani", "töttemisskassa": "työttömyyskassa", "kortni,": "verokortti,", "kortni": "verokortti"}
+FIX = {"Finlandiyada": "Finlyandiyada", "OmaVeroda": "OmaVero’da", "OmaVeroga": "OmaVero’ga", "OmaVeroda.": "OmaVero’da.", "Saliqni": "Soliqni", "chegirmanni": "chegirmani", "töttemisskassa": "työttömyyskassa", "kortni,": "verokortti,", "kortni": "verokortti"}
 _w = []
 for i, w in enumerate(words):
     if w["text"] == "Vero" and i + 1 < len(words) and words[i + 1]["text"].startswith("kortni"):
@@ -207,6 +207,80 @@ def ep_taxnum(im, d, t):
         shadowed(im, idbadge(1.0), 540, 720 + bob, rot=-4 + 3 * math.sin(t * 2))
         source(ImageDraw.Draw(im, "RGBA"), ["Tax number (construction site, shipyard)", "Personal identity codes for workers"])
 
+def taxreturn():
+    S = Image.new("RGBA", (560, 700), (0, 0, 0, 0)); d = ImageDraw.Draw(S)
+    d.rounded_rectangle([0, 0, 559, 699], radius=26, fill=WHITE)
+    d.rounded_rectangle([0, 0, 559, 110], radius=26, fill=(30, 120, 200)); d.rectangle([0, 80, 559, 110], fill=(30, 120, 200))
+    d.text((30, 14), "VEROEHDOTUS", font=font("Bold", 50), fill=WHITE); d.text((30, 72), "deklaratsiya · 2026", font=font("Medium", 28), fill=(210, 230, 255))
+    rows_ = [("Ish haqi", "25 000 €"), ("Ushlangan soliq", "5 200 €"), ("Chegirmalar", "?"), ("Natija", "")]
+    for i, (a, b) in enumerate(rows_):
+        y = 150 + i * 110; d.text((30, y), a, font=font("Medium", 34), fill=(90, 100, 110)); d.text((330, y - 6), b, font=font("Bold", 44), fill=RED if b == "?" else INK)
+        d.line([(30, y + 70), (530, y + 70)], fill=(225, 230, 235), width=3)
+    return S
+
+def coin(txt, col=GOLD):
+    S = Image.new("RGBA", (260, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(S)
+    d.ellipse([0, 10, 250, 260], fill=(190, 130, 20)); d.ellipse([0, 0, 250, 250], fill=col); d.ellipse([22, 22, 228, 228], outline=(255, 235, 140), width=8)
+    ctext(d, 70, txt, font("Bold", 92), (130, 80, 0), x=125); return S
+
+def bankcard():
+    S = Image.new("RGBA", (600, 370), (0, 0, 0, 0)); d = ImageDraw.Draw(S)
+    for i in range(370): d.line([(0, i), (600, i)], fill=(40 + i // 5, 60 + i // 8, 200 - i // 6))
+    m = Image.new("L", (600, 370), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 599, 369], radius=32, fill=255); S.putalpha(m); d = ImageDraw.Draw(S)
+    d.rounded_rectangle([40, 110, 140, 185], radius=12, fill=GOLD); d.text((40, 30), "IBAN", font=font("Bold", 48), fill=WHITE)
+    d.text((40, 230), "FI00 0000 0000 0000 00", font=font("Bold", 40), fill=WHITE); d.text((40, 295), "OmaVero → bank hisob raqami", font=font("Medium", 28), fill=(220, 230, 255))
+    return S
+
+def ep_return(im, d, t):
+    T = ep_return.T; bob = 8 * math.sin(t * 2.2)
+    if t < T["har"]:
+        ctext(d, 250, "Soliq deklaratsiyasi", fB, INK); badge(d, 330, "To‘ldirmaysiz – TEKSHIRASIZ!", fT, RED)
+        shadowed(im, taxreturn(), 470, 870 + bob, rot=-4 + 2 * math.sin(t * 1.5))
+        k = 1 + 0.07 * math.sin(t * 7); c = coin("+€"); c = c.resize((int(260 * k), int(260 * k))); shadowed(im, c, 820, 600 + bob * 1.5, rot=10 * math.sin(t * 2))
+    elif t < T["hammasi"]:
+        ctext(d, 250, "Har bahor, mart oxirigacha", fB, INK); badge(d, 330, "OmaVero + pochta", fT, BLUE)
+        if t < T["unda"]: shadowed(im, taxreturn(), 540, 860 + bob, rot=-3)
+        else: tr = taxreturn().resize((392, 490)); shadowed(im, tr, 760, 680 + bob, rot=5)
+        d2 = ImageDraw.Draw(im, "RGBA")
+        rows(d2, 960, [(T["unda"], "1", "Ish beruvchilar", "", BLUE), (T["unda"] + 0.8, "2", "Bank", "", GREEN), (T["unda"] + 1.6, "3", "Soliq kartangiz", "", ORANGE)], t, h=96)
+    elif t < T["bu"]:
+        ctext(d, 250, "Hammasi to‘g‘rimi?", fB, INK); badge(d, 330, "Hech narsa qilmaysiz", fT, GREEN)
+        shadowed(im, taxreturn().resize((420, 525)), 540, 760 + bob, rot=-3)
+        if t >= T["lekin"]:
+            k = ease(min(1, (t - T["lekin"]) / 0.4)); st = stamp("XATO? TUZATING!", RED, int(70 + 30 * (1 - k))); shadowed(im, st, 540, 1150 + bob, rot=-6)
+    elif t < T["keyin"]:
+        ctext(d, 250, "Tuzatish muddati (2026 bahor)", fB, INK); badge(d, 330, "Sanangiz deklaratsiyada", fT, ORANGE)
+        d2 = ImageDraw.Draw(im, "RGBA")
+        for i, day in enumerate(("1", "14", "21", "28")):
+            x = 120 + i * 220; u = ease(min(1, max(0, (t - T["bu"] - 1.0 - 0.6 * i) / 0.4)))
+            if u <= 0: continue
+            y = 520 + (1 - u) * 80
+            d2.rounded_rectangle([x, y, x + 180, y + 210], radius=24, fill=WHITE); d2.rounded_rectangle([x, y, x + 180, y + 56], radius=24, fill=RED); d2.rectangle([x, y + 30, x + 180, y + 56], fill=RED)
+            ctext(d2, y + 8, "APREL", font("Bold", 34), WHITE, x=x + 90); ctext(d2, y + 70, day, font("Bold", 100), INK, x=x + 90)
+        if T["bu"] + 3.5 <= t < T["muddat"] - 0.3:
+            panel(d2, 880, 1300); ctext(d2, 920, "Sizning sanangiz:", fB, INK); ctext(d2, 1005, "deklaratsiyangizda", fB, ORANGE)
+            ctext(d2, 1090, "va OmaVero’da yozilgan", fO, INK); ctext(d2, 1170, "(2027 sanalari bahorda chiqadi)", font("Medium", 32), (80, 100, 100))
+        if t >= T["muddat"] - 0.3:
+            panel(d2, 880, 1300); ctext(d2, 905, "OmaVero’da:", fB, INK); ctext(d2, 990, "muddat kuni 23:59 gacha", fB, GREEN)
+            ctext(d2, 1080, "qog‘ozda: 16:15 gacha yetib borsin", fO, (80, 100, 100))
+            ctext(d2, 1170, "o‘zgartirsangiz → yangi qaror", fO, INK)
+    elif t < T["bank"]:
+        ctext(d, 250, "Keyin: soliq qarori", fB, INK)
+        if t < T["kam"]:
+            badge(d, 330, "Ortiqcha to‘ladingizmi? QAYTIM!", fT, GREEN)
+            k = ease(min(1, max(0, (t - T["ortiqcha"]) / 0.5))); c = coin("+€"); c = c.resize((int(230 + 90 * k), int(230 + 90 * k))); shadowed(im, c, 540, 700 + bob, rot=8 * math.sin(t * 3))
+            if t >= T["iyuldan"] - 0.3:
+                d2 = ImageDraw.Draw(im, "RGBA"); panel(d2, 950, 1300); ctext(d2, 975, "iyul → dekabr", fB, GREEN); ctext(d2, 1060, "har kimga o‘z sanasida", fO, INK)
+                ctext(d2, 1140, "sana: soliq qarorida yoziladi", font("Medium", 32), (80, 100, 100))
+        else:
+            badge(d, 330, "Kam to‘ladingizmi?", fT, RED)
+            shadowed(im, coin("−€", (245, 120, 90)), 540, 700 + bob)
+            d2 = ImageDraw.Draw(im, "RGBA"); panel(d2, 950, 1300); ctext(d2, 990, "qo‘shimcha soliq", fB, RED); ctext(d2, 1075, "(jäännösvero)", fO, INK)
+    else:
+        ctext(d, 250, "Pul qaytishi uchun:", fB, INK); badge(d, 330, "Bank raqamini kiriting", fT, GREEN)
+        shadowed(im, bankcard(), 540, 690 + bob, rot=-4 + 3 * math.sin(t * 2))
+        source(ImageDraw.Draw(im, "RGBA"), ["Pre-completed tax return", "Tax refund amount and dates of payment"])
+
 # ---------- episodes ----------
 def ep_card(im, d, t):
     T = ep_card.T
@@ -311,7 +385,10 @@ if EP == "taxnum":
     ep_taxnum.T = dict(fin=at("finlyandiyada"), montaj=at("montaj"), kema=at("kemasozlik"), suratli=at("suratli"), raqamingizni=at("raqamingizni"),
                        chet=at("chet"), shaxsan=at("shaxsan"), hujjatlar=at("hujjatlar"), yana=at("yana", 2), aloqa=at("aloqa"),
                        beruvchingiz=at("beruvchingiz"), telefoni=at("telefoni"), ishga=at("ishga"))
-EPF = {"card": ep_card, "deduct": ep_deduct, "taxnum": ep_taxnum}
+if EP == "return":
+    ep_return.T = dict(har=at("har"), unda=at("unda"), hammasi=at("hammasi"), lekin=at("lekin", 2), bu=at("bu"), muddat=at("muddat"),
+                       keyin=at("keyin"), ortiqcha=at("ortiqcha"), iyuldan=at("iyuldan"), kam=at("kam"), bank=at("bank", 2))
+EPF = {"card": ep_card, "deduct": ep_deduct, "taxnum": ep_taxnum, "return": ep_return}
 
 if __name__ == "__main__":
     out = f"{wd}/uz_tax_{EP}.mp4"
