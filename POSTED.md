@@ -288,3 +288,4 @@ Owner 18 Dec ~18:30: laughs 'juda xunuk' → removed. v5 (no laughs, Voy!/Vau! k
 Owner 18 Dec ~18:40: wants a festive 'decorate my profile' video (ref: @abceditz Christmas reel — idea only, not copied), he films himself; 3 different takes → IG, YT, TikTok (one take per page, no duplicates). Cut-out tool ready (rembg u2net_human_seg). Waiting for his clips.
 Owner 18 Dec ~19:10: asked for an AI portrait of himself (modern, ~30–35). nano-banana/edit ×6 (≈$0.24) → 2 good vertical versions sent (Helsinki street, Christmas-tree room); not committed (personal photos). Fal running total ≈ $4.07; 18 Dec day ≈ $0.77 / $1.30.
 Owner portrait v2 from his frontal photo (identity kept closer): nano-banana/edit ×2 ≈ $0.08 → fal total ≈ $4.15; 18 Dec day ≈ $0.85 / $1.30.
+Owner: clean-shaven portraits, nano-banana/edit ×4 (1 failed) ≈ $0.16 → fal total ≈ $4.31; 18 Dec day ≈ $1.01 / $1.30.
