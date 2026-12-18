@@ -231,3 +231,8 @@ Backlog (facts checked): IG "Same fence, same area?" 1×11 = 11 vs 6×6 = 36 (pe
 ## 2026-12-18 06:21 sync — 2 h / 24 h check
 2 h mark: nothing published 04:00–06:21 → no reading. 24 h mark: nothing published 17 Dec 04:00–08:30 (first was 13:40) → no reading.
 No new conclusion; FINAL RULES + 05:55 reading stand. Next same-age reads: 2 h after 08:40 TikTok gift (10:40) and 09:35 IG rope (11:35); 24 h marks of 17 Dec posts 13:40–21:35.
+
+## 2026-12-18 08:21 sync — 2 h / 24 h check
+2 h mark: nothing published since 21:35 (first 18 Dec post TikTok gift 08:40) → no reading. 24 h mark: nothing published 17 Dec 06:00–10:30 (pizza 09:20 had ERROR, moved to 16:25) → no reading.
+No new conclusion; FINAL RULES + 05:55 reading stand. Next same-age reads: 10:40 (TikTok gift 2 h), 11:35 (IG rope 2 h), 13:25 (YT pendulum 2 h); 24 h marks of 17 Dec posts 14:40–21:35.
+Backlog (YT, facts checked): "31 dominoes on a chessboard minus 2 opposite corners?" → No; "cube edge ×2 → mass ×8".
