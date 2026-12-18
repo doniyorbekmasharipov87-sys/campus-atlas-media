@@ -307,3 +307,10 @@ Greeting project 18 Dec ~20:30 — FINAL videos ready (owner to approve; publish
 Project fal spend (estimate): images ≈ $0.9, voice (isolation, clone, TTS, v3, s2s) ≈ $0.5, OmniHuman ×5 (~91 s) ≈ $14, Kling 10 s ≈ $0.7, music ≈ $0.3 → ≈ $16.4. Fal running total ≈ $21 (owner approved going beyond caps for this project). Balance at start ≈ $28.4 → only ≈ $7 left until the owner's top-up.
 Owner 18 Dec ~20:45: STOP — greeting project cancelled ("umuman keragi yo'q", unhappy with result and spend). Nothing scheduled or published; greeting files stay unpublished in the repo. Last spend: Kling retry 10 s ≈ $0.7 → project ≈ $17, fal total ≈ $21.7.
 | 2026-12-19 11:35 | YouTube | TRAP QUIZ (new YT rules): Monty Hall — stay 1/3 vs switch 2/3; doors in frame 0, goat door opens at 5 s, reveal at end, loops to closed doors; 24.8 s; free Edge voice (cost $0) — scheduled id 475026034, cover 400 ms | 2026-12-19_tq_monty_hall.mp4 |
+
+## Sync 2026-12-18 22:21 (Helsinki)
+December count (published / queued, Metricool): IG 21 / 0 · YouTube 15 / 1 (19 Dec 11:35 Monty Hall, id 475056762) · TikTok 10 / 1 (19 Dec 12:25 tax return v5). Still to make for 50 (queue counted): IG 29 · YT 34 · TikTok 39.
+Since 20:21: no new publications (none were due). No ERROR, no disconnected network (Metricool 17 Dec 20:00 → 20 Dec; 17 posts, all 17–18 Dec slots PUBLISHED).
+Night window (after 21:00) → no new video. 19 Dec 05:47 daily run fills IG 3 · YT 2–3 more · TikTok 2–3.
+CHATGPT_ALOQA 22:00: YT TRAP QUIZ "Which clock hands meet first?" (12:00 → next overlap 360/5.5 = 65 5/11 min ≈ 1:05:27 ✓, not done before) → YT backlog, fits 15–22 s rule. Subscriber test (series ending + 1 s next-part teaser, compare 24/72 h follows) → accepted, matches PLAYBOOK subscriber plan. "Human voice / 1 TikTok/day" again rejected (owner rules 17–18 Dec).
+Fal: no spend this sync → running total unchanged (≈ $21.7).

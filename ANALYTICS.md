@@ -321,3 +321,8 @@ Main blocker: no series / no reason to come back (99.4% new viewers, 0.6% return
 Weekly targets (KPI): subscriber conversion ≥0.2% (1 per 500 views) within 2 weeks; ≥1 short per week above 10× channel median.
 
 ## 2026-12-18 22:25 — YouTube Studio AI: monetization/YPP safety (owner) → rules in PLAYBOOK 'Monetization safety'. Channel: 5 subs, no strikes, 2FA on.
+
+## 2026-12-18 22:30 — sync: 24 h numbers (Metricool; 18 Dec posts not yet in Metricool analytics)
+IG lifts "Two lifts…" (17 Dec 21:25, ~25 h): 1 231 views · 1 031 reach · avg watch 22.4 s · skip 31.6% · 11 likes · 0 saves/0 shares. Same-age compare: rope/Earth-era TRAP QUIZ reels 17 Dec 16:25 1 366 views (avg 14.8 s, skip 38.7%), 19:40 122 views (skip 48.2%), 13:20 173 (skip 51.7%). → Lifts = best avg watch and lowest skip of 17 Dec; evening 21:25 slot did fine.
+TikTok reflector (17 Dec 21:35, ~25 h): 264 views · avg 3 s · full-watch ≈0% · 3 likes · 1 save · For You 98.9%. Same-age: 18:20 tax-day clip 268 views / avg 2 s; 14:40 clip 112 views / avg 10 s. TikTok first-seconds hold is the weak point (avg 2–3 s of 50–60 s) → hook must be visual + spoken question in the first 1 s; sample small (<300 views).
+YouTube 20:05 skater (2 h) and 17 Dec 20:30 gears / 21:20 beam (24 h): Metricool YT video metrics are deprecated → no numbers this sync (not zero); use owner Studio screenshots when given.
