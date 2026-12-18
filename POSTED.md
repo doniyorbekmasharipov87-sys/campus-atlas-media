@@ -290,3 +290,4 @@ Owner 18 Dec ~19:10: asked for an AI portrait of himself (modern, ~30–35). nan
 Owner portrait v2 from his frontal photo (identity kept closer): nano-banana/edit ×2 ≈ $0.08 → fal total ≈ $4.15; 18 Dec day ≈ $0.85 / $1.30.
 Owner: clean-shaven portraits, nano-banana/edit ×4 (1 failed) ≈ $0.16 → fal total ≈ $4.31; 18 Dec day ≈ $1.01 / $1.30.
 Owner 18 Dec ~19:40: festive greeting project (his AI portrait talking, his voice, UZ TikTok + EN IG/YT, publish 24–25 Dec, paid services approved beyond daily cap) — scripts/xmas_greeting_2027.md. Hair options ×3 (1 failed) ≈ $0.12 → fal total ≈ $4.43. Waiting: his voice sample in Drive folder + hairstyle pick.
+Greeting project: hair B chosen; look like the reference reel (black leather jacket + white tee, dark bg) — nano-banana ×4 ≈ $0.16 → fal total ≈ $4.59. Sent 2 waist-up looks for owner approval; still waiting for his voice sample.
