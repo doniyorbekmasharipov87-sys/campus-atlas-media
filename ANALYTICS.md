@@ -327,3 +327,6 @@ IG lifts "Two lifts…" (17 Dec 21:25, ~25 h): 1 231 views · 1 031 reach · avg
 TikTok reflector (17 Dec 21:35, ~25 h): 264 views · avg 3 s · full-watch ≈0% · 3 likes · 1 save · For You 98.9%. Same-age: 18:20 tax-day clip 268 views / avg 2 s; 14:40 clip 112 views / avg 10 s. TikTok first-seconds hold is the weak point (avg 2–3 s of 50–60 s) → hook must be visual + spoken question in the first 1 s; sample small (<300 views).
 YouTube 20:05 skater (2 h) and 17 Dec 20:30 gears / 21:20 beam (24 h): Metricool YT video metrics are deprecated → no numbers this sync (not zero); use owner Studio screenshots when given.
 ## 2026-12-18 22:35 — ChatGPT note on the YouTube PDF (suggestion) → refinements in PLAYBOOK. IG subscriber KPI (ChatGPT): per reel, View Insights → Follows ÷ Accounts reached × 1 000 at 24/72 h (Metricool doesn't attribute follows to reels); N/A if missing. Monty Hall already states "the host knows — he opens a goat door".
+
+## 2026-12-19 00:22 — sync
+No post is at ~2 h or ~24 h age this sync (last publication 18 Dec 20:05; 17 Dec evening posts already read at 22:30). Next same-age reads: 18 Dec 08:40–12:10 posts reach 24 h at the 08:21–12:21 syncs; 18 Dec 18:50–20:05 posts at the 20:21 sync. YouTube: Metricool video metrics deprecated → Studio screenshots only.
