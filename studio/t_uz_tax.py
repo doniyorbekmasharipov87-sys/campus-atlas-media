@@ -20,7 +20,7 @@ def at(token, nth=1, default=None):
             if k == nth: return w["start"]
     if default is not None: return default
     raise KeyError(token)
-FIX = {"Saliqni": "Soliqni", "chegirmanni": "chegirmani", "töttemisskassa": "työttömyyskassa", "kortni,": "verokortti,", "kortni": "verokortti"}
+FIX = {"Finlandiyada": "Finlyandiyada", "OmaVeroda": "OmaVero‘da", "Saliqni": "Soliqni", "chegirmanni": "chegirmani", "töttemisskassa": "työttömyyskassa", "kortni,": "verokortti,", "kortni": "verokortti"}
 _w = []
 for i, w in enumerate(words):
     if w["text"] == "Vero" and i + 1 < len(words) and words[i + 1]["text"].startswith("kortni"):
@@ -129,6 +129,84 @@ def source(d, lines):
     for i, s in enumerate(lines): ctext(d, 1165 + i * 44, s, font("Medium", 32), (60, 80, 80))
     ctext(d, 1275, "Ovoz sun’iy intellekt yordamida", font("Medium", 28), (110, 120, 120))
 
+
+def idbadge(hl=0.0):
+    S = Image.new("RGBA", (640, 400), (0, 0, 0, 0)); d = ImageDraw.Draw(S)
+    d.rounded_rectangle([0, 0, 639, 399], radius=30, fill=WHITE)
+    d.rounded_rectangle([0, 0, 639, 86], radius=30, fill=(30, 120, 200)); d.rectangle([0, 56, 639, 86], fill=(30, 120, 200))
+    d.text((30, 20), "KUVALLINEN TUNNISTE", font=font("Bold", 40), fill=WHITE)
+    d.rounded_rectangle([30, 110, 200, 300], radius=20, fill=(200, 225, 245))
+    d.ellipse([75, 150, 155, 230], fill=(240, 195, 160)); d.pieslice([62, 120, 168, 210], 180, 360, fill=GOLD); d.rectangle([55, 163, 175, 172], fill=(230, 170, 20))
+    d.rounded_rectangle([60, 236, 170, 300], radius=26, fill=ORANGE)
+    d.text((225, 112), "Ism Familiya", font=font("Bold", 40), fill=INK); d.text((225, 165), "Työnantaja Oy", font=font("Medium", 32), fill=(90, 100, 110))
+    if hl > 0: d.rounded_rectangle([215, 222, 625, 300], radius=18, fill=(255, 225, 80, int(255 * hl)))
+    d.text((228, 214), "Veronumero", font=font("Medium", 28), fill=(90, 100, 110)); d.text((228, 248), "1000 1234 5678", font=font("Bold", 44), fill=INK)
+    d.text((30, 330), "namuna · ma’lumotlar o‘ylab topilgan", font=font("Medium", 26), fill=(140, 150, 160))
+    return S
+
+def helmet():
+    S = Image.new("RGBA", (360, 240), (0, 0, 0, 0)); d = ImageDraw.Draw(S)
+    d.rounded_rectangle([10, 170, 350, 215], radius=22, fill=(235, 170, 20))
+    d.pieslice([50, 20, 310, 330], 180, 360, fill=GOLD); d.rounded_rectangle([160, 22, 200, 175], radius=16, fill=(255, 225, 90))
+    d.arc([70, 40, 290, 310], 200, 250, fill=(255, 245, 190), width=10); return S
+
+def phonecard():
+    S = Image.new("RGBA", (820, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(S)
+    d.rounded_rectangle([0, 0, 819, 299], radius=36, fill=(30, 150, 110))
+    d.rounded_rectangle([30, 40, 150, 260], radius=22, fill=WHITE); d.rounded_rectangle([45, 65, 135, 215], radius=10, fill=(200, 235, 220)); d.ellipse([80, 225, 100, 245], fill=(30, 150, 110))
+    d.text((185, 45), "Soliq raqami xizmati", font=font("Bold", 40), fill=WHITE)
+    d.text((185, 115), "029 497 070", font=font("Bold", 88), fill=GOLD); d.text((185, 225), "oddiy qo‘ng‘iroq narxi", font=font("Medium", 30), fill=(220, 255, 240))
+    return S
+
+def ep_taxnum(im, d, t):
+    T = ep_taxnum.T; bob = 8 * math.sin(t * 2.2)
+    if t < T["fin"]:
+        ctext(d, 250, "Qurilishda ishlaysizmi?", fB, INK); badge(d, 330, "Yana 1 raqam kerak!", fT, RED)
+        shadowed(im, idbadge(0.5 + 0.5 * math.sin(t * 5)), 500, 880 + bob, rot=-4 + 3 * math.sin(t * 1.7))
+        shadowed(im, helmet(), 840, 580 + bob * 1.4, rot=14 + 6 * math.sin(t * 2.4))
+        st = stamp("VERONUMERO", ORANGE, 70); shadowed(im, st, 330, 1130 + bob, rot=-6)
+    elif t < T["suratli"]:
+        ctext(d, 250, "Kimga shart?", fB, INK); badge(d, 330, "Veronumero – majburiy", fT, ORANGE)
+        shadowed(im, helmet(), 800, 560 + bob, rot=10)
+        d2 = ImageDraw.Draw(im, "RGBA")
+        rows(d2, 700, [(T["fin"] + 0.5, "1", "Qurilish maydoni", "rakennustyömaa", BLUE), (T["montaj"], "2", "Montaj ishi", "asennustyö", GREEN),
+                       (T["kema"], "3", "Kemasozlik zavodi", "telakka", ORANGE)], t, h=110)
+    elif t < T["raqamingizni"]:
+        ctext(d, 250, "Raqam ko‘rinib tursin:", fB, INK); badge(d, 330, "suratli ID kartada", fT, BLUE)
+        shadowed(im, idbadge(ease(min(1, (t - T["suratli"]) / 0.5))), 540, 800 + bob, rot=-3)
+    elif t < T["chet"]:
+        ctext(d, 250, "Raqamni qayerdan topasiz?", fB, INK); badge(d, 330, "soliq kartasi · OmaVero", fT, GREEN)
+        shadowed(im, taxcard(), 540, 690 + bob, rot=-4)
+        d2 = ImageDraw.Draw(im, "RGBA"); panel(d2, 950, 1300)
+        ctext(d2, 975, "1) Soliq kartangizda (verokortti)", fO, INK); ctext(d2, 1050, "2) OmaVero’da", fO, INK)
+        ctext(d2, 1140, "OmaVero = MyTax (vero.fi)", font("Medium", 34), (80, 100, 100))
+    elif t < T["yana"]:
+        ctext(d, 250, "Chet ellik ishchi", fB, INK); badge(d, 330, "avval shaxsiy kod", fT, BLUE)
+        d2 = ImageDraw.Draw(im, "RGBA")
+        rows(d2, 480, [(T["chet"] + 0.3, "1", "Finlyandiya shaxsiy kodi", "henkilötunnus – avval shu kerak", BLUE),
+                       (T["shaxsan"] - 0.6, "2", "Xizmat nuqtasiga shaxsan", "vaqtni oldindan band qiling", ORANGE),
+                       (T["hujjatlar"], "3", "Odatda 1–3 ish kuni", "hujjatlar to‘liq bo‘lsa", GREEN)], t, h=118)
+        if t >= T["hujjatlar"] + 0.8:
+            d2 = ImageDraw.Draw(im, "RGBA"); panel(d2, 950, 1300); ctext(d2, 970, "Olib boring:", fB, INK)
+            ctext(d2, 1045, "pasport · ish shartnomasi", fO, INK); ctext(d2, 1110, "yashash/ish ruxsati (kerak bo‘lsa)", fO, INK)
+            ctext(d2, 1200, "qurilish uchun: forma 2 hafta oldin", font("Medium", 32), (80, 100, 100))
+    elif t < T["telefoni"]:
+        ctext(d, 250, "Muhim!", fB, INK); badge(d, 330, "Reyestrga o‘zi tushmaydi", fT, RED)
+        k = ease(min(1, (t - T["yana"]) / 0.4)); st = stamp("AVTOMATIK EMAS", RED, int(64 + 26 * (1 - k))); shadowed(im, st, 540, 540 + bob, rot=-8)
+        d2 = ImageDraw.Draw(im, "RGBA")
+        rows(d2, 680, [(T["aloqa"] - 0.8, "1", "OmaVero → Aloqa bo‘limi", "Communication", BLUE),
+                       (T["aloqa"] + 0.4, "2", "Soliq to‘lovchi ma’lumotlari", "Taxpayer details", GREEN),
+                       (T["aloqa"] + 1.6, "3", "Soliq raqami → qo‘shish", "Tax number", ORANGE)], t, h=104)
+        if t >= T["beruvchingiz"] - 0.3:
+            d2 = ImageDraw.Draw(im, "RGBA"); panel(d2, 1080, 1300); ctext(d2, 1105, "yoki ish beruvchi", fB, INK); ctext(d2, 1185, "reyestrga kiritishni so‘raydi", fO, GREEN)
+    elif t < T["ishga"]:
+        ctext(d, 250, "Savol bo‘lsa – qo‘ng‘iroq:", fB, INK); badge(d, 330, "Soliq raqami xizmati", fT, GREEN)
+        shadowed(im, phonecard(), 540, 760 + bob, rot=-3 + 2 * math.sin(t * 3))
+    else:
+        ctext(d, 250, "Ishga chiqishdan oldin", fB, INK); badge(d, 330, "tekshiring va yuboring!", fT, GREEN)
+        shadowed(im, idbadge(1.0), 540, 720 + bob, rot=-4 + 3 * math.sin(t * 2))
+        source(ImageDraw.Draw(im, "RGBA"), ["Tax number (construction site, shipyard)", "Personal identity codes for workers"])
+
 # ---------- episodes ----------
 def ep_card(im, d, t):
     T = ep_card.T
@@ -229,7 +307,11 @@ if EP == "card":
 if EP == "deduct":
     ep_deduct.T = dict(birinchi=at("birinchi"), mashina=at("mashina"), kutish=at("kutish"), avval=at("avval"), ikkinchi=at("ikkinchi"),
                        diqqat=at("diqqat"), uchinchi=at("uchinchi"), yetti=at("750"), xarajatingiz=at("xarajatingiz"), qaysi=at("qaysi"))
-EPF = {"card": ep_card, "deduct": ep_deduct}
+if EP == "taxnum":
+    ep_taxnum.T = dict(fin=at("finlyandiyada"), montaj=at("montaj"), kema=at("kemasozlik"), suratli=at("suratli"), raqamingizni=at("raqamingizni"),
+                       chet=at("chet"), shaxsan=at("shaxsan"), hujjatlar=at("hujjatlar"), yana=at("yana", 2), aloqa=at("aloqa"),
+                       beruvchingiz=at("beruvchingiz"), telefoni=at("telefoni"), ishga=at("ishga"))
+EPF = {"card": ep_card, "deduct": ep_deduct, "taxnum": ep_taxnum}
 
 if __name__ == "__main__":
     out = f"{wd}/uz_tax_{EP}.mp4"
