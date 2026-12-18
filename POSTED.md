@@ -314,3 +314,10 @@ Since 20:21: no new publications (none were due). No ERROR, no disconnected netw
 Night window (after 21:00) → no new video. 19 Dec 05:47 daily run fills IG 3 · YT 2–3 more · TikTok 2–3.
 CHATGPT_ALOQA 22:00: YT TRAP QUIZ "Which clock hands meet first?" (12:00 → next overlap 360/5.5 = 65 5/11 min ≈ 1:05:27 ✓, not done before) → YT backlog, fits 15–22 s rule. Subscriber test (series ending + 1 s next-part teaser, compare 24/72 h follows) → accepted, matches PLAYBOOK subscriber plan. "Human voice / 1 TikTok/day" again rejected (owner rules 17–18 Dec).
 Fal: no spend this sync → running total unchanged (≈ $21.7).
+
+## Sync 2026-12-19 00:22 (Helsinki) — night run, steps 1–4 only
+December count (published / queued, Metricool): IG 21 / 0 · YouTube 15 / 1 (19 Dec 11:35 Monty Hall, id 475056762) · TikTok 10 / 1 (19 Dec 12:25 tax return v5, id 474764591). Still to make for 50 (queue counted): IG 29 · YT 34 · TikTok 39.
+Since 22:21: no new publications (none were due). No ERROR, no disconnected network (Metricool 17 Dec 22:00 → 21 Dec; 13 posts, all 18 Dec slots PUBLISHED, 2 pending for 19 Dec).
+Night window → no new video. 19 Dec targets for the 05:47 daily run + day syncs: IG 3 · YT 2–3 more · TikTok 2–3 more (TikTok furthest behind).
+CHATGPT_ALOQA 00:00: 2 YT "Gear Puzzles" reserves checked ✓ — (a) "Can one gear flip the answer?" 12→24 direct vs 12→18→24 idler: both ½ speed, direct reverses, idler keeps direction (12/18 × 18/24 = ½); (b) "Which shaft is six times slower?" 12→36 + compound 12→24 on the same shaft: 1/3 × 1/2 = 1/6, two external meshes → same direction. → YT backlog as Gear Puzzles #1/#2 (new scene, must differ visibly from the 17 Dec Gears short). "Human voice / 1 TikTok/day" again rejected (owner rules 18 Dec 11:15: Madina lively voice, 3–4/day under the 50-video order).
+Fal: no spend this sync → running total unchanged (≈ $21.7).
