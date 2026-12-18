@@ -195,6 +195,9 @@ Owner signal 19:45: a GIFT image works; very attractive, colourful cover; natura
 - Template: studio/t_uz_facts5.py (hook object + "5 ta fakt" teaser → 5 fact cards with progress dots → source card + confetti; own upbeat music bed, sidechain-ducked).
 - Scribe transcribe-back check stays; captions are corrected to the script with the FIX map.
 
+## YouTube data rule (18 Dec 2026, Studio insights)
+YouTube Shorts: 24–36 s; title = a short question with plain search keywords + emoji + #Shorts (e.g. "Can a skater spin 2× faster without a push? ⛸️ #Shorts"); keywords again in the first line of the description; answer revealed at the end. 93% of views come from the Shorts feed and 99% are new viewers, so the first 1–2 s (question + visual contrast) matter most.
+
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 

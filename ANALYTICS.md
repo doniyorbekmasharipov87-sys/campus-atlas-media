@@ -280,3 +280,10 @@ Backlog (TikTok, ChatGPT 18:00, to verify on migri.fi before use): student resid
 Metricool analytics are STILL the 05:55 snapshot (IG reels end 17 Dec 19:26 lifts 1 231 / 22.4 s / skip 31.6%; TikTok ends 17 Dec 19:35 reflector 264 / 3 s) → no 18 Dec rows; not zero (lag ≈ 15 h).
 2 h mark: TikTok tax number v5 19:35 (≈45 min), IG snowflake 18:50 (≈1.5 h), YT skater 20:05 (≈15 min) — too young / no data. 24 h mark: 17 Dec 18:20–21:35 posts — only stale rows → no true 24 h read.
 No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Next: 05:47 daily run (first 18 Dec rows if Metricool refreshes; Madina TikToks vs v3 gift at same age).
+
+## 2026-12-18 21:25 — YouTube Studio AI insights (owner screenshots, 28 days)
+Channel: 6 290 views, 93.4% from the Shorts feed, YouTube search only 2.42%; new viewers 99.4%, returning 0.6% (last 2 days not counted).
+Stayed to watch: channel average 45.01%; "38 m or 19 m of lights for this tree?" 52.92%.
+Average % viewed: "−20% then +20%: back to $100? 🎁" 71.86% · "×2 on a circle makes a HEART?" 69.77%. Best-performing length 24–36 s.
+YouTube's title suggestions for the skater short: "Can a skater spin 2× faster without a push? ⛸️ #Shorts" (question + search words) — we can't edit published titles via Metricool/Windsor (no YouTube connection), the owner can paste it in Studio.
+Action (from today): YT Shorts 24–36 s; question titles with plain search keywords (skater spin, pendulum, dice probability, percent discount…); reveal at the very end; keywords repeated in the description's first line.
