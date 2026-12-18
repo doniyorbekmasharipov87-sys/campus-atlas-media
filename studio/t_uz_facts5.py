@@ -15,7 +15,8 @@ wd, EP = sys.argv[1], sys.argv[2]
 LEAD = 0.1
 FIX = {"Omavelada": "OmaVero’da", "OmaVeroda": "OmaVero’da", "kartasiz": "kartasisiz", "qoying": "qo‘ying", "Zora!": "Zo‘r-a?",
        "oqish": "o‘qish", "toliq": "to‘liq", "ozdan-ozi": "o‘zidan-o‘zi", "bolimi,": "bo‘limi,", "yarmi": "yarimi", "olish": "olishi",
-       "chegarilmaydi.": "chegirilmaydi.", "Salom.": "Salom!", "Teknis": "työttömyyskassa", "aloqa": "Aloqa"}
+       "chegarilmaydi.": "chegirilmaydi.", "Salom.": "Salom!", "Teknis": "työttömyyskassa", "aloqa": "Aloqa",
+       "Finlandiyada": "Finlyandiyada", "toldirmaysiz.": "to‘ldirmaysiz.", "osanasida": "o‘z sanasida,", "qoling.": "qoling!"}
 DROP = {"kassi"}
 words = []
 for w in json.load(open(f"{wd}/w.json"))["words"]:
@@ -60,6 +61,14 @@ EPS = {
            ("Reyestrga o‘zi tushmaydi!", ["OmaVero → Aloqa → Soliq to‘lovchi", "ma’lumotlari → Soliq raqami"], RED, "badge"),
            ("Chet ellik ishchi", ["avval shaxsiy kod: shaxsan, yozilib", "pasport · shartnoma · ruxsat → 1–3 kun"], BLUE, "badge")],
     src=["vero.fi: Tax number (construction site, shipyard)", "Personal identity codes for workers · tel. 029 497 070"]),
+ "return": dict(
+    hook=("Soliq qaytimi kerakmi?", "Deklaratsiya: 5 fakt", BLUE), hero0="coins", end_tok="videoni",
+    facts=[("Noldan to‘ldirmaysiz", ["mart oxirigacha OmaVero’da tayyor", "pochtada ham keladi"], BLUE, "taxcard"),
+           ("Hammasi to‘g‘rimi?", ["unda hech narsa qilmaysiz", "ma’lumot: ish beruvchi, bank, karta"], GREEN, "taxcard"),
+           ("Xato bo‘lsa – tuzating", ["2026: 1, 14, 21 yoki 28-aprel", "sanangiz deklaratsiyada yozilgan"], ORANGE, "stamp2026"),
+           ("Muddat kuni", ["OmaVero: soat 23:59 gacha", "qog‘oz forma: 16:15 gacha"], RED, "taxcard"),
+           ("Ortiqcha soliq qaytadi!", ["iyul–dekabr, o‘z sanangizda", "bank raqamini OmaVero’ga kiriting"], GREEN, "coins")],
+    src=["vero.fi: Pre-completed tax return", "Tax refund amount and dates of payment"]),
 }
 E = EPS[EP]; TEND = at(E["end_tok"])
 
@@ -72,7 +81,8 @@ def gradient(top, mid, bot):
         x, y0, r = rnd.randint(0, W), rnd.randint(0, H), rnd.randint(5, 18); d.ellipse([x - r, y0 - r, x + r, y0 + r], fill=(255, 255, 255, 45))
     return im.filter(ImageFilter.GaussianBlur(3))
 BGI = {"card": gradient((40, 190, 170), (120, 220, 160), (255, 230, 150)), "deduct": gradient((60, 170, 230), (110, 215, 170), (255, 225, 140)),
-       "taxnum": gradient((255, 170, 90), (255, 210, 120), (150, 225, 180))}[EP]
+       "taxnum": gradient((255, 170, 90), (255, 210, 120), (150, 225, 180)),
+       "return": gradient((120, 140, 250), (150, 200, 240), (255, 220, 170))}[EP]
 CONF = [(random.Random(i).uniform(0, W), random.Random(i + 3).uniform(-H, 0), random.Random(i + 5).choice([RED, GOLD, GREEN, BLUE, ORANGE])) for i in range(60)]
 CACHE = {}
 def spr(key, fn):
