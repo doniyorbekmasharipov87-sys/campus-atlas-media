@@ -182,3 +182,10 @@ TikTok 6 / 3 (08:40 gift, 12:10 tax card, 16:20 deductions). Still to make for 5
 Since 22:21: no new PUBLISHED, no ERROR, no disconnected network (Metricool 16 Dec 22:00 → 19 Dec). Drafts unchanged (IG Kaamos, TikTok silent duplicate).
 Night (23:00–07:00) → no new video. 18 Dec targets for the 05:47 + day syncs: IG 3 (have 2 queued → +1–2), YT 3–4 (2 queued → +1–2), TikTok 4 (3 queued + taxnum).
 Fal: no spend → running total ≈ $3.30; 18 Dec day $0.00 / $1.30.
+
+## Sync 2026-12-18 02:21 (Helsinki) — night run, steps 1–4 only
+December count (published / queued, Metricool): IG 18 / 2 (09:35 rope, 13:00 Paper Bridge ext.) · YouTube 11 / 2 (11:25 pendulum, 15:40 brachistochrone) ·
+TikTok 6 / 3 (08:40 gift, 12:10 tax card, 16:20 deductions). Still to make for 50 (queue counted): IG 30 · YT 37 · TikTok 41 (taxnum 19:35 planned → 40).
+Since 00:21: no new PUBLISHED, no ERROR, no disconnected network (Metricool 17 Dec 00:00 → 19 Dec). Drafts unchanged (IG Kaamos 17 Dec 13:40).
+CHATGPT_ALOQA 02:00: no new external queue; ideas noted for day runs (IG "same average speed?" 40 km/h ✓; YT coin "at least one head" 3/4 ✓; IG discount idea too close to YT −20/+20 → later/other angle).
+Night (23:00–07:00) → no new video. Fal: no spend → running total ≈ $3.30; 18 Dec day $0.00 / $1.30.
