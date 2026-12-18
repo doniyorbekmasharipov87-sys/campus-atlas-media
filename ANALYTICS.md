@@ -287,3 +287,12 @@ Stayed to watch: channel average 45.01%; "38 m or 19 m of lights for this tree?"
 Average % viewed: "−20% then +20%: back to $100? 🎁" 71.86% · "×2 on a circle makes a HEART?" 69.77%. Best-performing length 24–36 s.
 YouTube's title suggestions for the skater short: "Can a skater spin 2× faster without a push? ⛸️ #Shorts" (question + search words) — we can't edit published titles via Metricool/Windsor (no YouTube connection), the owner can paste it in Studio.
 Action (from today): YT Shorts 24–36 s; question titles with plain search keywords (skater spin, pendulum, dice probability, percent discount…); reveal at the very end; keywords repeated in the description's first line.
+
+## 2026-12-18 21:30 — YouTube Studio AI, deeper read (owner screenshots, 28 days)
+Drop-off second (where most viewers leave): beam 8 s & 21 s (−7.6 pp each) · gears 7 s (6–8 s loses ~⅓) · Christmas race 5 s · lights 8 s · heart 5 s · −20%/+20% only at 35 s (flat retention otherwise = model video).
+→ Main leak = seconds 5–8, right after the setup. Fix: reach the core of the problem by ~4 s (options/visual contrast on screen by 3–4 s, no slow intro), add a visual change ("pattern interrupt") at 5–8 s.
+Stayed vs swiped (best): gears 54.7% · lights 52.9% · beam 52.0% · A4 50.0% · Christmas race 48.9% · 99% accurate 47.9% · skydive 47.2% · chaos 46.2% · percent 44.4% · 15 pendulums 42.2% · find number 41.9% · extra bit 38.1% · heart 37.1% · Möbius 34.5% (worst).
+Subscribers: gears, Christmas race, heart — 1 each. Likes/1000 (≥500 views): heart 14.1. Small-sample likes: 99% accurate 63.8 (3/47), skydive 21.3, find number 20.0.
+Search terms: "mobius strip" 6, "shorts" 4, "size of paper" 2, "tesseract" 2 (search volume tiny). YT suggests exact object names in titles: pendulum, gear ratio, moment of inertia, A4 paper, probability, Möbius strip + physics/math/puzzle/paradox.
+Posting time: YouTube has too little data; feed views spread through the day → keep regular daily slots, keep testing windows.
+Reading: concrete A-or-B physics questions with a real object (gears, lights, beam, A4) keep people best; abstract topology/coding (Möbius, extra bit, heart cardioid) lose most in the first seconds. Small samples (<1k views each) — direction, not proof.
