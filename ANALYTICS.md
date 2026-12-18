@@ -201,3 +201,7 @@ Sample too small / stale for any new conclusion; rules in PLAYBOOK "FINAL RULES"
 2 h mark: no post published 21:35–23:59 → nothing at 2 h. 24 h mark (16 Dec 22:xx posts, now ≈26 h): Metricool returns the identical snapshot again
 (IG Pascal 1 181 / skip 18.2% / 3 saves · Galton 1 260 / 42.7% · golden angle 144 / 59.1% · harmonograph 262 / 57.8% · sphere 155 / 4 shares; TikTok min wage 113 / avg 3 s);
 17 Dec posts still have 0 rows → "no data", not zero. Metricool analytics frozen since ≈18:00 on 17 Dec; no new conclusion. Next read: 18 Dec 14:40–21:35 (24 h marks).
+
+## 2026-12-18 02:21 sync — 2 h / 24 h check
+2 h mark: nothing published 00:00–02:21 → no reading. 24 h mark: no post published 17 Dec 00:00–04:00 (first was 13:40) → no reading.
+No new conclusion; FINAL RULES stand. Next real same-age reads: 18 Dec 13:40–21:35 (24 h marks of 17 Dec posts) and 2 h after each 18 Dec post.
