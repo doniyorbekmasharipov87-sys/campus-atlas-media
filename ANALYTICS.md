@@ -242,3 +242,8 @@ Backlog (YT, facts checked): "31 dominoes on a chessboard minus 2 opposite corne
 (TikTok/IG rows still end at 17 Dec, same numbers) → no reading yet; not zero. 24 h mark: nothing published 17 Dec 08:00–12:30 (first 14:40 TikTok contract) → no reading.
 No new conclusion; FINAL RULES + 05:55 reading stand. Next reads: 12:21 sync (TikTok gift ≈3.7 h, IG rope ≈2.8 h, YT pendulum 11:25 ≈1 h) and 24 h marks of 17 Dec 14:40–21:35 posts.
 Backlog (IG, post-season, fact checked): "THE WRONG RULER?" broken ruler starting at 2 cm, pencil 2→9 → 7 cm (count the gaps).
+
+## 2026-12-18 12:21 sync — 2 h / 24 h check
+2 h mark: TikTok gift 08:40 (≈3.7 h), IG rope 09:35 (≈2.8 h), YT pendulum 11:25 (≈1 h) — Metricool IG reels rows are the identical 05:55 snapshot (lifts reach 1 031, pizza 1 049, Galton twin 110, equation tree 146) and rope has no row yet → analytics still not refreshed; no reading, not zero.
+24 h mark: nothing published 17 Dec 10:00–14:30 (first 14:40 TikTok contract) → no reading.
+No new conclusion; FINAL RULES + 05:55 reading stand. Next reads: 14:21 sync (24 h of TikTok contract 14:40 / IG equation tree 14:55; first numbers for 18 Dec posts if Metricool refreshes; Madina-voice TikTok tax card 12:10 vs v3 gift 08:40 at same age).

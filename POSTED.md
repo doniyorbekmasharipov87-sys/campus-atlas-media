@@ -244,3 +244,12 @@ Replaced media + captions (same slots) with v2 (new template t_uz_facts5, 5 fact
 | 2026-12-18 19:35 | TikTok | SOLIQ 3/4 v2 veronumero: 5 fakt (60.2 s) — new id 474162326 | tiktok/2026-12-18_uz_tax_number_v2.mp4 |
 | 2026-12-19 12:25 | TikTok | SOLIQ 4/4 v2 deklaratsiya: 5 fakt (mart, 1/14/21/28-aprel, 23:59 / 16:15, qaytim iyul–dekabr) (63.4 s) — new id 474165368 | tiktok/2026-12-19_uz_tax_return_v2.mp4 |
 Fal: Scribe ×9 + 2 v3 samples ≈ $0.06 → running total ≈ $3.75; 18 Dec day ≈ $0.45 / $1.30. Madina voice is free.
+
+## Sync 2026-12-18 12:21 (Helsinki)
+December count (published / queued, Metricool): IG 19 / 2 (13:00 Paper Bridge ext., 18:50 snowflake) · YouTube 12 / 3 (15:40 brachistochrone, 17:35 dice, 20:05 skater) ·
+TikTok 8 / 3 (16:20 deductions v2, 19:35 tax number v2, 19 Dec 12:25 tax return v2). Still to make for 50 (queue counted): IG 29 · YT 35 · TikTok 39.
+Since 10:21: PUBLISHED YT 11:25 pendulum https://www.youtube.com/shorts/VDWQASBnIXo · TikTok 12:10 tax card v2 (Madina voice) https://www.tiktok.com/@evropa_hayoti_2026/video/7720584380963409191 .
+No ERROR, no disconnected network (Metricool 17 Dec 10:00 → 20 Dec; 25 posts). Drafts unchanged (IG Kaamos 17 Dec 13:40).
+18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
+CHATGPT_ALOQA 12:00: status echo only (Paper Bridge 13:00 keep; ruler in backlog) — nothing new to apply.
+Fal: no spend → running total ≈ $3.75; 18 Dec day ≈ $0.45 / $1.30.
