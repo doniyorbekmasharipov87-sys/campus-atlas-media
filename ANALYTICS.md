@@ -319,3 +319,5 @@ Outlier rules (10×–100× in our niche): 1) action from the first second, no s
 5 ideas with best viral chance for us: which load/support saves the structure (2–3 options); 50–100 pendulums/metronomes chaos→order in 15 s; 4-gear chain: which turns fastest / which way; colliding blocks that "count" π (1 kg vs 10 000 kg, clack sounds); flat sheet vs triangle/arch strength test with a load number.
 Main blocker: no series / no reason to come back (99.4% new viewers, 0.6% returning) → numbered series + 0.5–1 s visual "Follow for #2" at the end.
 Weekly targets (KPI): subscriber conversion ≥0.2% (1 per 500 views) within 2 weeks; ≥1 short per week above 10× channel median.
+
+## 2026-12-18 22:25 — YouTube Studio AI: monetization/YPP safety (owner) → rules in PLAYBOOK 'Monetization safety'. Channel: 5 subs, no strikes, 2FA on.
