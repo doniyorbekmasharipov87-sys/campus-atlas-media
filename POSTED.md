@@ -208,3 +208,10 @@ CHATGPT_TAVSIYA_2026-12-18 read: Galton 8 vs 12 rejected (already posted 17 Dec 
 18 Dec now: IG 3 (09:35 rope, 13:00 Paper Bridge ext., 18:50 snowflake) · YT 4 (11:25 pendulum, 15:40 brachistochrone, 17:35 dice, 20:05 skater) · TikTok 4 (08:40 gift, 12:10 tax card, 16:20 deductions, 19:35 tax number).
 December count (published / queued): IG 18 / 3 · YT 11 / 4 · TikTok 6 / 4 → still to make for 50: IG 29 · YT 35 · TikTok 40.
 Fal 18 Dec: v3 voices ×5 (3 275 chars) + Scribe ×5 ≈ $0.39 → running total ≈ $3.69 (cap $26 until 25 Dec); day ≈ $0.39 / $1.30.
+
+## Sync 2026-12-18 06:21 (Helsinki) — night run, steps 1–4 only
+December count (published / queued, Metricool): IG 18 / 3 (09:35 rope, 13:00 Paper Bridge ext., 18:50 snowflake) · YouTube 11 / 4 (11:25 pendulum, 15:40 brachistochrone, 17:35 dice, 20:05 skater) ·
+TikTok 6 / 4 (08:40 gift, 12:10 tax card, 16:20 deductions, 19:35 tax number). Still to make for 50 (queue counted): IG 29 · YT 35 · TikTok 40.
+Since the 05:50 daily run: no new PUBLISHED, no ERROR, no disconnected network (Metricool 17 Dec 04:00 → 19 Dec). Drafts unchanged (IG Kaamos 17 Dec 13:40).
+CHATGPT_ALOQA 06:00: no new external queue; "human voice only" / "TikTok 1/day" again REJECTED (owner rules 17 Dec 08:55 and OWNER ORDER 17 Dec 10:30 in PLAYBOOK); 2 h read times 10:40 / 11:35 agreed.
+Night (23:00–07:00) → no new video. Fal: no spend → running total ≈ $3.69; 18 Dec day ≈ $0.39 / $1.30.

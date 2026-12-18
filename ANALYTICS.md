@@ -227,3 +227,7 @@ Reading: (1) bright TRAP QUIZ is now 2/2 above 1.2k on IG, with the lowest skip 
 Cover counts: colourful-object 5 (pizza, lifts, rope, harmonograph, percent), xmas-tree 4, dark 4, text-card TikTok 4 → still <5 per type on IG alone; no rule change.
 Plan 18–20 Dec: IG 3/day all bright TRAP QUIZ (1 festive), YT 3–4/day (TRAP QUIZ + 1 LIVE LAB with live numbers), TikTok 3–4/day practical (tax 4/4 return on 19 Dec), times 16:20–20:30 for IG/YT (best starts so far), TikTok spaced ≥3 h, nothing after 23:00.
 Backlog (facts checked): IG "Same fence, same area?" 1×11 = 11 vs 6×6 = 36 (perimeter 24); YT bimetal strip; YT "at least one head" 3/4; IG "same average speed" 40 km/h.
+
+## 2026-12-18 06:21 sync — 2 h / 24 h check
+2 h mark: nothing published 04:00–06:21 → no reading. 24 h mark: nothing published 17 Dec 04:00–08:30 (first was 13:40) → no reading.
+No new conclusion; FINAL RULES + 05:55 reading stand. Next same-age reads: 2 h after 08:40 TikTok gift (10:40) and 09:35 IG rope (11:35); 24 h marks of 17 Dec posts 13:40–21:35.
