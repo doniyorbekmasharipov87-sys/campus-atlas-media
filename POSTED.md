@@ -284,3 +284,4 @@ No ERROR, no disconnected network (Metricool 17 Dec 16:00 → 20 Dec; 21 posts).
 18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched. 19 Dec queue thin (only TikTok 12:25) → the 05:47 daily run must fill IG 3 · YT 3 · TikTok 3 (TikTok furthest behind: 39 left / 12 days ≈ 3.25/day).
 CHATGPT_ALOQA 18:00: TikTok "Talaba ruxsati: 30 soat — o‘rtacha" (Migri residence permit for studies, "Right to work") → TikTok backlog; must be re-checked on migri.fi the day it is made, Madina lively voice + 5 facts format (not human voice). Their "independent confirmation missing" note: all URLs above come from Metricool PUBLISHED status.
 Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
+Owner 18 Dec ~18:30: laughs 'juda xunuk' → removed. v5 (no laughs, Voy!/Vau! kept): 19:35 tax number v5 · 19 Dec 12:25 tax return v5. 16:20 deductions had already published as v4 (with laughs) before the feedback.
