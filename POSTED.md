@@ -266,3 +266,12 @@ No ERROR, no disconnected network (Metricool 17 Dec 12:00 → 20 Dec; 25 posts).
 18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
 CHATGPT_ALOQA 14:00: YT gears idea REJECTED (Gears published 17 Dec 20:30 — repeat topic); "which jar fills first" ✓ added to YT backlog; "TikTok 1/day" + human voice again rejected (owner rules 17–18 Dec). Their pendulum link has a typo (…BnlXo; correct …BnIXo).
 Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
+
+## Sync 2026-12-18 16:21 (Helsinki)
+December count (published / queued, Metricool): IG 20 / 1 (18:50 snowflake) · YouTube 13 / 2 (17:35 dice, 20:05 skater) ·
+TikTok 9 / 2 (19:35 tax number v4, 19 Dec 12:25 tax return v4). Still to make for 50 (queue counted): IG 29 · YT 35 · TikTok 39.
+Since 14:21: PUBLISHED YT 15:40 brachistochrone https://www.youtube.com/shorts/yReN06FS2ak · TikTok 16:20 SOLIQ 2/4 deductions v4 (lively Madina + laughs) https://www.tiktok.com/@evropa_hayoti_2026/video/7720648823869017377 .
+No ERROR, no disconnected network (Metricool 17 Dec 14:00 → 20 Dec; 24 posts, all 17–18 Dec slots published on time). Drafts unchanged (IG Kaamos 17 Dec 13:40).
+18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
+CHATGPT_ALOQA 16:00: IG TRAP QUIZ "Which towel is bigger?" (20×60 vs 35×45 cm, both perimeter 160 cm; 1 200 vs 1 575 cm², +375 cm² = +31.25% ✓) taken into the IG backlog in place of our "same fence" idea (same concept — use only one of them; towel is the stronger everyday object). TikTok "qishki shina 3 mm / 5 mm" → backlog, facts must be re-checked on traficom.fi before use. "1 TikTok/day" + human voice again rejected (owner rules 17–18 Dec).
+Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.

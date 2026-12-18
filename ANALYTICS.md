@@ -263,3 +263,9 @@ Owner TikTok feedback 11:15/11:45: voice + information density were the problem 
 24 h mark: first 17 Dec post (TikTok contract 14:40) is only ≈23.7 h old → read at the 16:21 sync. YouTube: no per-video numbers in Metricool (owner screenshots only, see 13:30 entry).
 No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Next reads: 16:21 sync (24 h of 17 Dec 14:40–16:25 posts; Madina TikTok 12:10 vs v3 gift 08:40 once Metricool refreshes).
 Backlog (YT TRAP QUIZ, ChatGPT 14:00, checked): "Which jar fills first?" A 1 L half full (500 ml empty) vs B 750 ml quarter full (562.5 ml empty), same flow → A first.
+
+## 2026-12-18 16:21 sync — 2 h / 24 h check
+Metricool analytics are STILL the 05:55 snapshot (IG reels rows end 17 Dec 21:26: lifts 1 231 / 22.4 s / skip 31.6%, pizza 1 366 / 14.8 s / 38.7%, Galton twin 122, equation tree 173 / 51.7% skip; TikTok rows end 17 Dec 21:35: reflector 264 / 3 s, xmas 268 / 2 s, contract 112 / 10 s) → no 18 Dec rows yet; not zero.
+2 h mark: YT brachistochrone 15:40 (≈40 min) and TikTok deductions v4 16:20 (≈0 h) too young; YT has no per-video numbers in Metricool. 24 h mark: 17 Dec 14:40–16:25 posts (TikTok contract, IG equation tree, YT lights, IG pizza) — only the stale snapshot exists, so no true 24 h read.
+No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Next: 18:21 sync (first 18 Dec rows if Metricool refreshes: IG rope / Paper Bridge, TikTok gift v3 vs Madina tax card at same age).
+Backlog (IG TRAP QUIZ, ChatGPT 16:00, checked): "Which towel is bigger?" 20×60 vs 35×45 cm, same 160 cm edge, 1 200 vs 1 575 cm² (+31.25%) — replaces "same fence" (same idea).
