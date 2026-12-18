@@ -189,6 +189,7 @@ Owner signal 19:45: a GIFT image works; very attractive, colourful cover; natura
 ## OWNER 18 Dec 2026 11:15 — TikTok voice + content (overrides every earlier TikTok voice rule, incl. ElevenLabs v3 for Uzbek)
 "Tiktokdagi videolarda ovozi xunuk va oz ma'lumot berilgan... kamida 4-5 qiziqarli ma'lumot bo'lsin" + "quvnoq ohangda bo'lsin, qayg'uli ovoz berma, xuddi suhbat".
 - Voice: Microsoft Edge neural **uz-UZ-MadinaNeural**, "jonli" mode (owner picked it 18 Dec ~11:45): studio/uz_lively.py synthesizes each sentence with its own pitch/rate (! excited, ? curious lift, plain bright) — sounds like a cheerful girl telling a story. Free (no fal cost). Still AI → keep "Ovoz sun'iy intellekt yordamida" + isAigc true.
+- Emotion (owner 18 Dec ~13:45): put 2–4 short laughs per video with the [kulgi] marker (AI giggle SFX studio/sfx/giggle1-2.mp3, ElevenLabs sound effects, checked by Scribe as [laughs]) and 1–2 surprised interjections ("Voy!", "Vau!") which uz_lively.py reads with a high excited pitch.
 - Tone: cheerful, chatty, like talking to a friend ("Salom, do'stim! Bilasizmi…", "Zo'r-a?", "Qani, saqlab qo'ying!"). No emotion tags (Edge reads none). Never a flat/sad read.
 - Content: EVERY TikTok has at least 5 numbered, concrete, verified facts ("Birinchi… Beshinchi"), each with a number/date/amount where possible; caption lists the 5 facts + sources.
 - Template: studio/t_uz_facts5.py (hook object + "5 ta fakt" teaser → 5 fact cards with progress dots → source card + confetti; own upbeat music bed, sidechain-ducked).
