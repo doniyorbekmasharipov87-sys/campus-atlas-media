@@ -205,3 +205,7 @@ Sample too small / stale for any new conclusion; rules in PLAYBOOK "FINAL RULES"
 ## 2026-12-18 02:21 sync — 2 h / 24 h check
 2 h mark: nothing published 00:00–02:21 → no reading. 24 h mark: no post published 17 Dec 00:00–04:00 (first was 13:40) → no reading.
 No new conclusion; FINAL RULES stand. Next real same-age reads: 18 Dec 13:40–21:35 (24 h marks of 17 Dec posts) and 2 h after each 18 Dec post.
+
+## 2026-12-18 04:21 sync — 2 h / 24 h check
+2 h mark: nothing published 02:00–04:21 → no reading. 24 h mark: nothing published 17 Dec 02:00–06:30 → no reading.
+No new conclusion; FINAL RULES stand. Next same-age reads: 2 h after 18 Dec 08:40 TikTok gift / 09:35 IG rope; 24 h marks of 17 Dec posts 13:40–21:35.
