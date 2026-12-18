@@ -196,7 +196,7 @@ Owner signal 19:45: a GIFT image works; very attractive, colourful cover; natura
 - Scribe transcribe-back check stays; captions are corrected to the script with the FIX map.
 
 ## YouTube data rule (18 Dec 2026, Studio insights)
-YouTube Shorts: 24–36 s; title = a short question with plain search keywords + emoji + #Shorts (e.g. "Can a skater spin 2× faster without a push? ⛸️ #Shorts"); keywords again in the first line of the description; answer revealed at the end. 93% of views come from the Shorts feed and 99% are new viewers, so the first 1–2 s (question + visual contrast) matter most.
+YouTube Shorts: 24–36 s; title = a short question with plain search keywords + emoji + #Shorts (e.g. "Can a skater spin 2× faster without a push? ⛸️ #Shorts"); keywords again in the first line of the description; answer revealed at the end. Retention leak is at 5–8 s: the full question + options/visual contrast must be on screen by ~4 s, and a visual change (zoom, new object, colour flip) must happen between 5 and 8 s. Prefer concrete everyday objects (gears, lights, paper, beams, dice, pendulums) over abstract topics (topology, bits, cardioids). 93% of views come from the Shorts feed and 99% are new viewers, so the first 1–2 s (question + visual contrast) matter most.
 
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
