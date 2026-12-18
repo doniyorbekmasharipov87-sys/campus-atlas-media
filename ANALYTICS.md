@@ -209,3 +209,21 @@ No new conclusion; FINAL RULES stand. Next real same-age reads: 18 Dec 13:40–2
 ## 2026-12-18 04:21 sync — 2 h / 24 h check
 2 h mark: nothing published 02:00–04:21 → no reading. 24 h mark: nothing published 17 Dec 02:00–06:30 → no reading.
 No new conclusion; FINAL RULES stand. Next same-age reads: 2 h after 18 Dec 08:40 TikTok gift / 09:35 IG rope; 24 h marks of 17 Dec posts 13:40–21:35.
+
+## 2026-12-18 05:55 daily run — first fresh Metricool read since 17 Dec 18:00 (ages ≈8–37 h, NOT same-age; indicative)
+| IG reel (Helsinki) | Format / cover | Age | Views | Reach | Avg watch | Skip <3 s | Likes | Saves | Shares |
+|---|---|---|---|---|---|---|---|---|---|
+| Lifts 17 Dec 21:25 | TRAP QUIZ, bright | ≈8.5 h | 1 231 | 1 031 | **22.4 s** | **31.6%** | 11 | 0 | 0 |
+| Pizza 17 Dec 16:25 | TRAP QUIZ, bright orange | ≈13.5 h | 1 366 | 1 049 | 14.8 s | 38.7% | 10 | 0 | 0 |
+| Galton twin 17 Dec 19:40 | Galton, xmas-tree boards | ≈10 h | **122** | 110 | 9.1 s | 48.2% | 1 | 0 | 0 |
+| Equation tree 17 Dec 14:55 | greeting, dark cover | ≈15 h | 173 | 146 | 5.9 s | 51.7% | 5 | 0 | 0 |
+| Pascal tree 16 Dec 22:36 | xmas-tree colourful | ≈31 h | 1 352 | 1 109 | 18.4 s | 32.6% | 50 | 3 | 2 |
+| Galton 16 Dec 21:15 | Galton | ≈33 h | 1 270 | 1 001 | 12.9 s | 42.8% | 16 | 0 | 0 |
+TikTok (views / avg watch / full-watch): reflector 17 Dec 21:35 264 / 3 s / ≈0% · xmas 18:20 268 / 2 s · contract 14:40 112 / 10 s · min wage 245 / 3 s · hovuz 256 / 4 s; For You 89–99%.
+YouTube: Metricool still returns no per-video numbers.
+Reading: (1) bright TRAP QUIZ is now 2/2 above 1.2k on IG, with the lowest skip after the Pascal tree; lifts reached 1.2k in ≈8.5 h with 22 s average watch on a 42 s video → TRAP QUIZ stays the default IG/YT format.
+(2) "Galton" alone is NOT the driver: Galton twin 122 vs first Galton 1 270 → ChatGPT's "3 Galton tests 17–23 Dec" is dropped; one Galton-style only if it has a new trap question.
+(3) Dark covers stay dead (equation tree 173). (4) TikTok: views stuck at ~250 and avg watch 2–3 s on every cover type so far; the only longer watch (10 s) was the practical contract checklist → keep practical tax/work topics with a big object + question in frame 0 (today: ID badge + helmet), compare the 18 Dec gift/tax videos at 24 h.
+Cover counts: colourful-object 5 (pizza, lifts, rope, harmonograph, percent), xmas-tree 4, dark 4, text-card TikTok 4 → still <5 per type on IG alone; no rule change.
+Plan 18–20 Dec: IG 3/day all bright TRAP QUIZ (1 festive), YT 3–4/day (TRAP QUIZ + 1 LIVE LAB with live numbers), TikTok 3–4/day practical (tax 4/4 return on 19 Dec), times 16:20–20:30 for IG/YT (best starts so far), TikTok spaced ≥3 h, nothing after 23:00.
+Backlog (facts checked): IG "Same fence, same area?" 1×11 = 11 vs 6×6 = 36 (perimeter 24); YT bimetal strip; YT "at least one head" 3/4; IG "same average speed" 40 km/h.
