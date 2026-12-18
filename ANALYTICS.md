@@ -275,3 +275,8 @@ Metricool analytics are STILL the 05:55 snapshot (IG reels end 17 Dec 21:26: lif
 2 h mark: TikTok deductions v4 16:20 (≈2 h) and YT dice 17:35 (≈45 min) — no Metricool numbers (YT has no per-video data in Metricool). 24 h mark: 17 Dec 16:25–19:40 posts (IG pizza, YT lights/−20% gift, TikTok xmas, IG Galton twin) — only the stale snapshot → no true 24 h read.
 No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Metricool refresh lag ≈ 13 h now — if still stale at 05:47, the daily run uses owner screenshots / platform numbers in CHATGPT docs only when they name a time.
 Backlog (TikTok, ChatGPT 18:00, to verify on migri.fi before use): student residence permit — paid work averages 30 h/week over the year; credited internships/thesis agreed in advance excluded.
+
+## 2026-12-18 20:21 sync — 2 h / 24 h check
+Metricool analytics are STILL the 05:55 snapshot (IG reels end 17 Dec 19:26 lifts 1 231 / 22.4 s / skip 31.6%; TikTok ends 17 Dec 19:35 reflector 264 / 3 s) → no 18 Dec rows; not zero (lag ≈ 15 h).
+2 h mark: TikTok tax number v5 19:35 (≈45 min), IG snowflake 18:50 (≈1.5 h), YT skater 20:05 (≈15 min) — too young / no data. 24 h mark: 17 Dec 18:20–21:35 posts — only stale rows → no true 24 h read.
+No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Next: 05:47 daily run (first 18 Dec rows if Metricool refreshes; Madina TikToks vs v3 gift at same age).
