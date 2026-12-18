@@ -300,3 +300,8 @@ No ERROR, no disconnected network (Metricool 17 Dec 18:00 → 20 Dec; 19 posts).
 18 Dec targets met (IG 3, YT 4, TikTok 4) and 18 Dec fal day is over the cap (owner-approved greeting project) → no new video this sync. 19 Dec queue: only TikTok 12:25 → the 05:47 daily run fills IG 3 · YT 3–4 · TikTok 2–3.
 CHATGPT_ALOQA 19:00/20:00: HiddenFinland "Helsinki ferry commute / Suomenlinna" → HF backlog (re-check suomenlinna.fi + HSL before use); TikTok student-permit 30 h idea already in backlog (migri.fi check on the day). "1 TikTok/day" + human voice again rejected (owner rules 17–18 Dec).
 Fal: no spend this sync → running total unchanged (see greeting-project lines above).
+Greeting project 18 Dec ~20:30 — FINAL videos ready (owner to approve; publish 24 Dec):
+| prepared | TikTok | Yangi yil 2027 tabrigi — owner's AI portrait (Kling 2.5 turbo i2v, no voice per owner), decorated-profile intro, Uzbek text lines, AI music (ElevenLabs music, instrumental) — 13.7 s | tiktok/2026-12-24_greet_2027_tt.mp4 |
+| prepared | Instagram | Happy New Year 2027 greeting — OmniHuman 1.5 lip-sync, owner's voice (ElevenLabs v3 expressive → Chatterbox-HD conversion to his sample), karaoke captions — 21.1 s | 2026-12-24_greet_2027_ig.mp4 |
+| prepared | YouTube | Merry Christmas & 2027 greeting — different text + take — 20.3 s | 2026-12-24_greet_2027_yt.mp4 |
+Project fal spend (estimate): images ≈ $0.9, voice (isolation, clone, TTS, v3, s2s) ≈ $0.5, OmniHuman ×5 (~91 s) ≈ $14, Kling 10 s ≈ $0.7, music ≈ $0.3 → ≈ $16.4. Fal running total ≈ $21 (owner approved going beyond caps for this project). Balance at start ≈ $28.4 → only ≈ $7 left until the owner's top-up.
