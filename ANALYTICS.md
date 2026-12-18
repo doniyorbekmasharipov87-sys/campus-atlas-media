@@ -312,3 +312,10 @@ Fast-growing similar channels (30 d): Glythify "Every Block Saves the Crane. Is 
 Their tricks: 10–18 s, action from the first fraction of a second, no intro, a concrete number or a challenge in the title ("Only 1% can…", "Can you pause on…"), reveal at the very end.
 Frequency: 2–3 Shorts/day for a new channel; frequency doesn't hurt if first 3 s and retention stay high.
 First 100 subscribers: series ("Gear puzzles part 1/2/3"), pinned comment with the question ("A or B?"), a short visual subscribe call in the last second.
+
+## 2026-12-18 22:10 — YouTube Studio AI, round 5: road to 1 000 subscribers/week (owner)
+Now: 4 subs / 6 290 views = 0.064% (1 sub per ~1 570 views). At that rate 1 000 subs/week needs ~1.57 M views/week; at 0.2–0.5% (realistic with series + subscribe call) 200–500 k views/week.
+Outlier rules (10×–100× in our niche): 1) action from the first second, no static frame; 2) question with a concrete number or choice ("Is three the safest?", "Only 1% can…"); 3) 10–18 s; 4) answer in the very last second, no explanation after → rewatch; 5) short challenge title.
+5 ideas with best viral chance for us: which load/support saves the structure (2–3 options); 50–100 pendulums/metronomes chaos→order in 15 s; 4-gear chain: which turns fastest / which way; colliding blocks that "count" π (1 kg vs 10 000 kg, clack sounds); flat sheet vs triangle/arch strength test with a load number.
+Main blocker: no series / no reason to come back (99.4% new viewers, 0.6% returning) → numbered series + 0.5–1 s visual "Follow for #2" at the end.
+Weekly targets (KPI): subscriber conversion ≥0.2% (1 per 500 views) within 2 weeks; ≥1 short per week above 10× channel median.

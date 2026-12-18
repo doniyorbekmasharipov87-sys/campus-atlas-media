@@ -210,6 +210,13 @@ YouTube Shorts: 24–36 s; title = a short question with plain search keywords +
 - Series: "Gear Puzzles #1/#2/#3", "Percent Traps #1…", "Strong Shapes #1…" — numbered, same look, to win subscribers. Pinned comment idea (owner pins): "Which did you pick: A or B?".
 - 2–3 YT Shorts/day at ~11:30, 17:30, 20:00 Helsinki (audience DE/UK/FI/US, men 25–44, many teens). Priority topics: gear trains, triangle/arch strength, +50%/−50%, metronome sync, Monty Hall, birthday paradox.
 
+## Subscriber plan (YT Studio AI round 5, 18 Dec 22:10) — owner goal 1 000+ subscribers/week
+- KPI: sub conversion from 0.064% to ≥0.2–0.5% (needs 200–500 k views/week). Track subs per 1 000 views per short in ANALYTICS.md.
+- Every Campus Atlas short belongs to a numbered SERIES with the same look: "Physics Puzzle #N" (main), "Gear Puzzles #N", "Strong Shapes #N", "Percent Traps #N", "Chaos → Order #N". Title starts with the series tag only if it fits; series number always on screen top-left.
+- Last 0.7 s: visual "Follow for #N+1 ▶" card (no voice line), then loop.
+- Outlier formula: action from frame 0, 10–18 s (max 22), number/choice question, answer in the last second with no explanation after (explanation goes in the description).
+- Next topics in this order: 4-gear chain direction/speed; which support saves the structure (2–3 options); 30 metronomes chaos→sync; block collisions counting π (own design, not a copy); flat vs triangle vs arch with a load number; +50%/−50%; birthday paradox.
+
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 
