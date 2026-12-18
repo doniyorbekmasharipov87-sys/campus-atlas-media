@@ -235,3 +235,12 @@ No ERROR, no disconnected network (Metricool 17 Dec 08:00 → 20 Dec; 25 posts).
 18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
 CHATGPT_ALOQA 10:00: IG TRAP QUIZ "THE WRONG RULER?" (ruler starts at 2, pencil 2→9 cm = 7 cm ✓) added to post-season backlog (year-round test, bright yellow, one variable per test).
 Fal: no spend → running total ≈ $3.80; 18 Dec day ≈ $0.50 / $1.30.
+
+## Owner live 18 Dec 11:15 — TikTok voice/info fix (Madina voice, cheerful, 5 facts) — all pending TikToks replaced
+Owner: voice ugly + too little info; wants ≥4–5 facts, cheerful chat tone. Sent 4 voice samples; owner chose uz-UZ-MadinaNeural. Rule added to PLAYBOOK.
+Replaced media + captions (same slots) with v2 (new template t_uz_facts5, 5 facts each, facts re-checked on vero.fi 18 Dec):
+| 2026-12-18 12:10 | TikTok | SOLIQ 1/4 v2 soliq kartasi: 5 fakt (59.1 s) — new id 474162273 | tiktok/2026-12-18_uz_tax_card_v2.mp4 |
+| 2026-12-18 16:20 | TikTok | SOLIQ 2/4 v2 chegirmalar 2026: 5 fakt (7 000 €/900 €, transport, työttömyyskassa, kasaba ✗, 750 €) (58.4 s) — new id 474162294 | tiktok/2026-12-18_uz_tax_deductions_v2.mp4 |
+| 2026-12-18 19:35 | TikTok | SOLIQ 3/4 v2 veronumero: 5 fakt (60.2 s) — new id 474162326 | tiktok/2026-12-18_uz_tax_number_v2.mp4 |
+| 2026-12-19 12:25 | TikTok | SOLIQ 4/4 v2 deklaratsiya: 5 fakt (mart, 1/14/21/28-aprel, 23:59 / 16:15, qaytim iyul–dekabr) (63.4 s) — new id 474165368 | tiktok/2026-12-19_uz_tax_return_v2.mp4 |
+Fal: Scribe ×9 + 2 v3 samples ≈ $0.06 → running total ≈ $3.75; 18 Dec day ≈ $0.45 / $1.30. Madina voice is free.

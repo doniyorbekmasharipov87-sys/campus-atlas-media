@@ -185,6 +185,15 @@ Owner signal 19:45: a GIFT image works; very attractive, colourful cover; natura
 6. TikTok (uz): same rules — a big object + one big number/question in frame 0, not a list; 50–60 s; official source card at the end.
 7. Year-round test (for after 6 Jan): keep the same bright-object + trap-question formula with non-festive objects (pizza, globe, pendulum, coins).
 
+
+## OWNER 18 Dec 2026 11:15 — TikTok voice + content (overrides every earlier TikTok voice rule, incl. ElevenLabs v3 for Uzbek)
+"Tiktokdagi videolarda ovozi xunuk va oz ma'lumot berilgan... kamida 4-5 qiziqarli ma'lumot bo'lsin" + "quvnoq ohangda bo'lsin, qayg'uli ovoz berma, xuddi suhbat".
+- Voice: Microsoft Edge neural **uz-UZ-MadinaNeural** (owner picked it from 4 samples), rate +9%, pitch +6Hz. Free (no fal cost). Still AI → keep "Ovoz sun'iy intellekt yordamida" + isAigc true.
+- Tone: cheerful, chatty, like talking to a friend ("Salom, do'stim! Bilasizmi…", "Zo'r-a?", "Qani, saqlab qo'ying!"). No emotion tags (Edge reads none). Never a flat/sad read.
+- Content: EVERY TikTok has at least 5 numbered, concrete, verified facts ("Birinchi… Beshinchi"), each with a number/date/amount where possible; caption lists the 5 facts + sources.
+- Template: studio/t_uz_facts5.py (hook object + "5 ta fakt" teaser → 5 fact cards with progress dots → source card + confetti; own upbeat music bed, sidechain-ducked).
+- Scribe transcribe-back check stays; captions are corrected to the script with the FIX map.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
