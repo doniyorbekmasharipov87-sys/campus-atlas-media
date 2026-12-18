@@ -16,13 +16,13 @@ LEAD = 0.1
 FIX = {"Omavelada": "OmaVero’da", "OmaVeroda": "OmaVero’da", "kartasiz": "kartasisiz", "qoying": "qo‘ying", "Zora!": "Zo‘r-a?",
        "oqish": "o‘qish", "toliq": "to‘liq", "ozdan-ozi": "o‘zidan-o‘zi", "bolimi,": "bo‘limi,", "yarmi": "yarimi", "olish": "olishi",
        "chegarilmaydi.": "chegirilmaydi.", "Salom.": "Salom!", "Teknis": "työttömyyskassa", "aloqa": "Aloqa",
-       "Finlandiyada": "Finlyandiyada", "toldirmaysiz.": "to‘ldirmaysiz.", "osanasida": "o‘z sanasida,", "qoling.": "qoling!", "Omaveroda": "OmaVero’da", "Omaveroga": "OmaVero’ga", "Titmis": "työttömyyskassa",
+       "Finlandiyada": "Finlyandiyada", "toldirmaysiz.": "to‘ldirmaysiz.", "osanasida": "o‘z sanasida,", "qoling.": "qoling!", "Omaveroda": "OmaVero’da", "Omaveroga": "OmaVero’ga", "Titmis": "työttömyyskassa", "Tetmus": "työttömyyskassa", "chegariladi.": "chegiriladi.", "chegariladi": "chegiriladi", "chegarilmaydi": "chegirilmaydi",
        "Zora.": "Zo‘r-a?", "ossanasida": "o‘z sanasida,", "kunga": "kimga", "16.05": "16:15", "Finlandiya": "Finlyandiya"}
 DROP = {"kassi"}
 words = []
 for w in json.load(open(f"{wd}/w.json"))["words"]:
     if w.get("type") != "word" or w["text"] in DROP: continue
-    if w["text"] == "kassa" and words and words[-1]["text"] == "työttömyyskassa": continue
+    if w["text"].lower().startswith("kas") and not w["text"].lower().startswith("kasa") and words and words[-1]["text"] == "työttömyyskassa": continue
     w["text"] = FIX.get(w["text"], w["text"]).replace("'", "‘")
     w["start"] += LEAD; w["end"] += LEAD; words.append(w)
 def norm(s): return s.lower().rstrip(".,;:?!").replace("‘", "'").replace("’", "'")

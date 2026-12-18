@@ -255,3 +255,5 @@ CHATGPT_ALOQA 12:00: status echo only (Paper Bridge 13:00 keep; ruler in backlog
 Fal: no spend → running total ≈ $3.75; 18 Dec day ≈ $0.45 / $1.30.
 Owner 18 Dec ~11:45: "emotsiya qo'sh, jonli, quvnoq qiz gapirib bergandek" → 3 samples, owner chose "Madina jonli" (studio/uz_lively.py: each sentence synthesized with its own pitch/rate by punctuation, ! excited / ? curious lift). Tax card 12:10 had already published as v2 (https://www.tiktok.com/@evropa_hayoti_2026/video/7720584380963409191).
 v3 (lively Madina) replaces media in: 16:20 deductions (48.4 s) · 19:35 tax number (52.1 s) · 19 Dec 12:25 tax return (53.8 s) — files *_v3.mp4.
+Owner 18 Dec ~13:45: "ora-orada kulib qo'ysin yoki ajablansin" → v4 with [kulgi] giggles (2 AI SFX, fal ElevenLabs sound-effects ≈ $0.01) + "Voy!/Vau!" interjections: 16:20 deductions v4 (55.0 s) · 19:35 tax number v4 (58.3 s) · 19 Dec 12:25 tax return v4 (59.2 s).
+Fal: SFX ×3 + Scribe ×7 ≈ $0.08 → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
