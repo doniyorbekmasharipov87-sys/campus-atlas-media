@@ -247,3 +247,12 @@ Backlog (IG, post-season, fact checked): "THE WRONG RULER?" broken ruler startin
 2 h mark: TikTok gift 08:40 (≈3.7 h), IG rope 09:35 (≈2.8 h), YT pendulum 11:25 (≈1 h) — Metricool IG reels rows are the identical 05:55 snapshot (lifts reach 1 031, pizza 1 049, Galton twin 110, equation tree 146) and rope has no row yet → analytics still not refreshed; no reading, not zero.
 24 h mark: nothing published 17 Dec 10:00–14:30 (first 14:40 TikTok contract) → no reading.
 No new conclusion; FINAL RULES + 05:55 reading stand. Next reads: 14:21 sync (24 h of TikTok contract 14:40 / IG equation tree 14:55; first numbers for 18 Dec posts if Metricool refreshes; Madina-voice TikTok tax card 12:10 vs v3 gift 08:40 at same age).
+
+## 2026-12-18 ~13:30 — owner screenshots (YouTube Studio app + Instagram dashboard)
+YouTube: channel 11.1k views in 7 days (rising daily), 4 subscribers, 90 likes; audience 25–34 31%, 35–44 41%; countries DE 5%, UK 2%, FI 1%.
+YT pendulum TRAP QUIZ "Double the string" (bright teal/lemon, 11:25) 967 views / 2 h, 3 likes, 2 comments → fastest YT start so far (vs −20% gift 306/1 h).
+Older dark YT best: "make the total even" 278, A4 fold 160, prediction 47; skydive (ads) 615.
+IG (ages): Paper Bridge (ext.) 54 / 29 min · rope TRAP QUIZ 320 / 4 h, 7 likes · lifts 1.2k / 16 h · Galton twin 128 / 18 h · pizza 1.4k / 21 h · equation tree 187 / 23 h ·
+golden angle 147 · Pascal 1.4k (50 likes, 2 sends) · harmonograph 284.
+Reading: bright TRAP QUIZ + satisfying coloured physics confirmed again on YT (pendulum). IG rope 320/4 h is below pizza/lifts pace — the globe cover may be weaker than food/everyday objects; keep everyday objects (pizza, lifts, dice) on IG covers.
+Owner TikTok feedback 11:15/11:45: voice + information density were the problem → switched to lively Madina + 5 facts (see PLAYBOOK); compare 18 Dec 16:20/19:35 TikToks vs ≈250-view baseline at 24 h.
