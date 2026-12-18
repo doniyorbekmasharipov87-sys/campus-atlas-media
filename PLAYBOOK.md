@@ -203,6 +203,13 @@ YouTube Shorts: 24–36 s; title = a short question with plain search keywords +
 3. Length 20–28 s (YT); reveal fast at the very end; last frame loops back to the first (rewatch). 4. Title = question + exact keywords (physics/math/geometry/probability + object name) + #Shorts.
 5. Priority topics (from YouTube): Monty Hall, birthday paradox (23 → 50.7%), double side → 4× area / 8× volume, 3–4 gear train, +50% then −50%, triangles/arches, two pendulums syncing (Huygens), bright rotation patterns. Concrete objects beat abstract topics.
 
+## YouTube Studio AI round 4 (18 Dec 22:02) — supersedes the length rule above
+- YouTube Shorts length 15–22 s (fast-growing peers: 10–18 s). Action starts in the first fraction of a second, no intro.
+- At 5–8 s show an intermediate result or a hint (not just a cut). Final answer in the last 1–2 s, clear, no pause, then loop to frame 0; 0.5 s visual "Subscribe for part 2" at the very end.
+- Titles: concrete number or challenge ("Only 1% get this…", "Can you…?", "Which gear turns fastest?") + keyword + #physics #math #Shorts.
+- Series: "Gear Puzzles #1/#2/#3", "Percent Traps #1…", "Strong Shapes #1…" — numbered, same look, to win subscribers. Pinned comment idea (owner pins): "Which did you pick: A or B?".
+- 2–3 YT Shorts/day at ~11:30, 17:30, 20:00 Helsinki (audience DE/UK/FI/US, men 25–44, many teens). Priority topics: gear trains, triangle/arch strength, +50%/−50%, metronome sync, Monty Hall, birthday paradox.
+
 ## OWNER 18 Dec 2026 ~20:45 — no more AI-avatar / owner-likeness videos
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 

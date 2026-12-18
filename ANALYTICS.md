@@ -303,3 +303,12 @@ YouTube: reach in the feed depends first on "stayed to watch" (leaders >52%), th
 Concrete advice: (1) speed up the move to the core at 5–8 s; (2) visual question in the first 2 s; (3) length 20–28 s (24–29 s shorts already ~70% viewed); (4) quick reveal at the very end; (5) keywords in titles (physics, math, geometry, pendulum, gear).
 Topic list from YouTube: Monty Hall · two pendulums syncing · doubling side → area/volume · rope round the Earth (done IG) · brachistochrone (done) · birthday paradox · 3–4 gear train · +50%/−50% percent · triangles/arches hold more · rotation patterns (cardioid done, dark — redo bright).
 Audience/before-after channels: not enough data yet.
+
+## 2026-12-18 22:02 — YouTube Studio AI, round 4: our plan reviewed (owner screenshots)
+Changes to our plan: length 15–22 s (not 20–28) — shorter = more completions and rewatches; at 5–8 s show an intermediate result or hint (not just a cut); loop works only if the last-second answer is clear with no pause.
+Best topics for us: 3–4 gear train and triangle/arch strength (A/B physics with real objects: gears 54.7%, beam 52.0%); +50%/−50% (percent puzzles 71.9% avg viewed).
+Audience (28 d): Germany 349, UK 171, Finland 117, USA 112 views; men 35–44 34.8%, 25–34 22.5%, 13–17 20.4%. Slots 11:30 / 17:30 / 20:00 Helsinki are good (20:00 also catches US daytime).
+Fast-growing similar channels (30 d): Glythify "Every Block Saves the Crane. Is Three the Safest?" 911k (100× outlier, 16 s) · Solved By Math "Can You Pause on EXACTLY 1,000,000 Clacks? ⏸️ #physics #math" 122k (18 s) · Chaos to Order "50 vs 50 metronomes: flip 37… all 100 still sync 4x faster #physics" 2.16M (10 s) · Trivial "Only 1% can connect these without crossing" 503k (18 s).
+Their tricks: 10–18 s, action from the first fraction of a second, no intro, a concrete number or a challenge in the title ("Only 1% can…", "Can you pause on…"), reveal at the very end.
+Frequency: 2–3 Shorts/day for a new channel; frequency doesn't hurt if first 3 s and retention stay high.
+First 100 subscribers: series ("Gear puzzles part 1/2/3"), pinned comment with the question ("A or B?"), a short visual subscribe call in the last second.
