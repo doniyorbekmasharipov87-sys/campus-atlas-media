@@ -275,3 +275,12 @@ No ERROR, no disconnected network (Metricool 17 Dec 14:00 → 20 Dec; 24 posts, 
 18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
 CHATGPT_ALOQA 16:00: IG TRAP QUIZ "Which towel is bigger?" (20×60 vs 35×45 cm, both perimeter 160 cm; 1 200 vs 1 575 cm², +375 cm² = +31.25% ✓) taken into the IG backlog in place of our "same fence" idea (same concept — use only one of them; towel is the stronger everyday object). TikTok "qishki shina 3 mm / 5 mm" → backlog, facts must be re-checked on traficom.fi before use. "1 TikTok/day" + human voice again rejected (owner rules 17–18 Dec).
 Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
+
+## Sync 2026-12-18 18:21 (Helsinki)
+December count (published / queued, Metricool): IG 20 / 1 (18:50 snowflake) · YouTube 14 / 1 (20:05 skater) ·
+TikTok 9 / 2 (19:35 tax number v4, 19 Dec 12:25 tax return v4). Still to make for 50 (queue counted): IG 29 · YT 35 · TikTok 39.
+Since 16:21: PUBLISHED YT 17:35 dice TRAP QUIZ https://www.youtube.com/shorts/t_tabHKvPtg .
+No ERROR, no disconnected network (Metricool 17 Dec 16:00 → 20 Dec; 21 posts). Drafts unchanged (IG Kaamos 17 Dec 13:40).
+18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched. 19 Dec queue thin (only TikTok 12:25) → the 05:47 daily run must fill IG 3 · YT 3 · TikTok 3 (TikTok furthest behind: 39 left / 12 days ≈ 3.25/day).
+CHATGPT_ALOQA 18:00: TikTok "Talaba ruxsati: 30 soat — o‘rtacha" (Migri residence permit for studies, "Right to work") → TikTok backlog; must be re-checked on migri.fi the day it is made, Madina lively voice + 5 facts format (not human voice). Their "independent confirmation missing" note: all URLs above come from Metricool PUBLISHED status.
+Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.
