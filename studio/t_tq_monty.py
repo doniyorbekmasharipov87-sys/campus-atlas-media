@@ -9,7 +9,7 @@ from studio import font, W, H, ease
 from tq import Words, gradient, ctext, badge, panel, caption, options, countdown, render, INK, RED, GREEN, WHITE, GOLD
 
 wd = sys.argv[1] if len(sys.argv) > 1 else "."
-WD = Words(f"{wd}/w.json", speed=1.0, lead=0.1)
+WD = Words(f"{wd}/w.json", speed=1.15, lead=0.1)
 at = WD.at
 T = dict(pick=at("pick"), host=at("host"), goat=at("goat"), most=at("most"))
 T.update(A=at("a", after=T["most"]), B=at("b"), C=at("c"))
