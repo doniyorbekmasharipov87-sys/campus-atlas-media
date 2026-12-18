@@ -262,8 +262,7 @@ Fal: SFX ×3 + Scribe ×7 ≈ $0.08 → running total ≈ $3.83; 18 Dec day ≈ 
 December count (published / queued, Metricool): IG 20 / 1 (18:50 snowflake) · YouTube 12 / 3 (15:40 brachistochrone, 17:35 dice, 20:05 skater) ·
 TikTok 8 / 3 (16:20 deductions v4, 19:35 tax number v4, 19 Dec 12:25 tax return v4). Still to make for 50 (queue counted): IG 29 · YT 35 · TikTok 39.
 Since 12:21: PUBLISHED IG 13:00 Paper Bridge (ext.) https://www.instagram.com/reel/DhFmueeB-S- .
-YT 15:40 brachistochrone (id 472071024, created 17 Dec 02:22 during the old plan limit) still PENDING at 16:21 (41 min late), no ERROR → not touched now (re-posting could duplicate);
-if still PENDING at the 16:21 sync, move it once to a later YT slot. No other ERROR, no disconnected network. Drafts unchanged (IG Kaamos 17 Dec 13:40).
+No ERROR, no disconnected network (Metricool 17 Dec 12:00 → 20 Dec; 25 posts). YT 15:40 brachistochrone (id 472071024, created 17 Dec 02:22 during the old plan limit) is still PENDING as normal — confirm it publishes at the 16:21 sync. Drafts unchanged (IG Kaamos 17 Dec 13:40).
 18 Dec targets already met (IG 3, YT 4, TikTok 4) → no new video this sync; schedule untouched.
 CHATGPT_ALOQA 14:00: YT gears idea REJECTED (Gears published 17 Dec 20:30 — repeat topic); "which jar fills first" ✓ added to YT backlog; "TikTok 1/day" + human voice again rejected (owner rules 17–18 Dec). Their pendulum link has a typo (…BnlXo; correct …BnIXo).
 Fal: no spend → running total ≈ $3.83; 18 Dec day ≈ $0.53 / $1.30.

@@ -258,9 +258,8 @@ Reading: bright TRAP QUIZ + satisfying coloured physics confirmed again on YT (p
 Owner TikTok feedback 11:15/11:45: voice + information density were the problem → switched to lively Madina + 5 facts (see PLAYBOOK); compare 18 Dec 16:20/19:35 TikToks vs ≈250-view baseline at 24 h.
 
 ## 2026-12-18 14:21 sync — 2 h / 24 h check
-2 h mark: IG Paper Bridge (ext., 13:00, ≈3.3 h) and TikTok tax card v2 Madina (12:10, ≈4.2 h) are published, but Metricool analytics are still the 05:55 snapshot
-(IG rows end 17 Dec 21:26 lifts 1 231 / pizza 1 366 / Galton twin 122 / equation tree 173; TikTok rows end 17 Dec 21:35) → no new reading, not zero.
-24 h mark (17 Dec 14:40–16:25 posts), last available values (snapshot ≈15 h, not true 24 h): TikTok contract 112 views / 10 s avg / 1 share · IG equation tree 173 / 5.9 s / skip 51.7 % ·
-IG pizza 1 366 / 14.8 s / skip 38.7 %. YouTube: no per-video numbers in Metricool (only owner screenshots, see 13:30 entry).
-No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Next reads: 16:21 sync (24 h of 17 Dec 16:25–21:35 posts; Madina TikTok 12:10 vs v3 gift 08:40 once Metricool refreshes).
+2 h mark: TikTok tax card v2 Madina (12:10, ≈2.2 h) and IG Paper Bridge (ext., 13:00, ≈1.3 h) are published, but Metricool analytics are still the 05:55 snapshot
+(IG rows end 17 Dec 21:26: lifts 1 231 / pizza 1 366 / Galton twin 122 / equation tree 173; TikTok rows end 17 Dec 21:35) → no reading, not zero.
+24 h mark: first 17 Dec post (TikTok contract 14:40) is only ≈23.7 h old → read at the 16:21 sync. YouTube: no per-video numbers in Metricool (owner screenshots only, see 13:30 entry).
+No new conclusion; FINAL RULES + 13:30 owner-screenshot reading stand. Next reads: 16:21 sync (24 h of 17 Dec 14:40–16:25 posts; Madina TikTok 12:10 vs v3 gift 08:40 once Metricool refreshes).
 Backlog (YT TRAP QUIZ, ChatGPT 14:00, checked): "Which jar fills first?" A 1 L half full (500 ml empty) vs B 750 ml quarter full (562.5 ml empty), same flow → A first.
