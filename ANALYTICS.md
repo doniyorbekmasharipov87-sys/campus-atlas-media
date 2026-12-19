@@ -330,3 +330,7 @@ YouTube 20:05 skater (2 h) and 17 Dec 20:30 gears / 21:20 beam (24 h): Metricool
 
 ## 2026-12-19 00:22 — sync
 No post is at ~2 h or ~24 h age this sync (last publication 18 Dec 20:05; 17 Dec evening posts already read at 22:30). Next same-age reads: 18 Dec 08:40–12:10 posts reach 24 h at the 08:21–12:21 syncs; 18 Dec 18:50–20:05 posts at the 20:21 sync. YouTube: Metricool video metrics deprecated → Studio screenshots only.
+
+## 2026-12-19 02:21 — sync (night)
+No post is at ~2 h or ~24 h age (last publication 18 Dec 20:05; next 24 h reads: 18 Dec 08:40–12:10 posts at the 08:21–12:21 syncs). No new numbers → no conclusions.
+Backlog (IG TRAP QUIZ, ChatGPT 02:00, checked): "Which tape is longer?" 3 touching lids Ø4 cm — row: 2×8 cm + 4π = 16+4π ≈ 28.6 cm; triangle: 3×4 cm + 4π = 12+4π ≈ 24.6 cm → row needs 4 cm more (arcs always total one full circle). Fits IG 18–22 s.

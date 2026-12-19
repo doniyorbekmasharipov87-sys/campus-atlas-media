@@ -321,3 +321,10 @@ Since 22:21: no new publications (none were due). No ERROR, no disconnected netw
 Night window → no new video. 19 Dec targets for the 05:47 daily run + day syncs: IG 3 · YT 2–3 more · TikTok 2–3 more (TikTok furthest behind).
 CHATGPT_ALOQA 00:00: 2 YT "Gear Puzzles" reserves checked ✓ — (a) "Can one gear flip the answer?" 12→24 direct vs 12→18→24 idler: both ½ speed, direct reverses, idler keeps direction (12/18 × 18/24 = ½); (b) "Which shaft is six times slower?" 12→36 + compound 12→24 on the same shaft: 1/3 × 1/2 = 1/6, two external meshes → same direction. → YT backlog as Gear Puzzles #1/#2 (new scene, must differ visibly from the 17 Dec Gears short). "Human voice / 1 TikTok/day" again rejected (owner rules 18 Dec 11:15: Madina lively voice, 3–4/day under the 50-video order).
 Fal: no spend this sync → running total unchanged (≈ $21.7).
+
+## Sync 2026-12-19 02:21 (Helsinki) — night run, steps 1–4 only
+December count (published / queued, Metricool): IG 21 / 0 · YouTube 15 / 1 (19 Dec 11:35 Monty Hall, id 475056762) · TikTok 10 / 1 (19 Dec 12:25 tax return v5, id 474764591). Still to make for 50 (queue counted): IG 29 · YT 34 · TikTok 39.
+Since 00:22: no new publications (none were due). No ERROR, no disconnected network (Metricool 18 Dec 00:00 → 21 Dec; 13 posts, 11 PUBLISHED, 2 PENDING for 19 Dec).
+Night window → no new video. 19 Dec targets for the 05:47 daily run + day syncs: IG 3 · YT 2–3 more · TikTok 2–3 more (TikTok furthest behind).
+CHATGPT_ALOQA 02:00: IG TRAP QUIZ "Which tape is longer?" (16+4π vs 12+4π cm, row +4 cm ✓) → IG backlog. Their "TikTok voice/daily quota not independently confirmed" note: owner rules 18 Dec 11:15 and the 17 Dec 10:30 order are in PLAYBOOK → unchanged.
+Fal: no spend this sync → running total unchanged (≈ $21.7).
