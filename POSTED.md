@@ -419,3 +419,9 @@ Since 20:21: PUBLISHED IG 21:20 mean/median https://www.instagram.com/reel/DhJER
 No ERROR, no disconnected network (Metricool 18 Dec 20:00 → 21 Dec; 12 posts, all PUBLISHED; nothing queued for 20 Dec yet → the 05:47 daily run fills 20 Dec).
 19 Dec final: IG 3 · YT 4 · TikTok 4 — all targets met. After 21:00 → no new video.
 Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-20 00:21 (Helsinki) — night, steps 1–3 only
+December count (published / queued, Metricool): IG 24 / 0 · YouTube 19 / 0 · TikTok 14 / 0. Still to make for 50: IG 26 · YT 31 (TikTok creation paused by owner 19 Dec ~20:30).
+Since 22:21: no new publications. No ERROR, no disconnected network (Metricool 18 Dec 22:00 → 21 Dec; 11 posts, all PUBLISHED; nothing queued for 20 Dec → the 05:47 daily run fills 20 Dec).
+Analytics: no post is ~2 h or ~24 h old at this time (last post 21:20; next 24 h reads from 20 Dec ~09:55) → no ANALYTICS entry.
+Night (23:00–07:00) → no new video. Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
