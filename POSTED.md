@@ -348,3 +348,10 @@ Last 48 h check (Metricool 17 Dec 05:00 → 21 Dec, 28 posts): every 17–18 Dec
 | prepared | HiddenFinland (Drive delivery, not scheduled) | Suomenlinna by HSL ferry 19: ~15 min, every day, AB €3.30/90 min, free outdoor sights, ~800 residents, 1748/1918/1991, Blue Route in winter (hsl.fi, suomenlinna.fi checked 19 Dec; drawn animation, 47.5 s, v3 voice, Scribe exact) — Drive: HIDDENFINLAND_2026-12-19_suomenlinna.mp4 + HIDDENFINLAND_TAYYOR_2026-12-19 | hiddenfinland/2026-12-19_hf_suomenlinna.mp4 |
 Already queued for today (unchanged): YT 11:35 Monty Hall (id 475056762) · TikTok 12:25 tax return v5 (id 474764591).
 Fal 19 Dec: Scribe (TikTok) + v3 HF voice + Scribe (HF) ≈ $0.08 → running total ≈ $21.8 (stop line $26 until 25 Dec); 19 Dec day ≈ $0.08 / $1.30. All EN videos used the free Edge voice.
+
+## Sync 2026-12-19 06:21 (Helsinki) — night window (before 07:00), steps 1–4 only
+December count (published / queued, Metricool): IG 21 / 3 · YouTube 15 / 3 · TikTok 10 / 2. Still to make for 50 (queue counted): IG 26 · YT 32 · TikTok 38.
+Since the 05:50 daily run: no new publications (none due). No ERROR, no disconnected network (Metricool 18 Dec 04:00 → 21 Dec; 19 posts: 11 PUBLISHED on 18 Dec, 8 PENDING for 19 Dec at 11:35 · 12:25 · 14:20 · 16:25 · 17:35 · 19:15 · 20:05 · 21:20).
+Before 07:00 → no new video. Day syncs on 19 Dec: TikTok needs 1–2 more (≥3 h after 16:25 → 19:25 or later, e.g. 19:50), YT 0–1 more; IG target 3 met by the queue.
+CHATGPT_ALOQA 06:00: YT TRAP QUIZ "Match or mismatch?" (2 blue + 2 yellow, draw 2 without replacement: match 2/6 = 1/3, mismatch 2/3 ✓, not done before) → YT backlog. IG follow-rate check (Follows × 1 000 / Accounts reached) → accepted for the next analytics read. "Human voice / 1 TikTok/day" again rejected (owner 18 Dec 11:15).
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.08 / $1.30.
