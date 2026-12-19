@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from studio import font, W, H, FPS, ease
 from uz_lib_objects import libcard, books, map4, things, ephone, sewing, PURPLE
+from uz_museum_objects import museum, ticket, senate, podium, timeline, kidtown, clock
 from uz_objects import (INK, RED, GOLD, WHITE, GREEN, ORANGE, BLUE, fT, fB, fO, fC, fS, ctext, badge, panel, shadowed,
                         payslip, stamp, taxcard, coins, idbadge, helmet, phonecard)
 
@@ -18,7 +19,7 @@ FIX = {"Omavelada": "OmaVero’da", "OmaVeroda": "OmaVero’da", "kartasiz": "ka
        "oqish": "o‘qish", "toliq": "to‘liq", "ozdan-ozi": "o‘zidan-o‘zi", "bolimi,": "bo‘limi,", "yarmi": "yarimi", "olish": "olishi",
        "chegarilmaydi.": "chegirilmaydi.", "Salom.": "Salom!", "Teknis": "työttömyyskassa", "aloqa": "Aloqa",
        "Finlandiyada": "Finlyandiyada", "toldirmaysiz.": "to‘ldirmaysiz.", "osanasida": "o‘z sanasida,", "qoling.": "qoling!", "Omaveroda": "OmaVero’da", "Omaveroga": "OmaVero’ga", "Titmis": "työttömyyskassa", "Tetmus": "työttömyyskassa", "chegariladi.": "chegiriladi.", "chegariladi": "chegiriladi", "chegarilmaydi": "chegirilmaydi",
-       "cholgu": "cholg‘u", "materialiy": "materiali", "Zora.": "Zo‘r-a?", "ossanasida": "o‘z sanasida,", "kunga": "kimga", "16.05": "16:15", "Finlandiya": "Finlyandiya"}
+       "cholgu": "cholg‘u", "materialiy": "materiali", "Zora.": "Zo‘r-a?", "ossanasida": "o‘z sanasida,", "kunga": "kimga", "16.05": "16:15", "Finlandiya": "Finlyandiya", "taksda": "taksida", "Zora,": "Zo‘r-a?", "qani,": "Qani,", "tosh": "Tosh", "bor.": "bor!", "emas.": "emas!"}
 DROP = {"kassi"}
 words = []
 for w in json.load(open(f"{wd}/w.json"))["words"]:
@@ -92,6 +93,18 @@ EPS = {
            ("Faqat kitob emas!", ["o‘yin · cholg‘u · asbob · sport", "Oodi: tikuv mashinasi bepul"], RED, "things"),
            ("Uydan – bepul", ["e-kitob · audiokitob", "~60 tilda gazeta · fin tili kursi"], PURPLE, "ephone")],
     src=["hel.fi: Libraries · Helmet e-materials", "oodihelsinki.fi · vantaa.fi (Helmet rules)"]),
+"museum": dict(   # facts checked 19 Dec 2026: museot.fi (entrance always free), myhelsinki.fi + palvelukartta.hel.fi unit 8663
+                    # (Aleksanterinkatu 16, corner of Senate Square; Mon–Fri 11–19, Sat–Sun 11–17; 24–25 Dec closed; Children's Town),
+                    # hel.fi news 4.2.2026 (325 713 visitors in 2025, 2nd most visited museum in Finland),
+                    # helsinginkaupunginmuseo.fi 16.1.2026 (new main exhibition opens 13 June: Stone Age -> taxi ride 1970s to today)
+    hook=("0 € li muzey?", "Helsinki: 5 ta fakt", ORANGE), hero0="museum_ticket", end_tok="qani", date="19.12.2026",
+    srcname="museot.fi · hel.fi",
+    facts=[("Kirish – har doim 0 €", ["Helsinki shahar muzeyi", "chipta kerak emas"], GREEN, "ticket"),
+           ("Senat maydoni burchagi", ["Aleksanterinkatu 16", "shahar markazida"], RED, "senate"),
+           ("325 000+ tashrif", ["2025-yilda", "Finlyandiyada eng mashhurlardan"], BLUE, "podium"),
+           ("Tosh davri → taksi", ["yangi bosh ko‘rgazma", "13-iyun 2026 da ochilgan"], ORANGE, "timeline"),
+           ("“Bolalar shahri” + vaqt", ["Du–Ju 11–19 · Sha–Ya 11–17", "24–25-dekabr yopiq"], PURPLE, "kidclock")],
+    src=["museot.fi · myhelsinki.fi · palvelukartta.hel.fi", "hel.fi (4.2.2026) · helsinginkaupunginmuseo.fi"]),
 }
 E = EPS[EP]; TEND = at(E["end_tok"])
 
@@ -107,7 +120,8 @@ BGI = {"card": gradient((40, 190, 170), (120, 220, 160), (255, 230, 150)), "dedu
        "taxnum": gradient((255, 170, 90), (255, 210, 120), (150, 225, 180)),
        "return": gradient((120, 140, 250), (150, 200, 240), (255, 220, 170)),
        "twojobs": gradient((255, 120, 120), (255, 190, 110), (140, 220, 200)),
-       "library": gradient((110, 120, 250), (120, 210, 240), (255, 220, 140))}[EP]
+       "library": gradient((110, 120, 250), (120, 210, 240), (255, 220, 140)),
+       "museum": gradient((255, 140, 110), (255, 200, 120), (130, 210, 240))}[EP]
 CONF = [(random.Random(i).uniform(0, W), random.Random(i + 3).uniform(-H, 0), random.Random(i + 5).choice([RED, GOLD, GREEN, BLUE, ORANGE])) for i in range(60)]
 CACHE = {}
 def spr(key, fn):
@@ -146,6 +160,17 @@ def hero(im, kind, t, y=740):
         if t < at("oodi") - 0.1: shadowed(im, (lambda _s: _s.resize((int(_s.width*0.85), int(_s.height*0.85)), Image.LANCZOS))(things(t)), 540, y + 20 + bob * 0.5)
         else: shadowed(im, spr("sew", lambda: (lambda _s: _s.resize((int(_s.width*1.15), int(_s.height*1.15)), Image.LANCZOS))(sewing())), 540, y + 20 + bob, rot=rot)
     elif kind == "ephone": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.85), int(_s.height*0.85)), Image.LANCZOS))(ephone(t)), 540, y + 40 + bob * 0.6)
+    elif kind == "museum_ticket":
+        shadowed(im, museum(t), 540, y - 20 + bob * 0.5)
+        if t < TF[0]: k = 1 + 0.1 * math.sin(t * 7); shadowed(im, stamp("0 €", GREEN, int(120 * k)), 840, y - 230, rot=-12)
+    elif kind == "museum": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.8), int(_s.height*0.8)), Image.LANCZOS))(museum(t)), 540, y + bob * 0.5)
+    elif kind == "ticket": shadowed(im, spr("tk", ticket), 540, y + bob, rot=rot - 5)
+    elif kind == "senate": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.9), int(_s.height*0.9)), Image.LANCZOS))(senate(t)), 540, y + 40 + bob * 0.3)
+    elif kind == "podium": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.9), int(_s.height*0.9)), Image.LANCZOS))(podium(t)), 540, y + 40 + bob * 0.3)
+    elif kind == "timeline": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.9), int(_s.height*0.9)), Image.LANCZOS))(timeline((t - TF[3]) / 2.5)), 540, y + 40)
+    elif kind == "kidclock":
+        if t < at("dushanbadan") - 0.1: shadowed(im, (lambda _s: _s.resize((int(_s.width*0.9), int(_s.height*0.9)), Image.LANCZOS))(kidtown(t)), 540, y + 40 + bob * 0.3)
+        else: shadowed(im, (lambda _s: _s.resize((int(_s.width*0.8), int(_s.height*0.8)), Image.LANCZOS))(clock(t - TF[4])), 540, y + 30 + bob * 0.3)
     elif kind == "phone": shadowed(im, spr("ph", phonecard), 540, y + bob, rot=rot - 2)
 
 def dots(d, cur, t):
@@ -177,7 +202,7 @@ def frame(t):
     cur = max([i for i, t0 in enumerate(TF) if t >= t0 - 0.15], default=-1)
     if t >= TEND - 0.1:
         ctext(d, 250, "Foydali bo‘ldimi?", fB, INK); badge(d, 330, "Saqlang va yuboring!", fT, GREEN)
-        hero(im, "phone" if EP == "taxnum" else "libcard" if EP == "library" else E["hero0"] if E["hero0"] not in ("payslip", "twoslips") else "taxcard", t, y=760)
+        hero(im, "phone" if EP == "taxnum" else "libcard" if EP == "library" else "museum" if EP == "museum" else E["hero0"] if E["hero0"] not in ("payslip", "twoslips") else "taxcard", t, y=760)
         d = ImageDraw.Draw(im, "RGBA")
         for i, (x, y0, c) in enumerate(CONF):  # confetti (behind the source card)
             y = (y0 + (t - TEND) * 600) % (H + 200) - 100; d.rectangle([x, y, x + 14, y + 22], fill=c)
