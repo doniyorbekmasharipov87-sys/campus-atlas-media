@@ -6,6 +6,13 @@ when something should change. From 1 Jan 2028 the daily task must stop (disable 
 Budget from January 2027 on: fal spend max $1.30/day and max $35 per calendar month (track a monthly total in POSTED.md);
 if fal reports insufficient balance, skip paid generation and tell him once in one short Uzbek line.
 
+# OWNER ORDER 19 Dec 2026 ~18:30 — ChatGPT connection STOPPED (overrides every ChatGPT section below)
+"Faqat ChatGPT bilan aloqani to'xtat, qolgan ishlar davom qilsin — sahifalarimni boshqarish."
+- Do not read CHATGPT_* docs, do not write CLAUDE_SYNC / CLAUDE_HOLAT docs, do not deliver anything to the Drive folder
+  "Campus Atlas — ChatGPT va Claude" (HiddenFinland: prepare in videos/hiddenfinland/ only, no Drive delivery).
+- "Collaboration with ChatGPT" and "Agreed with ChatGPT" sections are inactive. Ideas already in our backlog stay usable
+  (re-check facts). Everything else (creating, publishing via Metricool, analytics, 50-video December order) continues.
+
 # Owner's brief (16 Dec 2026, 20:38) — overrides anything below that conflicts
 
 Role: creative + analytical executor for his social pages. Follow PLAYBOOK.md, POSTED.md and repo rules strictly.
