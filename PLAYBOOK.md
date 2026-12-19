@@ -17,9 +17,14 @@ if fal reports insufficient balance, skip paid generation and tell him once in o
   improving step by step every day for them, fixing our mistakes, and ask kindly for a like + subscribe/follow for our small
   effort). Lively, grateful, smiling voice, never pushy or begging. AFTER the answer/reveal; keep it ≈3–4 s (videos are 15–25 s,
   a longer outro makes viewers leave before the end and breaks the loop). Rotate these (YT says "subscribe", IG "follow"):
-  1) "Thank you for watching! We get a little better every day for you — a like and a subscribe would really help."
-  2) "We're learning and fixing our mistakes, step by step, for you. If you liked it, please like and subscribe — thank you!"
-  3) "Thanks for being here! We improve every day — a like and a subscribe means the world to us."
+  Owner 19 Dec ~21:00: make it stronger. Rule: give a CONCRETE REASON to subscribe (what they get next) + gratitude, not just
+  "please". Rotate and A/B test these (log the variant letter in POSTED.md; YT "subscribe", IG "follow"):
+  A) value: "We make a new puzzle for you every day — subscribe so you don't miss tomorrow's. Thank you!"
+  B) series: "Thank you! Part 2 is even trickier — subscribe to see it first." (ONLY if a real next episode exists)
+  C) comment: "Got it right? Tell us below — and a subscribe helps us make the next one. Thank you!"
+  D) small team (owner's idea): "We're a small team getting better every day for you. One tap on subscribe keeps us going — thank you!"
+  E) share: "Send this to a friend who'd get it wrong — and subscribe for tomorrow's puzzle!"
+  After ≥10 posts per variant compare subs per 1 000 views (YT) / follows per 1 000 reached (IG), same age; keep the best 2.
   On-screen: "Thank you! ❤️ Like + Subscribe" card (IG: Follow) with a soft heart/sparkle animation, inside y 250–1500.
   Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
   Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
