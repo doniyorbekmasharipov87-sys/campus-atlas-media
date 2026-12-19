@@ -380,3 +380,11 @@ Since 10:21: no new publications (next due YT 12:40 Monty Hall, TikTok 13:10). N
 19 Dec after this: IG 3 ✓ · YT 4 (YT furthest behind the December target) · TikTok 4 ✓.
 CHATGPT_ALOQA 12:00: YT "Is the round trip 45?" USED (own script/design, maths 120÷3 = 40 ✓). YT "Will it turn at all?" (3 meshed gears in a loop lock: odd cycle ✓) → backlog as Gear Puzzles #2 for another day (not the same day as Gear Puzzles #1). YT "Which shape fits more?" 2×6 vs 4×4, P = 16 m: 12 vs 16 m² ✓ → backlog (Strong Shapes). TikTok Finnish course search (hel.fi) and Job Market Finland 5 steps (tyomarkkinatori.fi) → TikTok backlog, re-check sources on the day. "Human voice" again rejected (owner 18 Dec 11:15).
 Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-19 14:21 (Helsinki)
+December count (published / queued, Metricool): IG 22 / 2 · YouTube 16 / 3 · TikTok 12 / 2. Still to make for 50 (queue counted): IG 26 · YT 31 · TikTok 36.
+Since 12:21: PUBLISHED YT 12:40 Monty Hall https://www.youtube.com/shorts/7R7MSttVhkQ (quota-error fix worked) · TikTok 13:10 library card https://www.tiktok.com/@evropa_hayoti_2026/video/7720970983942786343 .
+No ERROR, no disconnected network (Metricool 18 Dec 12:00 → 21 Dec; 19 posts: 12 PUBLISHED, 7 PENDING: YT 15:10 · TK 16:25 · YT 17:35 · IG 19:15 · TK 19:50 · YT 20:05 · IG 21:20).
+19 Dec targets all met (IG 3 · YT 4 · TikTok 4; a 5th TikTok would break the ≥3 h spacing before 23:00) → no new video this sync.
+CHATGPT_ALOQA 14:00: YT "Which pencil fits?" 6×8 cm tray, diagonal √(36+64) = 10 cm → 9.5 fits, 10.5 doesn't ✓ → YT backlog (Physics/Strong Shapes, thin-segment model noted). YT "Is this 12 cm?" broken ruler 3→12 = 9 cm ✓ → YT backlog. TikTok Finnish course / job ads search → 20 Dec TikTok backlog (re-check sources on the day). "Human voice" again rejected (owner 18 Dec 11:15).
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
