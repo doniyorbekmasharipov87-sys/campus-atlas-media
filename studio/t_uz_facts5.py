@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from studio import font, W, H, FPS, ease
+from uz_lib_objects import libcard, books, map4, things, ephone, sewing, PURPLE
 from uz_objects import (INK, RED, GOLD, WHITE, GREEN, ORANGE, BLUE, fT, fB, fO, fC, fS, ctext, badge, panel, shadowed,
                         payslip, stamp, taxcard, coins, idbadge, helmet, phonecard)
 
@@ -17,7 +18,7 @@ FIX = {"Omavelada": "OmaVero’da", "OmaVeroda": "OmaVero’da", "kartasiz": "ka
        "oqish": "o‘qish", "toliq": "to‘liq", "ozdan-ozi": "o‘zidan-o‘zi", "bolimi,": "bo‘limi,", "yarmi": "yarimi", "olish": "olishi",
        "chegarilmaydi.": "chegirilmaydi.", "Salom.": "Salom!", "Teknis": "työttömyyskassa", "aloqa": "Aloqa",
        "Finlandiyada": "Finlyandiyada", "toldirmaysiz.": "to‘ldirmaysiz.", "osanasida": "o‘z sanasida,", "qoling.": "qoling!", "Omaveroda": "OmaVero’da", "Omaveroga": "OmaVero’ga", "Titmis": "työttömyyskassa", "Tetmus": "työttömyyskassa", "chegariladi.": "chegiriladi.", "chegariladi": "chegiriladi", "chegarilmaydi": "chegirilmaydi",
-       "Zora.": "Zo‘r-a?", "ossanasida": "o‘z sanasida,", "kunga": "kimga", "16.05": "16:15", "Finlandiya": "Finlyandiya"}
+       "cholgu": "cholg‘u", "materialiy": "materiali", "Zora.": "Zo‘r-a?", "ossanasida": "o‘z sanasida,", "kunga": "kimga", "16.05": "16:15", "Finlandiya": "Finlyandiya"}
 DROP = {"kassi"}
 words = []
 for w in json.load(open(f"{wd}/w.json"))["words"]:
@@ -80,6 +81,17 @@ EPS = {
            ("Hamma ishni qo‘shing", ["maosh + ta’til puli + imtiyozlar", "barcha ish beruvchilardan"], GREEN, "payslip_ok"),
            ("OmaVero → yangi karta", ["yangi daromad taxminini yozing", "faqat “yangi karta” bosish yetmaydi"], BLUE, "taxcard")],
     src=["vero.fi: Wages (several employers)", "Tax rate and income ceiling"]),
+ "library": dict(   # facts checked 19 Dec 2026: hel.fi Libraries (same card in 4 cities, 38 libraries + 2 mobile, tools/instruments/sports
+                    # gear, e-materials free), oodihelsinki.fi Oodi in plain English (first card free, ID, anyone living in Finland,
+                    # machines free / materials paid), vantaa.fi Helmet rules (100 loans, 100 reservations), Helmet e-materials page (PressReader ~60 languages)
+    hook=("Bepul 100 ta kitob?", "Bitta karta – 4 shahar!", BLUE), hero0="libcard_books", end_tok="qani", date="19.12.2026",
+    srcname="hel.fi · oodihelsinki.fi",
+    facts=[("1 karta – 4 shahar", ["Helsinki · Espoo · Vantaa · Kauniainen", "Helsinkida ~40 kutubxona"], BLUE, "map4"),
+           ("Birinchi karta – 0 €", ["Finlyandiyada yashovchi har kim", "ID hujjat bilan kutubxonaga"], GREEN, "libcard"),
+           ("100 ta narsa birdan", ["bir vaqtda 100 tagacha qarz", "yana 100 tagacha band qilish"], ORANGE, "books"),
+           ("Faqat kitob emas!", ["o‘yin · cholg‘u · asbob · sport", "Oodi: tikuv mashinasi bepul"], RED, "things"),
+           ("Uydan – bepul", ["e-kitob · audiokitob", "~60 tilda gazeta · fin tili kursi"], PURPLE, "ephone")],
+    src=["hel.fi: Libraries · Helmet e-materials", "oodihelsinki.fi · vantaa.fi (Helmet rules)"]),
 }
 E = EPS[EP]; TEND = at(E["end_tok"])
 
@@ -94,7 +106,8 @@ def gradient(top, mid, bot):
 BGI = {"card": gradient((40, 190, 170), (120, 220, 160), (255, 230, 150)), "deduct": gradient((60, 170, 230), (110, 215, 170), (255, 225, 140)),
        "taxnum": gradient((255, 170, 90), (255, 210, 120), (150, 225, 180)),
        "return": gradient((120, 140, 250), (150, 200, 240), (255, 220, 170)),
-       "twojobs": gradient((255, 120, 120), (255, 190, 110), (140, 220, 200))}[EP]
+       "twojobs": gradient((255, 120, 120), (255, 190, 110), (140, 220, 200)),
+       "library": gradient((110, 120, 250), (120, 210, 240), (255, 220, 140))}[EP]
 CONF = [(random.Random(i).uniform(0, W), random.Random(i + 3).uniform(-H, 0), random.Random(i + 5).choice([RED, GOLD, GREEN, BLUE, ORANGE])) for i in range(60)]
 CACHE = {}
 def spr(key, fn):
@@ -123,6 +136,16 @@ def hero(im, kind, t, y=740):
     elif kind == "badge": shadowed(im, spr("idb", lambda: idbadge(1.0)), 540, y + bob, rot=rot - 2)
     elif kind == "badge_helmet":
         shadowed(im, idbadge(0.5 + 0.5 * math.sin(t * 5)), 500, y + 60 + bob, rot=rot - 3); shadowed(im, spr("hm", helmet), 840, y - 170 + bob * 1.4, rot=14 + rot)
+    elif kind == "libcard_books":
+        shadowed(im, books(7, t), 330, y + 60 + bob); shadowed(im, spr("lc", libcard), 700, y - 120 - bob, rot=-8 + rot)
+        if t < TF[0]: k = 1 + 0.1 * math.sin(t * 7); shadowed(im, stamp("0 €", GREEN, int(110 * k)), 820, y + 200, rot=-10)
+    elif kind == "libcard": shadowed(im, spr("lc", libcard), 540, y + bob, rot=rot - 4)
+    elif kind == "books": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.8), int(_s.height*0.8)), Image.LANCZOS))(books(8, t)), 540, y + 50 + bob); shadowed(im, spr("s100", lambda: stamp("100", ORANGE, 110)), 850, y - 120, rot=-10)
+    elif kind == "map4": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.9), int(_s.height*0.9)), Image.LANCZOS))(map4(t, 1 + int(min(3, (t - TF[0]) / 0.9)))), 540, y + 40 + bob * 0.3)
+    elif kind == "things":
+        if t < at("oodi") - 0.1: shadowed(im, (lambda _s: _s.resize((int(_s.width*0.85), int(_s.height*0.85)), Image.LANCZOS))(things(t)), 540, y + 20 + bob * 0.5)
+        else: shadowed(im, spr("sew", lambda: (lambda _s: _s.resize((int(_s.width*1.15), int(_s.height*1.15)), Image.LANCZOS))(sewing())), 540, y + 20 + bob, rot=rot)
+    elif kind == "ephone": shadowed(im, (lambda _s: _s.resize((int(_s.width*0.85), int(_s.height*0.85)), Image.LANCZOS))(ephone(t)), 540, y + 40 + bob * 0.6)
     elif kind == "phone": shadowed(im, spr("ph", phonecard), 540, y + bob, rot=rot - 2)
 
 def dots(d, cur, t):
@@ -154,11 +177,11 @@ def frame(t):
     cur = max([i for i, t0 in enumerate(TF) if t >= t0 - 0.15], default=-1)
     if t >= TEND - 0.1:
         ctext(d, 250, "Foydali bo‘ldimi?", fB, INK); badge(d, 330, "Saqlang va yuboring!", fT, GREEN)
-        hero(im, "phone" if EP == "taxnum" else E["hero0"] if E["hero0"] not in ("payslip", "twoslips") else "taxcard", t, y=760)
+        hero(im, "phone" if EP == "taxnum" else "libcard" if EP == "library" else E["hero0"] if E["hero0"] not in ("payslip", "twoslips") else "taxcard", t, y=760)
         d = ImageDraw.Draw(im, "RGBA")
         for i, (x, y0, c) in enumerate(CONF):  # confetti (behind the source card)
             y = (y0 + (t - TEND) * 600) % (H + 200) - 100; d.rectangle([x, y, x + 14, y + 22], fill=c)
-        panel(d, 1080, 1320); ctext(d, 1095, f"Manba: vero.fi ({E.get('date', '18.12.2026')})", fB, INK)
+        panel(d, 1080, 1320); ctext(d, 1095, f"Manba: {E.get('srcname', 'vero.fi')} ({E.get('date', '18.12.2026')})", font("Bold", 44) if 'srcname' in E else fB, INK)
         for i, s in enumerate(E["src"]): ctext(d, 1165 + i * 44, s, font("Medium", 32), (60, 80, 80))
         ctext(d, 1275, "Ovoz sun’iy intellekt yordamida", font("Medium", 28), (110, 120, 120))
     elif cur < 0:
