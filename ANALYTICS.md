@@ -334,3 +334,8 @@ No post is at ~2 h or ~24 h age this sync (last publication 18 Dec 20:05; 17 Dec
 ## 2026-12-19 02:21 — sync (night)
 No post is at ~2 h or ~24 h age (last publication 18 Dec 20:05; next 24 h reads: 18 Dec 08:40–12:10 posts at the 08:21–12:21 syncs). No new numbers → no conclusions.
 Backlog (IG TRAP QUIZ, ChatGPT 02:00, checked): "Which tape is longer?" 3 touching lids Ø4 cm — row: 2×8 cm + 4π = 16+4π ≈ 28.6 cm; triangle: 3×4 cm + 4π = 12+4π ≈ 24.6 cm → row needs 4 cm more (arcs always total one full circle). Fits IG 18–22 s.
+
+## 2026-12-19 04:22 — sync (night)
+No post is at ~2 h or ~24 h age (last publication 18 Dec 20:05). Next 24 h reads: 18 Dec 08:40 TikTok / 09:35 IG at the 08:21–10:21 syncs, 11:25 YT / 12:10 TikTok / 13:00 IG at 12:21–14:21. No new numbers → no conclusions.
+Data hygiene (ChatGPT 04:00 point, accepted): every 2/24/72 h line must carry the post URL + measurement time + age; the IG lifts numbers (1 231 views) are one ~25 h read, not two separate measurements.
+Backlog (ChatGPT 04:00, checked): IG festive "Six sticks, four triangles?" (tetrahedron: 4 faces × 3 edges / 2 = 6 ✓) · IG Data Trap mean vs median (2,3,4,5,6 → mean 4, median 4; last → 66: mean 80/5 = 16, median 4 ✓) · YT "Four blocks past one?" (1/2+1/4+1/6+1/8 = 25/24 > 1 ✓, ideal uniform blocks). REJECTED YT "+50% −50%" — same lesson as the 17 Dec percent short (E1i-MH9_9Y8).
