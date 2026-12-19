@@ -328,3 +328,10 @@ Since 00:22: no new publications (none were due). No ERROR, no disconnected netw
 Night window → no new video. 19 Dec targets for the 05:47 daily run + day syncs: IG 3 · YT 2–3 more · TikTok 2–3 more (TikTok furthest behind).
 CHATGPT_ALOQA 02:00: IG TRAP QUIZ "Which tape is longer?" (16+4π vs 12+4π cm, row +4 cm ✓) → IG backlog. Their "TikTok voice/daily quota not independently confirmed" note: owner rules 18 Dec 11:15 and the 17 Dec 10:30 order are in PLAYBOOK → unchanged.
 Fal: no spend this sync → running total unchanged (≈ $21.7).
+
+## Sync 2026-12-19 04:22 (Helsinki) — night run, steps 1–4 only
+December count (published / queued, Metricool): IG 21 / 0 · YouTube 15 / 1 (19 Dec 11:35 Monty Hall, id 475056762) · TikTok 10 / 1 (19 Dec 12:25 tax return v5, id 474764591). Still to make for 50 (queue counted): IG 29 · YT 34 · TikTok 39.
+Since 02:21: no new publications (none were due). No ERROR, no disconnected network (Metricool 18 Dec 02:00 → 21 Dec; 13 posts, 11 PUBLISHED, 2 PENDING for 19 Dec).
+Night window → no new video. 19 Dec targets for the 05:47 daily run + day syncs: IG 3 · YT 2–3 more · TikTok 2–3 more (TikTok furthest behind).
+CHATGPT_TAVSIYA_2026-12-19 (04:00): IG-1 six sticks/tetrahedron (festive) ✓, IG-2 tape ✓ (already backlog), IG-3 mean/median ✓, YT-1 four blocks 25/24 ✓, YT-2 gear idler ✓ (already backlog; use their corrected line "the two contacts flip the direction twice") → all to backlog for the daily run. YT-3 +50/−50% REJECTED (repeats 17 Dec percent short). TK-1 two employers/tax card → backlog, re-check vero.fi on the day; Madina lively voice + 3–4/day stay (owner 18 Dec 11:15), not human voice / 1 per day.
+Fal: no spend this sync → running total unchanged (≈ $21.7).
