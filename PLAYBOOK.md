@@ -317,3 +317,8 @@ Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA, Chiong Lab, Drop 
 ## TikTok topic stop — TAX (owner order, 19.12.2026 07:04)
 - 19.12 (12:25 "Soliq qaytimi", 16:25 "Ikki ish") are the LAST tax videos. From 20.12 onward: NO tax topics on TikTok (soliq, vero, soliq kartasi, veronumero, deklaratsiya, chegirmalar) — not as series, not as "5 fakt". Reject any ChatGPT tax ideas.
 - Next TikTok topics (verify on official sources): work & study in Europe — Kela, Migri residence permits, HSL/transport, job search (TE-palvelut / Työmarkkinatori), Finnish language courses, apprenticeships, workplace safety, winter life tips, cost of living, studying in Finland/EU.
+
+## Weekend mornings (owner idea, 19.12.2026 07:41) — TEST
+- Saturday & Sunday: first post of EACH network goes in the morning 09:30–10:30 Helsinki (people rest, on phones). Rest of the day as usual (afternoon/evening, never 23:00–07:00).
+- 19.12 done: YT 09:35 Monty Hall, TK 09:55 soliq qaytimi, IG 10:15 cookie tins.
+- Compare views at 2 h / 24 h vs weekday 11:30+ first posts over 2 weekends (19–20.12, 26–27.12); keep if morning ≥ weekday first post, else revert.
