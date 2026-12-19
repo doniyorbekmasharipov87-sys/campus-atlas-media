@@ -13,9 +13,14 @@ if fal reports insufficient balance, skip paid generation and tell him once in o
   are NOT to be uploaded (tax topic stopped; replaced versions). The 24 Dec greeting with the owner's AI portrait stays
   unpublished (avatar/likeness cancelled 18 Dec). The TikTok part of the 50-video December order is suspended.
   Daily/2-hourly runs: skip TikTok creation; still check TikTok status/analytics.
-- End of every new IG/YouTube video: a short, warm, polite spoken ask (≈1.5–2.5 s, friendly smiling tone, never pushy),
-  AFTER the answer/reveal, e.g. YT "If you enjoyed this, a subscribe would really help us — thank you!",
-  IG "If you liked it, a follow would mean a lot — thank you!". Vary the wording between videos; matching on-screen card.
+- End of every new IG/YouTube video: a warm, heartfelt, humble spoken ask (owner 19 Dec ~20:45: thank the viewer, say we are
+  improving step by step every day for them, fixing our mistakes, and ask kindly for a like + subscribe/follow for our small
+  effort). Lively, grateful, smiling voice, never pushy or begging. AFTER the answer/reveal; keep it ≈3–4 s (videos are 15–25 s,
+  a longer outro makes viewers leave before the end and breaks the loop). Rotate these (YT says "subscribe", IG "follow"):
+  1) "Thank you for watching! We get a little better every day for you — a like and a subscribe would really help."
+  2) "We're learning and fixing our mistakes, step by step, for you. If you liked it, please like and subscribe — thank you!"
+  3) "Thanks for being here! We improve every day — a like and a subscribe means the world to us."
+  On-screen: "Thank you! ❤️ Like + Subscribe" card (IG: Follow) with a soft heart/sparkle animation, inside y 250–1500.
   Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
   Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
 
