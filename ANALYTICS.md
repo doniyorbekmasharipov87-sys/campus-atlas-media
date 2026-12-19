@@ -375,3 +375,7 @@ Incident: YT 09:35 failed with Metricool's YouTube API daily upload quota (share
 ## 2026-12-19 12:21 — sync
 2 h read: TikTok 09:55 tax return and IG 10:15 cookie tins (~2.5 h) are not in Metricool analytics yet (latest rows are 18 Dec) → N/A, not zero; weekend-morning test read moves to the 14:21/16:21 syncs. 24 h read: 18 Dec 11:25 YT (Metricool video metrics deprecated → N/A); TikTok 18 Dec 12:10 tax card (~24 h) 271 views · 3 s avg · 1 save · 0 shares — unchanged since 06:05 (plateau, same as the other three "Salom" openers: 216–271 / 2–3 s, n=4). IG 18 Dec 13:00 Paper Bridge 132 / skip 39.5% / 6.1 s, unchanged. No new rule (small sample).
 Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in the last 3 s, cover 700 ms with A/B/C cards visible) — first test of a mid-afternoon YT slot (vs 11:35/17:35/20:05); read at 24 h/72 h.
+
+## 2026-12-19 14:21 — sync
+2 h read: YT 12:40 Monty Hall (~1.7 h) → Metricool YT video metrics deprecated → N/A. TikTok 13:10 library card (~1.2 h), TikTok 09:55 tax return and IG 10:15 cookie tins (~4–4.5 h): Metricool analytics still return no 19 Dec rows (latest TikTok row 18 Dec 19:35, IG 18 Dec 18:50) → N/A, not zero; read them by true age at the next sync that has them.
+24 h read (unchanged since 06:05): TikTok 18 Dec 12:10 tax card 271 · 3 s · 1 save (~26 h); 16:20 deductions 216 · 2 s; For You share 95–98 %. IG 18 Dec 13:00 Paper Bridge 132 · 6.1 s · skip 39.5 % (~25 h). No new data → no new rule (Metricool refreshes TikTok/IG insights only a few times a day).
