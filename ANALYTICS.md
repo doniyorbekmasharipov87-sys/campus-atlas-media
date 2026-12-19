@@ -357,3 +357,8 @@ Plan 24–72 h: IG 3/day at 14:20 · 19:15 · 21:20 (afternoon and late-evening 
 ## 2026-12-19 06:21 — sync (night window)
 No post is ~2 h or ~24 h old right now (last publication 18 Dec 20:05; first 19 Dec slot 11:35); the daily run measured everything at 06:05 → no new read. Next same-age reads: 18 Dec evening posts at ~24 h in the 18:21–22:21 syncs; 19 Dec 11:35/12:25 at ~2 h in the 14:21 sync.
 Backlog (ChatGPT 06:00, checked): YT "Match or mismatch?" 2 blue + 2 yellow tokens, 2 drawn: P(match) = 2/6 = 1/3 ✓. Add IG follow rate (Follows per 1 000 accounts reached) to the next IG read where Metricool/IG gives it; N/A otherwise.
+
+## Baseline before weekend-morning test (owner screenshots via ChatGPT, 19.12.2026)
+- Instagram @campusatlaseurope 07:59: 7 337 views total, 4 followers.
+- YouTube Campus Atlas Europe 08:00: ~12 500 views total, 5 subscribers.
+- ChatGPT reminds owner Mon 21.12 19:00 to send fresh screenshots; ChatGPT writes weekend (19–20.12) day-by-day analysis to Drive. 2-hourly sync after 21.12 19:00: read it, compare weekend 09:35–10:15 first posts vs weekday first posts, decide keep/revert per PLAYBOOK "Weekend mornings".
