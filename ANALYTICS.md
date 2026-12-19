@@ -362,3 +362,7 @@ Backlog (ChatGPT 06:00, checked): YT "Match or mismatch?" 2 blue + 2 yellow toke
 - Instagram @campusatlaseurope 07:59: 7 337 views total, 4 followers.
 - YouTube Campus Atlas Europe 08:00: ~12 500 views total, 5 subscribers.
 - ChatGPT reminds owner Mon 21.12 19:00 to send fresh screenshots; ChatGPT writes weekend (19–20.12) day-by-day analysis to Drive. 2-hourly sync after 21.12 19:00: read it, compare weekend 09:35–10:15 first posts vs weekday first posts, decide keep/revert per PLAYBOOK "Weekend mornings".
+
+## 2026-12-19 08:21 — sync
+TikTok 24 h read (Metricool, measured 19 Dec ~08:35 Helsinki): 18 Dec 08:40 gift tax https://www.tiktok.com/@evropa_hayoti_2026/video/7720530196729744679 (~24 h): 232 views · avg 2 s · full-watch 0% · 7 likes · 1 share · 1 save. Other 18 Dec TikToks unchanged since 06:05 (216–271 views, 2–3 s) → all four plateaued at the same level within ~10 h: reach is decided in the first hours, not later. Sample n=4, same format → confirms the "no greeting, question first" fix; first test of it is today 16:25 two jobs and 13:10 library card (read at 2 h / 24 h vs 243 views / 2.3 s baseline).
+IG/YT: no post at ~2 h or ~24 h right now (18 Dec 09:35 IG reaches 24 h at the 10:21 sync; 19 Dec 09:35–10:15 weekend-morning posts reach 2 h at the 10:21/12:21 syncs). YouTube metrics: Metricool deprecated → N/A, not zero.
