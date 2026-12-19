@@ -313,3 +313,7 @@ Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA, Chiong Lab, Drop 
 - End with ONE short question to the viewer (drives comments) — preferred over "follow" in IG captions/end.
 - Profile visit: give extra value/intrigue not in the video (e.g. "part 2 / answer in pinned"). Bio must state a clear benefit; keep grid visually consistent.
 - Never upload the same video with the same metadata to several accounts.
+
+## TikTok topic stop — TAX (owner order, 19.12.2026 07:04)
+- 19.12 (12:25 "Soliq qaytimi", 16:25 "Ikki ish") are the LAST tax videos. From 20.12 onward: NO tax topics on TikTok (soliq, vero, soliq kartasi, veronumero, deklaratsiya, chegirmalar) — not as series, not as "5 fakt". Reject any ChatGPT tax ideas.
+- Next TikTok topics (verify on official sources): work & study in Europe — Kela, Migri residence permits, HSL/transport, job search (TE-palvelut / Työmarkkinatori), Finnish language courses, apprenticeships, workplace safety, winter life tips, cost of living, studying in Finland/EU.
