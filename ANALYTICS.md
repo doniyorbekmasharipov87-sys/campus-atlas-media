@@ -379,3 +379,7 @@ Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in 
 ## 2026-12-19 14:21 — sync
 2 h read: YT 12:40 Monty Hall (~1.7 h) → Metricool YT video metrics deprecated → N/A. TikTok 13:10 library card (~1.2 h), TikTok 09:55 tax return and IG 10:15 cookie tins (~4–4.5 h): Metricool analytics still return no 19 Dec rows (latest TikTok row 18 Dec 19:35, IG 18 Dec 18:50) → N/A, not zero; read them by true age at the next sync that has them.
 24 h read (unchanged since 06:05): TikTok 18 Dec 12:10 tax card 271 · 3 s · 1 save (~26 h); 16:20 deductions 216 · 2 s; For You share 95–98 %. IG 18 Dec 13:00 Paper Bridge 132 · 6.1 s · skip 39.5 % (~25 h). No new data → no new rule (Metricool refreshes TikTok/IG insights only a few times a day).
+
+## 2026-12-19 16:21 — sync
+2 h read: YT 15:10 Physics Puzzle #1 (~1.2 h) and YT 12:40 Monty Hall (~3.7 h) → Metricool YT video metrics deprecated → N/A. TikTok 09:55/13:10 and IG 10:15: Metricool still has no 19 Dec rows (latest TikTok 18 Dec 19:35, IG 18 Dec 18:50) → N/A, not zero.
+24 h read (Metricool, measured 19 Dec ~16:30): TikTok 18 Dec 16:20 deductions (~24 h) 216 · 2 s · 0 shares/saves · For You 95.8 %; TikTok 18 Dec 19:35 veronumero (~21 h) 253 · 2 s · For You 98.4 %; IG 18 Dec 18:50 snowflake (~22 h) 140 · 9.8 s · skip 41.9 % · 1 save · reach 125. All four 18 Dec "Salom" TikToks plateau at 216–271 / 2–3 s (n=4). No new data on the no-greeting test yet → no new rule.
