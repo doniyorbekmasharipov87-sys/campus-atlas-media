@@ -77,6 +77,9 @@ Small samples: say so; don't draw conclusions from 1–3 posts.
 
 Owner gave full permission (16 Dec 2026): make and publish original shorts daily without asking him; a short Uzbek report after each run (see brief). He only has a phone.
 
+## OWNER 19 Dec 2026 ~06:25 — "hisobot shart emas"
+No reports to the owner at all: keep creating videos, fixing errors and publishing by plan. End each run silently (at most "Bajarildi."). Message him only for something only he can fix (disconnected account, fal balance empty). The Drive status/sync docs for ChatGPT stay (they are not for him).
+
 ## Owner's brief, part 2 (16 Dec 2026, 20:45) — also binding
 Quality control on every video:
 - No breaks between shots, no empty first frame, no cut-off objects, no overlapping text.
