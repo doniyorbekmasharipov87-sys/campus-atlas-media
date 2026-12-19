@@ -301,3 +301,11 @@ Gemi, MATHEMATICS FEELS, MathPulse, MerlinoMaths, physicszenA, Chiong Lab, Drop 
 ## Never
 - Do not post Hidden Finland / @doniyorbek_finlandiya (Finnish-place, FI/EN) content to Campus Atlas pages.
   Those old pages are not in Metricool any more; the owner must add them as a separate Metricool brand first.
+
+## Instagram — Meta AI answers (owner PDF, 19.12.2026)
+- Meta AI says: no restrictions, account "eligible for recommendations" (not an independent check; owner can verify in Account Status).
+- Publishing via Meta API (Metricool) does not cut reach by itself; uploaded audio is not linked to trending sounds — accept this, we keep our own original audio.
+- Text on screen: high contrast, centred, never more than ~20–30% of the frame; no watermarks/frames/other-platform logos.
+- End with ONE short question to the viewer (drives comments) — preferred over "follow" in IG captions/end.
+- Profile visit: give extra value/intrigue not in the video (e.g. "part 2 / answer in pinned"). Bio must state a clear benefit; keep grid visually consistent.
+- Never upload the same video with the same metadata to several accounts.
