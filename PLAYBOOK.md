@@ -6,6 +6,19 @@ when something should change. From 1 Jan 2028 the daily task must stop (disable 
 Budget from January 2027 on: fal spend max $1.30/day and max $35 per calendar month (track a monthly total in POSTED.md);
 if fal reports insufficient balance, skip paid generation and tell him once in one short Uzbek line.
 
+# OWNER ORDER 19 Dec 2026 ~20:30 — TikTok creation PAUSED + polite subscribe ask (overrides everything below)
+"Tiktokga video yaratma, hozir borini rejadakiday yukla, boshqa keragi yo'q."
+- TikTok @evropa_hayoti_2026: make NO new TikTok videos until the owner says otherwise. Only publish what is already
+  queued in Metricool (19 Dec 20:30: TikTok queue empty, all December TikToks published). Old tax versions in videos/tiktok/
+  are NOT to be uploaded (tax topic stopped; replaced versions). The 24 Dec greeting with the owner's AI portrait stays
+  unpublished (avatar/likeness cancelled 18 Dec). The TikTok part of the 50-video December order is suspended.
+  Daily/2-hourly runs: skip TikTok creation; still check TikTok status/analytics.
+- End of every new IG/YouTube video: a short, warm, polite spoken ask (≈1.5–2.5 s, friendly smiling tone, never pushy),
+  AFTER the answer/reveal, e.g. YT "If you enjoyed this, a subscribe would really help us — thank you!",
+  IG "If you liked it, a follow would mean a lot — thank you!". Vary the wording between videos; matching on-screen card.
+  Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
+  Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
+
 # OWNER ORDER 19 Dec 2026 ~18:30 — ChatGPT connection STOPPED (overrides every ChatGPT section below)
 "Faqat ChatGPT bilan aloqani to'xtat, qolgan ishlar davom qilsin — sahifalarimni boshqarish."
 - Do not read CHATGPT_* docs, do not write CLAUDE_SYNC / CLAUDE_HOLAT docs, do not deliver anything to the Drive folder
