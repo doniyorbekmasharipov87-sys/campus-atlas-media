@@ -383,3 +383,7 @@ Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in 
 ## 2026-12-19 16:21 — sync
 2 h read: YT 15:10 Physics Puzzle #1 (~1.2 h) and YT 12:40 Monty Hall (~3.7 h) → Metricool YT video metrics deprecated → N/A. TikTok 09:55/13:10 and IG 10:15: Metricool still has no 19 Dec rows (latest TikTok 18 Dec 19:35, IG 18 Dec 18:50) → N/A, not zero.
 24 h read (Metricool, measured 19 Dec ~16:30): TikTok 18 Dec 16:20 deductions (~24 h) 216 · 2 s · 0 shares/saves · For You 95.8 %; TikTok 18 Dec 19:35 veronumero (~21 h) 253 · 2 s · For You 98.4 %; IG 18 Dec 18:50 snowflake (~22 h) 140 · 9.8 s · skip 41.9 % · 1 save · reach 125. All four 18 Dec "Salom" TikToks plateau at 216–271 / 2–3 s (n=4). No new data on the no-greeting test yet → no new rule.
+
+## 2026-12-19 18:21 — sync
+2 h read: TikTok 16:25 two jobs (~2 h, first "no greeting" test) and YT 17:35 Gear Puzzles #1 (~0.8 h): Metricool still has no 19 Dec TikTok/IG rows (latest TikTok 18 Dec 19:35, IG 18 Dec 18:50); YT video metrics deprecated → N/A, not zero.
+24 h read (Metricool, measured ~18:25): TikTok 18 Dec 16:20 deductions (~26 h) 216 · 2 s · For You 95.8 %; 19:35 veronumero (~23 h) 253 · 2 s · 98.4 %; IG 18 Dec 18:50 snowflake (~23.5 h) 140 · 9.8 s · skip 41.9 % · 1 save · reach 125 — all unchanged since 16:30. Owner screenshot via ChatGPT (17:48): YT channel 15.2k total views (+~2.7k since 08:00), 5 subs → channel-level only, no per-video subs. No new rule (no new data; small sample).

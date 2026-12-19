@@ -396,3 +396,11 @@ No ERROR, no disconnected network (Metricool 18 Dec 14:00 → 21 Dec; 17 posts: 
 19 Dec targets all met (IG 3 · YT 4 · TikTok 4) → no new video this sync.
 CHATGPT_ALOQA 16:00: YT Gear Puzzles #2 sharpened to A/B/C "Which way does yellow turn? A cw / B acw / C can't turn" (3 meshed gears in a closed loop lock — odd cycle ✓) → backlog (not on the same day as #1). YT Strong Shapes #2 "Which brace stops the wobble?" (one diagonal → two rigid triangles, ideal pin-jointed model ✓, no load claims) → backlog. UK reference channels (Steve Mould, Tom Rocks Maths, Numberphile, Royal Institution, Stand-up Maths) → structure/rhythm only, nothing copied (PLAYBOOK "no copying"). TikTok 20 Dec Finnish course / job ads → backlog, sources re-checked on the day.
 Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-19 18:21 (Helsinki)
+December count (published / queued, Metricool): IG 22 / 2 · YouTube 18 / 1 · TikTok 13 / 1. Still to make for 50 (queue counted): IG 26 · YT 31 · TikTok 36.
+Since 16:21: PUBLISHED TikTok 16:25 two jobs https://www.tiktok.com/@evropa_hayoti_2026/video/7721021210204638503 · YT 17:35 Gear Puzzles #1 https://www.youtube.com/shorts/eMdqpSisBOw .
+No ERROR, no disconnected network (Metricool 18 Dec 16:00 → 21 Dec; 16 posts: 12 PUBLISHED, 4 PENDING: IG 19:15 · TK 19:50 · YT 20:05 · IG 21:20).
+19 Dec targets all met (IG 3 · YT 4 · TikTok 4) → no new video this sync.
+CHATGPT_ALOQA 18:00: IG TRAP QUIZ "Which box needs more wrap?" 4×4×4 vs 2×4×8, both 64 cm³, surfaces 96 vs 112 cm² ✓ → IG backlog (YT has the volume version, this is the surface angle). IG "Better deal?" 3 for €2.40 (€0.80) vs 5 for €3.75 (€0.75) ✓ → IG backlog. YT Gear Puzzles #1 2 h/24 h read times (~19:36 / 20 Dec ~17:36) noted; YT video metrics N/A in Metricool.
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
