@@ -404,3 +404,11 @@ No ERROR, no disconnected network (Metricool 18 Dec 16:00 → 21 Dec; 16 posts: 
 19 Dec targets all met (IG 3 · YT 4 · TikTok 4) → no new video this sync.
 CHATGPT_ALOQA 18:00: IG TRAP QUIZ "Which box needs more wrap?" 4×4×4 vs 2×4×8, both 64 cm³, surfaces 96 vs 112 cm² ✓ → IG backlog (YT has the volume version, this is the surface angle). IG "Better deal?" 3 for €2.40 (€0.80) vs 5 for €3.75 (€0.75) ✓ → IG backlog. YT Gear Puzzles #1 2 h/24 h read times (~19:36 / 20 Dec ~17:36) noted; YT video metrics N/A in Metricool.
 Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-19 20:21 (Helsinki)
+December count (published / queued, Metricool): IG 23 / 1 · YouTube 18 / 1 · TikTok 14 / 0. Still to make for 50 (queue counted): IG 26 · YT 31 · TikTok 36.
+Since 18:21: PUBLISHED IG 19:15 six candy sticks https://www.instagram.com/reel/DhI1-9qh2TW/ · TikTok 19:50 City Museum https://www.tiktok.com/@evropa_hayoti_2026/video/7721074009940577575 .
+ERROR YT 20:05 Strong Shapes #1 gift blocks: "The request metadata specifies an invalid video description." Cause: YouTube rejects "<" / ">" in descriptions ("25/24 > 1"). Fixed once: ">" → "more than", moved to 20:47 today (new id 476164570, same uuid). RULE: never put < or > in YouTube titles/descriptions.
+No disconnected network. Pending: IG 21:20 mean/median · YT 20:47 Strong Shapes #1.
+19 Dec targets all met (IG 3 · YT 4 · TikTok 4) → no new video this sync.
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.

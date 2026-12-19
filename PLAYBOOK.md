@@ -249,6 +249,9 @@ The greeting project (AI talking avatar of the owner, voice clone) was cancelled
 ## TikTok hook rule (data, 19 Dec 2026)
 TikTok data rule (19 Dec): no greeting opener — the question/hook is the first spoken line (Madina "5 fakt" with "Salom, do'stim!" held only 2–3 s).
 
+## YouTube metadata (19 Dec 2026 error)
+Never use "<" or ">" in YouTube titles or descriptions (API rejects them: "invalid video description"); write "more than / less than".
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.

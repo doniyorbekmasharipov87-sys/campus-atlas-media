@@ -387,3 +387,7 @@ Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in 
 ## 2026-12-19 18:21 — sync
 2 h read: TikTok 16:25 two jobs (~2 h, first "no greeting" test) and YT 17:35 Gear Puzzles #1 (~0.8 h): Metricool still has no 19 Dec TikTok/IG rows (latest TikTok 18 Dec 19:35, IG 18 Dec 18:50); YT video metrics deprecated → N/A, not zero.
 24 h read (Metricool, measured ~18:25): TikTok 18 Dec 16:20 deductions (~26 h) 216 · 2 s · For You 95.8 %; 19:35 veronumero (~23 h) 253 · 2 s · 98.4 %; IG 18 Dec 18:50 snowflake (~23.5 h) 140 · 9.8 s · skip 41.9 % · 1 save · reach 125 — all unchanged since 16:30. Owner screenshot via ChatGPT (17:48): YT channel 15.2k total views (+~2.7k since 08:00), 5 subs → channel-level only, no per-video subs. No new rule (no new data; small sample).
+
+## 2026-12-19 20:21 — sync
+2 h read: TikTok 16:25 two jobs (~4 h) and 19:50 City Museum (~0.5 h), IG 19:15 sticks (~1 h): Metricool still has no 19 Dec TikTok/IG rows (latest TikTok 18 Dec 19:35, IG 18 Dec 18:50) → N/A, not zero. YT 17:35 Gear Puzzles #1 (~2.8 h): YT video metrics deprecated → N/A.
+24 h read (measured ~20:25): TikTok 18 Dec 19:35 veronumero (~25 h) 253 · 2 s · 0 shares/saves · For You 98.4 %; IG 18 Dec 18:50 snowflake (~25.5 h) 140 · 9.8 s · skip 41.9 % · 1 save · reach 125; YT 18 Dec 20:05 skater N/A. Unchanged since 16:30 → no new data, no new rule (sample small). The no-greeting TikTok test (16:25/19:50) gets its read once Metricool shows 19 Dec rows.
