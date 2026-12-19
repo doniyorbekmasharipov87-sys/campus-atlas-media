@@ -34,7 +34,8 @@ def at(tok, nth=1):
             if k == nth: return w["start"]
     raise KeyError(tok)
 ORD = ["birinchi", "ikkinchi", "uchinchi", "to'rtinchi", "beshinchi"]
-TF = [at(o) for o in ORD]
+NTH = {"twojobs": {"ikkinchi": 2}}.get(EP, {})   # 'ikkinchi ish' is said inside fact 1
+TF = [at(o, NTH.get(o, 1)) for o in ORD]
 DUR = words[-1]["end"] + 1.6
 
 # ---------------- episode content (facts checked on vero.fi 18 Dec 2026) ----------------
@@ -71,6 +72,14 @@ EPS = {
            ("Muddat kuni", ["OmaVero: soat 23:59 gacha", "qog‘oz forma: 16:15 gacha"], RED, "taxcard"),
            ("Ortiqcha soliq qaytadi!", ["iyul–dekabr, o‘z sanangizda", "bank raqamini OmaVero’ga kiriting"], GREEN, "coins")],
     src=["vero.fi: Pre-completed tax return", "Tax refund amount and dates of payment"]),
+ "twojobs": dict(
+    hook=("Ikki joyda ishlaysizmi?", "Soliq tuzog‘i bor!", RED), hero0="twoslips", end_tok="qani", date="19.12.2026",
+    facts=[("Bitta karta – ikkala ishga", ["ikkinchi ish uchun alohida karta yo‘q", "ikkala ish beruvchiga bir xil karta"], BLUE, "taxcard"),
+           ("Chegara – har birida alohida", ["har ish beruvchi faqat o‘zi to‘lagan", "maoshni ko‘radi → jamini o‘zingiz kuzating"], ORANGE, "twoslips"),
+           ("Misol: 20 000 + 8 000 €", ["jami 28 000 € > chegara 25 000 €", "3 000 € oshdi – hech kim sezmaydi!"], RED, "coins"),
+           ("Hamma ishni qo‘shing", ["maosh + ta’til puli + imtiyozlar", "barcha ish beruvchilardan"], GREEN, "payslip_ok"),
+           ("OmaVero → yangi karta", ["yangi daromad taxminini yozing", "faqat “yangi karta” bosish yetmaydi"], BLUE, "taxcard")],
+    src=["vero.fi: Wages (several employers)", "Tax rate and income ceiling"]),
 }
 E = EPS[EP]; TEND = at(E["end_tok"])
 
@@ -84,7 +93,8 @@ def gradient(top, mid, bot):
     return im.filter(ImageFilter.GaussianBlur(3))
 BGI = {"card": gradient((40, 190, 170), (120, 220, 160), (255, 230, 150)), "deduct": gradient((60, 170, 230), (110, 215, 170), (255, 225, 140)),
        "taxnum": gradient((255, 170, 90), (255, 210, 120), (150, 225, 180)),
-       "return": gradient((120, 140, 250), (150, 200, 240), (255, 220, 170))}[EP]
+       "return": gradient((120, 140, 250), (150, 200, 240), (255, 220, 170)),
+       "twojobs": gradient((255, 120, 120), (255, 190, 110), (140, 220, 200))}[EP]
 CONF = [(random.Random(i).uniform(0, W), random.Random(i + 3).uniform(-H, 0), random.Random(i + 5).choice([RED, GOLD, GREEN, BLUE, ORANGE])) for i in range(60)]
 CACHE = {}
 def spr(key, fn):
@@ -98,6 +108,10 @@ def hero(im, kind, t, y=740):
         shadowed(im, ps, 500, y + 40 + bob, rot=rot); k = 1 + 0.08 * math.sin(t * 7); shadowed(im, stamp("60%", RED, int(130 * k)), 840, y - 200 + bob, rot=-12)
     elif kind == "payslip_ok":
         ps = spr("ps0", lambda: payslip(0)); shadowed(im, ps, 540, y + bob, rot=rot)
+    elif kind == "twoslips":
+        a = spr("ps0", lambda: payslip(0)); s2 = spr("ps0s", lambda: a.resize((int(a.width * 0.72), int(a.height * 0.72)), Image.LANCZOS))
+        shadowed(im, s2, 290, y + 60 + bob, rot=6 + rot); shadowed(im, s2, 790, y - 10 - bob, rot=-6 - rot)
+        if t < TF[0]: k = 1 + 0.1 * math.sin(t * 7); shadowed(im, stamp("2 = 1?", RED, int(120 * k)), 560, y - 210, rot=-8)
     elif kind == "taxcard": shadowed(im, spr("tc", taxcard), 540, y + bob, rot=rot - 3)
     elif kind == "coins":
         n = 5 + int(3 * (0.5 + 0.5 * math.sin(t * 1.5))); c = coins(n, t); c = c.resize((int(c.width * 1.25), int(c.height * 1.25)), Image.LANCZOS)
@@ -140,11 +154,11 @@ def frame(t):
     cur = max([i for i, t0 in enumerate(TF) if t >= t0 - 0.15], default=-1)
     if t >= TEND - 0.1:
         ctext(d, 250, "Foydali bo‘ldimi?", fB, INK); badge(d, 330, "Saqlang va yuboring!", fT, GREEN)
-        hero(im, "phone" if EP == "taxnum" else E["hero0"] if E["hero0"] != "payslip" else "taxcard", t, y=760)
+        hero(im, "phone" if EP == "taxnum" else E["hero0"] if E["hero0"] not in ("payslip", "twoslips") else "taxcard", t, y=760)
         d = ImageDraw.Draw(im, "RGBA")
         for i, (x, y0, c) in enumerate(CONF):  # confetti (behind the source card)
             y = (y0 + (t - TEND) * 600) % (H + 200) - 100; d.rectangle([x, y, x + 14, y + 22], fill=c)
-        panel(d, 1080, 1320); ctext(d, 1095, "Manba: vero.fi (18.12.2026)", fB, INK)
+        panel(d, 1080, 1320); ctext(d, 1095, f"Manba: vero.fi ({E.get('date', '18.12.2026')})", fB, INK)
         for i, s in enumerate(E["src"]): ctext(d, 1165 + i * 44, s, font("Medium", 32), (60, 80, 80))
         ctext(d, 1275, "Ovoz sun’iy intellekt yordamida", font("Medium", 28), (110, 120, 120))
     elif cur < 0:
