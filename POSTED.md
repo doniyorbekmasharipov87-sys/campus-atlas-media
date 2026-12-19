@@ -412,3 +412,10 @@ ERROR YT 20:05 Strong Shapes #1 gift blocks: "The request metadata specifies an 
 No disconnected network. Pending: IG 21:20 mean/median · YT 20:47 Strong Shapes #1.
 19 Dec targets all met (IG 3 · YT 4 · TikTok 4) → no new video this sync.
 Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-19 22:21 (Helsinki) — after 21:00, steps 1–3 only
+December count (published / queued, Metricool): IG 24 / 0 · YouTube 19 / 0 · TikTok 14 / 0. Still to make for 50: IG 26 · YT 31 · TikTok 36.
+Since 20:21: PUBLISHED IG 21:20 mean/median https://www.instagram.com/reel/DhJER9mBitl/ · YT 20:47 Strong Shapes #1 gift blocks https://www.youtube.com/shorts/00y4IsyI-fQ (description fix worked).
+No ERROR, no disconnected network (Metricool 18 Dec 20:00 → 21 Dec; 12 posts, all PUBLISHED; nothing queued for 20 Dec yet → the 05:47 daily run fills 20 Dec).
+19 Dec final: IG 3 · YT 4 · TikTok 4 — all targets met. After 21:00 → no new video.
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
