@@ -239,10 +239,7 @@ Status 18 Dec: 5 subscribers, no Community Guidelines strikes, 2-step verificati
 The greeting project (AI talking avatar of the owner, voice clone) was cancelled by the owner as unsatisfactory and too expensive. Do not make videos with the owner's face or cloned voice, and do not spend beyond the normal fal budget rules, unless he asks again explicitly.
 
 
-## Instagram Meta AI answers (owner PDF, 19 Dec 2026) — applies to IG Reels
-Account has no restrictions and is eligible for recommendations (Meta AI claim, not independent proof). The first 3 s decide reach; keep on-screen
-text ≤ 20–30% of the frame, centred, high contrast; end with a short question to the viewer (comments); profile bio and pinned reels must state
-the benefit clearly (owner's task); never upload the same video with the same metadata to several accounts. API publishing (Metricool) does not cut reach.
+## TikTok hook rule (data, 19 Dec 2026)
 TikTok data rule (19 Dec): no greeting opener — the question/hook is the first spoken line (Madina "5 fakt" with "Salom, do'stim!" held only 2–3 s).
 
 ## Pipeline
