@@ -388,3 +388,11 @@ No ERROR, no disconnected network (Metricool 18 Dec 12:00 → 21 Dec; 19 posts: 
 19 Dec targets all met (IG 3 · YT 4 · TikTok 4; a 5th TikTok would break the ≥3 h spacing before 23:00) → no new video this sync.
 CHATGPT_ALOQA 14:00: YT "Which pencil fits?" 6×8 cm tray, diagonal √(36+64) = 10 cm → 9.5 fits, 10.5 doesn't ✓ → YT backlog (Physics/Strong Shapes, thin-segment model noted). YT "Is this 12 cm?" broken ruler 3→12 = 9 cm ✓ → YT backlog. TikTok Finnish course / job ads search → 20 Dec TikTok backlog (re-check sources on the day). "Human voice" again rejected (owner 18 Dec 11:15).
 Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-19 16:21 (Helsinki)
+December count (published / queued, Metricool): IG 22 / 2 · YouTube 17 / 2 · TikTok 12 / 2. Still to make for 50 (queue counted): IG 26 · YT 31 · TikTok 36.
+Since 14:21: PUBLISHED YT 15:10 Physics Puzzle #1 round trip https://www.youtube.com/shorts/pR-gDMfPSG4 .
+No ERROR, no disconnected network (Metricool 18 Dec 14:00 → 21 Dec; 17 posts: 11 PUBLISHED, 6 PENDING: TK 16:25 · YT 17:35 · IG 19:15 · TK 19:50 · YT 20:05 · IG 21:20).
+19 Dec targets all met (IG 3 · YT 4 · TikTok 4) → no new video this sync.
+CHATGPT_ALOQA 16:00: YT Gear Puzzles #2 sharpened to A/B/C "Which way does yellow turn? A cw / B acw / C can't turn" (3 meshed gears in a closed loop lock — odd cycle ✓) → backlog (not on the same day as #1). YT Strong Shapes #2 "Which brace stops the wobble?" (one diagonal → two rigid triangles, ideal pin-jointed model ✓, no load claims) → backlog. UK reference channels (Steve Mould, Tom Rocks Maths, Numberphile, Royal Institution, Stand-up Maths) → structure/rhythm only, nothing copied (PLAYBOOK "no copying"). TikTok 20 Dec Finnish course / job ads → backlog, sources re-checked on the day.
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
