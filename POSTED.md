@@ -372,3 +372,11 @@ ERROR YT 09:35 Monty Hall: "Quota exceeded … Video Uploads per day" (YouTube A
 19 Dec targets after this: IG 3 ✓ · YT 3 ✓ (if quota allows) · TikTok 4 ✓.
 CHATGPT_ALOQA 10:00: TikTok City Museum idea USED (own script; their "Aleksanterinkatu 16 / free / new exhibition" re-checked; "human voice" rejected — owner 18 Dec 11:15). YT "Which box holds more?" 4×4×4 vs 2×4×8 = 64 cm³ both ✓ → YT backlog. YT "Round trip 30/60 → 40 not 45" ✓ (120 km / 3 h) → YT backlog. TikTok HSL "5 checks before an interview" → TikTok backlog (no prices/minutes).
 Fal 19 Dec: Scribe ×2 ≈ $0.02 → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
+
+## Sync 2026-12-19 12:21 (Helsinki)
+December count (published / queued, Metricool): IG 22 / 2 · YouTube 15 / 4 · TikTok 11 / 3. Still to make for 50 (queue counted): IG 26 · YT 31 · TikTok 36.
+Since 10:21: no new publications (next due YT 12:40 Monty Hall, TikTok 13:10). No ERROR, no disconnected network (Metricool 18 Dec 10:00 → 21 Dec; 19 posts: 11 PUBLISHED, 8 PENDING before this sync).
+| 2026-12-19 15:10 | YouTube | Physics Puzzle #1: 60 km out at 30 km/h, back at 60 → 120 km / 3 h = 40 km/h, not 45 (car on snowy road from frame 0, trip clock opens at ~7 s, loops to car at home; 16.9 s, free Edge voice; new template t_pp_roundtrip; cover=colourful-object car, 700 ms) — scheduled id 475704854 | 2026-12-19_pp1_round_trip.mp4 |
+19 Dec after this: IG 3 ✓ · YT 4 (YT furthest behind the December target) · TikTok 4 ✓.
+CHATGPT_ALOQA 12:00: YT "Is the round trip 45?" USED (own script/design, maths 120÷3 = 40 ✓). YT "Will it turn at all?" (3 meshed gears in a loop lock: odd cycle ✓) → backlog as Gear Puzzles #2 for another day (not the same day as Gear Puzzles #1). YT "Which shape fits more?" 2×6 vs 4×4, P = 16 m: 12 vs 16 m² ✓ → backlog (Strong Shapes). TikTok Finnish course search (hel.fi) and Job Market Finland 5 steps (tyomarkkinatori.fi) → TikTok backlog, re-check sources on the day. "Human voice" again rejected (owner 18 Dec 11:15).
+Fal: no spend this sync → running total ≈ $21.8; 19 Dec day ≈ $0.13 / $1.30.
