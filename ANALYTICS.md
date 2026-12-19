@@ -391,3 +391,7 @@ Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in 
 ## 2026-12-19 20:21 — sync
 2 h read: TikTok 16:25 two jobs (~4 h) and 19:50 City Museum (~0.5 h), IG 19:15 sticks (~1 h): Metricool still has no 19 Dec TikTok/IG rows (latest TikTok 18 Dec 19:35, IG 18 Dec 18:50) → N/A, not zero. YT 17:35 Gear Puzzles #1 (~2.8 h): YT video metrics deprecated → N/A.
 24 h read (measured ~20:25): TikTok 18 Dec 19:35 veronumero (~25 h) 253 · 2 s · 0 shares/saves · For You 98.4 %; IG 18 Dec 18:50 snowflake (~25.5 h) 140 · 9.8 s · skip 41.9 % · 1 save · reach 125; YT 18 Dec 20:05 skater N/A. Unchanged since 16:30 → no new data, no new rule (sample small). The no-greeting TikTok test (16:25/19:50) gets its read once Metricool shows 19 Dec rows.
+
+## 2026-12-19 22:21 — sync
+2 h read: YT 20:47 Strong Shapes #1 (~1.6 h) → YT video metrics deprecated → N/A. IG 19:15 sticks (~3 h), 21:20 mean/median (~1 h), TikTok 19:50 City Museum (~2.5 h): Metricool still returns no 19 Dec TikTok/IG rows (latest TikTok 18 Dec 17:35, IG 18 Dec 16:51 by Metricool timestamp) → N/A, not zero.
+24 h read (measured ~22:25): unchanged since 16:30 — TikTok 18 Dec 4 videos 216–271 views · 2–3 s avg · For You 95–98 %; IG 18 Dec rope 612 · 16.7 s · skip 36.0 %, Paper Bridge 132 · 6.1 s · skip 39.5 %, snowflake 140 · 9.8 s · skip 41.9 % · 1 save. Metricool has not refreshed TikTok/IG post insights for ~30 h; the 19 Dec reads (no-greeting TikTok test, IG xmas/data traps) move to the 20 Dec syncs. No new data → no new rule.
