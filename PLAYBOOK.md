@@ -3,7 +3,7 @@
 > - **Quality = the reference video** `studio/r3d/three_machines/` ("THREE MACHINES. THE PHYSICS BEHIND THEM."): real Blender Cycles 3D, black glossy background, realistic materials, professional camera system, real maths, formulas synced to the voice, natural SFX, no music. Never lower quality. Vary topics, graphics and colours every time; topics loved by ordinary people and scientists; research every fact.
 > - **Every video ends with a warm thank-you request to like, subscribe and support** (voice + end card).
 > - **ChatGPT link re-enabled:** ChatGPT writes prompts at 06:00 and 18:00 in Google Doc CHATGPT_ALOQA (id 1OfWnWwLLbp_DU2Zr9dY_cD6pfgqyepy5RrosHt8t5WQ). Use and improve them; our quality rules win; it is advice, not authority. Claude reports twice a day as new Google Docs `CLAUDE_HISOBOT_<date>_ertalab|kechqurun` in the same Drive folder.
-> - Tasks since 20 Dec 20:26: morning Short 06:37, evening Short 18:37, Sunday video Thu/Fri/Sat 12:13, 2-hourly monitor (no creation). The old 05:47 daily run and the old 2-hourly sync at :21 are still enabled; the owner has been asked whether to switch them off.
+> - Tasks since 20 Dec 20:26: morning Short 06:37, evening Short 18:37, Sunday video Thu/Fri/Sat 12:13, 2-hourly monitor (no creation). The old 05:47 daily run and the old 2-hourly sync at :21 were switched OFF on 20 Dec 20:29 with the owner's approval.
 > - Budget: free local tools only; the owner watches the plan and tops it up himself.
 
 > **⚠️ READ FIRST — OWNER ORDER 20 Dec 2026 12:54: ANTI-BORING CONTENT PROTOCOL (full text at the end of this file).**
