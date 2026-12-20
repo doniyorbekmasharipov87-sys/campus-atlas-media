@@ -1,0 +1,11 @@
+[
+ ["hook", "Two steel shafts. Same length, exactly the same mass. One solid, one hollow. Twist both with the same torque. Which one turns less? Can empty be stiffer?"],
+ ["setup", "Each shaft is clamped at one end, half a metre long, steel with a shear modulus of eighty gigapascals."],
+ ["section", "Cut them open. The solid shaft: radius twelve millimetres. The tube: outer radius twenty, inner sixteen. Twenty squared minus sixteen squared is one hundred forty-four, exactly twelve squared. Same area, so both weigh about one point seven eight kilograms."],
+ ["polar", "So where is the difference? Material far from the axis shears more, and pushes back with a longer lever arm. The polar moment J adds up r squared over the section. Solid: about thirty-two thousand six hundred millimetres to the fourth. Tube: about one hundred forty-eight thousand four hundred. Four point five six times more."],
+ ["twist", "Now, fifty newton-metres on both. Twist angle equals T L over G J. The solid shaft turns zero point five five degrees. The tube, only zero point one two. The twist is enlarged twenty times. The numbers are not."],
+ ["stress", "Shear stress grows linearly to the surface: eighteen point four megapascals in the solid shaft, only six point seven in the tube."],
+ ["limits", "Two honest limits. The tube is wider, forty millimetres against twenty-four. And this is elastic stiffness only: thin walls can buckle, and fatigue needs its own check."],
+ ["close", "Same mass, four point five six times the torsional stiffness. That is why drive shafts are tubes. Where would you use it?"],
+ ["cta", "If you enjoyed this, please like, subscribe and support the channel. Thank you!"]
+]

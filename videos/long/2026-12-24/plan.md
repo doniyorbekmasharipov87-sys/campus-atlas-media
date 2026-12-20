@@ -1,0 +1,63 @@
+# CAE-L-20261224-SHAFT — "CAN EMPTY BE STIFFER?" (hollow vs solid shaft)
+
+**Slot:** YouTube @campusatlaseurope, **2026-12-24 11:00 Europe/Helsinki**, regular video (not a Short), public, madeForKids false, AI content yes.
+**Format:** 150.0 s · 1920×1080 · native 60 fps (9000 frames) · H.264 yuv420p · voice en-US-AndrewNeural (free Edge TTS, −16 %) · 0 % music · natural SFX (studio/sfx.py) · loudnorm −14 LUFS.
+**Render:** Blender 5.3.1 Cycles CPU (pip bpy==5.3.1), 960×540 internal, 6 spp + OpenImageDenoise, **upscaled** lanczos to 1920×1080 in composite.py. Measured 21 Dec: **≈ 4.3 s/frame** on the 2-core server.
+**Brief:** CHATGPT_ALOQA "NEXT LONG BRIEF | CAE-L-20261224-SHAFT" (ChatGPT, Gemini audit V3.3/V3.4). Topic checked against POSTED.md: no shaft/torsion video before (only a gear-ratio puzzle mentions a "shaft").
+
+## Verified numbers (python, 21 Dec 00:20)
+| Quantity | Solid (r = 12 mm) | Hollow (Ro = 20, Ri = 16 mm) |
+|---|---|---|
+| Area A | π·12² = 144π = 452.39 mm² | π(20²−16²) = 144π = 452.39 mm² |
+| Mass (ρ 7850 kg/m³, L 0.5 m) | 1.7756 kg | 1.7756 kg |
+| Outer diameter | 24 mm | 40 mm (wall 4 mm, D/t = 10) |
+| J | πr⁴/2 = 32 572.03 mm⁴ | π(Ro⁴−Ri⁴)/2 = 148 383.70 mm⁴ |
+| J ratio | 1 | 41/9 = 4.5556 |
+| θ = TL/(GJ), T = 50 N·m, G = 80 GPa | 0.009594 rad = **0.5497°** | 0.002106 rad = **0.1207°** |
+| τmax = T·Ro/J | **18.42 MPa** | **6.74 MPa** (inner wall 5.39 MPa) |
+| k = GJ/L | 5211 N·m/rad = 90.96 N·m/° | 23 741 N·m/rad = 414.37 N·m/° |
+T = 50 N·m shown as F = 500 N on a 100 mm lever. Elastic torsion only (no yield, buckling, fatigue, joints). Source: MIT 3.11 Mechanics of Materials, Torsion notes (https://web.mit.edu/course/3/3.11/www/modules/torsion.pdf ; OCW copy https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/).
+Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWIST = linear θ(x) = T·x/(G·J), the exact elastic solution; tag "DEFORMATION EXAGGERATED ×20 · numbers true" is drawn on every frame with load > 0. Cross-sections on the stage are magnified ×3 (labelled).
+
+## Files (all in this folder)
+- `narration.json` — 9 sections of English narration (263 words). `voice/make_voice.py` → `voice/sec_*.mp3`, `voice/sections.json`; `voice/w.json` = global word timings (section starts: hook 0.5 · setup 14.6 · section 23.6 · polar 45.8 · twist 72.4 · stress 92.8 · limits 104.2 · close 118.8 · cta 139.0 s); `voice/voice.mp3` = assembled 150 s voice track (CTA included).
+- `scenes/shaft.py` — ONE master scene for all 9000 frames (`render f0 f1 outdir 6`, resumable; `still`; `anchors`). **Do not change geometry/camera for already rendered time ranges.**
+- `scenes/composite.py` — `part n` (overlay + CRF 14 → `parts/partN.mp4`), `still`, later `audio` + `final` (to be written in the last run, reuse studio/r3d/three_machines/composite.py audio()).
+- `scenes/render_part.sh F0 F1` — background resumable render loop to /home/claude/work/fr (run anchors first: `python3 shaft.py anchors /home/claude/work/anchors.json`, ~1 min).
+- `qa_ledger.md` — QA evidence per part.
+
+## Storyboard / camera system (global time)
+| Time | Shot (label) | Content |
+|---|---|---|
+| 0–4.2 | MACRO VIEW | free ends, levers, tube bore; load 0→50 N·m at 0.3–2.6 s (×20), title "CAN EMPTY BE STIFFER?" |
+| 4.2–8.6 | MACRO TRACKING | along the solid shaft, surface grid → helices |
+| 8.6–14.0 | SIDE VIEW | both shafts twisted differently; load released 12.6–14.2 |
+| 14.0–23.4 | 360° ORBIT | bench: clamp, bearings, levers; tags r = 12 / 20-16 mm |
+| 23.4–27.5 | SECTION CUT · EXPLODED | slices leave the free ends and fly to the stage (×3) |
+| 27.5–45.3 | SECTION VIEW | dimension arrows r, Ro, Ri; 20²−16² = 12²; A = 144π; m = 1.776 kg |
+| 45.3–~58 | EXPLODED VIEW · 3/4 ORBIT | 2-mm rings separate, brightness ∝ ρ² |
+| ~58–70.6 | FRONT VIEW · J | J bars rise 3.0 : 13.67 (×4.556), reassembly |
+| 70.6–~79 | SIDE VIEW · EQUAL TORQUE | F = 500 N arrows, torque arcs, load 0→1 at "fifty" |
+| ~79–~86 | MACRO solid / hollow lever | live readouts θ = 0.550° / 0.121° (true values) |
+| ~86–91.8 | TOP VIEW | helices (×20) |
+| 91.8–104 | SECTION VIEW · SHEAR STRESS | τ arrows on one scale, decals ∝ τ |
+| 104–~113 | END VIEW | Ø 24 vs Ø 40 mm |
+| ~113–118.4 | MACRO 4 mm wall | buckling/fatigue limits (words only) |
+| 118.4–137 | 360° ORBIT | "SAME MASS. 4.56× TORSIONAL STIFFNESS." (127.6–137) |
+| 137–150 | END CARD | like / subscribe / support + source (YouTube end-screen window) |
+
+## 6-part breakdown and progress
+| Part | Frames | Time (s) | Run (Helsinki) | Status | Render (frames · wall · s/frame) | File |
+|---|---|---|---|---|---|---|
+| 1 | 0–1499 | 0.000–24.983 | 21 Dec 00:13 | IN PROGRESS | — | parts/part1.mp4 |
+| 2 | 1500–2999 | 25.000–49.983 | 21 Dec 12:13 | TODO | | parts/part2.mp4 |
+| 3 | 3000–4499 | 50.000–74.983 | 22 Dec 00:13 | TODO | | parts/part3.mp4 |
+| 4 | 4500–5999 | 75.000–99.983 | 22 Dec 12:13 | TODO | | parts/part4.mp4 |
+| 5 | 6000–7499 | 100.000–124.983 | 23 Dec 00:13 | TODO | | parts/part5.mp4 |
+| 6 | 7500–8999 | 125.000–149.983 | 23 Dec 12:13 | TODO + audio mix, end card, concat, full QA, Metricool schedule | | parts/part6.mp4 |
+
+## Known issues to fix in later parts (stills checked 21 Dec 00:30)
+- 58–70 s: J bars barely visible behind the slices in the FRONT VIEW — move bars or raise the camera (affects only part 3).
+- ~84 s MACRO hollow lever: camera too close to the hub, confusing frame — re-aim (part 4).
+- ~114 s MACRO 4 mm wall: too close (frame is just a dark ring) — pull back to show wall thickness against the bore (part 5).
+- Next runs: re-render 4–6 stills of your own range first, then fix only times inside your range.
