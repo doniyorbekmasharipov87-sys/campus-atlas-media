@@ -29,6 +29,12 @@ if fal reports insufficient balance, skip paid generation and tell him once in o
   Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
   Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
 
+# OWNER 20 Dec 2026 ~03:45 — voice, NO music (reference channels have voice but no music)
+- New Instagram + YouTube videos: NO music bed. Clear voice only + a few very quiet, soft sound effects tied to motion
+  (whoosh on a turn, soft ping on the reveal, click when a piece snaps; ≈ −24 dB under the voice, never constant).
+- Voice must carry the video: calm, clear, natural pauses; silence between lines is fine. loudnorm I=−14 stays.
+- Measure vs the earlier music-bed videos (avg watch time / skip rate / subs per 1 000 views, same age, ≥10 posts).
+
 # STYLE TEST "Glow 3D + Impossible claim" (owner's reference screenshots 20 Dec 2026 03:36–03:38: Trivial @TrivialMathQED,
 # Night Wire Math, calculusphile, Red The Math) — TEST alongside the bright-cover rule, not instead of it
 What their numbers show (views from the owner's screenshots; best-of lists, so treat as hints, not proof):
