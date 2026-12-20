@@ -83,7 +83,8 @@ def countdown(d, t, marks, cx=900, cy=1145, acc=RED):
             d.arc([cx - 70, cy - 70, cx + 70, cy + 70], -90, -90 + 360 * (1 - u), fill=acc, width=14)
             ctext(d, cy - 50, str(n), font("Bold", 90), INK, x=cx)
 
-def render(frame, words, wd, name, pings, still_times, base=146.83, music_vol=0.3, crf=21):
+def render(frame, words, wd, name, pings, still_times, base=146.83, music_vol=0.3, crf=21, pad_level=0.035):
+    """pad_level=0 -> no music bed, only the soft pings (owner 20 Dec: voice, NO music; SFX ~-24 dB under the voice)."""
     out = f"{wd}/{name}.mp4"; dur = words.dur
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{wd}/voice.mp3", "-af", f"atempo={words.speed}", f"{wd}/voice_fast.wav"], check=True)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -91,7 +92,7 @@ def render(frame, words, wd, name, pings, still_times, base=146.83, music_vol=0.
     for k in range(int(dur * FPS)):
         p.stdin.write(frame(k / FPS).convert("RGB").tobytes())
     p.stdin.close(); p.wait()
-    music = synth(dur, pings, base=base, pad_level=0.035, path=f"{wd}/music.wav")
+    music = synth(dur, pings, base=base, pad_level=pad_level, path=f"{wd}/music.wav")
     L = int(words.lead * 1000)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{wd}/v.mp4", "-i", f"{wd}/voice_fast.wav", "-i", music, "-filter_complex",
                     f"[1:a]adelay={L}|{L}[v];[2:a]volume={music_vol}[m];[v][m]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]",
