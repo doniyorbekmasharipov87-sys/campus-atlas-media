@@ -523,3 +523,9 @@ December count (published / queued, Metricool): IG 27 / 1 · YouTube 22 / 2 · T
 Since 18:21: PUBLISHED IG 19:23 slinky https://www.instagram.com/reel/DhLblLiynY5/ · YT 20:07 gear train https://www.youtube.com/shorts/7vQa1W3tAO4 . Pending: IG 21:12 cocoa · YT 21:37 64=65 · YT 22:23 drop race. No ERROR, no disconnected network (Metricool 19 Dec 18:00 → 22 Dec; 13 posts).
 20 Dec targets met (IG 4 · YT 5 incl. queue) → no new video this sync.
 Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Monitor 2026-12-20 22:10 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 19 Dec 20:00 → 22 Dec 10:30: 11 posts, 10 PUBLISHED, 1 pending, 0 ERROR, 0 drafts, no disconnected network.
+Since 20:21: PUBLISHED IG 21:12 cocoa mugs https://www.instagram.com/reel/DhLoDmDoB98/ · YT 21:37 64=65 https://www.youtube.com/shorts/LE6kXlmOV9U . Pending: YT 22:23 drop-race test (id 477143961).
+20 Dec published: IG 09:52 https://www.instagram.com/reel/DhKaQ7zK5hJ/ · 18:01 https://www.instagram.com/reel/DhLS5hbh_wf/ · 19:23 https://www.instagram.com/reel/DhLblLiynY5/ · 21:12 https://www.instagram.com/reel/DhLoDmDoB98/ ; YT 10:24 https://www.youtube.com/shorts/EegjnHoxcbk · 18:01 https://www.youtube.com/shorts/PdQKEekwr6w · 20:07 https://www.youtube.com/shorts/7vQa1W3tAO4 · 21:37 https://www.youtube.com/shorts/LE6kXlmOV9U (+ 22:23 pending).
+EMPTY SLOTS (next 36 h, nothing in Metricool yet): 21 Dec IG 08:12 · YT 10:12 · IG 19:12 · YT 19:27 — topics claimed in PLANNED.md (status PLANNED); the creation tasks fill them. Monitor made no video.

@@ -434,3 +434,9 @@ Action: none — today's queue already IG 4 / YT 5.
 2 h: YT 18:01 tautochrone / IG 18:01 gingerbread (~2.3 h) — Metricool still has no 20 Dec IG reel rows (read ~20:25) and YT video metrics are N/A → N/A, not zero.
 24 h: IG 19 Dec 19:15 sticks (~25 h) 1 255 · 12.0 s · skip 31.0 % · reach 1 024 · 14 likes · 0 saves; 21:20 coin stacks (~23 h) 143 · 8.9 s · skip 50.8 %; cookie tins 1 422 · 15.0 s · skip 31.6 % — unchanged since 08:21 (Metricool not refreshed). TikTok/YT 19 Dec evening: no new rows. No new data → no new rule (sample small).
 Action: none — queue already IG 4 / YT 5 today.
+
+## 2026-12-20 22:10 — monitor
+2 h: YT 20:07 gear train (~2 h) → YT video metrics N/A in Metricool; IG 19:23 slinky (~2.8 h) / 21:12 cocoa (~1 h) → Metricool still has no 20 Dec IG reel rows (read ~22:12) → N/A, not zero.
+24 h: IG 19 Dec 21:20 coin stacks (~25 h) 143 views · 8.9 s · skip 50.8 % · reach 120 · 0 likes/shares/saves (same-age: tins 1 422 · 15.0 s · 31.6 %; sticks 1 255 · 12.0 s · 31.0 %). YT 19 Dec 20:47 Strong Shapes #1: N/A.
+72 h: IG 17 Dec 21:26 reel DhD7ORbsJ-r (~72.5 h) 1 243 · 22.2 s avg · skip 31.8 % · reach 1 042 · 11 likes; 17 Dec 19:40 DhDvJ7zhje8 (~74.5 h) 133 · 8.8 s · skip 50.4 %. Same-age 17 Dec set (n=4): 133–1 374 views, bimodal — skip ≤ 39 % → ~1.2–1.4k, skip ≥ 50 % → ~130–190. Subscribers per post: not available in Metricool (N/A).
+Sample small (n≈10 IG reels, 0 YT per-video rows) → no new rule; the skip-rate split (≈31 % vs ≈51 %) keeps holding.
