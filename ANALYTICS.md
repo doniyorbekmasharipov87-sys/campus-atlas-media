@@ -406,3 +406,7 @@ IG reels 19 Dec: 10:15 cookie tins (~22 h) 1 422 views · 15.0 s avg · skip 31.
 TikTok 19 Dec: 09:55 tax return (~22 h) 328 · 3 s · 2 saves · 8 likes; 13:10 library card (~19 h) 215 · 2 s; 16:25 two jobs (first no-greeting) (~16 h) 183 · 3 s · 1 save; 19:50 City Museum (~12 h) 61 · 1 s. For You 95–97 %. No-greeting test not better yet (n=2, younger ages) — TikTok creation is paused anyway.
 YouTube: Metricool video metrics deprecated → N/A.
 Action now: 20 Dec IG = festive object TRAP QUIZ (gift boxes, wrap), YT = Gear Puzzles #2 (concrete objects). Avoid abstract-statistics topics on IG covers.
+
+## 2026-12-20 10:21 — sync
+2 h: IG 09:52 gift wrap (~0.5 h) and YT 10:24 (pending) too young → next sync. 24 h (Metricool read ~10:35): IG 19 Dec cookie tins 1 422 views · 15.0 s · skip 31.6 % · reach 1 127 · 1 save · 0 shares; sticks 1 255 · 12.0 s · skip 31.0 %; coin stacks 143 · 8.9 s · skip 50.8 % — unchanged since 08:21 (plateau / no refresh). YT video metrics: N/A (Metricool deprecated). No new rule.
+Action: today's IG adds a second festive physical-object trap (gingerbread tins, money angle with a real-life tip); YT starts the glow-3D "impossible claim" test (64 = 65?) at 13:07 — compare at 24 h/72 h with Gear Puzzles #2 (10:24, bright) via owner's Studio numbers.
