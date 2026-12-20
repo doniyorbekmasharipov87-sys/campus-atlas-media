@@ -443,3 +443,11 @@ December count (published / queued, Metricool): IG 24 / 0 · YouTube 19 / 0 · T
 Since 04:21: no new publications. No ERROR, no disconnected network (Metricool 19 Dec 04:00 → 21 Dec; 11 posts, all PUBLISHED; nothing queued for 20 Dec yet — the 05:47 daily run has not pushed/scheduled at this time).
 Analytics: no post is ~2 h or ~24 h old now (last post 21:20; next 24 h reads from 20 Dec ~09:55) → no ANALYTICS entry.
 Before 07:00 → no new video. Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Sync 2026-12-20 08:21 (Helsinki)
+December count (published / queued, Metricool): IG 24 / 1 · YouTube 19 / 1 · TikTok 14 / 0. Still to make for 50 (queue counted): IG 25 · YT 30 (TikTok creation paused by owner 19 Dec ~20:30).
+Since 06:21: no new publications. No ERROR, no disconnected network (Metricool 19 Dec 06:00 → 22 Dec; 11 posts, all PUBLISHED). The 05:47 daily run had queued nothing for 20 Dec and pushed nothing by 08:21 → this sync made the first two 20 Dec videos (weekend-morning slots, test week 2).
+| 2026-12-20 09:52 | Instagram | XMAS TRAP QUIZ: gift wrap — cube 4×4×4 vs flat 8×4×2, both 64 cubes; 96 vs 112 squares → B (+16); real-life line "closer to a cube = less paper" (cover=colourful-object gift boxes, 700 ms; 33.5 s; free Edge voice, NO music bed (owner 20 Dec 03:45), soft pings only; outro variant C "Like + Follow"; new template t_tq_wrap; AI label on) — scheduled id 476679963 | 2026-12-20_tq_gift_wrap.mp4 |
+| 2026-12-20 10:24 | YouTube | Gear Puzzles #2: three gears all touching — yellow ↻ → blue ↺ → red ↻ but yellow wants red ↺ → C: jams (odd ring locks; 21 teeth each, teeth meshed in the drawing) (cover=colourful-object gears, 700 ms; 24.0 s; free Edge voice, no music; outro variant A "new puzzle every day, subscribe"; new template t_gp_ring; AI label on; after the 10:00 YT quota reset) — scheduled id 476679974 | 2026-12-20_gp2_gear_ring.mp4 |
+20 Dec targets left after this sync: IG 2 · YT 2–3 (TikTok paused).
+Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.

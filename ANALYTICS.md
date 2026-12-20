@@ -398,3 +398,11 @@ Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in 
 
 ## 2026-12-20 ~04:00 — reference recording #1 (owner: calculusphile Shorts, 2:51 screen recording, analyze_ref.py)
 150 wpm · speech 75 % · first word 0.0 s · no music (gap level −40 dBFS vs speech −20) · −17.7 LUFS · 4 cuts in 171 s (= one continuous scene per Short) · pauses 0.7–1.0 s after key questions. Our Gear Puzzles #1 for comparison: 166 wpm, 65 % speech, music bed at −24 dBFS, 0 pauses ≥0.6 s. Takeaways → PLAYBOOK "Reference lesson #1".
+
+## 2026-12-20 08:21 — sync (Metricool refreshed 19 Dec IG/TikTok rows; timestamps in UTC, ages from Helsinki publish time)
+IG reels 19 Dec: 10:15 cookie tins (~22 h) 1 422 views · 15.0 s avg · skip 31.6 % · reach 1 127 · 18 likes · 1 save — best IG reel so far (rope 18 Dec at ~24 h: 612 · skip 36.0 %).
+19:15 six candy sticks (~13 h) 1 255 · 12.0 s · skip 31.0 % · 14 likes. 21:20 mean/median coin stacks (~11 h) 143 · 8.9 s · skip 50.8 %.
+→ Same-day pattern (n=3): festive physical-object TRAP QUIZ (tins, sticks) ≈ 9× the abstract number one (coin stacks/statistics); skip rate 31 % vs 51 %. Weekend-morning IG slot (10:15) is the best so far but n=1 per weekend → keep testing (today 09:52).
+TikTok 19 Dec: 09:55 tax return (~22 h) 328 · 3 s · 2 saves · 8 likes; 13:10 library card (~19 h) 215 · 2 s; 16:25 two jobs (first no-greeting) (~16 h) 183 · 3 s · 1 save; 19:50 City Museum (~12 h) 61 · 1 s. For You 95–97 %. No-greeting test not better yet (n=2, younger ages) — TikTok creation is paused anyway.
+YouTube: Metricool video metrics deprecated → N/A.
+Action now: 20 Dec IG = festive object TRAP QUIZ (gift boxes, wrap), YT = Gear Puzzles #2 (concrete objects). Avoid abstract-statistics topics on IG covers.
