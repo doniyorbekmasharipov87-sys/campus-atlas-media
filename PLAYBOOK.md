@@ -331,6 +331,15 @@ Apply to our IG/YT videos:
 6. TEST: deep explainers 45–60 s (1 every second day on YT, alternate IG) vs our 15–22 s shorts; compare saves and subs per
    1 000 views at 24 h/72 h. Their long one got many saves — saves may matter more than raw views for followers.
 
+## Useful for everyone (owner 20 Dec ~04:15: "obunachilarga foydali tarafini top, oddiy odam ham ko'rishi mumkin")
+Every IG/YT video must give an ordinary viewer (no maths) a reason to watch AND something useful to keep:
+- Start from an everyday thing (phone, money, shop, food, sport, travel, weather), not from a formula.
+- Plain words first; the formula only appears as a picture of what was already said.
+- One "where you meet this in real life" line before the outro, e.g. "that's how your phone's GPS finds you",
+  "that's why a 'buy 3' deal can cost you more", "this is why bridges use triangles". Must be a true, checked fact.
+- The beauty (glow, colour, motion) keeps them watching; the useful line makes them save/share/follow.
+- Quick test before publishing: could my neighbour who hated maths at school explain the point to a friend afterwards?
+
 ## Design spec "night glow" (owner 20 Dec ~04:10: "dizayn, kadr, grafik va fonga e'tibor ber") — use studio/glowkit.py
 Measured on the reference frames: background PURE black #000 (only a very faint #090b0b grid on 3D scenes), no gradients
 behind the object; all colour lives in the object. Apply to Glow-3D / long-explainer videos:
