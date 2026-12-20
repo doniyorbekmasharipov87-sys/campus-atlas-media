@@ -437,3 +437,9 @@ December count (published / queued, Metricool): IG 24 / 0 · YouTube 19 / 0 · T
 Since 02:21: no new publications. No ERROR, no disconnected network (Metricool 19 Dec 02:00 → 21 Dec; 11 posts, all PUBLISHED; nothing queued for 20 Dec → the 05:47 daily run fills 20 Dec).
 Analytics: no post is ~2 h or ~24 h old now (last post 21:20; next 24 h reads from 20 Dec ~09:55) → no ANALYTICS entry.
 Night (23:00–07:00) → no new video. Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Sync 2026-12-20 06:21 (Helsinki) — night, steps 1–3 only
+December count (published / queued, Metricool): IG 24 / 0 · YouTube 19 / 0 · TikTok 14 / 0. Still to make for 50: IG 26 · YT 31 (TikTok creation paused by owner 19 Dec ~20:30).
+Since 04:21: no new publications. No ERROR, no disconnected network (Metricool 19 Dec 04:00 → 21 Dec; 11 posts, all PUBLISHED; nothing queued for 20 Dec yet — the 05:47 daily run has not pushed/scheduled at this time).
+Analytics: no post is ~2 h or ~24 h old now (last post 21:20; next 24 h reads from 20 Dec ~09:55) → no ANALYTICS entry.
+Before 07:00 → no new video. Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
