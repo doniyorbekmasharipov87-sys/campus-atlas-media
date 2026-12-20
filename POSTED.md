@@ -504,9 +504,9 @@ Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
 ## Owner 20 Dec ~17:40 — "bugun zahiradagi videolarni yukla baholamasdan, ertadan boshlab baholanadi" (PLAYBOOK)
 Drafts un-drafted and moved to free evening slots (AI labels on), plus the unscheduled drop-race test:
 | 2026-12-20 18:01 | YouTube | Physics Puzzle #2 tautochrone (63/100, no filter today by owner order; owner 17:57 "18:00 dan boshlansin" → moved 18:17 → 18:01) — scheduled id 477158696 | 2026-12-20_pp2_tautochrone.mp4 |
-| 2026-12-20 18:43 | Instagram | gingerbread unit price (42/100, owner order) — scheduled id 477143545 | 2026-12-20_tq_gingerbread_unitprice.mp4 |
+| 2026-12-20 18:01 | Instagram | gingerbread unit price (42/100, owner order; owner 17:58 "18:00 dan, 43 emas" → moved 18:43 → 18:01) — scheduled id 477159667 | 2026-12-20_tq_gingerbread_unitprice.mp4 |
 | 2026-12-20 21:12 | Instagram | hot-cocoa mugs (40/100, owner order) — scheduled id 477143685 | 2026-12-20_tq_cocoa_mugs.mp4 |
 | 2026-12-20 21:37 | YouTube | GLOW-3D TEST #1 "64 = 65?" (60/100, owner order) — scheduled id 477143695 | 2026-12-20_glow_64_65.mp4 |
 | 2026-12-20 22:23 | YouTube | black-bg drop-frame test: roll-off 1 m/s vs drop from 1 m → land together, t = 0.45 s (not scored; owner order) — scheduled id 477143961 | 2026-12-20_df_drop_race_test.mp4 |
-20 Dec queue now: YT 18:01 · IG 18:43 · IG 19:23 slinky · YT 20:07 gear train · IG 21:12 · YT 21:37 · YT 22:23 → day total IG 4 · YT 5.
+20 Dec queue now: YT 18:01 · IG 18:01 · IG 19:23 slinky · YT 20:07 gear train · IG 21:12 · YT 21:37 · YT 22:23 → day total IG 4 · YT 5.
 Owner 20 Dec 17:57: declined the horizontal long-video idea for now ("yo'q"); Shorts/Reels only.
