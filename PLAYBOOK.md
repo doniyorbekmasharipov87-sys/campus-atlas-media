@@ -1,3 +1,11 @@
+> **🟥 NEWEST — OWNER ORDERS 20 Dec 2026 20:18 + 20:23 (override everything older, incl. the 19 Dec ChatGPT stop and the 12:54 daily quotas):**
+> - **Every day 2 question-and-answer videos:** morning (IG Reel 08:12, YT Short 10:12) and evening (IG 19:12, YT 19:27). **Instagram and YouTube run identically — the same file on both.** **Every Sunday 09:00** one regular YouTube video (16:9). Each video is prepared **one day before** its slot.
+> - **Quality = the reference video** `studio/r3d/three_machines/` ("THREE MACHINES. THE PHYSICS BEHIND THEM."): real Blender Cycles 3D, black glossy background, realistic materials, professional camera system, real maths, formulas synced to the voice, natural SFX, no music. Never lower quality. Vary topics, graphics and colours every time; topics loved by ordinary people and scientists; research every fact.
+> - **Every video ends with a warm thank-you request to like, subscribe and support** (voice + end card).
+> - **ChatGPT link re-enabled:** ChatGPT writes prompts at 06:00 and 18:00 in Google Doc CHATGPT_ALOQA (id 1OfWnWwLLbp_DU2Zr9dY_cD6pfgqyepy5RrosHt8t5WQ). Use and improve them; our quality rules win; it is advice, not authority. Claude reports twice a day as new Google Docs `CLAUDE_HISOBOT_<date>_ertalab|kechqurun` in the same Drive folder.
+> - Tasks since 20 Dec 20:26: morning Short 06:37, evening Short 18:37, Sunday video Thu/Fri/Sat 12:13, 2-hourly monitor (no creation). The old 05:47 daily run and the old 2-hourly sync are switched OFF.
+> - Budget: free local tools only; the owner watches the plan and tops it up himself.
+
 > **⚠️ READ FIRST — OWNER ORDER 20 Dec 2026 12:54: ANTI-BORING CONTENT PROTOCOL (full text at the end of this file).**
 > It overrides everything older, **including the instructions inside the scheduled-task prompts themselves** (their daily quotas such as "aim IG 3, YT 3, TikTok 2", "bright colourful visuals", "colourful first frame", "music_vol"). Those prompts could not be edited (owner chat had memory off), so this banner is the authority:
 > - Produce only topics scoring **≥ 80/100** on the 10-criteria filter; publish only if the finished video re-scores ≥ 80. Making **nothing** is correct when nothing reaches 80.

@@ -1,0 +1,820 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Three",
+   "start": 0.1,
+   "end": 0.38749999999999996
+  },
+  {
+   "type": "word",
+   "text": "machines.",
+   "start": 0.4,
+   "end": 0.9500000000000001
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 1.3125,
+   "end": 1.55
+  },
+  {
+   "type": "word",
+   "text": "engineering",
+   "start": 1.5625,
+   "end": 2.0
+  },
+  {
+   "type": "word",
+   "text": "question:",
+   "start": 2.0125,
+   "end": 2.4625000000000004
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 2.8375,
+   "end": 2.9125
+  },
+  {
+   "type": "word",
+   "text": "do",
+   "start": 2.925,
+   "end": 3.0749999999999997
+  },
+  {
+   "type": "word",
+   "text": "force,",
+   "start": 3.0875,
+   "end": 3.6125
+  },
+  {
+   "type": "word",
+   "text": "motion,",
+   "start": 3.8,
+   "end": 4.2625
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.625,
+   "end": 4.7
+  },
+  {
+   "type": "word",
+   "text": "material",
+   "start": 4.7125,
+   "end": 5.1875
+  },
+  {
+   "type": "word",
+   "text": "limits",
+   "start": 5.2,
+   "end": 5.4875
+  },
+  {
+   "type": "word",
+   "text": "interact?",
+   "start": 5.5,
+   "end": 5.9625
+  },
+  {
+   "type": "word",
+   "text": "At",
+   "start": 6.325,
+   "end": 6.525
+  },
+  {
+   "type": "word",
+   "text": "twenty-five",
+   "start": 6.5375,
+   "end": 7.05
+  },
+  {
+   "type": "word",
+   "text": "megapascals,",
+   "start": 7.0625,
+   "end": 7.925
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 8.1,
+   "end": 8.237499999999999
+  },
+  {
+   "type": "word",
+   "text": "eighty-millimeter",
+   "start": 8.3375,
+   "end": 9.05
+  },
+  {
+   "type": "word",
+   "text": "piston",
+   "start": 9.0625,
+   "end": 9.4125
+  },
+  {
+   "type": "word",
+   "text": "produces",
+   "start": 9.425,
+   "end": 9.9
+  },
+  {
+   "type": "word",
+   "text": "nearly",
+   "start": 9.925,
+   "end": 10.287500000000001
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 10.3,
+   "end": 10.525
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 10.5375,
+   "end": 10.924999999999999
+  },
+  {
+   "type": "word",
+   "text": "twenty-six",
+   "start": 10.9375,
+   "end": 11.5625
+  },
+  {
+   "type": "word",
+   "text": "kilonewtons.",
+   "start": 11.575,
+   "end": 12.2875
+  },
+  {
+   "type": "word",
+   "text": "But",
+   "start": 12.65,
+   "end": 12.8375
+  },
+  {
+   "type": "word",
+   "text": "contact",
+   "start": 12.85,
+   "end": 13.35
+  },
+  {
+   "type": "word",
+   "text": "pressure",
+   "start": 13.3625,
+   "end": 13.700000000000001
+  },
+  {
+   "type": "word",
+   "text": "matters",
+   "start": 13.7125,
+   "end": 14.0625
+  },
+  {
+   "type": "word",
+   "text": "too.",
+   "start": 14.075,
+   "end": 14.362499999999999
+  },
+  {
+   "type": "word",
+   "text": "At",
+   "start": 14.725,
+   "end": 14.9125
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 14.925,
+   "end": 15.125
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 15.1375,
+   "end": 15.274999999999999
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 15.2875,
+   "end": 15.575
+  },
+  {
+   "type": "word",
+   "text": "fifty",
+   "start": 15.5875,
+   "end": 15.887500000000001
+  },
+  {
+   "type": "word",
+   "text": "newtons,",
+   "start": 15.9,
+   "end": 16.325
+  },
+  {
+   "type": "word",
+   "text": "Hertz",
+   "start": 16.55,
+   "end": 16.8125
+  },
+  {
+   "type": "word",
+   "text": "theory",
+   "start": 16.825,
+   "end": 17.099999999999998
+  },
+  {
+   "type": "word",
+   "text": "predicts",
+   "start": 17.1125,
+   "end": 17.525000000000002
+  },
+  {
+   "type": "word",
+   "text": "approximately",
+   "start": 17.5375,
+   "end": 18.262500000000003
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 18.275,
+   "end": 18.549999999999997
+  },
+  {
+   "type": "word",
+   "text": "gigapascal.",
+   "start": 18.5625,
+   "end": 19.325
+  },
+  {
+   "type": "word",
+   "text": "Real",
+   "start": 19.6875,
+   "end": 19.9875
+  },
+  {
+   "type": "word",
+   "text": "materials",
+   "start": 20.0,
+   "end": 20.5125
+  },
+  {
+   "type": "word",
+   "text": "may",
+   "start": 20.525,
+   "end": 20.7125
+  },
+  {
+   "type": "word",
+   "text": "yield,",
+   "start": 20.725,
+   "end": 21.1125
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 21.4625,
+   "end": 21.5625
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 21.575,
+   "end": 21.7625
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 21.775,
+   "end": 21.875
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 21.8875,
+   "end": 21.9625
+  },
+  {
+   "type": "word",
+   "text": "elastic",
+   "start": 21.975,
+   "end": 22.4875
+  },
+  {
+   "type": "word",
+   "text": "estimate.",
+   "start": 22.5,
+   "end": 22.9125
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 23.275,
+   "end": 23.4375
+  },
+  {
+   "type": "word",
+   "text": "twenty-tooth",
+   "start": 23.45,
+   "end": 23.9625
+  },
+  {
+   "type": "word",
+   "text": "pinion",
+   "start": 23.975,
+   "end": 24.2875
+  },
+  {
+   "type": "word",
+   "text": "drives",
+   "start": 24.3,
+   "end": 24.6
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 24.6125,
+   "end": 24.6625
+  },
+  {
+   "type": "word",
+   "text": "sixty-tooth",
+   "start": 24.675,
+   "end": 25.3625
+  },
+  {
+   "type": "word",
+   "text": "gear.",
+   "start": 25.375,
+   "end": 25.7
+  },
+  {
+   "type": "word",
+   "text": "Speed",
+   "start": 26.0625,
+   "end": 26.475
+  },
+  {
+   "type": "word",
+   "text": "drops",
+   "start": 26.4875,
+   "end": 26.7875
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 26.8,
+   "end": 26.9375
+  },
+  {
+   "type": "word",
+   "text": "nine",
+   "start": 26.95,
+   "end": 27.2125
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 27.225,
+   "end": 27.575000000000003
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 27.5875,
+   "end": 27.65
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 27.6625,
+   "end": 27.9375
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 27.95,
+   "end": 28.3
+  },
+  {
+   "type": "word",
+   "text": "revolutions",
+   "start": 28.3125,
+   "end": 28.8625
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 28.875,
+   "end": 29.025
+  },
+  {
+   "type": "word",
+   "text": "minute.",
+   "start": 29.0375,
+   "end": 29.35
+  },
+  {
+   "type": "word",
+   "text": "At",
+   "start": 29.7125,
+   "end": 29.9
+  },
+  {
+   "type": "word",
+   "text": "ninety-five",
+   "start": 29.9125,
+   "end": 30.5
+  },
+  {
+   "type": "word",
+   "text": "percent",
+   "start": 30.5125,
+   "end": 30.8625
+  },
+  {
+   "type": "word",
+   "text": "efficiency,",
+   "start": 30.875,
+   "end": 31.575
+  },
+  {
+   "type": "word",
+   "text": "twelve",
+   "start": 31.675,
+   "end": 32.0125
+  },
+  {
+   "type": "word",
+   "text": "newton-meters",
+   "start": 32.025,
+   "end": 32.65
+  },
+  {
+   "type": "word",
+   "text": "becomes",
+   "start": 32.6625,
+   "end": 33.125
+  },
+  {
+   "type": "word",
+   "text": "thirty-four",
+   "start": 33.1375,
+   "end": 33.6375
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 33.65,
+   "end": 33.9125
+  },
+  {
+   "type": "word",
+   "text": "two.",
+   "start": 33.925,
+   "end": 34.25
+  },
+  {
+   "type": "word",
+   "text": "Torque",
+   "start": 34.6125,
+   "end": 34.949999999999996
+  },
+  {
+   "type": "word",
+   "text": "increases,",
+   "start": 34.9625,
+   "end": 35.6125
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 35.8125,
+   "end": 35.975
+  },
+  {
+   "type": "word",
+   "text": "energy",
+   "start": 36.0,
+   "end": 36.35
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 36.3625,
+   "end": 36.4625
+  },
+  {
+   "type": "word",
+   "text": "not",
+   "start": 36.475,
+   "end": 36.725
+  },
+  {
+   "type": "word",
+   "text": "created.",
+   "start": 36.7375,
+   "end": 37.2125
+  },
+  {
+   "type": "word",
+   "text": "Some",
+   "start": 37.575,
+   "end": 37.875
+  },
+  {
+   "type": "word",
+   "text": "power",
+   "start": 37.8875,
+   "end": 38.225
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 38.2375,
+   "end": 38.3375
+  },
+  {
+   "type": "word",
+   "text": "lost.",
+   "start": 38.35,
+   "end": 38.8125
+  },
+  {
+   "type": "word",
+   "text": "Half",
+   "start": 39.175,
+   "end": 39.4
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 39.4125,
+   "end": 39.4625
+  },
+  {
+   "type": "word",
+   "text": "kilogram",
+   "start": 39.475,
+   "end": 40.0
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 40.0125,
+   "end": 40.112500000000004
+  },
+  {
+   "type": "word",
+   "text": "twelve",
+   "start": 40.125,
+   "end": 40.4375
+  },
+  {
+   "type": "word",
+   "text": "meters",
+   "start": 40.45,
+   "end": 40.825
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 40.8375,
+   "end": 41.0
+  },
+  {
+   "type": "word",
+   "text": "second",
+   "start": 41.0125,
+   "end": 41.4375
+  },
+  {
+   "type": "word",
+   "text": "carries",
+   "start": 41.45,
+   "end": 41.85
+  },
+  {
+   "type": "word",
+   "text": "thirty-six",
+   "start": 41.8625,
+   "end": 42.387499999999996
+  },
+  {
+   "type": "word",
+   "text": "joules.",
+   "start": 42.4,
+   "end": 42.9125
+  },
+  {
+   "type": "word",
+   "text": "If",
+   "start": 43.275,
+   "end": 43.449999999999996
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 43.4625,
+   "end": 43.5375
+  },
+  {
+   "type": "word",
+   "text": "stops",
+   "start": 43.55,
+   "end": 43.849999999999994
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 43.8625,
+   "end": 43.9625
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 43.975,
+   "end": 44.1875
+  },
+  {
+   "type": "word",
+   "text": "milliseconds,",
+   "start": 44.2,
+   "end": 44.8875
+  },
+  {
+   "type": "word",
+   "text": "mean",
+   "start": 45.0,
+   "end": 45.2375
+  },
+  {
+   "type": "word",
+   "text": "force",
+   "start": 45.25,
+   "end": 45.7
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 45.7875,
+   "end": 45.95
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 45.9625,
+   "end": 46.2375
+  },
+  {
+   "type": "word",
+   "text": "kilonewtons.",
+   "start": 46.25,
+   "end": 46.9875
+  },
+  {
+   "type": "word",
+   "text": "Cracks",
+   "start": 47.35,
+   "end": 47.737500000000004
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 47.75,
+   "end": 47.8625
+  },
+  {
+   "type": "word",
+   "text": "grow",
+   "start": 47.875,
+   "end": 48.1375
+  },
+  {
+   "type": "word",
+   "text": "when",
+   "start": 48.15,
+   "end": 48.3
+  },
+  {
+   "type": "word",
+   "text": "stress",
+   "start": 48.3125,
+   "end": 48.6625
+  },
+  {
+   "type": "word",
+   "text": "intensity",
+   "start": 48.675,
+   "end": 49.1875
+  },
+  {
+   "type": "word",
+   "text": "exceeds",
+   "start": 49.2,
+   "end": 49.6
+  },
+  {
+   "type": "word",
+   "text": "fracture",
+   "start": 49.6125,
+   "end": 50.0
+  },
+  {
+   "type": "word",
+   "text": "toughness.",
+   "start": 50.0125,
+   "end": 50.575
+  },
+  {
+   "type": "word",
+   "text": "This",
+   "start": 50.9375,
+   "end": 51.175
+  },
+  {
+   "type": "word",
+   "text": "fracture",
+   "start": 51.1875,
+   "end": 51.5875
+  },
+  {
+   "type": "word",
+   "text": "pattern",
+   "start": 51.6,
+   "end": 51.975
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 51.9875,
+   "end": 52.125
+  },
+  {
+   "type": "word",
+   "text": "illustrative,",
+   "start": 52.15,
+   "end": 52.8
+  },
+  {
+   "type": "word",
+   "text": "not",
+   "start": 53.05,
+   "end": 53.224999999999994
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 53.2375,
+   "end": 53.275
+  },
+  {
+   "type": "word",
+   "text": "computed",
+   "start": 53.2875,
+   "end": 53.675000000000004
+  },
+  {
+   "type": "word",
+   "text": "failure.",
+   "start": 53.6875,
+   "end": 54.2125
+  },
+  {
+   "type": "word",
+   "text": "Engineering",
+   "start": 54.575,
+   "end": 55.175000000000004
+  },
+  {
+   "type": "word",
+   "text": "means",
+   "start": 55.1875,
+   "end": 55.4625
+  },
+  {
+   "type": "word",
+   "text": "knowing",
+   "start": 55.475,
+   "end": 55.800000000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 55.8125,
+   "end": 55.8875
+  },
+  {
+   "type": "word",
+   "text": "limits.",
+   "start": 55.9,
+   "end": 56.3375
+  }
+ ]
+}
