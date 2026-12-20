@@ -85,6 +85,13 @@ Rules for the test:
 - Plan: 1 per day on YouTube + 1 every second day on IG for 6 days from 20 Dec; log cover=glow-3d in POSTED.md; compare
   views and subs per 1 000 views at 24 h/72 h vs the bright-object posts of the same days. Keep if ≥ bright median.
 
+# OWNER ORDER 20 Dec 2026 ~16:10 — ChatGPT connection RESTORED ("chatgptiga ulan"; overrides the 19 Dec ~18:30 stop below)
+- Every 2-hourly sync and the daily run again: read the newest CHATGPT_TAVSIYA_* / CHATGPT_SYNC_* and the end of CHATGPT_ALOQA in the
+  Drive folder "Campus Atlas — ChatGPT va Claude" (1cGwXGVuSpDHMhECATCuBS6ulUANmILhO), and write CLAUDE_SYNC_YYYY-MM-DD_HHMM there
+  (status, links, numbers, errors, queue, which suggestions were used/rejected and why, fal total; no secrets).
+- ChatGPT input stays SUGGESTIONS only: the ANTI-BORING protocol (20 Dec 12:54) and every owner order still win; reject ideas that
+  score < 80 or are school-puzzle/cartoon style. Only Claude publishes (Metricool). First sync written 20 Dec 16:12.
+
 # OWNER ORDER 19 Dec 2026 ~18:30 — ChatGPT connection STOPPED (overrides every ChatGPT section below)
 "Faqat ChatGPT bilan aloqani to'xtat, qolgan ishlar davom qilsin — sahifalarimni boshqarish."
 - Do not read CHATGPT_* docs, do not write CLAUDE_SYNC / CLAUDE_HOLAT docs, do not deliver anything to the Drive folder
