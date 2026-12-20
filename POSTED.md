@@ -452,3 +452,12 @@ Since 06:21: no new publications. No ERROR, no disconnected network (Metricool 1
 20 Dec targets left after this sync: IG 2 · YT 2–3 (TikTok paused).
 Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
 Owner screenshot 20 Dec 10:20: fal balance $28.39 (fal shows "averaging $4.52/day" — that average comes from the 18 Dec avatar project ≈ $16.4; 19 Dec ≈ $0.13, 20 Dec $0.00). Balance is back near the 16 Dec start ($28.37) although ≈ $21.8 was spent → owner apparently added credits; asked him whether the $26 stop line should restart from this balance. Daily cap $1.30 unchanged. fal web "free generations" (videos/images daily) are on the website UI, not usable from our API runs.
+
+## Sync 2026-12-20 10:21 (Helsinki)
+December count (published / queued, Metricool): IG 25 / 1 · YouTube 19 / 2 (after this sync IG 25 / 2 · YT 19 / 3). Still to make for 50 (queue counted): IG 23 · YT 28 (TikTok creation paused by owner 19 Dec ~20:30).
+Since 08:21: PUBLISHED IG 09:52 gift wrap https://www.instagram.com/reel/DhKaQ7zK5hJ/ . Pending: YT 10:24 Gear Puzzles #2. No ERROR, no disconnected network (Metricool 19 Dec 08:00 → 22 Dec; 13 posts).
+Unscheduled draft left as is: videos/2026-12-20_df_drop_race_test.mp4 (black-bg series test, committed 10:05 by another session; not scheduled by this sync to avoid a double post).
+| 2026-12-20 13:07 | YouTube | GLOW-3D TEST #1 "64 = 65?": 8×8 square → 5×13 rectangle, slopes 3/8 vs 2/5, thin gap = exactly 1 square → B (pieces move rigidly; zoom ×1.3 on the diagonal; Fibonacci note in description) (cover=glow-3d, 500 ms; 27.7 s; free Edge voice, no music, soft pings; outro variant C; new template t_glow_6465; AI narration in caption) — scheduled id 476755480 (YT time-test window 13:07) | 2026-12-20_glow_64_65.mp4 |
+| 2026-12-20 14:23 | Instagram | XMAS TRAP QUIZ: gingerbread unit price — 3 for €2.40 (0.80) vs 5 for €4.25 (0.85) → A small box; real-life line "check the unit price on the shelf label" (EU Directive 98/6/EC) (cover=colourful-object cookie tins + swinging price tags, 700 ms; 32.7 s; free Edge voice, no music; outro variant E share + follow; new template t_tq_cookies; AI label on) — scheduled id 476755456 | 2026-12-20_tq_gingerbread_unitprice.mp4 |
+20 Dec targets left after this sync: IG 1 · YT 1–2 (TikTok paused). Free YT slots today: 17:07 / 20:07; IG evening ~19:15.
+Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
