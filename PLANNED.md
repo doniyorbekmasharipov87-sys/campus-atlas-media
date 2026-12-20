@@ -1,0 +1,9 @@
+# PLANNED — topic claims (master instruction 20 Dec 2026)
+Each creation run adds ONE line here (date, slot, page, topic, palette) and pushes it BEFORE rendering, so parallel runs never take the same topic. Status: PLANNED → RENDERED → VALIDATED → SCHEDULED → PUBLISHED / BLOCKED.
+
+| Slot (Helsinki) | Page | Topic | Palette | Status |
+|---|---|---|---|---|
+| 2026-12-21 08:12 | Instagram | Tusi couple: a disk rolling inside a ring twice its size moves every rim point on a STRAIGHT line (R = 2r, x = 2r cos θ, y = 0; Gemini 20 Dec 21:06 check) | chrome ring + emerald disk + cyan trace | PLANNED |
+| 2026-12-21 10:12 | YouTube | Coin rotation paradox (1982 SAT): small disk rolling round one 3× its radius turns 4 times, not 3 (N = R/r + 1) | titanium + emerald, violet marker | PLANNED |
+| 2026-12-21 19:12 | Instagram | Gyroscope precession: a spinning wheel held at one end of its axle does not fall but circles (Ω = m g r / (I ω)) | steel + chrome, violet rim light | PLANNED |
+| 2026-12-21 19:27 | YouTube | Total internal reflection: light trapped inside a curved glass rod / water jet (critical angle sin θc = 1/n; glass n≈1.5 → 41.8°, water n≈1.33 → 48.8°) | glass + cyan beam on black | PLANNED |
