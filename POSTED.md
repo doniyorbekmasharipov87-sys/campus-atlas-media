@@ -510,3 +510,10 @@ Drafts un-drafted and moved to free evening slots (AI labels on), plus the unsch
 | 2026-12-20 22:23 | YouTube | black-bg drop-frame test: roll-off 1 m/s vs drop from 1 m → land together, t = 0.45 s (not scored; owner order) — scheduled id 477143961 | 2026-12-20_df_drop_race_test.mp4 |
 20 Dec queue now: YT 18:01 · IG 18:01 · IG 19:23 slinky · YT 20:07 gear train · IG 21:12 · YT 21:37 · YT 22:23 → day total IG 4 · YT 5.
 Owner 20 Dec 17:57: declined the horizontal long-video idea for now ("yo'q"); Shorts/Reels only.
+
+## Sync 2026-12-20 18:21 (Helsinki)
+December count (published / queued, Metricool): IG 26 / 2 · YouTube 21 / 3 · TikTok 14 / 0. Still to make for 50 (queue counted): IG 22 · YT 26 — secondary (protocol: publish only ≥ 80/100 from 21 Dec).
+Since 16:21: PUBLISHED YT 18:01 tautochrone https://www.youtube.com/shorts/PdQKEekwr6w · IG 18:01 gingerbread https://www.instagram.com/reel/DhLS5hbh_wf/ . Pending: IG 19:23 slinky · YT 20:07 gear train · IG 21:12 cocoa · YT 21:37 64=65 · YT 22:23 drop race. No ERROR, no disconnected network (Metricool 19 Dec 16:00 → 22 Dec; 15 posts).
+20 Dec day total after queue: IG 4 · YT 5 → targets met; no new video this sync (also no free render window before 21:00 under the protocol).
+ChatGPT docs: not read / no CLAUDE_SYNC written this run (scheduled-task order of 19 Dec keeps the link stopped for this task; reading was blocked).
+Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.

@@ -424,3 +424,8 @@ Action: per the ANTI-BORING protocol this sync makes at most one realistic-3D he
 2 h: no post is ~2 h old (last published YT 10:24 Gear Puzzles #2 ~6 h; next publication YT 20:07 gear train). IG 09:52 gift wrap (~6.5 h): Metricool still has no 20 Dec IG rows → N/A, not zero. YT video metrics: N/A in Metricool.
 24 h (read ~16:30): TikTok 19 Dec 16:25 two jobs (~24 h) 183 · 3 s avg · 1 save · 0 shares; tax return 328 · 3 s · 2 saves; library 215 · 2 s; City Museum 61 · 1 s. IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save; sticks 1 255 · 12.0 s · skip 31.0 %; coin stacks 143 · 8.9 s · skip 50.8 % — all unchanged since 08:21 (Metricool not refreshed). No new data → no new rule.
 Action: IG has only 1 post today (09:52) → this sync makes 1 realistic-3D hero for IG (falling slinky, real 50-coil simulation) if it re-scores ≥ 80.
+
+## 2026-12-20 18:21 — sync
+2 h: YT 18:01 tautochrone and IG 18:01 gingerbread are ~0.3 h old → next sync; IG 09:52 gift wrap (~8.5 h) and YT 10:24 Gear Puzzles #2: Metricool still has no 20 Dec IG rows; YT video metrics N/A → N/A, not zero.
+24 h (read ~18:25): IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save · 0 shares; sticks 1 255 · 12.0 s · skip 31.0 % · reach 1 024; coin stacks 143 · 8.9 s · skip 50.8 % — unchanged since 08:21 (Metricool not refreshed). TikTok 19 Dec rows unchanged (see 16:21). No new data → no new rule (sample small).
+Action: none — today's queue already IG 4 / YT 5.
