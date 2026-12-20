@@ -306,6 +306,13 @@ TikTok data rule (19 Dec): no greeting opener — the question/hook is the first
 ## YouTube metadata (19 Dec 2026 error)
 Never use "<" or ">" in YouTube titles or descriptions (API rejects them: "invalid video description"); write "more than / less than".
 
+## Reference videos from the owner (20 Dec 2026)
+The owner sends iPhone screen recordings (with sound) of videos he likes. Analyse with
+`python3 studio/analyze_ref.py <file> <scratchpad dir>` (pip install --break-system-packages faster-whisper first if missing):
+transcript with timestamps, first word time, words/min, pauses, cuts, loudness, music-under-voice estimate, frame sheets.
+Look at sheet_hook.jpg / sheet_all.jpg by eye. Write the takeaways (structure, pace, hook, sound) into PLAYBOOK/ANALYTICS;
+never copy their text, frames, voice or music. Don't commit their recordings to the repo.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
