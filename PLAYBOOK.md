@@ -331,6 +331,23 @@ Apply to our IG/YT videos:
 6. TEST: deep explainers 45–60 s (1 every second day on YT, alternate IG) vs our 15–22 s shorts; compare saves and subs per
    1 000 views at 24 h/72 h. Their long one got many saves — saves may matter more than raw views for followers.
 
+## Design spec "night glow" (owner 20 Dec ~04:10: "dizayn, kadr, grafik va fonga e'tibor ber") — use studio/glowkit.py
+Measured on the reference frames: background PURE black #000 (only a very faint #090b0b grid on 3D scenes), no gradients
+behind the object; all colour lives in the object. Apply to Glow-3D / long-explainer videos:
+- Background: #000 + optional faint perspective grid floor (#1c2226) + one thin grey floor line; faint mirror reflection
+  (≈20–28 %) of the object under the floor — gives depth for free.
+- Object: glossy cubes/blocks/surfaces with the brand gradient pink #FF5C8C → purple #AA6EFF → blue #5082FF →
+  teal #3CC8D2 → green #6ED76E (bottom→top or along the motion), lit top face, darker side face, thin specular edge.
+- Lines: thin cyan #56C4E6 curves/axes (2–3 px), dashed guide lines in red/gold; bloom (Gaussian glow) ONLY on the element
+  being talked about right now — the eye follows the glow.
+- Type: top beat chip = Inter Display Medium Italic ~46 px, white + one keyword in gold/cyan, y≈290; maths = LaTeX
+  Computer Modern (matplotlib mathtext "cm") 46–64 px, white with the unknown/answer in red or gold, y≈1300–1350;
+  tiny grey handle under it. Never more than 2 text elements on screen; nothing within 60 px of the sides.
+- Camera: one continuous scene; slow push-in / orbit; on-screen "zoom ×N" counter when zooming; numbers count up live.
+- Frame 0 = the most colourful state (finished object + red "?"), then rewind/build. Realistic 3D props (brass gears,
+  glass shell) only via own renders, never stock/AI footage of real brands.
+- Bright warm-gradient covers (FINAL RULES 17 Dec) stay for the other formats; this spec is for the Glow-3D test line.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
