@@ -29,6 +29,26 @@ if fal reports insufficient balance, skip paid generation and tell him once in o
   Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
   Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
 
+# OWNER 20 Dec 2026 ~10:00 — pasted summary (YouTube/IG review) — current context for all IG/YT work
+- Budget: 50 €/month hard limit; only local/free tools (Python, FFmpeg, Metricool). Publer: no access here -> Metricool only, never both.
+- Growth formats: sat24.uz-style trap questions + dropframelab-style visual physics/geometry simulations.
+- YT facts (21 Nov–18 Dec): 12 560 views, 100 % Shorts, 94 % from the Shorts feed, "stayed to watch" 46.9 % (loss is in the first 1–3 s);
+  audience UK 19.4 %, PH 7.9 %, US 6.6 %, AU 4.8 %, DE 4.6 %; 5 subs; YPP thresholds far away (500 subs + 3M Shorts views/90 d; 1 000 + 10M).
+- Shorts standard: start with motion/visual conflict at 0 s, no intro; a change (angle/zoom/highlight/new element) every 2–3 s; 15–22 s
+  (40–60 s only for multi-step topics); denser speech, light SFX on key moments; title ≤ 40–50 chars, a choice question or paradox, 1–2 hashtags.
+- First-frame templates to rotate: (1) freeze just before the result ("Who lands first?"), (2) big close-up mechanism + one question,
+  (3) paradox in one number ("30 → 60: average 45?").
+- Black-background look (#000, one big contrasting object centre, orange vs blue, ≤ 2–4 words): run it as a SERIES TEST (3–4 shorts,
+  template studio/t_df_droprace.py + glowkit) alongside the bright-gradient winners — not instead of them, because our same-age data
+  still shows bright object covers far ahead (IG tins 1 422 / sticks 1 255 vs dark covers 8–165).
+- Kill/keep rule (7 days, series of 3–4): stayed-to-watch < 50 % -> drop the format or change frame 0; 55–60 %+ -> make it a template and scale.
+  (Owner reads Studio; Metricool has no YT video metrics -> ask only if needed, never invent numbers.)
+- YT time test: weekly blocks in 3 windows around 13:00, 17:00, 20:00 Helsinki (post a few minutes off the hour, e.g. 13:07/17:07/20:07),
+  read at 24 h and 7 d after 4–5 shorts per window. Weekend-morning test (09:30–10:30) stays until 27 Dec.
+- IG: no restriction/shadow-ban; reach depends on the first 3 s, profile packaging (clear benefit in bio, consistent grid) and a short
+  question at the end; unique metadata on every post. IG AI personas end 18 Jan 2027 — does not affect us.
+- Long videos (5–10 min, 3–5 linked puzzles, new scenes, own narration) are for later monetisation; never stitch old Shorts unchanged.
+
 # OWNER 20 Dec 2026 ~03:45 — voice, NO music (reference channels have voice but no music)
 - New Instagram + YouTube videos: NO music bed. Clear voice only + a few very quiet, soft sound effects tied to motion
   (whoosh on a turn, soft ping on the reveal, click when a piece snaps; ≈ −24 dB under the voice, never constant).
