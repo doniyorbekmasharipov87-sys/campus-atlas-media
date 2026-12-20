@@ -489,3 +489,5 @@ Since 12:21: no new publications. No ERROR, no disconnected network (Metricool 1
 Scores (filter: surprise · first frame · curiosity · 3D · science · originality · motion · SFX · rewatch · clarity): before production 9·8·9·9·8·6·7·8·7·9 = 80; finished video 9·8·9·8·8·6·7·8·8·9 = 80 → publish (borderline; originality held back by the known Ganson concept).
 New: studio/r3d/scene_gear_train.py (scene + exact kinematics), studio/t_gear_train.py (compositor: beat chips, live counter pill, event-synced SFX, loudnorm). Render 447 frames ≈ 4.4 s/frame.
 20 Dec after this sync: IG 1 published (09:52) · YT 1 published + 1 queued (20:07). Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Owner 20 Dec ~16:10 — "chatgptiga ulan": ChatGPT link restored (PLAYBOOK). Read CHATGPT_ALOQA (to 16:00) + CHATGPT_TAVSIYA_2026-12-20 (its school-puzzle ideas rejected under the ANTI-BORING protocol); wrote CLAUDE_SYNC_2026-12-20_1612 (answers the 19 Dec YT quota/description errors: reposted 12:40 / 20:47).
