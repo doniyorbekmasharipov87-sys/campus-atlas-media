@@ -1,3 +1,11 @@
+> **⚠️ READ FIRST — OWNER ORDER 20 Dec 2026 12:54: ANTI-BORING CONTENT PROTOCOL (full text at the end of this file).**
+> It overrides everything older, **including the instructions inside the scheduled-task prompts themselves** (their daily quotas such as "aim IG 3, YT 3, TikTok 2", "bright colourful visuals", "colourful first frame", "music_vol"). Those prompts could not be edited (owner chat had memory off), so this banner is the authority:
+> - Produce only topics scoring **≥ 80/100** on the 10-criteria filter; publish only if the finished video re-scores ≥ 80. Making **nothing** is correct when nothing reaches 80.
+> - Realistic 3D (Blender Cycles, `studio/r3d/realkit.py`), black background, real metal/glass/water; **no cartoon design**.
+> - **No background music at all**; natural event-synced SFX (`studio/sfx.py`).
+> - Daily run: 1 realistic-3D hero video (+1 more only if ≥ 80). 2-hour sync: at most 1, only if ≥ 80 and it can finish before 21:00. December 50-video order is secondary.
+> - Never un-draft posts set to draft for scoring < 80. Never delete published videos. Budget ceiling €50/month (tighter caps still apply). Don't ask the owner for approvals.
+
 # Campus Atlas daily playbook
 
 ## Term of the arrangement (owner, 16 Dec 2026 22:00)
