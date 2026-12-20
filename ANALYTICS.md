@@ -414,3 +414,8 @@ Action: today's IG adds a second festive physical-object trap (gingerbread tins,
 ## 2026-12-20 12:21 — sync
 2 h: IG 09:52 gift wrap (~2.5 h) — Metricool has no 20 Dec IG rows yet → N/A, not zero; YT 10:24 Gear Puzzles #2 (~2 h) — YT video metrics N/A in Metricool. 24 h (read ~12:25): IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save; sticks 1 255 · 12.0 s · skip 31.0 %; coin stacks 143 · 8.9 s · skip 50.8 % — unchanged. TikTok 19 Dec: tax return 328 · 3 s · 2 saves; library 215 · 2 s; two jobs 183 · 3 s · 1 save; City Museum 61 · 1 s — unchanged. No new data → no new rule.
 Action: third IG today = festive physical-object trap again (hot-cocoa mugs, everyday "check the ml" tip) per the tins/sticks signal; YT stays at 3 today.
+
+## 2026-12-20 14:21 — sync
+2 h: no post is ~2 h old (last published YT 10:24 Gear Puzzles #2 ~4 h; the 13:07/14:23 posts were set to draft at 12:59). IG 09:52 gift wrap (~4.5 h): Metricool still has no 20 Dec IG rows → N/A, not zero. YT video metrics: N/A in Metricool.
+24 h (read ~14:30): IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save · 0 shares; sticks 1 255 · 12.0 s · skip 31.0 % · reach 1 024; coin stacks 143 · 8.9 s · skip 50.8 % — unchanged since 08:21 (Metricool not refreshed). No new data → no new rule.
+Action: per the ANTI-BORING protocol this sync makes at most one realistic-3D hero (Blender Cycles) that scores ≥ 80: "12 gears, 10¹² : 1" for YT 20:07.

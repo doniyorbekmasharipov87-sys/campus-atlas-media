@@ -481,3 +481,7 @@ Queue re-scored with the new 100-point filter and set to Metricool DRAFT (not de
 | YT 17:07 tautochrone (Physics Puzzle #2) | 8·5·8·4·8·6·5·3·7·9 = 63 | draft |
 | IG 19:12 cocoa mugs | 4·4·5·1·4·3·3·2·4·10 = 40 | draft |
 New tools: studio/r3d/realkit.py (Blender Cycles, 7.7 s/frame at 540×960 8 spp), studio/sfx.py (procedural natural SFX, no music).
+
+## Sync 2026-12-20 14:21 (Helsinki)
+December count (published / queued, Metricool): IG 25 / 0 · YouTube 20 / 0 · TikTok 14 / 0 (4 posts of 20 Dec set to draft by the owner chat at 12:59 under the ANTI-BORING protocol; not counted). Still to make for 50: IG 25 · YT 30 — secondary now (protocol: publish only ≥ 80/100).
+Since 12:21: no new publications. No ERROR, no disconnected network (Metricool 19 Dec 12:00 → 22 Dec; 15 posts: 11 PUBLISHED, 4 drafts).
