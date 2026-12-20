@@ -473,3 +473,11 @@ Since 10:21: PUBLISHED YT 10:24 Gear Puzzles #2 https://www.youtube.com/shorts/E
 | 2026-12-20 19:12 | Instagram | XMAS TRAP QUIZ: hot-cocoa mugs filled to the top — tall 6×12 cm vs wide 8×8 cm; r²h 108 vs 128 (×π ≈ 339 vs 402 ml) → B, ≈60 ml more; real-life line "check the millilitres, not the height" (cover=colourful-object mugs + steam/marshmallows, 700 ms; 34.6 s; free Edge Andrew voice, no music, soft pings; outro variant D small team + follow; new template t_tq_cocoa; AI label on) — scheduled id 476838221 | 2026-12-20_tq_cocoa_mugs.mp4 |
 20 Dec targets after this sync: IG 3/3 ✓ · YT 3/3 ✓ (10:24, 13:07, 17:07; 20:07 slot left free). Draft videos/2026-12-20_df_drop_race_test.mp4 still unscheduled (owner-chat draft; not touched to avoid a double post).
 Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Owner chat 20 Dec 12:54 — ANTI-BORING PROTOCOL (see PLAYBOOK)
+Queue re-scored with the new 100-point filter and set to Metricool DRAFT (not deleted; videos stay in repo):
+| YT 13:07 64=65 glow test | 7·6·8·4·7·4·5·3·7·9 = 60 | draft |
+| IG 14:23 gingerbread unit price | 4·4·5·1·5·4·3·2·4·10 = 42 | draft |
+| YT 17:07 tautochrone (Physics Puzzle #2) | 8·5·8·4·8·6·5·3·7·9 = 63 | draft |
+| IG 19:12 cocoa mugs | 4·4·5·1·4·3·3·2·4·10 = 40 | draft |
+New tools: studio/r3d/realkit.py (Blender Cycles, 7.7 s/frame at 540×960 8 spp), studio/sfx.py (procedural natural SFX, no music).
