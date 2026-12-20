@@ -395,3 +395,6 @@ Action: YT 4th short today 15:10 (Physics Puzzle #1 round trip, 17 s, answer in 
 ## 2026-12-19 22:21 — sync
 2 h read: YT 20:47 Strong Shapes #1 (~1.6 h) → YT video metrics deprecated → N/A. IG 19:15 sticks (~3 h), 21:20 mean/median (~1 h), TikTok 19:50 City Museum (~2.5 h): Metricool still returns no 19 Dec TikTok/IG rows (latest TikTok 18 Dec 17:35, IG 18 Dec 16:51 by Metricool timestamp) → N/A, not zero.
 24 h read (measured ~22:25): unchanged since 16:30 — TikTok 18 Dec 4 videos 216–271 views · 2–3 s avg · For You 95–98 %; IG 18 Dec rope 612 · 16.7 s · skip 36.0 %, Paper Bridge 132 · 6.1 s · skip 39.5 %, snowflake 140 · 9.8 s · skip 41.9 % · 1 save. Metricool has not refreshed TikTok/IG post insights for ~30 h; the 19 Dec reads (no-greeting TikTok test, IG xmas/data traps) move to the 20 Dec syncs. No new data → no new rule.
+
+## 2026-12-20 ~04:00 — reference recording #1 (owner: calculusphile Shorts, 2:51 screen recording, analyze_ref.py)
+150 wpm · speech 75 % · first word 0.0 s · no music (gap level −40 dBFS vs speech −20) · −17.7 LUFS · 4 cuts in 171 s (= one continuous scene per Short) · pauses 0.7–1.0 s after key questions. Our Gear Puzzles #1 for comparison: 166 wpm, 65 % speech, music bed at −24 dBFS, 0 pauses ≥0.6 s. Takeaways → PLAYBOOK "Reference lesson #1".

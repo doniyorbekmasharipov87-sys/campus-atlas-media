@@ -313,6 +313,24 @@ transcript with timestamps, first word time, words/min, pauses, cuts, loudness, 
 Look at sheet_hook.jpg / sheet_all.jpg by eye. Write the takeaways (structure, pace, hook, sound) into PLAYBOOK/ANALYTICS;
 never copy their text, frames, voice or music. Don't commit their recordings to the repo.
 
+## Reference lesson #1 — calculusphile screen recording (owner, 20 Dec 03:49; analysed with analyze_ref.py)
+Recording = 5 Shorts in a row (2^π ≈ 90 s; holomorphic; "Fibonacci gears"; reverse-digits ×9; cable/antenna). Measured:
+speech from 0.0 s, ~150 words/min, speech fills 75 %, NO music (gaps at room-tone level), loudness ≈ −18 LUFS,
+almost no hard cuts (one continuous scene per video, camera zooms "×8 → ×600 → ×130 000"). 2^π: 2.8k likes, 581 saves.
+Apply to our IG/YT videos:
+1. Frame 0 previews the payoff (the finished picture + "2^π ?" style question), then the build starts — the question is
+   visible before the explanation, and the last frame matches frame 0 (loop).
+2. Speak from 0.0 s; ~145–155 words/min (ours was 166 → slow down slightly); a 0.7–1 s pause right after the key question
+   ("…3.14159 times? — You can't.").
+3. Beat captions: a tiny lowercase italic chip at the top (2–5 words, one coloured keyword) that changes with every
+   spoken beat ("easy: 2³ = 8", "now try…", "you can't", "in theory: a limit", "in practice: brutal"); the formula line at
+   the bottom builds step by step. Karaoke captions stay only if they don't clash (one text layer at a time in each zone).
+4. One continuous scene, camera moves instead of cuts; glow/bloom on the element being talked about; gradient-coloured
+   stacked blocks/lines on black or deep navy.
+5. Story = easy known fact → it breaks → rescue idea → "wait a second…" objection → deeper reveal. Re-hook every 12–15 s.
+6. TEST: deep explainers 45–60 s (1 every second day on YT, alternate IG) vs our 15–22 s shorts; compare saves and subs per
+   1 000 views at 24 h/72 h. Their long one got many saves — saves may matter more than raw views for followers.
+
 ## Pipeline
 1. Render 9:16 1080×1920 MP4s with `studio/` (PIL + numpy 3D + ffmpeg). Each template `t_*.py` exposes
    `make(out, palette, workdir)` and returns title/caption/tags/category. Run from `studio/`.
