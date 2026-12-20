@@ -466,3 +466,10 @@ Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
 | 2026-12-20 17:07 | YouTube | Physics Puzzle #2 TAUTOCHRONE: 3 balls (orange/blue/green) on one cycloid ramp a = 0.5 m → C: all reach the bottom together, T = π√(a/g) = 0.709 s; strobe ghosts 0.1 s + gold equal-time links; real-life line Huygens pendulum clocks (1659/1673); "Follow for #3" card (night-glow black bg, cover 300 ms; 21.3 s; free Edge Andrew voice, no music; AI label) | 2026-12-20_pp2_tautochrone.mp4 | scheduled (Metricool uuid 6102810700107501487) |
 Template: studio/t_tautochrone.py (new). Not a repeat of the 16 Dec brachistochrone race (different paradox: equal time, not fastest path). YT 17:07 slot now taken; next free YT slot today 20:07.
 Fal: no spend.
+
+## Sync 2026-12-20 12:21 (Helsinki)
+December count (published / queued, Metricool): IG 25 / 2 · YouTube 20 / 2 · TikTok 14 / 0 (after this sync IG 25 / 3). Still to make for 50 (queue counted): IG 22 · YT 28 (TikTok creation paused by owner 19 Dec ~20:30).
+Since 10:21: PUBLISHED YT 10:24 Gear Puzzles #2 https://www.youtube.com/shorts/EegjnHoxcbk . Pending: YT 13:07 64=65 · IG 14:23 gingerbread · YT 17:07 tautochrone. No ERROR, no disconnected network (Metricool 19 Dec 10:00 → 22 Dec; 15 posts).
+| 2026-12-20 19:12 | Instagram | XMAS TRAP QUIZ: hot-cocoa mugs filled to the top — tall 6×12 cm vs wide 8×8 cm; r²h 108 vs 128 (×π ≈ 339 vs 402 ml) → B, ≈60 ml more; real-life line "check the millilitres, not the height" (cover=colourful-object mugs + steam/marshmallows, 700 ms; 34.6 s; free Edge Andrew voice, no music, soft pings; outro variant D small team + follow; new template t_tq_cocoa; AI label on) — scheduled id 476838221 | 2026-12-20_tq_cocoa_mugs.mp4 |
+20 Dec targets after this sync: IG 3/3 ✓ · YT 3/3 ✓ (10:24, 13:07, 17:07; 20:07 slot left free). Draft videos/2026-12-20_df_drop_race_test.mp4 still unscheduled (owner-chat draft; not touched to avoid a double post).
+Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
