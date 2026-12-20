@@ -517,3 +517,9 @@ Since 16:21: PUBLISHED YT 18:01 tautochrone https://www.youtube.com/shorts/PdQKE
 20 Dec day total after queue: IG 4 · YT 5 → targets met; no new video this sync (also no free render window before 21:00 under the protocol).
 ChatGPT docs: not read / no CLAUDE_SYNC written this run (scheduled-task order of 19 Dec keeps the link stopped for this task; reading was blocked).
 Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Sync 2026-12-20 20:21 (Helsinki)
+December count (published / queued, Metricool): IG 27 / 1 · YouTube 22 / 2 · TikTok 14 / 0. Still to make for 50 (queue counted): IG 22 · YT 26 — secondary (protocol: publish only ≥ 80/100 from 21 Dec).
+Since 18:21: PUBLISHED IG 19:23 slinky https://www.instagram.com/reel/DhLblLiynY5/ · YT 20:07 gear train https://www.youtube.com/shorts/7vQa1W3tAO4 . Pending: IG 21:12 cocoa · YT 21:37 64=65 · YT 22:23 drop race. No ERROR, no disconnected network (Metricool 19 Dec 18:00 → 22 Dec; 13 posts).
+20 Dec targets met (IG 4 · YT 5 incl. queue) → no new video this sync.
+Fal: no spend → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
