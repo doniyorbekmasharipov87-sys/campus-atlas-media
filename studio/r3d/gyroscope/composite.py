@@ -23,7 +23,7 @@ def sim_t(t):
 def phi(t): return float(np.interp(sim_t(t), SIM["t"], SIM["phi"]))
 def dip(t): return math.degrees(float(np.interp(sim_t(t), SIM["t"], SIM["theta"])) - math.pi / 2)
 
-GOLD, ROSE, WH, GR, AMB = (255, 190, 70), (255, 80, 150), (242, 244, 248), (150, 154, 162), (255, 150, 60)
+GOLD, ROSE, WH, GR, AMB = (0, 245, 160), (190, 130, 255), (242, 244, 248), (150, 154, 162), (0, 229, 255)   # emerald, light violet, white, grey, cyan
 fB = lambda s: gk.font(gk.INTER_B, s); fI = lambda s: gk.font(gk.INTER_IT, s)
 
 # ---- words (voice lead 0.2 s, CTA at 28.0 s)
@@ -79,10 +79,10 @@ def overlay(t):
     lab = next((l for a, b, l in LABELS if a <= t < b), None)
     if lab and not end:
         f = fB(26); tw = d.textlength(lab, font=f)
-        d.rounded_rectangle([60, 256, 60 + tw + 36, 302], radius=23, outline=GOLD + (210,), width=2, fill=(0, 0, 0, 130)); d.text((78, 265), lab, font=f, fill=GOLD)
+        d.rounded_rectangle([60, 256, 60 + tw + 36, 302], radius=23, outline=AMB + (210,), width=2, fill=(0, 0, 0, 130)); d.text((78, 265), lab, font=f, fill=AMB)
     if t < 3.5:                                                     # hook: question from frame 0
         ctext(d, 330, [("HELD AT ONE END ONLY", WH)], fB(58))
-        ctext(d, 405, [("FALL", ROSE), (" or ", WH), ("CIRCLE?", GOLD)], fB(96))
+        ctext(d, 405, [("FALL", ROSE), (" or ", WH), ("CIRCLE?", AMB)], fB(96))
     elif t < 5.2:
         ctext(d, 340, [("IT CIRCLES!", GOLD)], fB(104), fade(t, 3.5, 5.2))
     elif t < 7.0:
@@ -105,7 +105,7 @@ def overlay(t):
     vis = [i for i, f in enumerate(F) if f[0] <= t < f[1]][-2:]
     if vis and not end:
         top = 1035
-        d.rounded_rectangle([60, top - 10, W - 60, top + 150 * len(vis) + 2], radius=28, fill=(0, 0, 0, 165), outline=GOLD + (60,), width=2)
+        d.rounded_rectangle([60, top - 10, W - 60, top + 150 * len(vis) + 2], radius=28, fill=(0, 0, 0, 165), outline=AMB + (60,), width=2)
         for j, i in enumerate(vis):
             fi = formula_img(i); k = min(1.0, (t - F[i][0]) / 0.25)
             if k < 1: a = np.array(fi); a[..., 3] = (a[..., 3] * k).astype(np.uint8); fi = Image.fromarray(a)
@@ -115,7 +115,7 @@ def overlay(t):
     if end:
         a = min(1.0, (t - CTA_T) / 0.4); pulse = 1 + 0.08 * math.sin((t - CTA_T) * 6)
         d.rounded_rectangle((150, 300, 930, 600), 40, fill=(8, 8, 10, int(210 * a)), outline=GOLD + (int(220 * a),), width=3)
-        ctext(d, 330, [("Thank you!", WH)], fB(80), a); heart(d, 845, 372, 34 * pulse, (255, 70, 110, int(255 * a)))
+        ctext(d, 330, [("Thank you!", WH)], fB(80), a); heart(d, 845, 372, 34 * pulse, (157, 78, 221, int(255 * a)))
         ctext(d, 440, [("Like + ", WH), ("Subscribe", GOLD)], fB(70), a)
         ctext(d, 530, [("CAMPUS ATLAS EUROPE", AMB)], fB(34), a)
     for ch in CHUNKS:                                              # karaoke captions

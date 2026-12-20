@@ -18,7 +18,7 @@ ST, STH, SPH = SIM["t"], SIM["theta"], SIM["phi"]
 REL, SLOW_END, SLOW = 2.0, 3.4, 4.0           # release at 2.0 s; slow motion x4 until 3.4 s; real time after
 SPIN_DRAWN = 1.2                              # rev/s on screen (real: 50 rev/s = 3000 rpm)
 P = Vector((0, 0, 14.0)); RW = 8.0
-AMBER, ROSE, GOLD = (1.0, 0.50, 0.12), (1.0, 0.16, 0.55), (1.0, 0.66, 0.12)
+CYAN, VIOLET, EMERALD = (0.0, 0.78, 1.0), (0.34, 0.077, 0.72), (0.0, 0.91, 0.35)   # linear of #00E5FF #9D4EDD #00F5A0 (owner 20 Dec 21:08)
 END_T = 33.6
 
 
@@ -50,11 +50,12 @@ def mats():
     M = {}
     M["chrome"] = rk.material("chrome", (0.93, 0.93, 0.95), metal=1.0, rough=0.05)
     M["steel"] = rk.material("steel", (0.70, 0.71, 0.73), metal=1.0, rough=0.26)
-    M["brass"] = rk.material("brass", (1.0, 0.66, 0.28), metal=1.0, rough=0.18)
+    M["brass"] = rk.material("polished", (0.92, 0.93, 0.95), metal=1.0, rough=0.24)       # rim: polished steel
+    M["cyanmet"] = rk.material("cyanmet", CYAN, metal=1.0, rough=0.25); M["violetmet"] = rk.material("violetmet", VIOLET, metal=1.0, rough=0.25)
     M["titan"] = rk.material("titan", (0.30, 0.31, 0.34), metal=1.0, rough=0.32)
     M["dark"] = rk.material("dark", (0.03, 0.03, 0.035), metal=0.8, rough=0.28)
     M["floor"] = rk.material("floor", (0.004, 0.004, 0.005), metal=0.0, rough=0.2)
-    M["gold"] = emissive("goldE", GOLD, 1.6); M["rose"] = emissive("roseE", ROSE, 1.6); M["white"] = emissive("whE", (0.9, 0.92, 1.0), 1.2)
+    M["gold"] = emissive("emE", EMERALD, 1.6); M["rose"] = emissive("viE", VIOLET, 2.4); M["white"] = emissive("whE", (0.9, 0.92, 1.0), 1.2)
     return M
 
 
@@ -132,9 +133,10 @@ def lights(sc, target, s=7.0):
         o = rk.area_light(sc, tuple(v * s + c for v, c in zip(loc, (0, 0, 0))), e * s * s, size * s, target); o.data.color = col
         o.visible_camera = False; o.visible_transmission = False; o.visible_glossy = True
         return o
-    L((-2.6, -1.0, 2.4), 300, 0.7, AMBER)         # warm amber rim, left
-    L((2.6, -1.0, 2.1), 330, 0.7, ROSE)           # rose-magenta rim, right
-    L((0.6, -2.8, 4.4), 120, 1.3, (1, 1, 1))      # soft white key
+    L((-2.6, -1.0, 2.4), 300, 0.7, CYAN)          # cyan rim, left
+    L((2.6, -1.0, 2.1), 340, 0.7, (0.62, 0.35, 1.0))  # violet rim, right
+    L((0.6, -2.8, 4.4), 260, 2.0, (1, 1, 1))      # soft white key
+    L((0.0, -0.6, 5.6), 220, 3.0, (0.95, 0.97, 1.0))  # soft top light
     bk = L((0, 2.4, 3.4), 170, 2.0, (0.92, 0.95, 1.0))  # back light
     bk.visible_glossy = False
 
@@ -149,7 +151,7 @@ def build():
     bpy.ops.mesh.primitive_cylinder_add(vertices=128, radius=7.0, depth=1.2, location=(0, 0, 0.6)); b = bpy.context.active_object
     b.data.materials.append(M["dark"]); bv = b.modifiers.new("b", "BEVEL"); bv.width = 0.15; bv.segments = 3; bv.limit_method = "ANGLE"
     bpy.ops.object.shade_smooth(); b.modifiers.new("wn", "WEIGHTED_NORMAL")
-    bpy.ops.mesh.primitive_torus_add(major_radius=6.2, minor_radius=0.12, location=(0, 0, 1.2)); bpy.context.active_object.data.materials.append(M["brass"]); bpy.ops.object.shade_smooth()
+    bpy.ops.mesh.primitive_torus_add(major_radius=6.2, minor_radius=0.12, location=(0, 0, 1.2)); bpy.context.active_object.data.materials.append(M["cyanmet"]); bpy.ops.object.shade_smooth()
     for k in range(6):
         a = 2 * math.pi * k / 6 + 0.3
         bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.45, depth=0.35, location=(5.1 * math.cos(a), 5.1 * math.sin(a), 1.35))
@@ -159,11 +161,11 @@ def build():
     bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=1.6, depth=0.9, location=(0, 0, 1.6)); o = bpy.context.active_object
     bpy.ops.object.shade_smooth(); o.data.materials.append(M["titan"])
     bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=0.85, depth=0.7, location=(0, 0, 12.9)); o = bpy.context.active_object
-    bpy.ops.object.shade_smooth(); o.data.materials.append(M["brass"])
+    bpy.ops.object.shade_smooth(); o.data.materials.append(M["violetmet"])
     sphere(0.62, tuple(P), M["chrome"])
     # --- axle frame AX (local +X = axle direction); wheel frame WH spins about local X
     AX = empty("AX"); AX.location = P; AX.rotation_mode = "XYZ"
-    cyl_x(0.78, 1.3, -0.65, M["titan"], name="socket", parent=AX, bevel=0.06)          # cup sitting on the pivot ball
+    cyl_x(0.78, 1.3, -0.65, M["violetmet"], name="socket", parent=AX, bevel=0.06)          # cup sitting on the pivot ball
     cyl_x(0.35, 11.2, 0.6, M["steel"], name="axle", parent=AX)
     bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.62, depth=0.55, location=(11.9, 0, 0), rotation=(0, math.pi / 2, 0))
     nut = bpy.context.active_object; nut.data.materials.append(M["chrome"]); nut.parent = AX
@@ -175,7 +177,7 @@ def build():
     for s in (-0.55, 0.55):
         for k in range(9):
             bb = sphere(0.22, (0, 0, 0), M["chrome"], parent=AX, seg_=24); bb["a0"] = 2 * math.pi * k / 9; bb["xs"] = s; balls.append(bb)
-    housing = tube_x(1.19, 1.6, 1.8, RW, M["steel"], name="housing", parent=WH)
+    housing = tube_x(1.19, 1.6, 1.8, RW, M["cyanmet"], name="housing", parent=WH)
     seals = [tube_x(0.75, 1.19, 0.08, RW + s, M["dark"], name="seal", parent=WH) for s in (-0.86, 0.86)]
     cutter = box(3.0, 3.0, 3.0, (RW, -3.0, 3.0), M["dark"], parent=AX, bevel=0)          # quarter section (local -Y, +Z), not spinning
     cutter.hide_render = True; cutter.display_type = "WIRE"
@@ -198,7 +200,7 @@ def build():
     prop = empty("prop"); prop.location = (11.9, 0, 0)
     bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=1.6, depth=0.6, location=(0, 0, 0.3)); o = bpy.context.active_object; o.data.materials.append(M["titan"]); o.parent = prop; bpy.ops.object.shade_smooth()
     bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.32, depth=13.0, location=(0, 0, 6.6)); o = bpy.context.active_object; o.data.materials.append(M["chrome"]); o.parent = prop; bpy.ops.object.shade_smooth()
-    box(0.9, 0.9, 0.25, (0, 0, 13.3), M["brass"], parent=prop, bevel=0.08)
+    box(0.9, 0.9, 0.25, (0, 0, 13.3), M["violetmet"], parent=prop, bevel=0.08)
     # --- vectors: L (gold, along the axle), tau (rose, horizontal at the pivot), weight (white, down at the wheel centre); L-tip trail
     aL = arrow(7.0, 0.22, M["gold"], "L"); aT = arrow(5.5, 0.22, M["rose"], "tau"); aG = arrow(4.0, 0.2, M["white"], "W")
     cu = bpy.data.curves.new("trail", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = 0.11; cu.bevel_resolution = 2
@@ -206,7 +208,7 @@ def build():
     RT = RW + 7.0
     for i in range(NTR + 1):
         a = 2 * math.pi * i / NTR; spl.points[i].co = (RT * math.cos(a), RT * math.sin(a), 0, 1)
-    trail = bpy.data.objects.new("trail", cu); sc.collection.objects.link(trail); cu.materials.append(emissive("trE", GOLD, 1.4))
+    trail = bpy.data.objects.new("trail", cu); sc.collection.objects.link(trail); cu.materials.append(emissive("trE", EMERALD, 1.4))
     lights(sc, (0, 0, 11))
     cam = rk.camera(sc, (16, -22, 13), (6, 0, 13), lens=50); cam.data.sensor_fit = "AUTO"; cam.data.sensor_width = 36
     cam.data.dof.use_dof = True; cam.data.dof.aperture_fstop = 5.6

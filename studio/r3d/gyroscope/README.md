@@ -1,8 +1,9 @@
 # Gyroscope — "Held at one end only: fall or circle?" (evening Q&A Short, 21 Dec 2026)
 
 Quality reference: `studio/r3d/three_machines/` (owner, 20 Dec). Real 3D Blender Cycles 5.3.1, 540x960, 6 spp + OpenImageDenoise,
-upscaled to 1080x1920, 60 fps, 33.6 s. Black glossy floor, brass rim + chrome/steel parts, warm-amber (left) and rose-magenta (right)
-rim lights + soft key (new palette, not the press/gears/glass orange-teal or cyan-violet looks).
+upscaled to 1080x1920, 60 fps, 33.6 s. Black glossy floor, polished-steel rim, chrome/steel parts with cyan/violet metal accents, cyan (left) and violet (right) rim lights,
+soft key + top light, emerald/violet vector arrows — owner palette of 20 Dec 21:08 (cyan #00E5FF, violet #9D4EDD, emerald #00F5A0, no orange).
+A first amber/brass version was rendered, then fully re-rendered after reading that newer owner rule (never published).
 
 Files
 - `gyro_sim.py` — heavy symmetric top, exact Lagrange equations (theta, phi; L and p_phi conserved), RK4 at 0.1 ms → `gyro_sim.npz`.
