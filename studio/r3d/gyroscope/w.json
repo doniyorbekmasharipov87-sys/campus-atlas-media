@@ -1,0 +1,478 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Held",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 0.364416,
+   "end": 0.448541
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.460583,
+   "end": 0.5807910000000001
+  },
+  {
+   "type": "word",
+   "text": "end",
+   "start": 0.592791,
+   "end": 0.761041
+  },
+  {
+   "type": "word",
+   "text": "only.",
+   "start": 0.773083,
+   "end": 1.073583
+  },
+  {
+   "type": "word",
+   "text": "Will",
+   "start": 1.420208,
+   "end": 1.612499
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.6245,
+   "end": 1.696625
+  },
+  {
+   "type": "word",
+   "text": "fall,",
+   "start": 1.708666,
+   "end": 2.093291
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 2.369708,
+   "end": 2.441833
+  },
+  {
+   "type": "word",
+   "text": "circle?",
+   "start": 2.453833,
+   "end": 2.8624989999999997
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 3.211041,
+   "end": 3.379291
+  },
+  {
+   "type": "word",
+   "text": "circles!",
+   "start": 3.391333,
+   "end": 3.980291
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.328833,
+   "end": 4.497083
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 4.509125,
+   "end": 4.665375
+  },
+  {
+   "type": "word",
+   "text": "spins",
+   "start": 4.677416,
+   "end": 5.049999
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 5.062,
+   "end": 5.290375
+  },
+  {
+   "type": "word",
+   "text": "thousand",
+   "start": 5.302416,
+   "end": 5.687041
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 5.699041,
+   "end": 5.963457
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 5.9755,
+   "end": 5.999541000000001
+  },
+  {
+   "type": "word",
+   "text": "minute.",
+   "start": 6.011541,
+   "end": 6.324041
+  },
+  {
+   "type": "word",
+   "text": "Gravity",
+   "start": 6.672583,
+   "end": 7.081249000000001
+  },
+  {
+   "type": "word",
+   "text": "pulls",
+   "start": 7.09325,
+   "end": 7.381708000000001
+  },
+  {
+   "type": "word",
+   "text": "down,",
+   "start": 7.39375,
+   "end": 7.742291
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 7.970666,
+   "end": 8.102874
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 8.114916,
+   "end": 8.247124
+  },
+  {
+   "type": "word",
+   "text": "twist",
+   "start": 8.259125,
+   "end": 8.595666
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 8.607708,
+   "end": 8.872124000000001
+  },
+  {
+   "type": "word",
+   "text": "tip",
+   "start": 8.884125,
+   "end": 9.064416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 9.076458,
+   "end": 9.136541000000001
+  },
+  {
+   "type": "word",
+   "text": "spin.",
+   "start": 9.148541,
+   "end": 9.521124
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 9.869708,
+   "end": 10.037958
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 10.05,
+   "end": 10.3505
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 10.3625,
+   "end": 10.434625
+  },
+  {
+   "type": "word",
+   "text": "spin",
+   "start": 10.446625,
+   "end": 10.723082999999999
+  },
+  {
+   "type": "word",
+   "text": "sideways.",
+   "start": 10.735083,
+   "end": 11.432208
+  },
+  {
+   "type": "word",
+   "text": "That's",
+   "start": 11.78075,
+   "end": 12.009125
+  },
+  {
+   "type": "word",
+   "text": "precession.",
+   "start": 12.021166,
+   "end": 12.610123999999999
+  },
+  {
+   "type": "word",
+   "text": "Torque",
+   "start": 12.958666,
+   "end": 13.307206999999998
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 13.31925,
+   "end": 13.4635
+  },
+  {
+   "type": "word",
+   "text": "m",
+   "start": 13.4755,
+   "end": 13.667791000000001
+  },
+  {
+   "type": "word",
+   "text": "g",
+   "start": 13.679791,
+   "end": 13.884124
+  },
+  {
+   "type": "word",
+   "text": "r.",
+   "start": 13.896166,
+   "end": 14.172623999999999
+  },
+  {
+   "type": "word",
+   "text": "Spin",
+   "start": 14.400958,
+   "end": 14.737499
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 14.7495,
+   "end": 14.845666
+  },
+  {
+   "type": "word",
+   "text": "I",
+   "start": 14.857708,
+   "end": 14.989916000000001
+  },
+  {
+   "type": "word",
+   "text": "omega.",
+   "start": 15.001916,
+   "end": 15.482666
+  },
+  {
+   "type": "word",
+   "text": "Divide",
+   "start": 15.83125,
+   "end": 16.227875
+  },
+  {
+   "type": "word",
+   "text": "them:",
+   "start": 16.239916,
+   "end": 16.420207
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 16.720666,
+   "end": 16.936999
+  },
+  {
+   "type": "word",
+   "text": "radians",
+   "start": 16.949041,
+   "end": 17.369707000000002
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 17.38175,
+   "end": 17.526
+  },
+  {
+   "type": "word",
+   "text": "second.",
+   "start": 17.538,
+   "end": 17.958666
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 18.307208,
+   "end": 18.559624
+  },
+  {
+   "type": "word",
+   "text": "lap",
+   "start": 18.571625,
+   "end": 18.848083000000003
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 18.95625,
+   "end": 19.184625
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 19.196625,
+   "end": 19.461041
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 19.473083,
+   "end": 19.761540999999998
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 19.773541,
+   "end": 19.917791
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 19.929791,
+   "end": 20.146124
+  },
+  {
+   "type": "word",
+   "text": "seconds.",
+   "start": 20.158166,
+   "end": 20.723082
+  },
+  {
+   "type": "word",
+   "text": "And",
+   "start": 21.071625,
+   "end": 21.239875
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 21.251916,
+   "end": 21.311999
+  },
+  {
+   "type": "word",
+   "text": "mass",
+   "start": 21.324041,
+   "end": 21.600499000000003
+  },
+  {
+   "type": "word",
+   "text": "cancels",
+   "start": 21.6125,
+   "end": 22.06925
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 22.08125,
+   "end": 22.321625
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 22.670208,
+   "end": 22.826458
+  },
+  {
+   "type": "word",
+   "text": "heavier",
+   "start": 22.838458,
+   "end": 23.211040999999998
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 23.223083,
+   "end": 23.355290999999998
+  },
+  {
+   "type": "word",
+   "text": "circles",
+   "start": 23.367291,
+   "end": 23.787957000000002
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 23.8,
+   "end": 24.028375
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 24.040375,
+   "end": 24.148541
+  },
+  {
+   "type": "word",
+   "text": "fast.",
+   "start": 24.160583,
+   "end": 24.665374
+  },
+  {
+   "type": "word",
+   "text": "Spin",
+   "start": 25.013958,
+   "end": 25.338458
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 25.3505,
+   "end": 25.410583
+  },
+  {
+   "type": "word",
+   "text": "slower,",
+   "start": 25.422583,
+   "end": 25.855291
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 26.14375,
+   "end": 26.203833
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 26.215875,
+   "end": 26.288
+  },
+  {
+   "type": "word",
+   "text": "circles",
+   "start": 26.3,
+   "end": 26.744708
+  },
+  {
+   "type": "word",
+   "text": "faster.",
+   "start": 26.75675,
+   "end": 27.285583
+  }
+ ]
+}
