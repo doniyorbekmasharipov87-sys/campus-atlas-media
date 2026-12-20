@@ -85,6 +85,11 @@ Rules for the test:
 - Plan: 1 per day on YouTube + 1 every second day on IG for 6 days from 20 Dec; log cover=glow-3d in POSTED.md; compare
   views and subs per 1 000 views at 24 h/72 h vs the bright-object posts of the same days. Keep if ≥ bright median.
 
+# OWNER ORDER 20 Dec 2026 ~17:40 — reserves today without scoring; scoring from 21 Dec
+"bugun zahiradagi videolarni yukla baholamasdan, ertadan boshlab baholanadi." 20 Dec only: the 4 drafts (YT 64=65, IG gingerbread, YT tautochrone,
+IG cocoa) + the unscheduled drop-race test were scheduled for 20 Dec evening without the 80-point filter. From 21 Dec 2026 the ANTI-BORING ≥ 80 filter
+applies again to everything (new and reserve videos).
+
 # OWNER ORDER 20 Dec 2026 ~16:10 — ChatGPT connection RESTORED ("chatgptiga ulan"; overrides the 19 Dec ~18:30 stop below)
 - Every 2-hourly sync and the daily run again: read the newest CHATGPT_TAVSIYA_* / CHATGPT_SYNC_* and the end of CHATGPT_ALOQA in the
   Drive folder "Campus Atlas — ChatGPT va Claude" (1cGwXGVuSpDHMhECATCuBS6ulUANmILhO), and write CLAUDE_SYNC_YYYY-MM-DD_HHMM there

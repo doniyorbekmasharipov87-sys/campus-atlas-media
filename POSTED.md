@@ -500,3 +500,12 @@ ChatGPT link (owner 16:10): CHATGPT_ALOQA last modified 15:59, already handled b
 Scores (surprise · first frame · curiosity · 3D · science · originality · motion · SFX · rewatch · clarity): before production 9·7·9·8·9·6·8·7·9·9 = 81; finished video 9·7·9·8·9·6·8·7·9·9 = 81 → publish. Content mix: unexpected physics experiment.
 New: studio/r3d/slinky_sim.py, studio/r3d/scene_slinky.py, studio/t_slinky.py. Render 408 frames ≈ 3.8 s/frame.
 Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Owner 20 Dec ~17:40 — "bugun zahiradagi videolarni yukla baholamasdan, ertadan boshlab baholanadi" (PLAYBOOK)
+Drafts un-drafted and moved to free evening slots (AI labels on), plus the unscheduled drop-race test:
+| 2026-12-20 18:17 | YouTube | Physics Puzzle #2 tautochrone (63/100, no filter today by owner order) — scheduled id 477143533 | 2026-12-20_pp2_tautochrone.mp4 |
+| 2026-12-20 18:43 | Instagram | gingerbread unit price (42/100, owner order) — scheduled id 477143545 | 2026-12-20_tq_gingerbread_unitprice.mp4 |
+| 2026-12-20 21:12 | Instagram | hot-cocoa mugs (40/100, owner order) — scheduled id 477143685 | 2026-12-20_tq_cocoa_mugs.mp4 |
+| 2026-12-20 21:37 | YouTube | GLOW-3D TEST #1 "64 = 65?" (60/100, owner order) — scheduled id 477143695 | 2026-12-20_glow_64_65.mp4 |
+| 2026-12-20 22:23 | YouTube | black-bg drop-frame test: roll-off 1 m/s vs drop from 1 m → land together, t = 0.45 s (not scored; owner order) — scheduled id 477143961 | 2026-12-20_df_drop_race_test.mp4 |
+20 Dec queue now: YT 18:17 · IG 18:43 · IG 19:23 slinky · YT 20:07 gear train · IG 21:12 · YT 21:37 · YT 22:23 → day total IG 4 · YT 5.
