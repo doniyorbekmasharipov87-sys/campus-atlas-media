@@ -1,0 +1,1371 @@
+[
+ {
+  "name": "hook",
+  "dur": 12.864,
+  "words": [
+   {
+    "text": "Two",
+    "start": 0.1,
+    "end": 0.397625
+   },
+   {
+    "text": "steel",
+    "start": 0.4125,
+    "end": 0.7398750000000001
+   },
+   {
+    "text": "shafts.",
+    "start": 0.75475,
+    "end": 1.469041
+   },
+   {
+    "text": "Same",
+    "start": 1.910125,
+    "end": 2.326791
+   },
+   {
+    "text": "length,",
+    "start": 2.341666,
+    "end": 2.7434570000000003
+   },
+   {
+    "text": "exactly",
+    "start": 3.026208,
+    "end": 3.576791
+   },
+   {
+    "text": "the",
+    "start": 3.591666,
+    "end": 3.666082
+   },
+   {
+    "text": "same",
+    "start": 3.680958,
+    "end": 4.023208
+   },
+   {
+    "text": "mass.",
+    "start": 4.038083,
+    "end": 4.514291
+   },
+   {
+    "text": "One",
+    "start": 4.945833,
+    "end": 5.273208
+   },
+   {
+    "text": "solid,",
+    "start": 5.288083,
+    "end": 5.823791
+   },
+   {
+    "text": "one",
+    "start": 6.195833,
+    "end": 6.3446240000000005
+   },
+   {
+    "text": "hollow.",
+    "start": 6.359541,
+    "end": 6.850624
+   },
+   {
+    "text": "Twist",
+    "start": 7.282125,
+    "end": 7.728541
+   },
+   {
+    "text": "both",
+    "start": 7.758333,
+    "end": 8.055958
+   },
+   {
+    "text": "with",
+    "start": 8.070833,
+    "end": 8.189874
+   },
+   {
+    "text": "the",
+    "start": 8.20475,
+    "end": 8.279166
+   },
+   {
+    "text": "same",
+    "start": 8.294041,
+    "end": 8.621416
+   },
+   {
+    "text": "torque.",
+    "start": 8.636291,
+    "end": 9.052957
+   },
+   {
+    "text": "Which",
+    "start": 9.484541,
+    "end": 9.767291
+   },
+   {
+    "text": "one",
+    "start": 9.782125,
+    "end": 9.930916
+   },
+   {
+    "text": "turns",
+    "start": 9.945833,
+    "end": 10.288083
+   },
+   {
+    "text": "less?",
+    "start": 10.302958,
+    "end": 10.823791
+   },
+   {
+    "text": "Can",
+    "start": 11.255375,
+    "end": 11.493458
+   },
+   {
+    "text": "empty",
+    "start": 11.508333,
+    "end": 11.776208
+   },
+   {
+    "text": "be",
+    "start": 11.791083,
+    "end": 11.910124
+   },
+   {
+    "text": "stiffer?",
+    "start": 11.925,
+    "end": 12.416083
+   }
+  ]
+ },
+ {
+  "name": "setup",
+  "dur": 7.632,
+  "words": [
+   {
+    "text": "Each",
+    "start": 0.1,
+    "end": 0.397625
+   },
+   {
+    "text": "shaft",
+    "start": 0.4125,
+    "end": 0.873791
+   },
+   {
+    "text": "is",
+    "start": 0.888708,
+    "end": 1.022624
+   },
+   {
+    "text": "clamped",
+    "start": 1.0375,
+    "end": 1.469041
+   },
+   {
+    "text": "at",
+    "start": 1.483916,
+    "end": 1.602957
+   },
+   {
+    "text": "one",
+    "start": 1.617875,
+    "end": 1.7964579999999999
+   },
+   {
+    "text": "end,",
+    "start": 1.811291,
+    "end": 2.183332
+   },
+   {
+    "text": "half",
+    "start": 2.540458,
+    "end": 2.7041660000000003
+   },
+   {
+    "text": "a",
+    "start": 2.719041,
+    "end": 2.7636659999999997
+   },
+   {
+    "text": "metre",
+    "start": 2.778583,
+    "end": 3.1803739999999996
+   },
+   {
+    "text": "long,",
+    "start": 3.19525,
+    "end": 3.611916
+   },
+   {
+    "text": "steel",
+    "start": 3.939291,
+    "end": 4.266666
+   },
+   {
+    "text": "with",
+    "start": 4.281541,
+    "end": 4.430332
+   },
+   {
+    "text": "a",
+    "start": 4.44525,
+    "end": 4.475
+   },
+   {
+    "text": "shear",
+    "start": 4.489875,
+    "end": 4.876791
+   },
+   {
+    "text": "modulus",
+    "start": 4.891666,
+    "end": 5.546416
+   },
+   {
+    "text": "of",
+    "start": 5.561291,
+    "end": 5.695207
+   },
+   {
+    "text": "eighty",
+    "start": 5.75475,
+    "end": 6.0375
+   },
+   {
+    "text": "gigapascals.",
+    "start": 6.052375,
+    "end": 7.168457999999999
+   }
+  ]
+ },
+ {
+  "name": "section",
+  "dur": 20.28,
+  "words": [
+   {
+    "text": "Cut",
+    "start": 0.1,
+    "end": 0.338083
+   },
+   {
+    "text": "them",
+    "start": 0.352958,
+    "end": 0.501749
+   },
+   {
+    "text": "open.",
+    "start": 0.516666,
+    "end": 0.9035819999999999
+   },
+   {
+    "text": "The",
+    "start": 1.344625,
+    "end": 1.567833
+   },
+   {
+    "text": "solid",
+    "start": 1.58275,
+    "end": 1.984541
+   },
+   {
+    "text": "shaft:",
+    "start": 1.999416,
+    "end": 2.564874
+   },
+   {
+    "text": "radius",
+    "start": 2.922041,
+    "end": 3.4279990000000002
+   },
+   {
+    "text": "twelve",
+    "start": 3.442875,
+    "end": 3.785125
+   },
+   {
+    "text": "millimetres.",
+    "start": 3.8,
+    "end": 4.6333329999999995
+   },
+   {
+    "text": "The",
+    "start": 5.064875,
+    "end": 5.302957999999999
+   },
+   {
+    "text": "tube:",
+    "start": 5.317875,
+    "end": 5.734541
+   },
+   {
+    "text": "outer",
+    "start": 6.136291,
+    "end": 6.3743739999999995
+   },
+   {
+    "text": "radius",
+    "start": 6.389291,
+    "end": 6.880374
+   },
+   {
+    "text": "twenty,",
+    "start": 6.89525,
+    "end": 7.4309579999999995
+   },
+   {
+    "text": "inner",
+    "start": 7.683916,
+    "end": 7.892249
+   },
+   {
+    "text": "sixteen.",
+    "start": 7.907125,
+    "end": 8.561875
+   },
+   {
+    "text": "Twenty",
+    "start": 8.993458,
+    "end": 9.350583
+   },
+   {
+    "text": "squared",
+    "start": 9.365458,
+    "end": 9.767249
+   },
+   {
+    "text": "minus",
+    "start": 9.782125,
+    "end": 10.198791
+   },
+   {
+    "text": "sixteen",
+    "start": 10.213708,
+    "end": 10.794083
+   },
+   {
+    "text": "squared",
+    "start": 10.808916,
+    "end": 11.299999
+   },
+   {
+    "text": "is",
+    "start": 11.344625,
+    "end": 11.493416
+   },
+   {
+    "text": "one",
+    "start": 11.508333,
+    "end": 11.686916
+   },
+   {
+    "text": "hundred",
+    "start": 11.701791,
+    "end": 12.118457
+   },
+   {
+    "text": "forty-four,",
+    "start": 12.133333,
+    "end": 12.951791
+   },
+   {
+    "text": "exactly",
+    "start": 13.338708,
+    "end": 13.993458
+   },
+   {
+    "text": "twelve",
+    "start": 14.008333,
+    "end": 14.410124
+   },
+   {
+    "text": "squared.",
+    "start": 14.425,
+    "end": 14.901208
+   },
+   {
+    "text": "Same",
+    "start": 15.33275,
+    "end": 15.749416
+   },
+   {
+    "text": "area,",
+    "start": 15.764291,
+    "end": 16.255374
+   },
+   {
+    "text": "so",
+    "start": 16.716666,
+    "end": 16.865457
+   },
+   {
+    "text": "both",
+    "start": 16.880375,
+    "end": 17.222625
+   },
+   {
+    "text": "weigh",
+    "start": 17.2375,
+    "end": 17.386291
+   },
+   {
+    "text": "about",
+    "start": 17.401208,
+    "end": 17.698833
+   },
+   {
+    "text": "one",
+    "start": 17.713708,
+    "end": 17.951791
+   },
+   {
+    "text": "point",
+    "start": 17.966666,
+    "end": 18.353582
+   },
+   {
+    "text": "seven",
+    "start": 18.368458,
+    "end": 18.740499
+   },
+   {
+    "text": "eight",
+    "start": 18.755375,
+    "end": 18.933958
+   },
+   {
+    "text": "kilograms.",
+    "start": 18.948791,
+    "end": 19.826749
+   }
+  ]
+ },
+ {
+  "name": "polar",
+  "dur": 23.256,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.1,
+    "end": 0.4125
+   },
+   {
+    "text": "where",
+    "start": 0.427375,
+    "end": 0.620833
+   },
+   {
+    "text": "is",
+    "start": 0.635708,
+    "end": 0.739874
+   },
+   {
+    "text": "the",
+    "start": 0.75475,
+    "end": 0.844041
+   },
+   {
+    "text": "difference?",
+    "start": 0.858916,
+    "end": 1.483916
+   },
+   {
+    "text": "Material",
+    "start": 1.925,
+    "end": 2.609541
+   },
+   {
+    "text": "far",
+    "start": 2.624416,
+    "end": 2.951791
+   },
+   {
+    "text": "from",
+    "start": 2.966666,
+    "end": 3.130374
+   },
+   {
+    "text": "the",
+    "start": 3.14525,
+    "end": 3.264291
+   },
+   {
+    "text": "axis",
+    "start": 3.279166,
+    "end": 3.755374
+   },
+   {
+    "text": "shears",
+    "start": 3.77025,
+    "end": 4.142291
+   },
+   {
+    "text": "more,",
+    "start": 4.157125,
+    "end": 4.603541
+   },
+   {
+    "text": "and",
+    "start": 4.945833,
+    "end": 5.020249000000001
+   },
+   {
+    "text": "pushes",
+    "start": 5.035125,
+    "end": 5.436916
+   },
+   {
+    "text": "back",
+    "start": 5.451791,
+    "end": 5.764291
+   },
+   {
+    "text": "with",
+    "start": 5.779166,
+    "end": 5.913082
+   },
+   {
+    "text": "a",
+    "start": 5.927958,
+    "end": 5.987499000000001
+   },
+   {
+    "text": "longer",
+    "start": 6.002375,
+    "end": 6.5232079999999995
+   },
+   {
+    "text": "lever",
+    "start": 6.538083,
+    "end": 6.820833
+   },
+   {
+    "text": "arm.",
+    "start": 6.835708,
+    "end": 7.163083
+   },
+   {
+    "text": "The",
+    "start": 7.594625,
+    "end": 7.817832999999999
+   },
+   {
+    "text": "polar",
+    "start": 7.83275,
+    "end": 8.219666
+   },
+   {
+    "text": "moment",
+    "start": 8.234541,
+    "end": 8.591666
+   },
+   {
+    "text": "J",
+    "start": 8.606541,
+    "end": 8.993457
+   },
+   {
+    "text": "adds",
+    "start": 9.008333,
+    "end": 9.350583
+   },
+   {
+    "text": "up",
+    "start": 9.365458,
+    "end": 9.588666
+   },
+   {
+    "text": "r",
+    "start": 9.692875,
+    "end": 9.811916
+   },
+   {
+    "text": "squared",
+    "start": 9.826791,
+    "end": 10.288082
+   },
+   {
+    "text": "over",
+    "start": 10.302958,
+    "end": 10.511291
+   },
+   {
+    "text": "the",
+    "start": 10.526208,
+    "end": 10.600624
+   },
+   {
+    "text": "section.",
+    "start": 10.615458,
+    "end": 11.195833
+   },
+   {
+    "text": "Solid:",
+    "start": 11.627375,
+    "end": 12.297
+   },
+   {
+    "text": "about",
+    "start": 12.683916,
+    "end": 12.966666
+   },
+   {
+    "text": "thirty-two",
+    "start": 12.981541,
+    "end": 13.576791
+   },
+   {
+    "text": "thousand",
+    "start": 13.591666,
+    "end": 14.097624
+   },
+   {
+    "text": "six",
+    "start": 14.1125,
+    "end": 14.469625
+   },
+   {
+    "text": "hundred",
+    "start": 14.484541,
+    "end": 14.856582
+   },
+   {
+    "text": "millimetres",
+    "start": 14.871416,
+    "end": 15.541041
+   },
+   {
+    "text": "to",
+    "start": 15.555958,
+    "end": 15.660124
+   },
+   {
+    "text": "the",
+    "start": 15.675,
+    "end": 15.779166
+   },
+   {
+    "text": "fourth.",
+    "start": 15.794041,
+    "end": 16.299999
+   },
+   {
+    "text": "Tube:",
+    "start": 16.731541,
+    "end": 17.252374
+   },
+   {
+    "text": "about",
+    "start": 17.57975,
+    "end": 17.847625
+   },
+   {
+    "text": "one",
+    "start": 17.8625,
+    "end": 18.011291
+   },
+   {
+    "text": "hundred",
+    "start": 18.026208,
+    "end": 18.427999
+   },
+   {
+    "text": "forty-eight",
+    "start": 18.442875,
+    "end": 19.053
+   },
+   {
+    "text": "thousand",
+    "start": 19.067875,
+    "end": 19.529166
+   },
+   {
+    "text": "four",
+    "start": 19.544041,
+    "end": 19.796999
+   },
+   {
+    "text": "hundred.",
+    "start": 19.811916,
+    "end": 20.243457
+   },
+   {
+    "text": "Four",
+    "start": 20.675,
+    "end": 20.95775
+   },
+   {
+    "text": "point",
+    "start": 20.972625,
+    "end": 21.3
+   },
+   {
+    "text": "five",
+    "start": 21.314875,
+    "end": 21.686916
+   },
+   {
+    "text": "six",
+    "start": 21.701791,
+    "end": 22.014291
+   },
+   {
+    "text": "times",
+    "start": 22.029166,
+    "end": 22.401207
+   },
+   {
+    "text": "more.",
+    "start": 22.416083,
+    "end": 22.802999
+   }
+  ]
+ },
+ {
+  "name": "twist",
+  "dur": 18.072,
+  "words": [
+   {
+    "text": "Now,",
+    "start": 0.1,
+    "end": 0.576208
+   },
+   {
+    "text": "fifty",
+    "start": 0.69525,
+    "end": 1.0375
+   },
+   {
+    "text": "newton-metres",
+    "start": 1.052375,
+    "end": 1.751791
+   },
+   {
+    "text": "on",
+    "start": 1.766666,
+    "end": 1.915457
+   },
+   {
+    "text": "both.",
+    "start": 1.930375,
+    "end": 2.436333
+   },
+   {
+    "text": "Twist",
+    "start": 2.877375,
+    "end": 3.338666
+   },
+   {
+    "text": "angle",
+    "start": 3.353583,
+    "end": 3.695833
+   },
+   {
+    "text": "equals",
+    "start": 3.710708,
+    "end": 4.157124
+   },
+   {
+    "text": "T",
+    "start": 4.172041,
+    "end": 4.454791
+   },
+   {
+    "text": "L",
+    "start": 4.469625,
+    "end": 4.752375
+   },
+   {
+    "text": "over",
+    "start": 4.76725,
+    "end": 4.975582999999999
+   },
+   {
+    "text": "G",
+    "start": 4.990458,
+    "end": 5.243416
+   },
+   {
+    "text": "J.",
+    "start": 5.258333,
+    "end": 5.615458
+   },
+   {
+    "text": "The",
+    "start": 6.047041,
+    "end": 6.270249
+   },
+   {
+    "text": "solid",
+    "start": 6.285125,
+    "end": 6.701791
+   },
+   {
+    "text": "shaft",
+    "start": 6.716666,
+    "end": 7.148207
+   },
+   {
+    "text": "turns",
+    "start": 7.163083,
+    "end": 7.5946240000000005
+   },
+   {
+    "text": "zero",
+    "start": 7.609541,
+    "end": 7.996457
+   },
+   {
+    "text": "point",
+    "start": 8.011291,
+    "end": 8.398207
+   },
+   {
+    "text": "five",
+    "start": 8.413083,
+    "end": 8.814874
+   },
+   {
+    "text": "five",
+    "start": 8.82975,
+    "end": 9.172
+   },
+   {
+    "text": "degrees.",
+    "start": 9.186916,
+    "end": 9.916082
+   },
+   {
+    "text": "The",
+    "start": 10.347625,
+    "end": 10.600583
+   },
+   {
+    "text": "tube,",
+    "start": 10.615458,
+    "end": 11.061874
+   },
+   {
+    "text": "only",
+    "start": 11.389291,
+    "end": 11.657166
+   },
+   {
+    "text": "zero",
+    "start": 11.672041,
+    "end": 12.118457
+   },
+   {
+    "text": "point",
+    "start": 12.133333,
+    "end": 12.490458
+   },
+   {
+    "text": "one",
+    "start": 12.505375,
+    "end": 12.728583
+   },
+   {
+    "text": "two.",
+    "start": 12.743458,
+    "end": 13.145249
+   },
+   {
+    "text": "The",
+    "start": 13.576791,
+    "end": 13.814874
+   },
+   {
+    "text": "twist",
+    "start": 13.82975,
+    "end": 14.276166
+   },
+   {
+    "text": "is",
+    "start": 14.320833,
+    "end": 14.454749
+   },
+   {
+    "text": "enlarged",
+    "start": 14.469625,
+    "end": 15.05
+   },
+   {
+    "text": "twenty",
+    "start": 15.064875,
+    "end": 15.39225
+   },
+   {
+    "text": "times.",
+    "start": 15.407125,
+    "end": 16.01725
+   },
+   {
+    "text": "The",
+    "start": 16.448791,
+    "end": 16.627374
+   },
+   {
+    "text": "numbers",
+    "start": 16.64225,
+    "end": 17.058916
+   },
+   {
+    "text": "are",
+    "start": 17.073791,
+    "end": 17.177957
+   },
+   {
+    "text": "not.",
+    "start": 17.192875,
+    "end": 17.624416
+   }
+  ]
+ },
+ {
+  "name": "stress",
+  "dur": 9.552,
+  "words": [
+   {
+    "text": "Shear",
+    "start": 0.1,
+    "end": 0.44225000000000003
+   },
+   {
+    "text": "stress",
+    "start": 0.457125,
+    "end": 0.873791
+   },
+   {
+    "text": "grows",
+    "start": 0.888708,
+    "end": 1.320249
+   },
+   {
+    "text": "linearly",
+    "start": 1.335125,
+    "end": 1.94525
+   },
+   {
+    "text": "to",
+    "start": 1.960125,
+    "end": 2.034541
+   },
+   {
+    "text": "the",
+    "start": 2.049416,
+    "end": 2.1387069999999997
+   },
+   {
+    "text": "surface:",
+    "start": 2.153583,
+    "end": 2.8083329999999997
+   },
+   {
+    "text": "eighteen",
+    "start": 3.284541,
+    "end": 3.805374
+   },
+   {
+    "text": "point",
+    "start": 3.82025,
+    "end": 4.1625000000000005
+   },
+   {
+    "text": "four",
+    "start": 4.177375,
+    "end": 4.44525
+   },
+   {
+    "text": "megapascals",
+    "start": 4.460125,
+    "end": 5.427375
+   },
+   {
+    "text": "in",
+    "start": 5.44225,
+    "end": 5.501791
+   },
+   {
+    "text": "the",
+    "start": 5.516666,
+    "end": 5.591082
+   },
+   {
+    "text": "solid",
+    "start": 5.605958,
+    "end": 6.052374
+   },
+   {
+    "text": "shaft,",
+    "start": 6.06725,
+    "end": 6.588082999999999
+   },
+   {
+    "text": "only",
+    "start": 7.079166,
+    "end": 7.332124
+   },
+   {
+    "text": "six",
+    "start": 7.347041,
+    "end": 7.704166
+   },
+   {
+    "text": "point",
+    "start": 7.719041,
+    "end": 8.031541
+   },
+   {
+    "text": "seven",
+    "start": 8.046416,
+    "end": 8.433332
+   },
+   {
+    "text": "in",
+    "start": 8.448208,
+    "end": 8.537498999999999
+   },
+   {
+    "text": "the",
+    "start": 8.552375,
+    "end": 8.656540999999999
+   },
+   {
+    "text": "tube.",
+    "start": 8.671416,
+    "end": 9.088082
+   }
+  ]
+ },
+ {
+  "name": "limits",
+  "dur": 12.528,
+  "words": [
+   {
+    "text": "Two",
+    "start": 0.1,
+    "end": 0.47204100000000004
+   },
+   {
+    "text": "honest",
+    "start": 0.486916,
+    "end": 0.858957
+   },
+   {
+    "text": "limits.",
+    "start": 0.873791,
+    "end": 1.424374
+   },
+   {
+    "text": "The",
+    "start": 1.865458,
+    "end": 2.088666
+   },
+   {
+    "text": "tube",
+    "start": 2.103583,
+    "end": 2.460708
+   },
+   {
+    "text": "is",
+    "start": 2.475583,
+    "end": 2.594624
+   },
+   {
+    "text": "wider,",
+    "start": 2.609541,
+    "end": 3.0857490000000003
+   },
+   {
+    "text": "forty",
+    "start": 3.338708,
+    "end": 3.666083
+   },
+   {
+    "text": "millimetres",
+    "start": 3.680958,
+    "end": 4.365499
+   },
+   {
+    "text": "against",
+    "start": 4.39525,
+    "end": 4.767291
+   },
+   {
+    "text": "twenty-four.",
+    "start": 4.782125,
+    "end": 5.600582999999999
+   },
+   {
+    "text": "And",
+    "start": 6.032125,
+    "end": 6.255332999999999
+   },
+   {
+    "text": "this",
+    "start": 6.27025,
+    "end": 6.463708
+   },
+   {
+    "text": "is",
+    "start": 6.478583,
+    "end": 6.597624000000001
+   },
+   {
+    "text": "elastic",
+    "start": 6.6125,
+    "end": 7.192875
+   },
+   {
+    "text": "stiffness",
+    "start": 7.20775,
+    "end": 7.788125
+   },
+   {
+    "text": "only:",
+    "start": 7.817875,
+    "end": 8.264291
+   },
+   {
+    "text": "thin",
+    "start": 8.755375,
+    "end": 9.067875
+   },
+   {
+    "text": "walls",
+    "start": 9.08275,
+    "end": 9.454791
+   },
+   {
+    "text": "can",
+    "start": 9.469625,
+    "end": 9.648208
+   },
+   {
+    "text": "buckle,",
+    "start": 9.663083,
+    "end": 10.109499
+   },
+   {
+    "text": "and",
+    "start": 10.288083,
+    "end": 10.362499
+   },
+   {
+    "text": "fatigue",
+    "start": 10.377375,
+    "end": 10.927958
+   },
+   {
+    "text": "needs",
+    "start": 10.942875,
+    "end": 11.195833
+   },
+   {
+    "text": "its",
+    "start": 11.210708,
+    "end": 11.374416
+   },
+   {
+    "text": "own",
+    "start": 11.389291,
+    "end": 11.582749
+   },
+   {
+    "text": "check.",
+    "start": 11.597625,
+    "end": 12.073833
+   }
+  ]
+ },
+ {
+  "name": "close",
+  "dur": 8.736,
+  "words": [
+   {
+    "text": "Same",
+    "start": 0.1,
+    "end": 0.516666
+   },
+   {
+    "text": "mass,",
+    "start": 0.531541,
+    "end": 1.067249
+   },
+   {
+    "text": "four",
+    "start": 1.230958,
+    "end": 1.394666
+   },
+   {
+    "text": "point",
+    "start": 1.409541,
+    "end": 1.707166
+   },
+   {
+    "text": "five",
+    "start": 1.722041,
+    "end": 2.123832
+   },
+   {
+    "text": "six",
+    "start": 2.138708,
+    "end": 2.4958329999999997
+   },
+   {
+    "text": "times",
+    "start": 2.510708,
+    "end": 2.867833
+   },
+   {
+    "text": "the",
+    "start": 2.88275,
+    "end": 2.9869160000000003
+   },
+   {
+    "text": "torsional",
+    "start": 3.001791,
+    "end": 3.507749
+   },
+   {
+    "text": "stiffness.",
+    "start": 3.522625,
+    "end": 4.266666
+   },
+   {
+    "text": "That",
+    "start": 4.70775,
+    "end": 4.9458329999999995
+   },
+   {
+    "text": "is",
+    "start": 4.960708,
+    "end": 5.0648740000000005
+   },
+   {
+    "text": "why",
+    "start": 5.07975,
+    "end": 5.2583329999999995
+   },
+   {
+    "text": "drive",
+    "start": 5.273208,
+    "end": 5.645249000000001
+   },
+   {
+    "text": "shafts",
+    "start": 5.660125,
+    "end": 6.121416
+   },
+   {
+    "text": "are",
+    "start": 6.136291,
+    "end": 6.240457
+   },
+   {
+    "text": "tubes.",
+    "start": 6.255375,
+    "end": 6.89525
+   },
+   {
+    "text": "Where",
+    "start": 7.326791,
+    "end": 7.564874
+   },
+   {
+    "text": "would",
+    "start": 7.57975,
+    "end": 7.698791
+   },
+   {
+    "text": "you",
+    "start": 7.713708,
+    "end": 7.788124
+   },
+   {
+    "text": "use",
+    "start": 7.802958,
+    "end": 8.115458
+   },
+   {
+    "text": "it?",
+    "start": 8.130375,
+    "end": 8.294083
+   }
+  ]
+ },
+ {
+  "name": "cta",
+  "dur": 6.096,
+  "words": [
+   {
+    "text": "If",
+    "start": 0.1,
+    "end": 0.30833299999999997
+   },
+   {
+    "text": "you",
+    "start": 0.323208,
+    "end": 0.442249
+   },
+   {
+    "text": "enjoyed",
+    "start": 0.457125,
+    "end": 0.933333
+   },
+   {
+    "text": "this,",
+    "start": 0.948208,
+    "end": 1.3797490000000001
+   },
+   {
+    "text": "please",
+    "start": 1.543458,
+    "end": 1.9005830000000001
+   },
+   {
+    "text": "like,",
+    "start": 1.915458,
+    "end": 2.242833
+   },
+   {
+    "text": "subscribe",
+    "start": 2.614875,
+    "end": 3.269625
+   },
+   {
+    "text": "and",
+    "start": 3.418458,
+    "end": 3.5226240000000004
+   },
+   {
+    "text": "support",
+    "start": 3.5375,
+    "end": 3.9839160000000002
+   },
+   {
+    "text": "the",
+    "start": 3.998791,
+    "end": 4.088082
+   },
+   {
+    "text": "channel.",
+    "start": 4.102958,
+    "end": 4.623791
+   },
+   {
+    "text": "Thank",
+    "start": 5.064875,
+    "end": 5.436916
+   },
+   {
+    "text": "you!",
+    "start": 5.451791,
+    "end": 5.660124
+   }
+  ]
+ }
+]

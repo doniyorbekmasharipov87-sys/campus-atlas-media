@@ -1,0 +1,1856 @@
+{
+"starts": {
+"hook": 0.5,
+"setup": 14.6,
+"section": 23.6,
+"polar": 45.8,
+"twist": 72.4,
+"stress": 92.8,
+"limits": 104.2,
+"close": 118.8,
+"cta": 139.0
+},
+"words": [
+{
+"type": "word",
+"text": "Two",
+"start": 0.6,
+"end": 0.898,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "steel",
+"start": 0.912,
+"end": 1.24,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "shafts.",
+"start": 1.255,
+"end": 1.969,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "Same",
+"start": 2.41,
+"end": 2.827,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "length,",
+"start": 2.842,
+"end": 3.243,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "exactly",
+"start": 3.526,
+"end": 4.077,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "the",
+"start": 4.092,
+"end": 4.166,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "same",
+"start": 4.181,
+"end": 4.523,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "mass.",
+"start": 4.538,
+"end": 5.014,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "One",
+"start": 5.446,
+"end": 5.773,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "solid,",
+"start": 5.788,
+"end": 6.324,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "one",
+"start": 6.696,
+"end": 6.845,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "hollow.",
+"start": 6.86,
+"end": 7.351,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "Twist",
+"start": 7.782,
+"end": 8.229,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "both",
+"start": 8.258,
+"end": 8.556,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "with",
+"start": 8.571,
+"end": 8.69,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "the",
+"start": 8.705,
+"end": 8.779,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "same",
+"start": 8.794,
+"end": 9.121,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "torque.",
+"start": 9.136,
+"end": 9.553,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "Which",
+"start": 9.985,
+"end": 10.267,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "one",
+"start": 10.282,
+"end": 10.431,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "turns",
+"start": 10.446,
+"end": 10.788,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "less?",
+"start": 10.803,
+"end": 11.324,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "Can",
+"start": 11.755,
+"end": 11.993,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "empty",
+"start": 12.008,
+"end": 12.276,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "be",
+"start": 12.291,
+"end": 12.41,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "stiffer?",
+"start": 12.425,
+"end": 12.916,
+"sec": "hook"
+},
+{
+"type": "word",
+"text": "Each",
+"start": 14.7,
+"end": 14.998,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "shaft",
+"start": 15.012,
+"end": 15.474,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "is",
+"start": 15.489,
+"end": 15.623,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "clamped",
+"start": 15.637,
+"end": 16.069,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "at",
+"start": 16.084,
+"end": 16.203,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "one",
+"start": 16.218,
+"end": 16.396,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "end,",
+"start": 16.411,
+"end": 16.783,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "half",
+"start": 17.14,
+"end": 17.304,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "a",
+"start": 17.319,
+"end": 17.364,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "metre",
+"start": 17.379,
+"end": 17.78,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "long,",
+"start": 17.795,
+"end": 18.212,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "steel",
+"start": 18.539,
+"end": 18.867,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "with",
+"start": 18.882,
+"end": 19.03,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "a",
+"start": 19.045,
+"end": 19.075,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "shear",
+"start": 19.09,
+"end": 19.477,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "modulus",
+"start": 19.492,
+"end": 20.146,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "of",
+"start": 20.161,
+"end": 20.295,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "eighty",
+"start": 20.355,
+"end": 20.637,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "gigapascals.",
+"start": 20.652,
+"end": 21.768,
+"sec": "setup"
+},
+{
+"type": "word",
+"text": "Cut",
+"start": 23.7,
+"end": 23.938,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "them",
+"start": 23.953,
+"end": 24.102,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "open.",
+"start": 24.117,
+"end": 24.504,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "The",
+"start": 24.945,
+"end": 25.168,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "solid",
+"start": 25.183,
+"end": 25.585,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "shaft:",
+"start": 25.599,
+"end": 26.165,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "radius",
+"start": 26.522,
+"end": 27.028,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "twelve",
+"start": 27.043,
+"end": 27.385,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "millimetres.",
+"start": 27.4,
+"end": 28.233,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "The",
+"start": 28.665,
+"end": 28.903,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "tube:",
+"start": 28.918,
+"end": 29.335,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "outer",
+"start": 29.736,
+"end": 29.974,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "radius",
+"start": 29.989,
+"end": 30.48,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "twenty,",
+"start": 30.495,
+"end": 31.031,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "inner",
+"start": 31.284,
+"end": 31.492,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "sixteen.",
+"start": 31.507,
+"end": 32.162,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "Twenty",
+"start": 32.593,
+"end": 32.951,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "squared",
+"start": 32.965,
+"end": 33.367,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "minus",
+"start": 33.382,
+"end": 33.799,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "sixteen",
+"start": 33.814,
+"end": 34.394,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "squared",
+"start": 34.409,
+"end": 34.9,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "is",
+"start": 34.945,
+"end": 35.093,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "one",
+"start": 35.108,
+"end": 35.287,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "hundred",
+"start": 35.302,
+"end": 35.718,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "forty-four,",
+"start": 35.733,
+"end": 36.552,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "exactly",
+"start": 36.939,
+"end": 37.593,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "twelve",
+"start": 37.608,
+"end": 38.01,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "squared.",
+"start": 38.025,
+"end": 38.501,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "Same",
+"start": 38.933,
+"end": 39.349,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "area,",
+"start": 39.364,
+"end": 39.855,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "so",
+"start": 40.317,
+"end": 40.465,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "both",
+"start": 40.48,
+"end": 40.823,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "weigh",
+"start": 40.838,
+"end": 40.986,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "about",
+"start": 41.001,
+"end": 41.299,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "one",
+"start": 41.314,
+"end": 41.552,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "point",
+"start": 41.567,
+"end": 41.954,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "seven",
+"start": 41.968,
+"end": 42.34,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "eight",
+"start": 42.355,
+"end": 42.534,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "kilograms.",
+"start": 42.549,
+"end": 43.427,
+"sec": "section"
+},
+{
+"type": "word",
+"text": "So",
+"start": 45.9,
+"end": 46.212,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "where",
+"start": 46.227,
+"end": 46.421,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "is",
+"start": 46.436,
+"end": 46.54,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "the",
+"start": 46.555,
+"end": 46.644,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "difference?",
+"start": 46.659,
+"end": 47.284,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "Material",
+"start": 47.725,
+"end": 48.41,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "far",
+"start": 48.424,
+"end": 48.752,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "from",
+"start": 48.767,
+"end": 48.93,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "the",
+"start": 48.945,
+"end": 49.064,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "axis",
+"start": 49.079,
+"end": 49.555,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "shears",
+"start": 49.57,
+"end": 49.942,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "more,",
+"start": 49.957,
+"end": 50.404,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "and",
+"start": 50.746,
+"end": 50.82,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "pushes",
+"start": 50.835,
+"end": 51.237,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "back",
+"start": 51.252,
+"end": 51.564,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "with",
+"start": 51.579,
+"end": 51.713,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "a",
+"start": 51.728,
+"end": 51.787,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "longer",
+"start": 51.802,
+"end": 52.323,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "lever",
+"start": 52.338,
+"end": 52.621,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "arm.",
+"start": 52.636,
+"end": 52.963,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "The",
+"start": 53.395,
+"end": 53.618,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "polar",
+"start": 53.633,
+"end": 54.02,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "moment",
+"start": 54.035,
+"end": 54.392,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "J",
+"start": 54.407,
+"end": 54.793,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "adds",
+"start": 54.808,
+"end": 55.151,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "up",
+"start": 55.165,
+"end": 55.389,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "r",
+"start": 55.493,
+"end": 55.612,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "squared",
+"start": 55.627,
+"end": 56.088,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "over",
+"start": 56.103,
+"end": 56.311,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "the",
+"start": 56.326,
+"end": 56.401,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "section.",
+"start": 56.415,
+"end": 56.996,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "Solid:",
+"start": 57.427,
+"end": 58.097,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "about",
+"start": 58.484,
+"end": 58.767,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "thirty-two",
+"start": 58.782,
+"end": 59.377,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "thousand",
+"start": 59.392,
+"end": 59.898,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "six",
+"start": 59.912,
+"end": 60.27,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "hundred",
+"start": 60.285,
+"end": 60.657,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "millimetres",
+"start": 60.671,
+"end": 61.341,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "to",
+"start": 61.356,
+"end": 61.46,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "the",
+"start": 61.475,
+"end": 61.579,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "fourth.",
+"start": 61.594,
+"end": 62.1,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "Tube:",
+"start": 62.532,
+"end": 63.052,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "about",
+"start": 63.38,
+"end": 63.648,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "one",
+"start": 63.662,
+"end": 63.811,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "hundred",
+"start": 63.826,
+"end": 64.228,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "forty-eight",
+"start": 64.243,
+"end": 64.853,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "thousand",
+"start": 64.868,
+"end": 65.329,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "four",
+"start": 65.344,
+"end": 65.597,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "hundred.",
+"start": 65.612,
+"end": 66.043,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "Four",
+"start": 66.475,
+"end": 66.758,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "point",
+"start": 66.773,
+"end": 67.1,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "five",
+"start": 67.115,
+"end": 67.487,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "six",
+"start": 67.502,
+"end": 67.814,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "times",
+"start": 67.829,
+"end": 68.201,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "more.",
+"start": 68.216,
+"end": 68.603,
+"sec": "polar"
+},
+{
+"type": "word",
+"text": "Now,",
+"start": 72.5,
+"end": 72.976,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "fifty",
+"start": 73.095,
+"end": 73.438,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "newton-metres",
+"start": 73.452,
+"end": 74.152,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "on",
+"start": 74.167,
+"end": 74.315,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "both.",
+"start": 74.33,
+"end": 74.836,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "Twist",
+"start": 75.277,
+"end": 75.739,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "angle",
+"start": 75.754,
+"end": 76.096,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "equals",
+"start": 76.111,
+"end": 76.557,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "T",
+"start": 76.572,
+"end": 76.855,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "L",
+"start": 76.87,
+"end": 77.152,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "over",
+"start": 77.167,
+"end": 77.376,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "G",
+"start": 77.39,
+"end": 77.643,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "J.",
+"start": 77.658,
+"end": 78.015,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "The",
+"start": 78.447,
+"end": 78.67,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "solid",
+"start": 78.685,
+"end": 79.102,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "shaft",
+"start": 79.117,
+"end": 79.548,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "turns",
+"start": 79.563,
+"end": 79.995,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "zero",
+"start": 80.01,
+"end": 80.396,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "point",
+"start": 80.411,
+"end": 80.798,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "five",
+"start": 80.813,
+"end": 81.215,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "five",
+"start": 81.23,
+"end": 81.572,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "degrees.",
+"start": 81.587,
+"end": 82.316,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "The",
+"start": 82.748,
+"end": 83.001,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "tube,",
+"start": 83.015,
+"end": 83.462,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "only",
+"start": 83.789,
+"end": 84.057,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "zero",
+"start": 84.072,
+"end": 84.518,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "point",
+"start": 84.533,
+"end": 84.89,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "one",
+"start": 84.905,
+"end": 85.129,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "two.",
+"start": 85.143,
+"end": 85.545,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "The",
+"start": 85.977,
+"end": 86.215,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "twist",
+"start": 86.23,
+"end": 86.676,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "is",
+"start": 86.721,
+"end": 86.855,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "enlarged",
+"start": 86.87,
+"end": 87.45,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "twenty",
+"start": 87.465,
+"end": 87.792,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "times.",
+"start": 87.807,
+"end": 88.417,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "The",
+"start": 88.849,
+"end": 89.027,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "numbers",
+"start": 89.042,
+"end": 89.459,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "are",
+"start": 89.474,
+"end": 89.578,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "not.",
+"start": 89.593,
+"end": 90.024,
+"sec": "twist"
+},
+{
+"type": "word",
+"text": "Shear",
+"start": 92.9,
+"end": 93.242,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "stress",
+"start": 93.257,
+"end": 93.674,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "grows",
+"start": 93.689,
+"end": 94.12,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "linearly",
+"start": 94.135,
+"end": 94.745,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "to",
+"start": 94.76,
+"end": 94.835,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "the",
+"start": 94.849,
+"end": 94.939,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "surface:",
+"start": 94.954,
+"end": 95.608,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "eighteen",
+"start": 96.085,
+"end": 96.605,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "point",
+"start": 96.62,
+"end": 96.962,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "four",
+"start": 96.977,
+"end": 97.245,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "megapascals",
+"start": 97.26,
+"end": 98.227,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "in",
+"start": 98.242,
+"end": 98.302,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "the",
+"start": 98.317,
+"end": 98.391,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "solid",
+"start": 98.406,
+"end": 98.852,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "shaft,",
+"start": 98.867,
+"end": 99.388,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "only",
+"start": 99.879,
+"end": 100.132,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "six",
+"start": 100.147,
+"end": 100.504,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "point",
+"start": 100.519,
+"end": 100.832,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "seven",
+"start": 100.846,
+"end": 101.233,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "in",
+"start": 101.248,
+"end": 101.337,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "the",
+"start": 101.352,
+"end": 101.457,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "tube.",
+"start": 101.471,
+"end": 101.888,
+"sec": "stress"
+},
+{
+"type": "word",
+"text": "Two",
+"start": 104.3,
+"end": 104.672,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "honest",
+"start": 104.687,
+"end": 105.059,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "limits.",
+"start": 105.074,
+"end": 105.624,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "The",
+"start": 106.065,
+"end": 106.289,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "tube",
+"start": 106.304,
+"end": 106.661,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "is",
+"start": 106.676,
+"end": 106.795,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "wider,",
+"start": 106.81,
+"end": 107.286,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "forty",
+"start": 107.539,
+"end": 107.866,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "millimetres",
+"start": 107.881,
+"end": 108.565,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "against",
+"start": 108.595,
+"end": 108.967,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "twenty-four.",
+"start": 108.982,
+"end": 109.801,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "And",
+"start": 110.232,
+"end": 110.455,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "this",
+"start": 110.47,
+"end": 110.664,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "is",
+"start": 110.679,
+"end": 110.798,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "elastic",
+"start": 110.812,
+"end": 111.393,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "stiffness",
+"start": 111.408,
+"end": 111.988,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "only:",
+"start": 112.018,
+"end": 112.464,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "thin",
+"start": 112.955,
+"end": 113.268,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "walls",
+"start": 113.283,
+"end": 113.655,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "can",
+"start": 113.67,
+"end": 113.848,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "buckle,",
+"start": 113.863,
+"end": 114.309,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "and",
+"start": 114.488,
+"end": 114.562,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "fatigue",
+"start": 114.577,
+"end": 115.128,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "needs",
+"start": 115.143,
+"end": 115.396,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "its",
+"start": 115.411,
+"end": 115.574,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "own",
+"start": 115.589,
+"end": 115.783,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "check.",
+"start": 115.798,
+"end": 116.274,
+"sec": "limits"
+},
+{
+"type": "word",
+"text": "Same",
+"start": 118.9,
+"end": 119.317,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "mass,",
+"start": 119.332,
+"end": 119.867,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "four",
+"start": 120.031,
+"end": 120.195,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "point",
+"start": 120.21,
+"end": 120.507,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "five",
+"start": 120.522,
+"end": 120.924,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "six",
+"start": 120.939,
+"end": 121.296,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "times",
+"start": 121.311,
+"end": 121.668,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "the",
+"start": 121.683,
+"end": 121.787,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "torsional",
+"start": 121.802,
+"end": 122.308,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "stiffness.",
+"start": 122.323,
+"end": 123.067,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "That",
+"start": 123.508,
+"end": 123.746,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "is",
+"start": 123.761,
+"end": 123.865,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "why",
+"start": 123.88,
+"end": 124.058,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "drive",
+"start": 124.073,
+"end": 124.445,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "shafts",
+"start": 124.46,
+"end": 124.921,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "are",
+"start": 124.936,
+"end": 125.04,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "tubes.",
+"start": 125.055,
+"end": 125.695,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "Where",
+"start": 126.127,
+"end": 126.365,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "would",
+"start": 126.38,
+"end": 126.499,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "you",
+"start": 126.514,
+"end": 126.588,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "use",
+"start": 126.603,
+"end": 126.915,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "it?",
+"start": 126.93,
+"end": 127.094,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "If",
+"start": 139.1,
+"end": 139.308,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "you",
+"start": 139.323,
+"end": 139.442,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "enjoyed",
+"start": 139.457,
+"end": 139.933,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "this,",
+"start": 139.948,
+"end": 140.38,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "please",
+"start": 140.543,
+"end": 140.901,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "like,",
+"start": 140.915,
+"end": 141.243,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "subscribe",
+"start": 141.615,
+"end": 142.27,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "and",
+"start": 142.418,
+"end": 142.523,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "support",
+"start": 142.537,
+"end": 142.984,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "the",
+"start": 142.999,
+"end": 143.088,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "channel.",
+"start": 143.103,
+"end": 143.624,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "Thank",
+"start": 144.065,
+"end": 144.437,
+"sec": "cta"
+},
+{
+"type": "word",
+"text": "you!",
+"start": 144.452,
+"end": 144.66,
+"sec": "cta"
+}
+]
+}
