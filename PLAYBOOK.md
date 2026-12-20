@@ -29,6 +29,18 @@ if fal reports insufficient balance, skip paid generation and tell him once in o
   Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
   Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
 
+# STYLE TEST "Clean Dark Premium" (owner liked these YT Shorts, 20 Dec 2026 03:36 screenshot: "What does 5D cube look like?",
+# "Proof that 1+1=3", "Huffman coding", "infinity + infinity = ?") — TEST alongside the bright-cover rule, not instead of it
+- Look: pure black/deep-navy background, ONE crisp object in the centre with thin glowing neon lines (cyan/white), real
+  LaTeX-quality maths type, lots of calm empty space, one hot accent (red "?" or gold) on the cover. Slow, smooth build-up.
+- Hook = a paradox/shock title, big in frame 0: "∞ + ∞ = ?", "Is 0.999… = 1?", "A proof that 2 = 1 — find the mistake",
+  "What does a 4D cube look like?" (point → line → square → cube → tesseract, our own design).
+- Never copy their videos, frames, text or watermarks — topic family only, our own scenes and explanations.
+- Why a test: our dark covers flopped on 16–17 Dec (YT cardioid 8, Lorenz 10, Möbius 16 views / 20 h), but those had no
+  paradox hook. This test checks "dark + clean + paradox hook" vs our bright-object covers.
+- Plan: 1 per day on YouTube (and 1 every second day on IG) for 6 days; log cover=dark-premium in POSTED.md; compare views
+  and subs per 1 000 views at 24 h/72 h with the bright posts of the same days. Keep it if ≥ bright median, else drop.
+
 # OWNER ORDER 19 Dec 2026 ~18:30 — ChatGPT connection STOPPED (overrides every ChatGPT section below)
 "Faqat ChatGPT bilan aloqani to'xtat, qolgan ishlar davom qilsin — sahifalarimni boshqarish."
 - Do not read CHATGPT_* docs, do not write CLAUDE_SYNC / CLAUDE_HOLAT docs, do not deliver anything to the Drive folder
