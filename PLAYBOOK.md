@@ -29,17 +29,27 @@ if fal reports insufficient balance, skip paid generation and tell him once in o
   Replaces the earlier "Follow for #N+1 card, no voice line". Keep the loop: hard cut to frame 0 after the line.
   Measure: subs per 1 000 views (YT) and follows per 1 000 reached (IG) before vs after, same age, ≥10 posts each.
 
-# STYLE TEST "Clean Dark Premium" (owner liked these YT Shorts, 20 Dec 2026 03:36 screenshot: "What does 5D cube look like?",
-# "Proof that 1+1=3", "Huffman coding", "infinity + infinity = ?") — TEST alongside the bright-cover rule, not instead of it
-- Look: pure black/deep-navy background, ONE crisp object in the centre with thin glowing neon lines (cyan/white), real
-  LaTeX-quality maths type, lots of calm empty space, one hot accent (red "?" or gold) on the cover. Slow, smooth build-up.
-- Hook = a paradox/shock title, big in frame 0: "∞ + ∞ = ?", "Is 0.999… = 1?", "A proof that 2 = 1 — find the mistake",
-  "What does a 4D cube look like?" (point → line → square → cube → tesseract, our own design).
-- Never copy their videos, frames, text or watermarks — topic family only, our own scenes and explanations.
-- Why a test: our dark covers flopped on 16–17 Dec (YT cardioid 8, Lorenz 10, Möbius 16 views / 20 h), but those had no
-  paradox hook. This test checks "dark + clean + paradox hook" vs our bright-object covers.
-- Plan: 1 per day on YouTube (and 1 every second day on IG) for 6 days; log cover=dark-premium in POSTED.md; compare views
-  and subs per 1 000 views at 24 h/72 h with the bright posts of the same days. Keep it if ≥ bright median, else drop.
+# STYLE TEST "Glow 3D + Impossible claim" (owner's reference screenshots 20 Dec 2026 03:36–03:38: Trivial @TrivialMathQED,
+# Night Wire Math, calculusphile, Red The Math) — TEST alongside the bright-cover rule, not instead of it
+What their numbers show (views from the owner's screenshots; best-of lists, so treat as hints, not proof):
+- Impossible/absurd claim hooks win by far: Night Wire "Proof that 2+2=5" 662k, "1+1=2" 186k, "0.999…=1" 77k, "π=4" 50k, but
+  plain "12÷12" only 1.3k; Trivial "A perfect square! 3 pieces? Impossible." 97k, "Now turn it in 4D…" 82k; Red "2+2=5 PROVED".
+- Dark works when the object is RICH: dense glowing 3D (calculusphile lattice 831k, rainbow surfaces 29–48k, Trivial glowing
+  green cubes 45–97k). Our dead dark covers (cardioid/Lorenz/Möbius 8–16 views) were thin and sparse → sparse dark stays banned.
+- Same look in every video of a channel; ≤6-word italic hook text at the top in one accent colour (green/yellow), one tiny
+  stat/label at the bottom ("78.5%", "2⁵ = 32 corners"), small handle watermark.
+Rules for the test:
+- Frame 0: black/deep-navy grid floor + ONE dense glowing 3D object (many lines/points, neon green/cyan/gold or rainbow),
+  hook text top (y≈300–450), tiny stat bottom (y≈1350), "@campusatlaseurope" tiny under it. Motion from frame 0 (slow rotation).
+- Hook = an "impossible" claim that the video then resolves honestly: "Proof that 1 = 2 — find the mistake" (÷0),
+  "64 = 65? Where did 1 square go?" (8×8 → 5×13 slant gap), "A full hotel that still fits 1 more" (Hilbert),
+  "Finite paint, infinite surface?" (Gabriel's horn), "Is Finland's coastline infinite?" (coastline paradox),
+  "Can 1 ball become 2?" (Banach–Tarski, conceptual, say "only in pure maths"). Always reveal the trick/truth at the end —
+  no misleading claims left standing (YPP).
+- Never copy their topics' exact scenes, text, characters or watermarks; skip topics they already own (π=4 staircase,
+  square drill/Reuleaux, 4D cube passing, 2+2=5 formula wall).
+- Plan: 1 per day on YouTube + 1 every second day on IG for 6 days from 20 Dec; log cover=glow-3d in POSTED.md; compare
+  views and subs per 1 000 views at 24 h/72 h vs the bright-object posts of the same days. Keep if ≥ bright median.
 
 # OWNER ORDER 19 Dec 2026 ~18:30 — ChatGPT connection STOPPED (overrides every ChatGPT section below)
 "Faqat ChatGPT bilan aloqani to'xtat, qolgan ishlar davom qilsin — sahifalarimni boshqarish."
