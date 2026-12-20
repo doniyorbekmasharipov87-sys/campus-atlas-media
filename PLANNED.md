@@ -1,4 +1,5 @@
-# PLANNED — topic claims (master instruction 20 Dec 2026)
+# PLANNED — topic ideas (20 Dec 2026)
+> SUPERSEDED as a slot plan: the slot times below are from the 21:10 instruction; V3.8 (PLAYBOOK) uses 09:00 / 17:00. Treat the rows as an idea backlog only (gyroscope precession was already made for 21 Dec evening, commit b074b8b).
 Each creation run adds ONE line here (date, slot, page, topic, palette) and pushes it BEFORE rendering, so parallel runs never take the same topic. Status: PLANNED → RENDERED → VALIDATED → SCHEDULED → PUBLISHED / BLOCKED.
 
 | Slot (Helsinki) | Page | Topic | Palette | Status |
