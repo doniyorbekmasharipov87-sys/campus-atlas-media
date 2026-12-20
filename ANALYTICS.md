@@ -429,3 +429,8 @@ Action: IG has only 1 post today (09:52) → this sync makes 1 realistic-3D hero
 2 h: YT 18:01 tautochrone and IG 18:01 gingerbread are ~0.3 h old → next sync; IG 09:52 gift wrap (~8.5 h) and YT 10:24 Gear Puzzles #2: Metricool still has no 20 Dec IG rows; YT video metrics N/A → N/A, not zero.
 24 h (read ~18:25): IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save · 0 shares; sticks 1 255 · 12.0 s · skip 31.0 % · reach 1 024; coin stacks 143 · 8.9 s · skip 50.8 % — unchanged since 08:21 (Metricool not refreshed). TikTok 19 Dec rows unchanged (see 16:21). No new data → no new rule (sample small).
 Action: none — today's queue already IG 4 / YT 5.
+
+## 2026-12-20 20:21 — sync
+2 h: YT 18:01 tautochrone / IG 18:01 gingerbread (~2.3 h) — Metricool still has no 20 Dec IG reel rows (read ~20:25) and YT video metrics are N/A → N/A, not zero.
+24 h: IG 19 Dec 19:15 sticks (~25 h) 1 255 · 12.0 s · skip 31.0 % · reach 1 024 · 14 likes · 0 saves; 21:20 coin stacks (~23 h) 143 · 8.9 s · skip 50.8 %; cookie tins 1 422 · 15.0 s · skip 31.6 % — unchanged since 08:21 (Metricool not refreshed). TikTok/YT 19 Dec evening: no new rows. No new data → no new rule (sample small).
+Action: none — queue already IG 4 / YT 5 today.
