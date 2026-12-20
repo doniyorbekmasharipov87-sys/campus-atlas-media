@@ -54,3 +54,39 @@ Owner sent one image (AI-made style board, three panels): hydraulic press with a
 **The look to match in every realistic-3D video:** pure black background · industrial palette = brushed/polished steel + safety-orange paint + teal-blue accents (hubs, glass edges) · **two coloured rim lights, warm orange from the left and cool blue from the right**, plus a soft white key → every metal edge carries an orange and a blue highlight · glossy black floor reflection · macro framing, the object fills the frame, shallow depth of field · dense machined detail: hex bolts, chamfers, spoke holes, brushed (anisotropic) metal, micro scratches · motion streaks / sparks / shards at the impact moment.
 Our Blender reproduction test: studio/r3d/scene_press_test.py → refs/2026-12-20_our_blender_press_test.jpg (16 spp, 13 s per frame). AgX "Medium High Contrast", orange rim 260 W at (-2.4,-0.9,1.6), blue rim 260 W at (2.4,-0.9,1.3), key 120 W + back 150 W, camera 40 mm. Gap still to close: bolts/hex heads, brushed anisotropy + scratch texture, sparks/shards particles. Use the reference only for look and lighting; scenes and mechanisms are always our own.
 Topic ideas in this look (score each with the 100-point filter before use): press vs steel ball (does the ball flatten or crack? real yield stress) · gear train with a huge ratio (last gear barely moves) · steel ball vs glass thickness (which pane stops it?) · Prince Rupert's drop under the press.
+
+## Render capacity (V3.4 research task — started 21 Dec 2026 00:40 Helsinki, Claude team run; continue each run)
+Goal: more machines for Blender Cycles, same quality (no lower resolution/samples). Rules: no accounts, keys, subscriptions or payments by the AI; anything needing a sign-up goes to the owner as a question.
+
+### Baseline (measured, this repo)
+- Each scheduled task = its own cloud session, **2 CPU cores, ~7 GB RAM, no GPU** (nproc/free, 21 Dec 00:41).
+- Shorts (1080×1920 native): ~7.5–12 s/frame. Long 24.12 SHAFT: **4.3 s/frame at 960×540 internal + lanczos upscale** (plan.md). Native 1920×1080 would be ≈ 4× pixels → est. ≈ 15–17 s/frame → 9000 frames ≈ 38–43 h on one session (estimate, not measured).
+
+### Option A — parallel scheduled sessions coordinated through GitHub (no account needed; best fit)
+- Already allowed infrastructure: every task runs on its own server. N sessions render disjoint frame ranges of ONE master scene (shaft.py `render f0 f1`) with identical settings and seed, encode their range to an intermediate (CRF ≤ 14 or lossless FFV1/PNG-in-MKV) and commit `parts/partN.mp4` (keep each file < 100 MB GitHub limit; 25 s 1080p CRF 14 ≈ 30–80 MB, check per part).
+- Claim protocol: before rendering, a session pushes a `CLAIM partN <session> <time>` line to plan.md; a push conflict = someone else claimed → pull and take the next free part. Stale claim (> 8 h, no commit) may be re-taken.
+- Determinism: fixed Cycles seed per frame (`scene.cycles.seed = 0`, `use_animated_seed` on), same bpy version (pip bpy==5.3.1), same OIDN; no per-session random — so segment joins are invisible.
+- Cost €0. Limit: needs MORE scheduled tasks (e.g. 2–3 extra render-only runs per day). Creating new tasks is outside this team run's remit → **question for the owner** (see below). Also check session wall-time limits before giving a session > 4 h of frames.
+
+### Option B — SheepIt render farm (free, points-based; https://www.sheepit-renderfarm.com)
+- Reachable from this workspace at HTTP level: www, api.sheepit-renderfarm.com and client.sheepit-renderfarm.com answered (200/302) through the proxy on 21 Dec 00:42. Not tested beyond that (no account).
+- Facts (third-party summary citing SheepIt FAQ, render.st 2026 — confirm on the official FAQ, whose pages are a JS app our fetch tool cannot read): free/donation-funded; points: earn ~38 pts per render-minute for others, spend ~10 per minute ordered; GPU earns more; rendering your own project returns ~30 %; **custom Python scripts blocked**; project ≤ 2 048 MB; animations only (no single stills); NSFW forbidden; Cycles, EEVEE, Workbench supported.
+- Fit for us: our scenes are BUILT by Python (shaft.py), so we would have to save a fully baked .blend (keyframes only, no Python drivers, packed textures, relative paths). Overlays/captions are composited later in our own Python (composite.py) → unaffected. Blender version must be on SheepIt's supported list (we use 5.3.1 — **unverified**).
+- Privacy: .blend files go to anonymous volunteer machines; treat as public. Our educational scenes contain no secrets → acceptable, but never upload owner photos/voice or unreleased third-party assets.
+- Needs an account (owner) and points; a new account starts low in the queue unless it renders for others, which would cost our own CPU time. Queue time hours–days (volunteer-dependent) → only useful for videos ≥ 3 days ahead.
+- Sources: https://render.st/renderstreet-vs-sheepit/ · https://hnsws.blogspot.com/2024/01/sheepit-render-farm-benchmarks-and-mini.html (600 frames: 9 h cumulative in 1 h 23 min wall, 5 767 pts) · https://sheepit-renderfarm.com/termsofuse
+
+### Option C — Blender Flamenco (free, GPL, self-hosted; https://flamenco.blender.org)
+- Manager + workers "running on your own hardware"; workers need **shared storage** (file-sync tools like Drive/Dropbox/Syncthing not supported); designed for a LAN (manager at e.g. 192.168.0.1:8080).
+- Our cloud sessions are isolated, short-lived and cannot accept inbound connections → Flamenco does not fit the current setup. Only useful if the owner has his own PCs on one network (question below). Source: https://flamenco.blender.org/faq/ · https://flamenco.blender.org/usage/shared-storage/
+
+### Next runs (rotate)
+1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
+2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
+3. Check scheduled-session max wall time and the git size of one 25 s CRF 14 part.
+4. Look at other free options: university/volunteer grids (BOINC has no Blender project — verify), free CI minutes (GitHub Actions: check whether rendering complies with the Actions terms before any use).
+
+### Questions for the owner (no action until he answers)
+- Q1: May Claude add 2–3 extra render-only scheduled runs per day (Option A, €0) to render the long video at native 1920×1080?
+- Q2: Do you want a SheepIt account (free, your sign-up)? Our scenes would be visible to volunteer renderers.
+- Q3: Do you have your own computers on one network that could run Flamenco workers?
