@@ -440,3 +440,8 @@ Action: none — queue already IG 4 / YT 5 today.
 24 h: IG 19 Dec 21:20 coin stacks (~25 h) 143 views · 8.9 s · skip 50.8 % · reach 120 · 0 likes/shares/saves (same-age: tins 1 422 · 15.0 s · 31.6 %; sticks 1 255 · 12.0 s · 31.0 %). YT 19 Dec 20:47 Strong Shapes #1: N/A.
 72 h: IG 17 Dec 21:26 reel DhD7ORbsJ-r (~72.5 h) 1 243 · 22.2 s avg · skip 31.8 % · reach 1 042 · 11 likes; 17 Dec 19:40 DhDvJ7zhje8 (~74.5 h) 133 · 8.8 s · skip 50.4 %. Same-age 17 Dec set (n=4): 133–1 374 views, bimodal — skip ≤ 39 % → ~1.2–1.4k, skip ≥ 50 % → ~130–190. Subscribers per post: not available in Metricool (N/A).
 Sample small (n≈10 IG reels, 0 YT per-video rows) → no new rule; the skip-rate split (≈31 % vs ≈51 %) keeps holding.
+
+## 2026-12-21 00:10 — monitor
+2 h: YT 20 Dec 22:23 drop-race test (~1.8 h) → YT per-video metrics deprecated in Metricool → N/A (views, watch time, retention, likes, shares, subs gained). Same-age comparison: N/A.
+24 h: no post is ~24 h old (nearest: 20 Dec 09:52 IG gift wrap ~14 h). 72 h: none ~72 h old (17 Dec 21:20/21:25 read at 22:10 monitor). 7 d: none (log starts 16 Dec).
+IG 20 Dec reels (09:52, 18:01, 19:23 slinky, 21:12 cocoa): Metricool still returns 0 rows for 20 Dec (read ~00:15) → N/A, not zero. No new data → no new rule.

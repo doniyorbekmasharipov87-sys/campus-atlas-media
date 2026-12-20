@@ -530,3 +530,10 @@ Since 20:21: PUBLISHED IG 21:12 cocoa mugs https://www.instagram.com/reel/DhLoDm
 20 Dec published: IG 09:52 https://www.instagram.com/reel/DhKaQ7zK5hJ/ · 18:01 https://www.instagram.com/reel/DhLS5hbh_wf/ · 19:23 https://www.instagram.com/reel/DhLblLiynY5/ · 21:12 https://www.instagram.com/reel/DhLoDmDoB98/ ; YT 10:24 https://www.youtube.com/shorts/EegjnHoxcbk · 18:01 https://www.youtube.com/shorts/PdQKEekwr6w · 20:07 https://www.youtube.com/shorts/7vQa1W3tAO4 · 21:37 https://www.youtube.com/shorts/LE6kXlmOV9U (+ 22:23 pending).
 EMPTY SLOTS (next 36 h, nothing in Metricool yet): 21 Dec IG 08:12 · YT 10:12 · IG 19:12 · YT 19:27 — topics claimed in PLANNED.md (status PLANNED); the creation tasks fill them. Monitor made no video.
 Daily Drive doc: CLAUDE_KUNLIK_NAZORAT_2026-12-20 (id 1GcEIPTW6aGBTmvHVFkk-8pAjoWj8exQpyDAjWY-X1aU) written 22:11.
+
+## Monitor 2026-12-21 00:10 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 19 Dec 22:00 → 22 Dec 12:30: 10 posts, 9 PUBLISHED, 1 pending, 0 ERROR, 0 drafts, no disconnected network.
+Since 22:10: PUBLISHED YT 22:23 drop-race test https://www.youtube.com/shorts/urfMP9qCYa8 (id 477143961).
+20 Dec final: IG 4 (09:52, 18:01, 19:23, 21:12) · YT 5 (10:24, 18:01, 20:07, 21:37, 22:23) — all PUBLISHED.
+Pending: YT 21 Dec 17:00 gyroscope precession (id 477581005, PENDING).
+EMPTY SLOTS (V3.8, next 36 h, nothing in Metricool yet): 21 Dec 09:00 YT Short · 21 Dec 09:00 IG Reel · 21 Dec 17:00 IG Reel (total internal reflection — IN PRODUCTION per PLANNED.md) · 22 Dec 09:00 YT Short · 22 Dec 09:00 IG Reel. Long video 24 Dec 11:00 is outside the 36 h window. Creation tasks fill them; monitor made no video.
