@@ -461,3 +461,8 @@ Unscheduled draft left as is: videos/2026-12-20_df_drop_race_test.mp4 (black-bg 
 | 2026-12-20 14:23 | Instagram | XMAS TRAP QUIZ: gingerbread unit price — 3 for €2.40 (0.80) vs 5 for €4.25 (0.85) → A small box; real-life line "check the unit price on the shelf label" (EU Directive 98/6/EC) (cover=colourful-object cookie tins + swinging price tags, 700 ms; 32.7 s; free Edge voice, no music; outro variant E share + follow; new template t_tq_cookies; AI label on) — scheduled id 476755456 | 2026-12-20_tq_gingerbread_unitprice.mp4 |
 20 Dec targets left after this sync: IG 1 · YT 1–2 (TikTok paused). Free YT slots today: 17:07 / 20:07; IG evening ~19:15.
 Fal: no spend this sync → running total ≈ $21.8; 20 Dec day $0.00 / $1.30.
+
+## Owner chat 20 Dec 10:39 — Physics Puzzle #2 (owner said "ha" to the tautochrone idea)
+| 2026-12-20 17:07 | YouTube | Physics Puzzle #2 TAUTOCHRONE: 3 balls (orange/blue/green) on one cycloid ramp a = 0.5 m → C: all reach the bottom together, T = π√(a/g) = 0.709 s; strobe ghosts 0.1 s + gold equal-time links; real-life line Huygens pendulum clocks (1659/1673); "Follow for #3" card (night-glow black bg, cover 300 ms; 21.3 s; free Edge Andrew voice, no music; AI label) | 2026-12-20_pp2_tautochrone.mp4 | scheduled (Metricool uuid 6102810700107501487) |
+Template: studio/t_tautochrone.py (new). Not a repeat of the 16 Dec brachistochrone race (different paradox: equal time, not fastest path). YT 17:07 slot now taken; next free YT slot today 20:07.
+Fal: no spend.
