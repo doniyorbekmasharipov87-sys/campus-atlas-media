@@ -419,3 +419,8 @@ Action: third IG today = festive physical-object trap again (hot-cocoa mugs, eve
 2 h: no post is ~2 h old (last published YT 10:24 Gear Puzzles #2 ~4 h; the 13:07/14:23 posts were set to draft at 12:59). IG 09:52 gift wrap (~4.5 h): Metricool still has no 20 Dec IG rows → N/A, not zero. YT video metrics: N/A in Metricool.
 24 h (read ~14:30): IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save · 0 shares; sticks 1 255 · 12.0 s · skip 31.0 % · reach 1 024; coin stacks 143 · 8.9 s · skip 50.8 % — unchanged since 08:21 (Metricool not refreshed). No new data → no new rule.
 Action: per the ANTI-BORING protocol this sync makes at most one realistic-3D hero (Blender Cycles) that scores ≥ 80: "12 gears, 10¹² : 1" for YT 20:07.
+
+## 2026-12-20 16:21 — sync
+2 h: no post is ~2 h old (last published YT 10:24 Gear Puzzles #2 ~6 h; next publication YT 20:07 gear train). IG 09:52 gift wrap (~6.5 h): Metricool still has no 20 Dec IG rows → N/A, not zero. YT video metrics: N/A in Metricool.
+24 h (read ~16:30): TikTok 19 Dec 16:25 two jobs (~24 h) 183 · 3 s avg · 1 save · 0 shares; tax return 328 · 3 s · 2 saves; library 215 · 2 s; City Museum 61 · 1 s. IG 19 Dec cookie tins 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 1 save; sticks 1 255 · 12.0 s · skip 31.0 %; coin stacks 143 · 8.9 s · skip 50.8 % — all unchanged since 08:21 (Metricool not refreshed). No new data → no new rule.
+Action: IG has only 1 post today (09:52) → this sync makes 1 realistic-3D hero for IG (falling slinky, real 50-coil simulation) if it re-scores ≥ 80.
