@@ -28,10 +28,10 @@ END_T = 137.0
 LABELS = [(0, 4.2, "MACRO VIEW"), (4.2, 8.6, "MACRO TRACKING VIEW"), (8.6, 14.0, "SIDE VIEW"), (14.0, 23.4, "360° ORBIT VIEW"),
           (23.4, S.T_CUT + 3.8, "SECTION CUT · EXPLODED VIEW"), (S.T_CUT + 3.8, 45.3, "SECTION VIEW · MAGNIFIED ×3"),
           (45.3, S.T_JS - 1.0, "EXPLODED VIEW · 3/4 ORBIT"), (S.T_JS - 1.0, 70.6, "FRONT VIEW · J COMPARISON"),
-          (70.6, S.T_SOLID - 0.3, "SIDE VIEW · EQUAL TORQUE"), (S.T_SOLID - 0.3, S.T_TUBE - 0.3, "MACRO VIEW · SOLID SHAFT"),
-          (S.T_TUBE - 0.3, S.T_ENL, "MACRO VIEW · HOLLOW SHAFT"), (S.T_ENL, 91.8, "TOP VIEW"),
-          (91.8, S.T_LIM - 0.3, "SECTION VIEW · SHEAR STRESS"), (S.T_LIM - 0.3, S.T_THIN - 0.6, "END VIEW"),
-          (S.T_THIN - 0.6, S.T_CLOSE - 0.4, "MACRO VIEW · 4 mm WALL"), (S.T_CLOSE - 0.4, END_T, "360° ORBIT VIEW")]
+          (70.6, S.T_SOLID - 0.3, "3/4 VIEW · EQUAL TORQUE"), (S.T_SOLID - 0.3, S.T_TUBE - 0.3, "MACRO VIEW · SOLID SHAFT"),
+          (S.T_TUBE - 0.3, S.T_ENL, "MACRO VIEW · HOLLOW SHAFT"), (S.T_ENL, 91.4, "3/4 VIEW · TRUE-SCALE CHECK"),
+          (91.4, S.T_LIM - 0.3, "SECTION VIEW · SHEAR STRESS"), (S.T_LIM - 0.3, S.T_THIN - 0.6, "TOP VIEW · OUTER DIAMETER"),
+          (S.T_THIN - 0.6, S.T_CLOSE - 0.4, "SECTION VIEW · 4 mm WALL"), (S.T_CLOSE - 0.4, END_T, "360° ORBIT VIEW")]
 
 # ------------------------------------------------------------------ formulas: (t_on, t_off, [(tex, colour)], note, size)
 F = []
@@ -63,14 +63,15 @@ add(T("stress", "eighteen"), 104.0, [(r"$\tau_{s,max} = $", w), (r"$18.42\ \math
 add(T("stress", "six"), 104.0, [(r"$\tau_h = 5.39 \rightarrow $", w), (r"$6.74\ \mathrm{MPa}$", e)], "inner wall → outer wall", size=40)
 add(T("limits", "forty"), 118.6, [(r"$D_o:\ 24\ \mathrm{mm}\ \mathrm{vs}\ 40\ \mathrm{mm}$", w)], "the tube needs more space", size=40)
 add(T("limits", "thin"), 118.6, [(r"$t = 4\ \mathrm{mm},\ D/t = 10$", w)], "check local buckling, fatigue and joints separately", size=40)
-add(T("close", "torsional"), END_T, [(r"$k = \frac{GJ}{L}:\ 91.0 \rightarrow 414.4\ \mathrm{N\,m/^\circ}$", e)], "same mass · elastic torsional stiffness", size=36)
+add(T("close", "torsional"), 128.6, [(r"$k = \frac{GJ}{L}:\ 91.0 \rightarrow 414.4\ \mathrm{N\,m/^\circ}$", e)], "same mass · elastic torsional stiffness", size=36)
 
 NOTES = [(14.0, 23.4, "Ideal linear-elastic torsion · equal T, L, G for both shafts"),
          (S.T_CUT + 3.8, S.T_BAL, "Cross-sections magnified ×3 for readability (true proportions)"),
          (S.T_BAL, 45.3, "Equal-arm balance · slices of equal thickness, same steel → settles level"),
          (45.3, 70.6, "Ring brightness ~ ρ²: the weight of each ring in J"),
          (91.8, S.T_LIM - 0.3, "Arrow length proportional to τ on one common scale (18.42 MPa = longest)"),
-         (S.T_LIM - 0.3, S.T_CLOSE - 0.4, "Stiffness comparison only — not a strength or safety rating")]
+         (S.T_LIM - 0.3, S.T_THIN - 0.6, "Stiffness comparison only — not a strength or safety rating"),
+         (S.T_THIN - 0.6, S.T_CLOSE - 0.4, "Schematic: oval wall shape as a buckling example — not calculated for this tube")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -131,11 +132,11 @@ def overlay(f):
     lab = next((l for a, b, l in LABELS if a <= t < b), None)
     if lab and not end:
         ft = fB(24); tw = d.textlength(lab, font=ft)
-        d.rounded_rectangle([56, 48, 56 + tw + 34, 92], radius=22, outline=CY + (200,), width=2, fill=(0, 0, 0, 120)); d.text((73, 56), lab, font=ft, fill=CY)
+        d.rounded_rectangle([56, 48, 56 + tw + 34, 92], radius=22, outline=CY + (200,), width=2, fill=(0, 0, 0, 185)); d.text((73, 56), lab, font=ft, fill=CY)
     ld = S.load(t)
     if ld > 0.02 and not end:   # continuous whenever the twist is enlarged
-        s = "DEFORMATION EXAGGERATED ×20 · numbers true"; ft = fB(22); tw = d.textlength(s, font=ft)
-        d.rounded_rectangle([56, 104, 56 + tw + 30, 142], radius=19, fill=(0, 0, 0, 140), outline=EM + (190,), width=2); d.text((71, 110), s, font=ft, fill=EM)
+        ex = S.exag(t); s = "DEFORMATION EXAGGERATED ×20 · numbers true" if ex > 19.9 else "DEFORMATION ×1 · TRUE SCALE" if ex < 1.05 else f"DEFORMATION EXAGGERATED ×{ex:.1f}"; ft = fB(22); tw = d.textlength(s, font=ft)
+        d.rounded_rectangle([56, 104, 56 + tw + 30, 142], radius=19, fill=(0, 0, 0, 190), outline=EM + (190,), width=2); d.text((71, 110), s, font=ft, fill=EM)
     if 0.5 <= t < 6.0:          # hook title
         a = int(255 * min(1, (t - 0.5) / 0.4, (6.0 - t) / 0.5))
         band = Image.new("RGBA", (W, 260), (0, 0, 0, 0)); bd = np.zeros((260, W, 4), np.uint8)
@@ -146,12 +147,12 @@ def overlay(f):
     # anchored shaft tags (bench shots)
     if 8.6 <= t < 23.4 or 70.6 <= t < S.T_SOLID - 0.3:
         for nm, txt, col in (("mid_s", "SOLID · r = 12 mm", CY), ("mid_h", "HOLLOW · 20 / 16 mm", (190, 140, 255))):
-            p = anchor(f, nm)
+            p = anchor(f, nm if t < 24 else nm.replace("mid", "fr"))
             if p: tag(d, p, txt, col)
-    if S.T_SOLID - 0.3 <= t < S.T_ENL + 1.4:          # live twist readouts (true values)
-        for nm, th, col, name in (("tip_s", 0.549703, CY, "θ solid"), ("tip_h", 0.120666, (190, 140, 255), "θ hollow")):
-            p = anchor(f, nm)
-            if p: tag(d, (p[0], p[1] - 70), f"{name} = {th * ld:.3f}°", col, 30)
+    if S.T_SOLID - 0.3 <= t < 91.2:          # live twist readouts (true values)
+        for nm, th, col, name, a_, b_ in (("dig_s", 0.549703, CY, "θ solid", 0, S.T_TUBE - 0.3), ("dig_h", 0.120666, (190, 140, 255), "θ hollow", S.T_TUBE - 0.3, S.T_ENL), ("dig_s", 0.549703, CY, "θ solid", S.T_ENL, 999), ("dig_h", 0.120666, (190, 140, 255), "θ hollow", S.T_ENL, 999)):
+            p = anchor(f, nm) if a_ <= t < b_ else None
+            if p: tag(d, (p[0], p[1]), f"{name} = {th * ld:.3f}°", col, 30)
     if S.T_CUT + 3.8 <= t < 45.3:
         for nm, txt, col, t0 in (("r_s", "r = 12 mm", WH, T("section", "twelve")), ("ro_h", "Ro = 20 mm", WH, T("section", "twenty")), ("ri_h", "Ri = 16 mm", WH, T("section", "sixteen"))):
             p = anchor(f, nm)
@@ -164,7 +165,7 @@ def overlay(f):
     if S.T_JS - 0.3 <= t < 70.6:
         for nm, txt, col, t0 in (("bar_s", "Jₛ = 32 572 mm⁴", CY, S.T_JS), ("bar_h", "Jₕ = 148 384 mm⁴ (×4.556)", (190, 140, 255), S.T_JH)):
             p = anchor(f, nm)
-            if p and t >= t0: tag(d, (p[0], p[1] - 52), txt, col, 26)
+            if p and t >= t0: tag(d, (p[0] - (90 if nm == "bar_h" else 0), p[1] - 52), txt, col, 26)
     if 91.8 <= t < S.T_LIM - 0.3:
         for nm, txt, col, t0 in (("slice_s", "τmax = 18.42 MPa", EM, S.T_STRESS + 0.8), ("hole_h", "τ = 5.39 → 6.74 MPa", EM, S.T_ST_TUBE - 0.6)):
             p = anchor(f, nm)
@@ -173,6 +174,9 @@ def overlay(f):
         for nm, txt, col in (("end_s", "Ø 24 mm", CY), ("end_h", "Ø 40 mm", (190, 140, 255))):
             p = anchor(f, nm)
             if p: tag(d, p, txt, col, 30)
+    if S.T_THIN + 0.2 <= t < 118.0:
+        p = anchor(f, "wall_h")
+        if p: tag(d, p, "wall t = 4 mm", EM, 28)
     # formulas: newest three, side panel on the right
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end:
@@ -188,8 +192,10 @@ def overlay(f):
         ft = fI(22); tw = d.textlength(note, font=ft); d.rounded_rectangle([W - 70 - tw, 1032, W - 42, 1072], radius=14, fill=(0, 0, 0, 165)); d.text((W - 56 - tw, 1040), note, font=ft, fill=(160, 166, 176))
     if 128.6 <= t < END_T:     # takeaway title
         a = int(255 * min(1, (t - 128.6) / 0.5, (END_T - t) / 0.4))
-        s = "SAME MASS."; ft = fB(96); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2 - 200, 300), s, font=ft, fill=WH + (a,))
-        s = "4.56× TORSIONAL STIFFNESS."; ft = fB(70); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2 - 200, 418), s, font=ft, fill=EM + (a,))
+        bd = np.zeros((300, W, 4), np.uint8); prof = np.sin(np.linspace(0, np.pi, 300)) ** 0.6; bd[..., 3] = (prof[:, None] * 205 * a / 255).astype(np.uint8)
+        im.alpha_composite(Image.fromarray(bd), (0, 262)); d = ImageDraw.Draw(im)
+        s = "SAME MASS."; ft = fB(96); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2, 292), s, font=ft, fill=WH + (a,))
+        s = "4.56× TORSIONAL STIFFNESS."; ft = fB(70); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2, 414), s, font=ft, fill=EM + (a,))
     if end:
         u = min(1.0, (t - END_T) / 0.6); a = int(255 * u)
         dim = Image.new("RGBA", (W, H), (0, 0, 0, int(170 * u))); im.alpha_composite(dim); d = ImageDraw.Draw(im)
@@ -243,6 +249,15 @@ def audio():
     ev += [(S.T_CUT + 0.3, "metal_hit", {"size": 0.3, "hardness": 1.4}, 0.45), (S.T_CUT + 0.35, "whoosh", {"dur": 2.6}, 0.30), (S.T_CUT + 3.3, "thud", {"mass": 0.6}, 0.35)]
     for t0 in (T("section", "twelve"), T("section", "twenty"), T("section", "sixteen"), T("section", "same")):
         ev.append((t0, "glass_ping", {"size": 0.12}, 0.10))
+    # area sweep (soft ratchet), balance (contact, damped swing creaks), balance leaves
+    ticks(S.T_SW0, S.T_SW1, 0.18, 0.12, 0.08); ev += [(S.T_SW1, "glass_ping", {"size": 0.2}, 0.12), (S.T_BAL - 1.2, "whoosh", {"dur": 1.2}, 0.2), (S.T_BAL, "metal_hit", {"size": 0.35}, 0.35)]
+    for k in range(4): ev.append((S.T_BAL + 0.4 + 0.806 * k, "gear_tick", {"size": 0.35}, 0.16 * 0.6 ** k))
+    ev.append((44.7, "whoosh", {"dur": 1.2}, 0.16))
+    for k in range(6): ev.append((T("polar", "shears") - 0.6 + 0.1 * k, "gear_tick", {"size": 0.15}, 0.08))
+    # true-scale check: twist display runs x20 -> x1 -> x20
+    ticks(87.0, 88.2, 0.12, 0.15, 0.1); ticks(90.1, 91.3, 0.12, 0.15, 0.1); ev.append((88.2, "metal_hit", {"size": 0.2}, 0.18))
+    # outer diameters, wall ovalisation
+    ev += [(T("limits", "forty") - 0.2, "glass_ping", {"size": 0.15}, 0.12), (T("limits", "twenty-four") - 0.2, "glass_ping", {"size": 0.15}, 0.12), (T("limits", "buckle"), "metal_hit", {"size": 0.7, "hardness": 0.6}, 0.22), (116.8, "metal_hit", {"size": 0.5, "hardness": 0.6}, 0.16)]
     # exploded rings, J bars, reassembly, return
     ev.append((S.T_EXPL0, "whoosh", {"dur": 1.6}, 0.26))
     for k in range(7): ev.append((S.T_EXPL0 + 0.25 * k, "gear_tick", {"size": 0.3}, 0.14))
