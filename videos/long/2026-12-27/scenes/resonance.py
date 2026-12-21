@@ -82,7 +82,7 @@ def build_clock(t):
     """Model seconds since the first step in the growth shot: 63 % (15.9 s) is reached exactly when the voice says 'sixty-three'."""
     if t <= T_BUILD + 0.8: return 0.0
     if t <= T_63: return 15.915 * ((t - T_BUILD - 0.8) / (T_63 - T_BUILD - 0.8))
-    return min(70.0, 15.915 + (t - T_63) * 11.5)
+    return min(70.0, 15.915 + max(0.0, t - T_63 - 1.0) * 14.0)               # hold on the 63 % point while it is named
 
 
 def exag(t): return 5000.0 if T_SETUP <= t < T_TAP - 0.4 else 100.0
@@ -418,7 +418,7 @@ def camera_at(t):
         u = seg(t, T_BUILD - .5, 77.0); v = seg(t, 80.6, 88.6)
         a = vlerp((-6.5, -24, 6.6), (-1.5, -26.5, 6.0), u); return vlerp(a, orb((0, 0), 30, -52, 10.5), v), vlerp((-1.0, -2, 4.3), (2.2, 0, 4.6), v), 32, 16
     if t < T_ON:
-        u = seg(t, T_DAMP, T_ON); return orb((DC.x, DC.y), lerp(19, 12.6, u), lerp(-112, -76, u), lerp(8.6, 6.8, u)), (lerp(DC.x + 1.6, DC.x + 1.6, u), DC.y, lerp(4.7, 4.9, u)), 34, 11
+        u = seg(t, T_DAMP, T_ON); return orb((DC.x, DC.y), lerp(19.5, 15.5, u), lerp(-112, -78, u), lerp(8.6, 6.8, u)), (lerp(DC.x + 1.8, DC.x + 3.0, u), DC.y, lerp(4.7, 4.9, u)), 34, 11
     if t < T_LAT:
         u = seg(t, T_ON - .4, T_LAT); return orb((0, 0), lerp(13.5, 17, u), lerp(-118, -98, u), lerp(3.4, 4.6, u)), (2.2, 0, 4.3), 30, 11
     if t < T_MYTH:
@@ -426,7 +426,7 @@ def camera_at(t):
         return vlerp(vlerp((1.0, -13, 29), (1.0, -3.5, 34), u), (12, -19, 16), v), vlerp((1.0, 0.2, 6), (1.0, 0, 5.4), v), 32, 22
     if t < T_CLOSE:
         u = seg(t, T_MYTH, 113); v = seg(t, 113, T_CLOSE + .4); a = vlerp((-27, -15, 8.4), (-23, -20, 12.5), u); return vlerp(a, (-9, -27, 12.0), v), vlerp((1.0, 0, 5.6), (2.0, 0, 5.6), v), 34, 20
-    u = (t - T_CLOSE) / (144 - T_CLOSE); return orb((0, 0), lerp(27, 34, smooth(u)), lerp(-140, -40, u), lerp(8.0, 13.5, smooth(u))), (0, 0, 5.4), 34, 18
+    u = (t - T_CLOSE) / (144 - T_CLOSE); return orb((0, 0), lerp(27, 34, smooth(u)), lerp(-140, -40, u), lerp(8.0, 13.5, smooth(u))), (0, 0, 7.2), 32, 18
 
 
 # ---------------------------------------------------------------- per-frame update
@@ -528,10 +528,10 @@ ANCHORS = {   # name -> function(S, t)
     "push": lambda S, t: S["Fpush"].matrix_world @ Vector((0, 0, -0.35)),
     "b2": lambda S, t: Vector((-13.0, -1.9, ZD + 2.0)), "b3": lambda S, t: Vector((-13.0, 7.1, ZD + 2.0)), "b1": lambda S, t: Vector((-13.0, 16.1, ZD + 2.0)),
     "p1": lambda S, t: S["fball"][1.0].matrix_world @ Vector((0, 0, 1.3)), "p2": lambda S, t: S["fball"][2.0].matrix_world @ Vector((0, 0, 1.0)), "p3": lambda S, t: S["fball"][3.0].matrix_world @ Vector((0, 0, 1.3)),
-    "aF": lambda S, t: bz(S, t, dx=0.95, up=3.0, y=-1.2), "aV": lambda S, t: bz(S, t, dx=1.75, up=3.0, y=-1.2),
+    "aF": lambda S, t: bz(S, t, dx=0.6, up=1.5, y=-1.2), "aV": lambda S, t: bz(S, t, dx=2.1, up=1.5, y=-1.2),
     "gain": lambda S, t: Vector((-11.6, -4, 5.25)), "loss": lambda S, t: Vector((-10.0, -4, 5.25)), "p63": lambda S, t: Vector((-8 + 13.0 * 15.9 / 60, -4, 0.7 + 3.55 * .632)), "head": lambda S, t: S["head"].matrix_world.translation + Vector((0, 0, .5)),
     "tax0": lambda S, t: Vector((-8, -4, .3)), "tax1": lambda S, t: Vector((5, -4, .3)),
-    "dpist": lambda S, t: S["dm"]["pist"].matrix_world.translation + Vector((0, -1.0, 1.9)), "doil": lambda S, t: DC + Vector((-2.8, -1.2, -1.6)), "drod": lambda S, t: DC + Vector((5.6, -.4, .8)),
+    "dpist": lambda S, t: S["dm"]["pist"].matrix_world.translation + Vector((0, -1.0, -2.2)), "doil": lambda S, t: DC + Vector((-2.8, -1.2, -1.6)), "drod": lambda S, t: DC + Vector((5.6, -.4, .8)),
     "vd": lambda S, t: Vector((-1.6, -1.4, 2.3)), "d37": lambda S, t: Vector((-6, -4.3, ZD)), "tw": lambda S, t: Vector((-7.5, -2, ZD + 3.2)),
 }
 
@@ -541,6 +541,10 @@ if __name__ == "__main__":
     if mode == "anchors":
         from bpy_extras.object_utils import world_to_camera_view
         sc, cam, S = build(1); update = make_update(sc, cam, S); out = {}
+        keep = {S["block"], S["pointer"], S["head"], cam, *S["fball"].values(), *S["dm"].values(), S["Fpush"]}      # only label carriers: the depsgraph stays light
+        for o in list(sc.collection.all_objects):
+            if o not in keep:
+                for c_ in list(o.users_collection): c_.objects.unlink(o)
         for f in range(NF):
             t = f / FPS; update(t); bpy.context.view_layer.update(); row = {}
             for k, fn in ANCHORS.items():
