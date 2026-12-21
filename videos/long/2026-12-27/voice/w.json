@@ -1,0 +1,1571 @@
+{
+"starts": {
+"hook": 0.5,
+"setup": 12.0,
+"freq": 27.5,
+"test": 39.5,
+"why": 55.5,
+"build": 67.0,
+"damper": 88.5,
+"myth": 105.5,
+"close": 120.5,
+"cta": 133.0
+},
+"total": 144.0,
+"words": [
+{
+"sec": "hook",
+"text": "One",
+"start": 0.6,
+"end": 0.934
+},
+{
+"sec": "hook",
+"text": "person.",
+"start": 0.949,
+"end": 1.458
+},
+{
+"sec": "hook",
+"text": "One",
+"start": 1.887,
+"end": 2.207
+},
+{
+"sec": "hook",
+"text": "forty-tonne",
+"start": 2.221,
+"end": 2.803
+},
+{
+"sec": "hook",
+"text": "steel",
+"start": 2.817,
+"end": 3.137
+},
+{
+"sec": "hook",
+"text": "bridge.",
+"start": 3.152,
+"end": 3.515
+},
+{
+"sec": "hook",
+"text": "Each",
+"start": 3.937,
+"end": 4.242
+},
+{
+"sec": "hook",
+"text": "step",
+"start": 4.256,
+"end": 4.547
+},
+{
+"sec": "hook",
+"text": "pushes",
+"start": 4.562,
+"end": 4.881
+},
+{
+"sec": "hook",
+"text": "with",
+"start": 4.896,
+"end": 5.056
+},
+{
+"sec": "hook",
+"text": "about",
+"start": 5.07,
+"end": 5.376
+},
+{
+"sec": "hook",
+"text": "two",
+"start": 5.39,
+"end": 5.666
+},
+{
+"sec": "hook",
+"text": "hundred",
+"start": 5.681,
+"end": 6.059
+},
+{
+"sec": "hook",
+"text": "eighty",
+"start": 6.088,
+"end": 6.306
+},
+{
+"sec": "hook",
+"text": "newtons.",
+"start": 6.32,
+"end": 6.887
+},
+{
+"sec": "hook",
+"text": "Can",
+"start": 7.309,
+"end": 7.541
+},
+{
+"sec": "hook",
+"text": "pushes",
+"start": 7.556,
+"end": 7.89
+},
+{
+"sec": "hook",
+"text": "that",
+"start": 7.905,
+"end": 8.05
+},
+{
+"sec": "hook",
+"text": "small",
+"start": 8.065,
+"end": 8.37
+},
+{
+"sec": "hook",
+"text": "make",
+"start": 8.384,
+"end": 8.573
+},
+{
+"sec": "hook",
+"text": "the",
+"start": 8.588,
+"end": 8.66
+},
+{
+"sec": "hook",
+"text": "whole",
+"start": 8.675,
+"end": 8.937
+},
+{
+"sec": "hook",
+"text": "bridge",
+"start": 8.951,
+"end": 9.227
+},
+{
+"sec": "hook",
+"text": "bounce?",
+"start": 9.242,
+"end": 9.751
+},
+{
+"sec": "setup",
+"text": "Treat",
+"start": 12.1,
+"end": 12.434
+},
+{
+"sec": "setup",
+"text": "the",
+"start": 12.449,
+"end": 12.565
+},
+{
+"sec": "setup",
+"text": "deck",
+"start": 12.58,
+"end": 12.87
+},
+{
+"sec": "setup",
+"text": "as",
+"start": 12.899,
+"end": 13.001
+},
+{
+"sec": "setup",
+"text": "a",
+"start": 13.016,
+"end": 13.059
+},
+{
+"sec": "setup",
+"text": "mass",
+"start": 13.074,
+"end": 13.466
+},
+{
+"sec": "setup",
+"text": "on",
+"start": 13.481,
+"end": 13.597
+},
+{
+"sec": "setup",
+"text": "a",
+"start": 13.612,
+"end": 13.67
+},
+{
+"sec": "setup",
+"text": "spring.",
+"start": 13.684,
+"end": 14.149
+},
+{
+"sec": "setup",
+"text": "Moving",
+"start": 14.579,
+"end": 15.001
+},
+{
+"sec": "setup",
+"text": "mass:",
+"start": 15.015,
+"end": 15.524
+},
+{
+"sec": "setup",
+"text": "twenty",
+"start": 15.844,
+"end": 16.149
+},
+{
+"sec": "setup",
+"text": "tonnes.",
+"start": 16.163,
+"end": 16.701
+},
+{
+"sec": "setup",
+"text": "Stiffness:",
+"start": 17.123,
+"end": 17.98
+},
+{
+"sec": "setup",
+"text": "three",
+"start": 18.344,
+"end": 18.591
+},
+{
+"sec": "setup",
+"text": "point",
+"start": 18.605,
+"end": 18.94
+},
+{
+"sec": "setup",
+"text": "one",
+"start": 18.954,
+"end": 19.158
+},
+{
+"sec": "setup",
+"text": "six",
+"start": 19.172,
+"end": 19.55
+},
+{
+"sec": "setup",
+"text": "meganewtons",
+"start": 19.565,
+"end": 20.19
+},
+{
+"sec": "setup",
+"text": "per",
+"start": 20.204,
+"end": 20.378
+},
+{
+"sec": "setup",
+"text": "metre.",
+"start": 20.393,
+"end": 20.858
+},
+{
+"sec": "setup",
+"text": "Push",
+"start": 21.28,
+"end": 21.585
+},
+{
+"sec": "setup",
+"text": "it",
+"start": 21.599,
+"end": 21.687
+},
+{
+"sec": "setup",
+"text": "slowly,",
+"start": 21.701,
+"end": 22.283
+},
+{
+"sec": "setup",
+"text": "and",
+"start": 22.602,
+"end": 22.733
+},
+{
+"sec": "setup",
+"text": "it",
+"start": 22.748,
+"end": 22.835
+},
+{
+"sec": "setup",
+"text": "sags",
+"start": 22.849,
+"end": 23.3
+},
+{
+"sec": "setup",
+"text": "less",
+"start": 23.315,
+"end": 23.562
+},
+{
+"sec": "setup",
+"text": "than",
+"start": 23.576,
+"end": 23.721
+},
+{
+"sec": "setup",
+"text": "a",
+"start": 23.736,
+"end": 23.809
+},
+{
+"sec": "setup",
+"text": "tenth",
+"start": 23.823,
+"end": 24.172
+},
+{
+"sec": "setup",
+"text": "of",
+"start": 24.187,
+"end": 24.274
+},
+{
+"sec": "setup",
+"text": "a",
+"start": 24.288,
+"end": 24.346
+},
+{
+"sec": "setup",
+"text": "millimetre.",
+"start": 24.361,
+"end": 25.001
+},
+{
+"sec": "freq",
+"text": "Now",
+"start": 27.6,
+"end": 27.92
+},
+{
+"sec": "freq",
+"text": "let",
+"start": 27.934,
+"end": 28.109
+},
+{
+"sec": "freq",
+"text": "it",
+"start": 28.123,
+"end": 28.24
+},
+{
+"sec": "freq",
+"text": "ring.",
+"start": 28.254,
+"end": 28.545
+},
+{
+"sec": "freq",
+"text": "It",
+"start": 28.974,
+"end": 29.207
+},
+{
+"sec": "freq",
+"text": "picks",
+"start": 29.221,
+"end": 29.512
+},
+{
+"sec": "freq",
+"text": "its",
+"start": 29.527,
+"end": 29.701
+},
+{
+"sec": "freq",
+"text": "own",
+"start": 29.73,
+"end": 29.977
+},
+{
+"sec": "freq",
+"text": "rhythm:",
+"start": 29.992,
+"end": 30.37
+},
+{
+"sec": "freq",
+"text": "the",
+"start": 30.704,
+"end": 30.82
+},
+{
+"sec": "freq",
+"text": "square",
+"start": 30.835,
+"end": 31.271
+},
+{
+"sec": "freq",
+"text": "root",
+"start": 31.285,
+"end": 31.503
+},
+{
+"sec": "freq",
+"text": "of",
+"start": 31.518,
+"end": 31.649
+},
+{
+"sec": "freq",
+"text": "k",
+"start": 31.663,
+"end": 32.056
+},
+{
+"sec": "freq",
+"text": "over",
+"start": 32.07,
+"end": 32.448
+},
+{
+"sec": "freq",
+"text": "m,",
+"start": 32.463,
+"end": 32.71
+},
+{
+"sec": "freq",
+"text": "divided",
+"start": 33.044,
+"end": 33.538
+},
+{
+"sec": "freq",
+"text": "by",
+"start": 33.553,
+"end": 33.727
+},
+{
+"sec": "freq",
+"text": "two",
+"start": 33.742,
+"end": 34.018
+},
+{
+"sec": "freq",
+"text": "pi.",
+"start": 34.033,
+"end": 34.41
+},
+{
+"sec": "freq",
+"text": "Two",
+"start": 34.832,
+"end": 35.123
+},
+{
+"sec": "freq",
+"text": "cycles",
+"start": 35.137,
+"end": 35.675
+},
+{
+"sec": "freq",
+"text": "every",
+"start": 35.69,
+"end": 35.922
+},
+{
+"sec": "freq",
+"text": "second.",
+"start": 35.937,
+"end": 36.489
+},
+{
+"sec": "test",
+"text": "Three",
+"start": 39.6,
+"end": 39.978
+},
+{
+"sec": "test",
+"text": "identical",
+"start": 39.992,
+"end": 40.603
+},
+{
+"sec": "test",
+"text": "bridges,",
+"start": 40.617,
+"end": 41.184
+},
+{
+"sec": "test",
+"text": "three",
+"start": 41.504,
+"end": 41.751
+},
+{
+"sec": "test",
+"text": "stepping",
+"start": 41.766,
+"end": 42.187
+},
+{
+"sec": "test",
+"text": "rates.",
+"start": 42.202,
+"end": 42.681
+},
+{
+"sec": "test",
+"text": "One",
+"start": 43.111,
+"end": 43.416
+},
+{
+"sec": "test",
+"text": "step",
+"start": 43.431,
+"end": 43.722
+},
+{
+"sec": "test",
+"text": "per",
+"start": 43.736,
+"end": 43.881
+},
+{
+"sec": "test",
+"text": "second:",
+"start": 43.896,
+"end": 44.376
+},
+{
+"sec": "test",
+"text": "tiny",
+"start": 44.754,
+"end": 45.059
+},
+{
+"sec": "test",
+"text": "motion.",
+"start": 45.073,
+"end": 45.509
+},
+{
+"sec": "test",
+"text": "Three",
+"start": 45.931,
+"end": 46.251
+},
+{
+"sec": "test",
+"text": "per",
+"start": 46.265,
+"end": 46.44
+},
+{
+"sec": "test",
+"text": "second:",
+"start": 46.454,
+"end": 46.948
+},
+{
+"sec": "test",
+"text": "even",
+"start": 47.384,
+"end": 47.573
+},
+{
+"sec": "test",
+"text": "smaller.",
+"start": 47.588,
+"end": 48.126
+},
+{
+"sec": "test",
+"text": "Two",
+"start": 48.547,
+"end": 48.809
+},
+{
+"sec": "test",
+"text": "per",
+"start": 48.823,
+"end": 48.954
+},
+{
+"sec": "test",
+"text": "second,",
+"start": 48.969,
+"end": 49.492
+},
+{
+"sec": "test",
+"text": "and",
+"start": 49.768,
+"end": 49.884
+},
+{
+"sec": "test",
+"text": "the",
+"start": 49.899,
+"end": 50.001
+},
+{
+"sec": "test",
+"text": "bridge",
+"start": 50.015,
+"end": 50.364
+},
+{
+"sec": "test",
+"text": "starts",
+"start": 50.379,
+"end": 50.727
+},
+{
+"sec": "test",
+"text": "to",
+"start": 50.742,
+"end": 50.844
+},
+{
+"sec": "test",
+"text": "climb.",
+"start": 50.858,
+"end": 51.309
+},
+{
+"sec": "why",
+"text": "Look",
+"start": 55.6,
+"end": 55.876
+},
+{
+"sec": "why",
+"text": "at",
+"start": 55.891,
+"end": 55.963
+},
+{
+"sec": "why",
+"text": "the",
+"start": 55.978,
+"end": 56.051
+},
+{
+"sec": "why",
+"text": "timing.",
+"start": 56.065,
+"end": 56.516
+},
+{
+"sec": "why",
+"text": "Each",
+"start": 56.945,
+"end": 57.236
+},
+{
+"sec": "why",
+"text": "push",
+"start": 57.251,
+"end": 57.483
+},
+{
+"sec": "why",
+"text": "arrives",
+"start": 57.498,
+"end": 57.948
+},
+{
+"sec": "why",
+"text": "while",
+"start": 57.963,
+"end": 58.123
+},
+{
+"sec": "why",
+"text": "the",
+"start": 58.137,
+"end": 58.253
+},
+{
+"sec": "why",
+"text": "deck",
+"start": 58.268,
+"end": 58.602
+},
+{
+"sec": "why",
+"text": "is",
+"start": 58.675,
+"end": 58.835
+},
+{
+"sec": "why",
+"text": "already",
+"start": 58.849,
+"end": 59.271
+},
+{
+"sec": "why",
+"text": "moving",
+"start": 59.285,
+"end": 59.678
+},
+{
+"sec": "why",
+"text": "down.",
+"start": 59.692,
+"end": 60.099
+},
+{
+"sec": "why",
+"text": "Force",
+"start": 60.521,
+"end": 61.03
+},
+{
+"sec": "why",
+"text": "and",
+"start": 61.044,
+"end": 61.189
+},
+{
+"sec": "why",
+"text": "velocity",
+"start": 61.204,
+"end": 61.873
+},
+{
+"sec": "why",
+"text": "agree,",
+"start": 61.887,
+"end": 62.294
+},
+{
+"sec": "why",
+"text": "so",
+"start": 62.672,
+"end": 62.861
+},
+{
+"sec": "why",
+"text": "every",
+"start": 62.876,
+"end": 63.123
+},
+{
+"sec": "why",
+"text": "step",
+"start": 63.137,
+"end": 63.471
+},
+{
+"sec": "why",
+"text": "adds",
+"start": 63.486,
+"end": 63.69
+},
+{
+"sec": "why",
+"text": "energy.",
+"start": 63.704,
+"end": 64.126
+},
+{
+"sec": "build",
+"text": "But",
+"start": 67.1,
+"end": 67.303
+},
+{
+"sec": "build",
+"text": "the",
+"start": 67.318,
+"end": 67.391
+},
+{
+"sec": "build",
+"text": "growth",
+"start": 67.405,
+"end": 67.87
+},
+{
+"sec": "build",
+"text": "is",
+"start": 67.885,
+"end": 68.03
+},
+{
+"sec": "build",
+"text": "not",
+"start": 68.045,
+"end": 68.379
+},
+{
+"sec": "build",
+"text": "endless.",
+"start": 68.394,
+"end": 68.946
+},
+{
+"sec": "build",
+"text": "Damping",
+"start": 69.376,
+"end": 69.884
+},
+{
+"sec": "build",
+"text": "takes",
+"start": 69.899,
+"end": 70.233
+},
+{
+"sec": "build",
+"text": "out",
+"start": 70.248,
+"end": 70.422
+},
+{
+"sec": "build",
+"text": "more",
+"start": 70.437,
+"end": 70.727
+},
+{
+"sec": "build",
+"text": "energy",
+"start": 70.742,
+"end": 71.149
+},
+{
+"sec": "build",
+"text": "as",
+"start": 71.163,
+"end": 71.28
+},
+{
+"sec": "build",
+"text": "the",
+"start": 71.294,
+"end": 71.396
+},
+{
+"sec": "build",
+"text": "swing",
+"start": 71.41,
+"end": 71.803
+},
+{
+"sec": "build",
+"text": "gets",
+"start": 71.817,
+"end": 72.035
+},
+{
+"sec": "build",
+"text": "bigger.",
+"start": 72.05,
+"end": 72.53
+},
+{
+"sec": "build",
+"text": "After",
+"start": 72.951,
+"end": 73.344
+},
+{
+"sec": "build",
+"text": "sixteen",
+"start": 73.358,
+"end": 73.925
+},
+{
+"sec": "build",
+"text": "seconds,",
+"start": 73.94,
+"end": 74.565
+},
+{
+"sec": "build",
+"text": "sixty-three",
+"start": 74.986,
+"end": 75.64
+},
+{
+"sec": "build",
+"text": "percent.",
+"start": 75.655,
+"end": 76.265
+},
+{
+"sec": "build",
+"text": "In",
+"start": 76.687,
+"end": 76.876
+},
+{
+"sec": "build",
+"text": "the",
+"start": 76.89,
+"end": 77.006
+},
+{
+"sec": "build",
+"text": "end,",
+"start": 77.021,
+"end": 77.413
+},
+{
+"sec": "build",
+"text": "gain",
+"start": 77.544,
+"end": 77.806
+},
+{
+"sec": "build",
+"text": "equals",
+"start": 77.835,
+"end": 78.3
+},
+{
+"sec": "build",
+"text": "loss,",
+"start": 78.315,
+"end": 78.94
+},
+{
+"sec": "build",
+"text": "at",
+"start": 79.172,
+"end": 79.288
+},
+{
+"sec": "build",
+"text": "eight",
+"start": 79.317,
+"end": 79.506
+},
+{
+"sec": "build",
+"text": "point",
+"start": 79.521,
+"end": 79.899
+},
+{
+"sec": "build",
+"text": "nine",
+"start": 79.913,
+"end": 80.219
+},
+{
+"sec": "build",
+"text": "millimetres.",
+"start": 80.233,
+"end": 81.018
+},
+{
+"sec": "build",
+"text": "One",
+"start": 81.44,
+"end": 81.687
+},
+{
+"sec": "build",
+"text": "hundred",
+"start": 81.701,
+"end": 82.05
+},
+{
+"sec": "build",
+"text": "times",
+"start": 82.065,
+"end": 82.442
+},
+{
+"sec": "build",
+"text": "the",
+"start": 82.457,
+"end": 82.559
+},
+{
+"sec": "build",
+"text": "static",
+"start": 82.573,
+"end": 82.995
+},
+{
+"sec": "build",
+"text": "sag.",
+"start": 83.009,
+"end": 83.474
+},
+{
+"sec": "damper",
+"text": "Now",
+"start": 88.6,
+"end": 88.934
+},
+{
+"sec": "damper",
+"text": "add",
+"start": 88.949,
+"end": 89.065
+},
+{
+"sec": "damper",
+"text": "a",
+"start": 89.08,
+"end": 89.152
+},
+{
+"sec": "damper",
+"text": "damper:",
+"start": 89.167,
+"end": 89.69
+},
+{
+"sec": "damper",
+"text": "a",
+"start": 90.039,
+"end": 90.083
+},
+{
+"sec": "damper",
+"text": "piston",
+"start": 90.097,
+"end": 90.533
+},
+{
+"sec": "damper",
+"text": "that",
+"start": 90.548,
+"end": 90.693
+},
+{
+"sec": "damper",
+"text": "forces",
+"start": 90.708,
+"end": 91.303
+},
+{
+"sec": "damper",
+"text": "oil",
+"start": 91.318,
+"end": 91.652
+},
+{
+"sec": "damper",
+"text": "through",
+"start": 91.667,
+"end": 91.87
+},
+{
+"sec": "damper",
+"text": "narrow",
+"start": 91.885,
+"end": 92.263
+},
+{
+"sec": "damper",
+"text": "gaps.",
+"start": 92.277,
+"end": 92.815
+},
+{
+"sec": "damper",
+"text": "Ten",
+"start": 93.245,
+"end": 93.579
+},
+{
+"sec": "damper",
+"text": "times",
+"start": 93.594,
+"end": 93.942
+},
+{
+"sec": "damper",
+"text": "the",
+"start": 93.957,
+"end": 94.059
+},
+{
+"sec": "damper",
+"text": "damping,",
+"start": 94.073,
+"end": 94.582
+},
+{
+"sec": "damper",
+"text": "one",
+"start": 94.931,
+"end": 95.178
+},
+{
+"sec": "damper",
+"text": "tenth",
+"start": 95.192,
+"end": 95.454
+},
+{
+"sec": "damper",
+"text": "of",
+"start": 95.469,
+"end": 95.541
+},
+{
+"sec": "damper",
+"text": "the",
+"start": 95.556,
+"end": 95.628
+},
+{
+"sec": "damper",
+"text": "motion.",
+"start": 95.643,
+"end": 96.108
+},
+{
+"sec": "damper",
+"text": "London's",
+"start": 96.53,
+"end": 97.009
+},
+{
+"sec": "damper",
+"text": "Millennium",
+"start": 97.024,
+"end": 97.533
+},
+{
+"sec": "damper",
+"text": "Bridge",
+"start": 97.547,
+"end": 97.91
+},
+{
+"sec": "damper",
+"text": "got",
+"start": 97.925,
+"end": 98.172
+},
+{
+"sec": "damper",
+"text": "thirty-seven",
+"start": 98.187,
+"end": 98.913
+},
+{
+"sec": "damper",
+"text": "viscous",
+"start": 98.928,
+"end": 99.393
+},
+{
+"sec": "damper",
+"text": "dampers",
+"start": 99.408,
+"end": 99.902
+},
+{
+"sec": "damper",
+"text": "to",
+"start": 99.916,
+"end": 100.033
+},
+{
+"sec": "damper",
+"text": "stop",
+"start": 100.047,
+"end": 100.425
+},
+{
+"sec": "damper",
+"text": "its",
+"start": 100.44,
+"end": 100.585
+},
+{
+"sec": "damper",
+"text": "sideways",
+"start": 100.599,
+"end": 101.224
+},
+{
+"sec": "damper",
+"text": "sway.",
+"start": 101.239,
+"end": 101.631
+},
+{
+"sec": "myth",
+"text": "One",
+"start": 105.6,
+"end": 105.876
+},
+{
+"sec": "myth",
+"text": "honest",
+"start": 105.891,
+"end": 106.254
+},
+{
+"sec": "myth",
+"text": "warning.",
+"start": 106.269,
+"end": 106.632
+},
+{
+"sec": "myth",
+"text": "The",
+"start": 107.062,
+"end": 107.265
+},
+{
+"sec": "myth",
+"text": "Tacoma",
+"start": 107.28,
+"end": 107.73
+},
+{
+"sec": "myth",
+"text": "Narrows",
+"start": 107.745,
+"end": 108.239
+},
+{
+"sec": "myth",
+"text": "collapse",
+"start": 108.254,
+"end": 108.762
+},
+{
+"sec": "myth",
+"text": "is",
+"start": 108.791,
+"end": 108.98
+},
+{
+"sec": "myth",
+"text": "often",
+"start": 108.995,
+"end": 109.431
+},
+{
+"sec": "myth",
+"text": "called",
+"start": 109.445,
+"end": 109.809
+},
+{
+"sec": "myth",
+"text": "simple",
+"start": 109.823,
+"end": 110.23
+},
+{
+"sec": "myth",
+"text": "resonance.",
+"start": 110.245,
+"end": 110.899
+},
+{
+"sec": "myth",
+"text": "It",
+"start": 111.32,
+"end": 111.509
+},
+{
+"sec": "myth",
+"text": "was",
+"start": 111.524,
+"end": 111.669
+},
+{
+"sec": "myth",
+"text": "not.",
+"start": 111.684,
+"end": 112.091
+},
+{
+"sec": "myth",
+"text": "The",
+"start": 112.512,
+"end": 112.716
+},
+{
+"sec": "myth",
+"text": "wind",
+"start": 112.73,
+"end": 113.108
+},
+{
+"sec": "myth",
+"text": "and",
+"start": 113.137,
+"end": 113.297
+},
+{
+"sec": "myth",
+"text": "the",
+"start": 113.312,
+"end": 113.399
+},
+{
+"sec": "myth",
+"text": "twisting",
+"start": 113.413,
+"end": 113.951
+},
+{
+"sec": "myth",
+"text": "deck",
+"start": 113.966,
+"end": 114.285
+},
+{
+"sec": "myth",
+"text": "fed",
+"start": 114.3,
+"end": 114.518
+},
+{
+"sec": "myth",
+"text": "each",
+"start": 114.533,
+"end": 114.692
+},
+{
+"sec": "myth",
+"text": "other.",
+"start": 114.707,
+"end": 115.041
+},
+{
+"sec": "myth",
+"text": "Engineers",
+"start": 115.463,
+"end": 116.073
+},
+{
+"sec": "myth",
+"text": "call",
+"start": 116.088,
+"end": 116.393
+},
+{
+"sec": "myth",
+"text": "that",
+"start": 116.408,
+"end": 116.553
+},
+{
+"sec": "myth",
+"text": "flutter.",
+"start": 116.567,
+"end": 117.076
+},
+{
+"sec": "close",
+"text": "Small",
+"start": 120.6,
+"end": 121.065
+},
+{
+"sec": "close",
+"text": "pushes.",
+"start": 121.08,
+"end": 121.617
+},
+{
+"sec": "close",
+"text": "The",
+"start": 122.047,
+"end": 122.265
+},
+{
+"sec": "close",
+"text": "right",
+"start": 122.28,
+"end": 122.599
+},
+{
+"sec": "close",
+"text": "rhythm.",
+"start": 122.614,
+"end": 122.948
+},
+{
+"sec": "close",
+"text": "Very",
+"start": 123.37,
+"end": 123.806
+},
+{
+"sec": "close",
+"text": "little",
+"start": 123.82,
+"end": 124.082
+},
+{
+"sec": "close",
+"text": "damping.",
+"start": 124.097,
+"end": 124.576
+},
+{
+"sec": "close",
+"text": "That",
+"start": 124.998,
+"end": 125.23
+},
+{
+"sec": "close",
+"text": "is",
+"start": 125.245,
+"end": 125.376
+},
+{
+"sec": "close",
+"text": "resonance.",
+"start": 125.39,
+"end": 126.102
+},
+{
+"sec": "close",
+"text": "Where",
+"start": 126.524,
+"end": 126.771
+},
+{
+"sec": "close",
+"text": "have",
+"start": 126.785,
+"end": 126.887
+},
+{
+"sec": "close",
+"text": "you",
+"start": 126.902,
+"end": 127.004
+},
+{
+"sec": "close",
+"text": "felt",
+"start": 127.018,
+"end": 127.352
+},
+{
+"sec": "close",
+"text": "it?",
+"start": 127.367,
+"end": 127.512
+},
+{
+"sec": "cta",
+"text": "If",
+"start": 133.1,
+"end": 133.304
+},
+{
+"sec": "cta",
+"text": "you",
+"start": 133.318,
+"end": 133.434
+},
+{
+"sec": "cta",
+"text": "enjoyed",
+"start": 133.449,
+"end": 133.914
+},
+{
+"sec": "cta",
+"text": "this,",
+"start": 133.929,
+"end": 134.35
+},
+{
+"sec": "cta",
+"text": "please",
+"start": 134.51,
+"end": 134.859
+},
+{
+"sec": "cta",
+"text": "like,",
+"start": 134.873,
+"end": 135.193
+},
+{
+"sec": "cta",
+"text": "subscribe",
+"start": 135.556,
+"end": 136.196
+},
+{
+"sec": "cta",
+"text": "and",
+"start": 136.341,
+"end": 136.443
+},
+{
+"sec": "cta",
+"text": "support",
+"start": 136.458,
+"end": 136.894
+},
+{
+"sec": "cta",
+"text": "the",
+"start": 136.908,
+"end": 136.995
+},
+{
+"sec": "cta",
+"text": "channel.",
+"start": 137.01,
+"end": 137.519
+},
+{
+"sec": "cta",
+"text": "Thank",
+"start": 137.948,
+"end": 138.312
+},
+{
+"sec": "cta",
+"text": "you!",
+"start": 138.326,
+"end": 138.53
+}
+]
+}

@@ -36,7 +36,7 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 | 2026-12-26 17:00 | YouTube | Cardan (universal) joint: steady input, wobbling output speed | ω2/ω1 = cos β / (1 − sin²β cos²θ) | steel + emerald | IDEA |
 | 2026-12-27 09:00 | Instagram | OPEN | | | OPEN |
 | 2026-12-27 09:00 | YouTube | OPEN | | | OPEN |
-| 2026-12-27 11:00 | YouTube LONG | OPEN — brief from ChatGPT, check by Gemini | | | OPEN |
+| 2026-12-27 11:00 | YouTube LONG | CAE-L-20261227-RESONANCE "Can one person shake a 40-tonne bridge?" (resonance, damping) | videos/long/2026-12-27/plan.md | | PLANNED (voice done, scene not built) |
 | 2026-12-27 17:00 | Instagram | OPEN | | | OPEN |
 | 2026-12-27 17:00 | YouTube | OPEN | | | OPEN |
 | 2026-12-28 09:00 / 17:00 | Instagram + YouTube | OPEN (4 slots) | | | OPEN |

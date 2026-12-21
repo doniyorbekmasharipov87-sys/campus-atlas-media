@@ -1,0 +1,12 @@
+[
+ ["hook", "One person. One forty-tonne steel bridge. Each step pushes with about two hundred eighty newtons. Can pushes that small make the whole bridge bounce?"],
+ ["setup", "Treat the deck as a mass on a spring. Moving mass: twenty tonnes. Stiffness: three point one six meganewtons per metre. Push it slowly, and it sags less than a tenth of a millimetre."],
+ ["freq", "Now let it ring. It picks its own rhythm: the square root of k over m, divided by two pi. Two cycles every second."],
+ ["test", "Three identical bridges, three stepping rates. One step per second: tiny motion. Three per second: even smaller. Two per second, and the bridge starts to climb."],
+ ["why", "Look at the timing. Each push arrives while the deck is already moving down. Force and velocity agree, so every step adds energy."],
+ ["build", "But the growth is not endless. Damping takes out more energy as the swing gets bigger. After sixteen seconds, sixty-three percent. In the end, gain equals loss, at eight point nine millimetres. One hundred times the static sag."],
+ ["damper", "Now add a damper: a piston that forces oil through narrow gaps. Ten times the damping, one tenth of the motion. London's Millennium Bridge got thirty-seven viscous dampers to stop its sideways sway."],
+ ["myth", "One honest warning. The Tacoma Narrows collapse is often called simple resonance. It was not. The wind and the twisting deck fed each other. Engineers call that flutter."],
+ ["close", "Small pushes. The right rhythm. Very little damping. That is resonance. Where have you felt it?"],
+ ["cta", "If you enjoyed this, please like, subscribe and support the channel. Thank you!"]
+]
