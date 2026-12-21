@@ -157,6 +157,16 @@ Script: scripts/scene_bench.py. 2 CPU cores, nothing else rendering, 6 spp + OID
 - Shorts: light tree OFF saves about 19 % in the glass scene and costs 0.1–2.4 dB per frame (mean 0.9); SSIM 0.979–0.992 vs 0.982–0.995. One frame compared by eye: no visible difference. Good default for new Shorts; flicker in a glass scene is NOT tested.
 - EEVEE (ChatGPT's DS-02): NOT run. No GPU in these servers, and the glass/reflection scenes depend on Cycles' ray tracing. A software-rendered smoke test is a possible next step.
 
+### Run 6 — 21 Dec 2026 15:45 Helsinki (T-CL-1221-RC6: flicker in a glass scene)
+Script: scripts/glass_flicker.py. TIR glass-rod scene, frames 900–939 in a row, 540×960, 6 spp + OIDN, 2 CPU cores (Xeon 2.30 GHz), nothing else running. Flicker measure as in run 4 (0–255 grey levels).
+| Setting | frames | mean s/frame | min–max | flicker, all pixels | flicker, lit pixels |
+|---|---|---|---|---|---|
+| light tree ON | 40 | 2.85 | 2.80–3.08 | 0.892 | 2.925 |
+| **light tree OFF** | 40 | **2.25** | 2.19–2.33 | 0.907 (+1.7 %) | 2.944 (+0.6 %) |
+- **Default for new Shorts: `sc.cycles.use_light_tree = False`** — 21 % faster here, almost no added flicker; one pair of frames compared by eye: no visible difference. Set it before the first frame, never in the middle of a video. Tested on one glass scene and one camera move only.
+- Servers differ: the 12:13 run measured ≈ 9 s/frame on the SHAFT scene where other runs had 3.2–4.7 s. **Time 3 frames right after the install and write the honest ETA in PLANNED/plan.md; on a slow server take the shorter job or a sub-range of a part.**
+- NOT tested: a full Short at this setting, other glass scenes, playback judged by a person.
+
 ### Next runs (rotate) — list from run 1; items 1, 2 and the Actions part of 4 were done in run 2 above
 1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
 2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
