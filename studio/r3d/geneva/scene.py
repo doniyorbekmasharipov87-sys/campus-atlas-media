@@ -146,7 +146,7 @@ def build(res, spp):
             k = seg(t, 0, A_ + .3); c = lerp(L0[3], V((-1.5, 6, 30)), k); return polar(lerp(L0[0], 24, k), lerp(L0[1], 13, k), lerp(L0[2], 82, k), c), c, V((0, 0, 24)), 5.6
         if t < B_: k = (t - A_) / (B_ - A_); c = V((lerp(1, 1.5, k), lerp(-3, 0, k), 23)); return polar(lerp(60, 40, smooth(k)), lerp(18, 11, k), lerp(74, 62, k), c), c, V((0, -4, 22)), 8
         if t < D_:
-            k = smooth((t - B_) / (C_ - B_)); q = seg(t, C_ - .15, D_); c = lerp(lerp(V((0, 0, 21)), V((0, 0, 22)), k), V((0, 0, 20.5)), q); return polar(lerp(lerp(24, -8, k), -22, q), lerp(lerp(16, 6, k), 10, q), lerp(lerp(60, 50, k), 47, q), c), c, V((0, -1, 23)), 5.6
+            k = smooth((t - B_) / (C_ - B_)); q = seg(t, C_ - .15, D_); c = lerp(lerp(V((0, 0, 24)), V((0, 0, 25.5)), k), V((0, 0, 25)), q); return polar(lerp(lerp(24, -8, k), -22, q), lerp(lerp(16, 6, k), 10, q), lerp(lerp(62, 53, k), 51, q), c), c, V((0, -1, 23)), 5.6
         if t < E_: u = (t - D_) / (E_ - D_); k = smooth(u); c = lerp(V((5, 10, 36)), V((6, 12, 38.5)), k); return polar(lerp(52, 38, k), lerp(17, 7, k), lerp(54, 43, k), c), c, V((RS, YM - 4, 38)), 5.6
         if t < F_: u = (t - E_) / (F_ - E_); k = smooth(u); c = V((XS, 0, 19.5)); return polar(lerp(22, -10, k), lerp(6, 3, k), lerp(98, 92, k), c), c, c, 8
         w = seg(t, F_, DUR); c = lerp(V((-2, 6, 30)), L0[3], w); return polar(lerp(-28, L0[0], w), lerp(14, L0[1], w), lerp(88, L0[2], w), c), c, V((0, 0, 24)), 5.6
