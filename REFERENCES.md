@@ -179,6 +179,14 @@ Script: scripts/denoise_bench.py. 540×960, 6 spp + OIDN, light tree OFF, 24 con
 - **Advice:** BALANCED is acceptable for Shorts; do not expect a big gain. For long videos keep HIGH. Light tree OFF (run 6) remains the larger saving.
 - NOT tested: native 1080p with BALANCED, playback judged by a person.
 
+### Run 8 — 21 Dec 2026 21:45 Helsinki (T-CL-1221-RC8: real throughput from our logs, no new benchmark)
+Sources: Metricool creation times, POSTED.md render lines, plan.md.
+- Shorts finished and scheduled on 21 Dec: 6 (00:10, 02:13, 09:35, 10:37, 11:01, 17:10 Helsinki); 2 more were rendering at 21:40 (square drill, buckling) and 1 was claimed (Geneva). The schedule uses 4 per day, so the reserve grows by about 2–4 a day at this pace, not faster (one day of data).
+- Render time per Short: 75 to 183 min for 1320–1800 frames (3.4–8.3 s/frame). The server you get matters more than the settings tested so far.
+- 27.12 RESONANCE: 5760 frames (parts 3–6) still unclaimed: ≈ 16 h on a normal server (10 s/frame), ≈ 42 h on a slow one (26 s/frame). 133 h are left, so splitting into 720-frame pieces is enough; no extra server is needed for this film.
+- Biggest avoidable loss in the logs: re-rendering shots (73 min for a frozen shot in 27.12 part 1; a full shot in the coin Short). Check motion on low-size previews every 0.5 s BEFORE the full render.
+- ChatGPT's idea of parallel 10–15 s scenes is already in use (27.12 parts 2a and 2b on two servers). Flamenco: see Option C, no shared storage here.
+
 ### Reserve run note — 21 Dec 2026 15:03 Helsinki (Short, 540×960, differential scene, same frame region)
 Where the time goes at 6 spp: denoising was the biggest part (1 spp: 4.5 s with OIDN, 0.75 s without). `denoising_quality = "BALANCED"`: 5.75 s against 7.74 s with HIGH (2 frames each, −26 %); prefilter FAST: 3.9 s, not used (blotches seen in run 3). SSIM not measured here. Start long renders with `setsid`, otherwise a tool-call timeout kills them.
 
