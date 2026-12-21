@@ -13,7 +13,7 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 ## 7-day table (from 22 Dec)
 | Slot | Page | Topic / hook | Key numbers to verify | Palette | Status |
 |---|---|---|---|---|---|
-| 2026-12-22 09:00 | Instagram | "Straight rod. Curved slot?" hyperbolic slot: a rod leaning 45° passes a curved slot, a straight slot blocks it; ends with 48 straight rods = curved tower | r² = 5² + z² (cm); collision-checked, min gap 0.18 cm | titanium + chrome, cyan/violet | IN_PROGRESS (07:17 run, rendering since 07:31) |
+| 2026-12-22 09:00 | Instagram | "Straight rod. Curved slot?" hyperbolic slot: a rod leaning 45° passes a curved slot, a straight slot blocks it; ends with 48 straight rods = curved tower | r² = 5² + z² (cm); collision-checked, min gap 0.18 cm | titanium + chrome, cyan/violet | SCHEDULED 478108391 |
 | 2026-12-22 09:00 → 10:12 | YouTube | Coin rotation paradox: 12-tooth gear round a locked 36-tooth gear turns 4×, not 3 (owner: keep at 10:12) | N = R/r + 1 | titanium + emerald, violet rim | SCHEDULED 478038110 |
 | 2026-12-22 17:00 | Instagram | "A drill that cuts a SQUARE hole?" Reuleaux triangle rotating in a square | covers ≈ 98.77 % of the square; corners slightly rounded; centre moves on 4 elliptic arcs | chrome + cyan | IDEA |
 | 2026-12-22 17:00 | YouTube | "Why don't car wheels skid in a turn?" open differential, cutaway | outer/inner wheel speed ratio = (R + t/2)/(R − t/2); ring = average of the two | steel + violet | IDEA |
