@@ -26,7 +26,7 @@ ASSUMPTIONS
 Ideal linear-elastic torsion of straight circular shafts, uniform steel, clamped at one end. The twist is drawn 20× larger so you can see it (labelled; the numbers are true), and the cross-sections are magnified 3×. This compares stiffness, not strength or safety: a real tube is wider and needs its own checks for wall buckling, fatigue and joints. The oval wall shape near the end is a schematic, not a calculated result.
 
 SOURCE
-MIT 3.11 Mechanics of Materials, Torsion: https://web.mit.edu/course/3/3.11/www/modules/torsion.pdf
+D. Roylance (MIT), Mechanics of Materials, §2.3 Shear and Torsion: https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_(Roylance)/02%3A_Simple_Tensile_and_Shear_Structures/2.03%3A_Shear_and_Torsion
 
 Original 3D animation (Blender Cycles), AI narration, natural mechanical sound, no music.
 
