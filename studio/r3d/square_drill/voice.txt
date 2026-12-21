@@ -1,0 +1,7 @@
+A drill that cuts a square hole? How?
+Cross three equal circles. The middle is a Reuleaux triangle.
+Turn it any way: its width never changes.
+So it touches all four sides of a square, while its centre circles three times per turn.
+A floating joint lets it wander, and a square guide steers it.
+It cuts ninety-eight point eight percent. Only the corners stay round.
+Thank you for watching! Like and follow for more hidden engineering.

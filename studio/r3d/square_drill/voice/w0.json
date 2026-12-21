@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.254875
+  },
+  {
+   "type": "word",
+   "text": "drill",
+   "start": 0.265916,
+   "end": 0.5092909999999999
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 0.520333,
+   "end": 0.619874
+  },
+  {
+   "type": "word",
+   "text": "cuts",
+   "start": 0.630958,
+   "end": 0.807958
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.819041,
+   "end": 0.8522069
+  },
+  {
+   "type": "word",
+   "text": "square",
+   "start": 0.863291,
+   "end": 1.128791
+  },
+  {
+   "type": "word",
+   "text": "hole?",
+   "start": 1.139833,
+   "end": 1.3721240000000001
+  },
+  {
+   "type": "word",
+   "text": "How?",
+   "start": 1.687166,
+   "end": 1.9637069999999999
+  }
+ ]
+}

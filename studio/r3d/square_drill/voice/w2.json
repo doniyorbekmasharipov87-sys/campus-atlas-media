@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Turn",
+   "start": 0.1,
+   "end": 0.35441599999999995
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.3655,
+   "end": 0.431875
+  },
+  {
+   "type": "word",
+   "text": "any",
+   "start": 0.442916,
+   "end": 0.597791
+  },
+  {
+   "type": "word",
+   "text": "way:",
+   "start": 0.608833,
+   "end": 0.896458
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 1.206208,
+   "end": 1.305749
+  },
+  {
+   "type": "word",
+   "text": "width",
+   "start": 1.316833,
+   "end": 1.471708
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 1.48275,
+   "end": 1.681875
+  },
+  {
+   "type": "word",
+   "text": "changes.",
+   "start": 1.692916,
+   "end": 2.190707
+  }
+ ]
+}

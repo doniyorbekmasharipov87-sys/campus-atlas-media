@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Cross",
+   "start": 0.1,
+   "end": 0.531416
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 0.542458,
+   "end": 0.752624
+  },
+  {
+   "type": "word",
+   "text": "equal",
+   "start": 0.763708,
+   "end": 1.0070830000000002
+  },
+  {
+   "type": "word",
+   "text": "circles.",
+   "start": 1.018125,
+   "end": 1.526958
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.842041,
+   "end": 1.9969160000000001
+  },
+  {
+   "type": "word",
+   "text": "middle",
+   "start": 2.007958,
+   "end": 2.306624
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.317708,
+   "end": 2.461499
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.472583,
+   "end": 2.527874
+  },
+  {
+   "type": "word",
+   "text": "Reuleaux",
+   "start": 2.538958,
+   "end": 3.103124
+  },
+  {
+   "type": "word",
+   "text": "triangle.",
+   "start": 3.114166,
+   "end": 3.689374
+  }
+ ]
+}
