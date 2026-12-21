@@ -11,7 +11,7 @@ U = 1 / 0.025; RT, HT, WB, RWU = G.RTURN * U, G.TRACK * U / 2, G.WBASE * U, G.RW
 DS_ = 0.6; ZA = RWU
 
 def build(res, spp):
-    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; sc.cycles.glossy_bounces = 3
+    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; sc.cycles.denoising_quality = "BALANCED"; sc.cycles.glossy_bounces = 3
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
     CH = rk.material("chrome", (0.95, 0.95, 0.97), 1, 0.11); ST = brushed("steel", (0.74, 0.75, 0.78), 0.24, (0.4, 9, 9))
     TI = brushed("titan", (0.27, 0.285, 0.32), 0.34, (0.5, 3, 3)); DK = rk.material("dark", (0.035, 0.035, 0.042), 0.85, 0.26); LT = lathed("lathed", (0.60, 0.61, 0.65), 0.27)
@@ -155,7 +155,7 @@ def build(res, spp):
     D0 = V((0, 0, ZA)); L0 = (-27, 21, 186)
     def camera(t):                                                    # location, target, lens, focus, f-stop
         if t < A_:
-            k = seg(t, 0, A_ + .5); c = V((lerp(0, 4, k), lerp(32, 27, k), 12)); return polar(lerp(L0[0], 34, k), lerp(L0[1], 26, k), lerp(L0[2], 168, k), c), c, 40, V((0, 0, 14)), 5
+            k = seg(t, 0, A_ + .5); c = V((lerp(0, -5, k), lerp(32, 27, k), 12)); return polar(lerp(L0[0], 34, k), lerp(L0[1], 26, k), lerp(L0[2], 168, k), c), c, 40, V((0, 0, 14)), 5
         if t < B_:
             k = smooth((t - A_) / (B_ - A_)); c = V((-34, lerp(22, 66, k), 0)); return c + V((lerp(40, 10, k), lerp(-110, -60, k), lerp(560, 530, k))), c, 40, V((0, 0, 0)), 16
         if t < C_:
@@ -163,7 +163,7 @@ def build(res, spp):
         if t < D_:
             k = (t - C_) / (D_ - C_); return polar(lerp(-52, -4, smooth(k)), lerp(26, 38, k), lerp(37, 35, k), D0 + V((0, 1.5 * k, 0))), D0 + V((0, 1.5 * k, 0)), 40, D0 + V((0, -2, 0)), 5
         if t < E_:
-            u = (t - D_) / (E_ - D_); k = smooth(min(1, u * 2.1)); c = lerp(D0 + V((-0.2, 0, 1.4)), D0, k); return polar(lerp(4, -27, smooth(u)), lerp(12, 5, u), lerp(17, 30, k), c), c, 40, c + V((0, -1.6, 0)), 5
+            u = (t - D_) / (E_ - D_); k = smooth(min(1, u * 2.1)); c = lerp(D0 + V((-0.2, 0, 1.4)), D0, k); return polar(lerp(4, -27, smooth(u)), lerp(12, 5, u), lerp(23, 31, k), c), c, 40, c + V((0, -1.6, 0)), 5
         if t < F_:
             u = (t - E_) / (F_ - E_); k = smooth(u); c = D0 + V((-4.0, 0, 1.0)); return polar(lerp(-37, -24, k), lerp(15, 24, k), lerp(121, 118, k), c), c, 40, D0 + V((-8, -6, 0)), 7
         w = seg(t, F_, DUR); c = V((0, 32, 12)); return polar(lerp(30, L0[0], w), lerp(34, L0[1], w), lerp(186, L0[2], w), c), c, 40, V((0, 0, 14)), 5
