@@ -490,3 +490,17 @@ Metricool re-read: all IG 17–20 Dec reel rows checked against the 02:10 and 08
 ~72 h: IG 18 Dec 09:35 rope around the Earth (~72.5 h) 679 · 16.2 s · skip 35.9 % · reach 547 · 10 likes · 0 shares · 2 saves. Same-age comparison: IG 17 Dec 21:26 reel DhD7ORbsJ-r at ~72.5 h 1 243 · 22.2 s · skip 31.8 % · reach 1 042 · 11 likes. YT 18 Dec 11:25 pendulum (~71 h): N/A.
 Retention %: N/A (empty in Metricool). Subscribers gained per post: N/A. YT channel: 7 subscribers (20 Dec); 19–20 Dec daily views N/A.
 n = 1 per comparison and no refreshed data → no new rule.
+
+## 2026-12-21 12:15 — monitor
+**Source fix: fresh Instagram data is available through the Windsor.ai connector** (connector `instagram`, get_data fields media_views, media_reach, media_reel_avg_watch_time [ms], media_reel_skip_rate, media_like_count, media_shares, media_saved). Metricool's 19–20 Dec IG reel rows are still identical to the 02:10 read; Windsor returned newer numbers (cache age empty). Windsor has no YouTube account connected → YT per-video rows only from Metricool, still ending at 17 Dec 21:21 → 18–21 Dec YT videos N/A.
+2 h: YT video "3 Machines" 21 Dec 11:00 (~1.2 h): N/A. 7 d: none (oldest post 15 Dec 23:20, ~5.5 d).
+IG 20 Dec reels, Windsor 12:15 (views · avg watch · skip · reach · likes · shares · saves; change in views vs the 02:10 read):
+- 09:53 gift wrap (~26 h) 1 064 · 17.1 s · 41.9 % · 934 · 18 · 0 · 2 (+43)
+- 18:08 gingerbread (~18 h) 1 151 · 12.1 s · 39.3 % · 1 031 · 12 · 0 · 2 (+905)
+- 18:09 external "99% accurate" (~18 h) 154 · 10.0 s · 47.9 % · 121 · 3 · 0 · 1 (+4)
+- 19:23 slinky, realistic 3D (~17 h) 138 · 9.1 s · 35.8 % · 122 · 3 · 0 · 2 (+1)
+- 21:12 cocoa mugs (~15 h) 1 155 · 15.5 s · 29.5 % · 1 024 · 9 · 7 · 1 (+255)
+~24 h comparison: gift wrap at ~26 h 1 064 vs IG 19 Dec 10:16 cookie tins read at ~24 h 1 422 · 15.0 s · skip 31.6 % · reach 1 127 → −25 % views, longer watch, higher skip.
+~72 h: rope around the Earth, 18 Dec 09:35 (~74.5 h) 679 · 16.2 s · 35.9 % · 547 · 10 · 0 · 2 | Paper Bridge, 18 Dec 13:05 (~71 h) 133 · 6.1 s · 39.2 % · 125 · 2 · 0 · 2. Same-age comparison: IG 17 Dec 21:26 DhD7ORbsJ-r at ~72.5 h 1 243 · 22.2 s · 31.8 % · 1 042 · 11 likes.
+Reading (small sample): cocoa's 7 shares are the most of the 23 reels in this read (next: Archimedes 4). Gingerbread rose from 246 to 1 151 views between the two reads, so reads under ~10 h can badly understate a reel; judge at 24 h or later. The first realistic-3D reel (slinky) has stalled at ~138 views while the everyday-object questions of the same day reached 1 064–1 155 (n=1 vs 3) → no rule change yet; the 17:00 total-internal-reflection reel is the next data point.
+Subscribers / follows gained per post: N/A (not available for this account in Metricool; the Windsor query failed). Retention %: N/A.
