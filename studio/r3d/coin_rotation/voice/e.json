@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.259083
+  },
+  {
+   "type": "word",
+   "text": "nineteen",
+   "start": 0.270458,
+   "end": 0.690916
+  },
+  {
+   "type": "word",
+   "text": "eighty-two",
+   "start": 0.702291,
+   "end": 1.111374
+  },
+  {
+   "type": "word",
+   "text": "S.A.T.",
+   "start": 1.122708,
+   "end": 1.5772490000000001
+  },
+  {
+   "type": "word",
+   "text": "got",
+   "start": 1.588625,
+   "end": 1.7704579999999999
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 1.781833,
+   "end": 1.940916
+  },
+  {
+   "type": "word",
+   "text": "wrong!",
+   "start": 1.952291,
+   "end": 2.236374
+  }
+ ]
+}

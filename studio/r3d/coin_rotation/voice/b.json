@@ -1,0 +1,22 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Watch",
+   "start": 0.1,
+   "end": 0.37270800000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.384083,
+   "end": 0.46362400000000004
+  },
+  {
+   "type": "word",
+   "text": "arrow.",
+   "start": 0.475,
+   "end": 0.861375
+  }
+ ]
+}

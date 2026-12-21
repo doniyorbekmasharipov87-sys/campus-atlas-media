@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.361375
+  },
+  {
+   "type": "word",
+   "text": "bend",
+   "start": 0.372708,
+   "end": 0.543166
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.554541,
+   "end": 0.6340819999999999
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 0.645458,
+   "end": 0.861374
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 0.872708,
+   "end": 1.043166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.054541,
+   "end": 1.122707
+  },
+  {
+   "type": "word",
+   "text": "circle.",
+   "start": 1.134083,
+   "end": 1.531791
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.856833,
+   "end": 2.015916
+  },
+  {
+   "type": "word",
+   "text": "lap",
+   "start": 2.027291,
+   "end": 2.254582
+  },
+  {
+   "type": "word",
+   "text": "itself",
+   "start": 2.265916,
+   "end": 2.5954569999999997
+  },
+  {
+   "type": "word",
+   "text": "adds",
+   "start": 2.618166,
+   "end": 2.765874
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.777291,
+   "end": 2.947749
+  },
+  {
+   "type": "word",
+   "text": "more.",
+   "start": 2.959083,
+   "end": 3.243166
+  }
+ ]
+}

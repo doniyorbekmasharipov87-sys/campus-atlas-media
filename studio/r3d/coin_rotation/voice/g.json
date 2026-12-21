@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 0.1,
+   "end": 0.356708
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 0.367875,
+   "end": 0.446
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 0.457125,
+   "end": 0.56875
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 0.579916,
+   "end": 0.948207
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 1.2665,
+   "end": 1.3892499999999999
+  },
+  {
+   "type": "word",
+   "text": "like",
+   "start": 1.400458,
+   "end": 1.634833
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.646,
+   "end": 1.735291
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.746416,
+   "end": 1.7910409999999999
+  },
+  {
+   "type": "word",
+   "text": "subscribe",
+   "start": 1.80225,
+   "end": 2.248666
+  },
+  {
+   "type": "word",
+   "text": "truly",
+   "start": 2.259833,
+   "end": 2.549999
+  },
+  {
+   "type": "word",
+   "text": "helps",
+   "start": 2.561166,
+   "end": 2.795541
+  },
+  {
+   "type": "word",
+   "text": "us.",
+   "start": 2.806708,
+   "end": 3.074583
+  }
+ ]
+}

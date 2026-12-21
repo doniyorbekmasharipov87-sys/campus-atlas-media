@@ -1,0 +1,28 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "One.",
+   "start": 0.1,
+   "end": 0.44720800000000005
+  },
+  {
+   "type": "word",
+   "text": "Two.",
+   "start": 0.779166,
+   "end": 1.137957
+  },
+  {
+   "type": "word",
+   "text": "Three.",
+   "start": 1.473625,
+   "end": 1.9134579999999999
+  },
+  {
+   "type": "word",
+   "text": "Four!",
+   "start": 2.249083,
+   "end": 2.665749
+  }
+ ]
+}
