@@ -3,7 +3,7 @@
 **Slot:** YouTube @campusatlaseurope, **2026-12-27 11:00 Europe/Helsinki**, regular video, public, madeForKids false, AI content yes.
 **Format:** 144.0 s · 1920×1080 · native 60 fps (8640 frames) · voice en-US-AndrewNeural (free Edge TTS, −14 %) · 0 % music · natural SFX · −14 LUFS.
 **Brief:** CHATGPT_ALOQA, Gemini 21 Dec 07:48 "CAE-L-20261227-RESONANCE". Changed by Claude: Gemini's title "Why Small Pushes Can Break Steel Bridges" is not used — our numbers show uncomfortable shaking, not failure, and the famous Tacoma case is flutter, not simple resonance. Generic k = 100 N/m example replaced by a footbridge with sourced load and damping values. Topic checked against POSTED.md: no resonance/bridge-vibration video before (18 Dec Paper Bridge = stiffness, 16 Dec pendulum wave = periods). NOTE for Shorts tasks: Gemini also lists "Resonance" for YT 28.12 09:00 → pick another topic there.
-**Status:** PLANNED — numbers, narration, voice and word timings done (21 Dec 08:10). Scene file NOT built yet. Start only when 24.12 is finished and scheduled (or when no 24.12 part is free).
+**Status:** SCENE READY, parts not started (21 Dec 13:10). Start when no 24.12 part is free.
 
 ## Model and verified numbers (python, 21 Dec 07:53; closed form + 60 s time integration agree)
 Simply supported steel footbridge, L = 30 m, total mass 40 t (uniform) → first mode φ = sin(πx/L), modal mass m = 40/2 = 20 t. One person steps on the spot at midspan; force = first harmonic of the step, F(t) = F₀ sin(2πft).
@@ -23,7 +23,13 @@ Honesty labels: "Deflection exaggerated ×N" always on when shown enlarged (sugg
 Facts to cite: Millennium Bridge (London, reopened 2002): 37 viscous dampers (plus tuned mass dampers), lateral sway caused by walking = synchronised lateral excitation, not our vertical case → say "sideways sway" only. Tacoma Narrows 1940: torsional flutter (self-excited), not simple resonance.
 Sources: HiVoSS Footbridge Guidelines EN03 https://www.stahlbau.stb.rwth-aachen.de/projekte/2007/HIVOSS/docs/Footbridge_Guidelines_EN03.pdf · OpenStax University Physics Vol. 1 §15.6 Forced Oscillations · Univ. Manchester structural concepts (Millennium Bridge, 37 viscous dampers) https://epsassets.manchester.ac.uk/structural-concepts/Dynamics/damping/damping_pra3.php · APS News Nov 2016 (Tacoma Narrows, flutter) https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge
 
-**CLAIM 21 Dec 12:25 (12:13 long run): building `scenes/resonance.py` + `scenes/composite.py` (master scene) now — IN_PROGRESS; do not start a second scene file.**
+**SCENE READY (21 Dec 13:10, 12:13 long run). No more design work: do not change geometry, camera, timing or settings.**
+Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `python3 resonance.py anchors /home/claude/work/anchors27.json` (1–4 min) → `mkdir -p /home/claude/work/fr27` → `./render_part.sh F0 F1` (background, resumable) → `python3 composite.py part N` → check 8 stills → commit. If a run cannot finish a part: `composite.py part N f0 f1` writes parts/partN_f0_f1.mp4 for a sub-range; note the remainder in the table.
+- `scenes/resonance.py` master scene: native 1920×1080, 6 spp + OIDN, light tree OFF (REFERENCES.md run 4), helpers imported from ../2026-12-24/scenes/shaft.py (keep that file).
+- `scenes/composite.py`: labels, formulas, live readouts, captions, end card, `audio` (tested: 144.0 s mix27.wav) and `final`.
+- Changed against the storyboard below: person = titanium mannequin stepping on the spot; one exaggeration ×100 (×5000 only for the slow push, labelled); response curve is a 3D line; Millennium shot = TOP VIEW schematic sideways sway with 37 damper symbols (labelled "not real positions"); flutter = schematic, labelled "not calculated".
+- Checked by integration (dt = 1/960 s): steady 0.118 mm (1 Hz), 0.071 mm (3 Hz); growth 5.6 mm at 15.9 s, 6.34 at 20 s, 8.15 at 40 s; damped 0.888 mm; gain/step πF₀A = 7.80 J = loss 2πζkA² at 8.87 mm. Force and velocity arrows come from the same solution (same sign).
+- Stills + overlays checked at 40 % size at 1–137 s (35 times). NOT checked: full-size frame time, motion playback; do a 20-frame timing first.
 
 ## Files
 `narration.json` (10 sections, 259 words) · `voice/make_voice.py`, `voice/sec_*.mp3`, `voice/sections.json`, `voice/w.json` (same format as 24.12: starts, words[sec,text,start,end], total 144) · `voice/voice.mp3` (assembled 144 s).
