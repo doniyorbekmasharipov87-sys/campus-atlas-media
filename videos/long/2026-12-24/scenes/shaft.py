@@ -323,7 +323,7 @@ def build(spp):
         S[key].update(slice=root, body=body, edge=edge, dec=dec, rings=rings, dims=dims, tarr=tarr)
     # J bars (heights proportional to J: 32 572 vs 148 384 mm^4 -> 3.0 vs 13.667 BU)
     bars = {}
-    for key, x, hgt, m in (("s", -2.6, 3.0, M["cyanE"]), ("h", 15.6, 3.0 * 148383.70 / 32572.03, M["violetE"])):
+    for key, x, hgt, m in (("s", 17.5, 3.0, M["cyanE"]), ("h", 21.5, 3.0 * 148383.70 / 32572.03, M["violetE"])):
         bb = cyl(0.9, 1.0, (x, -30.0, 0.0), m, v=48); bb["H"] = hgt; bars[key] = bb
         gl = cyl(1.05, 1.0, (x, -30.0, 0.0), M["glass"], v=48); gl["H"] = hgt; bars[key + "g"] = gl
     lights(sc)
@@ -361,25 +361,25 @@ def camera_at(t):
         loc, tgt, lens = orbit(t, 45.3, T_EXPL1 + 0.6, -88, -132, 38, lerp(13, 19, seg(t, 45.3, T_EXPL1)), (2, -30, 10), 45); return loc, tgt, lens, 11
     if t < 70.6:                                                    # FRONT RAISED VIEW: J bars
         p0 = orbit(T_JS - 1.0, 45.3, T_EXPL1 + 0.6, -88, -132, 38, 19, (2, -30, 10))[0]
-        u = seg(t, T_JS - 1.0, T_JS + 0.8); return vlerp(p0, (6, -74, 16), u), vlerp((2, -30, 10), (5, -30, 9), u), 40, 11
+        u = seg(t, T_JS - 1.0, T_JS + 0.8); return vlerp(p0, (5, -76, 17), u), vlerp((2, -30, 10), (5, -30, 10), u), lerp(45, 35, u), 11
     if t < T_SOLID - 0.3:                                           # SIDE VIEW: load applied
-        u = seg(t, 70.6, 72.6); return vlerp((6, -74, 16), (10, -54, 13), u), vlerp((5, -30, 9), (4, 0, 5), u), 40, 11
+        u = seg(t, 70.6, 72.6); return vlerp((5, -76, 17), (10, -54, 13), u), vlerp((5, -30, 10), (4, 0, 5), u), 40, 11
     if t < T_TUBE - 0.3:                                            # MACRO: solid lever + scale
         u = seg(t, T_SOLID - 0.3, T_SOLID + 0.9); return vlerp((10, -54, 13), (44, -24, 10), u), vlerp((4, 0, 5), (25, -13, 3), u), lerp(40, 50, u), 8
     if t < T_ENL:                                                   # MACRO: tube lever + scale
-        u = seg(t, T_TUBE - 0.3, T_TUBE + 0.9); return vlerp((44, -24, 10), (44, -8, 11), u), vlerp((25, -13, 3), (25, -2, 3.5), u), 50, 8
+        u = seg(t, T_TUBE - 0.3, T_TUBE + 0.9); return vlerp((44, -24, 10), (40, -20, 22), u), vlerp((25, -13, 3), (25, 1, 5), u), lerp(50, 45, u), 8
     if t < 91.8:                                                    # TOP VIEW: helices of the enlarged twist
-        u = seg(t, T_ENL, T_ENL + 1.4); return vlerp((44, -8, 11), (2, -6, 64), u), vlerp((25, -2, 3.5), (2, 0, 6), u), lerp(50, 36, u), 16
+        u = seg(t, T_ENL, T_ENL + 1.4); return vlerp((40, -20, 22), (2, -6, 64), u), vlerp((25, 1, 5), (2, 0, 6), u), lerp(50, 36, u), 16
     if t < T_LIM - 0.3:                                             # SECTION VIEW: shear stress on the slices
         u = seg(t, 91.8, 93.6); return vlerp((2, -6, 64), (0, -70, 12.5), u), vlerp((2, 0, 6), (4, -30, 10), u), 45, 11
     if t < T_THIN - 0.6:                                            # END VIEW: 24 vs 40 mm
         u = seg(t, T_LIM - 0.3, T_LIM + 1.3); return vlerp((0, -70, 12.5), (66, 0, 8.0), u), vlerp((4, -30, 10), (25, 0, 6), u), lerp(45, 60, u), 11
     if t < T_CLOSE - 0.4:                                           # MACRO: 4 mm tube wall
-        u = seg(t, T_THIN - 0.6, T_THIN + 0.8); return vlerp((66, 0, 8.0), (33.5, 8.2, 9.2), u), vlerp((25, 0, 6), (25.0, 7.0, 7.4), u), lerp(60, 55, u), 4
+        u = seg(t, T_THIN - 0.6, T_THIN + 0.8); return vlerp((66, 0, 8.0), (44, 20, 16), u), vlerp((25, 0, 6), (25.0, 7.0, 6.0), u), lerp(60, 55, u), 5.6
     # closing 360 ORBIT (loaded), title and end card on top
     u0 = seg(t, T_CLOSE - 0.4, T_CLOSE + 1.6)
     loc, tgt, lens = orbit(t, T_CLOSE - 0.4, 150.0, -40, 250, lerp(50, 60, seg(t, T_CLOSE, 150)), lerp(15, 22, seg(t, T_CLOSE, 150)), (0, 0, 4.5))
-    if u0 < 1: loc = vlerp((33.5, 8.2, 9.2), loc, u0); tgt = vlerp((25.0, 7.0, 7.4), tgt, u0)
+    if u0 < 1: loc = vlerp((44, 20, 16), loc, u0); tgt = vlerp((25.0, 7.0, 6.0), tgt, u0)
     return loc, tgt, 40, 11
 
 
@@ -455,8 +455,8 @@ ANCHORS = {   # name -> function(S) giving a world point
     "end_h": lambda S: Vector((X1 + 0.5, YH, ZA - 3.8)),
     "mid_s": lambda S: Vector((0, YS, ZA - 2.2)),
     "mid_h": lambda S: Vector((0, YH, ZA - 3.0)),
-    "bar_s": lambda S: Vector((-2.6, -30, 3.6)),
-    "bar_h": lambda S: Vector((15.6, -30, 14.3)),
+    "bar_s": lambda S: Vector((17.5, -30, 3.6)),
+    "bar_h": lambda S: Vector((21.5, -30, 14.3)),
 }
 
 

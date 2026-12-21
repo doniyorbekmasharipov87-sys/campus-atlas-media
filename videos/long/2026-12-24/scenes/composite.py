@@ -222,9 +222,59 @@ def part(n):
     p.stdin.close(); p.wait(); print(out)
 
 
+def audio():
+    """Natural event-synced SFX (studio/sfx.py) under the assembled voice (voice/voice.mp3 incl. CTA). 0 % music."""
+    import sfx
+    ev, beds = [], []
+    def ticks(t0, t1, step=0.22, size=0.22, g=0.16):
+        x = t0
+        while x < t1: ev.append((x, "gear_tick", {"size": size}, g)); x += step
+    # hook: load ramp (ratchet), full load clunk, release
+    ev += [(0.05, "whoosh", {"dur": 1.4}, 0.22), (S.T_LOAD_ON1, "metal_hit", {"size": 0.25}, 0.30)]
+    ticks(S.T_LOAD_ON1, S.T_LOAD_FULL1); ev.append((S.T_LOAD_FULL1, "metal_hit", {"size": 0.35, "hardness": 1.2}, 0.45))
+    ev += [(4.2, "whoosh", {"dur": 0.9}, 0.18), (8.6, "whoosh", {"dur": 0.9}, 0.18)]
+    ticks(S.T_LOAD_OFF1, S.T_LOAD_ZERO1, 0.3, 0.18, 0.12); ev.append((S.T_LOAD_ZERO1, "metal_hit", {"size": 0.25}, 0.25))
+    ev.append((14.2, "whoosh", {"dur": 2.5}, 0.14)); beds.append((14.0, 23.4, "roll", {"speed": 0.12}, 0.04))
+    # section cut + flight to the stage
+    ev += [(S.T_CUT + 0.3, "metal_hit", {"size": 0.3, "hardness": 1.4}, 0.45), (S.T_CUT + 0.35, "whoosh", {"dur": 2.6}, 0.30), (S.T_CUT + 3.3, "thud", {"mass": 0.6}, 0.35)]
+    for t0 in (T("section", "twelve"), T("section", "twenty"), T("section", "sixteen"), T("section", "same")):
+        ev.append((t0, "glass_ping", {"size": 0.12}, 0.10))
+    # exploded rings, J bars, reassembly, return
+    ev.append((S.T_EXPL0, "whoosh", {"dur": 1.6}, 0.26))
+    for k in range(7): ev.append((S.T_EXPL0 + 0.25 * k, "gear_tick", {"size": 0.3}, 0.14))
+    ev += [(S.T_JS - 0.3, "whoosh", {"dur": 1.4}, 0.18), (S.T_JH - 0.3, "whoosh", {"dur": 1.4}, 0.2), (S.T_REASM1, "metal_hit", {"size": 0.4}, 0.4), (70.0, "whoosh", {"dur": 1.4}, 0.25)]
+    beds += [(S.T_JS - 0.3, S.T_JS + 1.2, "roll", {"speed": 0.3}, 0.06), (S.T_JH - 0.3, S.T_JH + 1.2, "roll", {"speed": 0.3}, 0.06)]
+    # equal-torque test
+    ev.append((S.T_LOAD_ON2, "metal_hit", {"size": 0.25}, 0.3)); ticks(S.T_LOAD_ON2, S.T_LOAD_FULL2, 0.22, 0.24, 0.18)
+    ev += [(S.T_LOAD_FULL2, "metal_hit", {"size": 0.4, "hardness": 1.2}, 0.5), (S.T_SOLID - 0.3, "whoosh", {"dur": 1.0}, 0.16), (S.T_TUBE - 0.3, "whoosh", {"dur": 1.0}, 0.16), (S.T_ENL, "whoosh", {"dur": 1.4}, 0.2)]
+    # stress: slices out again, arrows grow
+    ev += [(91.2, "whoosh", {"dur": 2.0}, 0.26), (93.4, "thud", {"mass": 0.5}, 0.3), (S.T_STRESS + 0.8, "glass_ping", {"size": 0.15}, 0.12), (S.T_ST_TUBE - 0.6, "glass_ping", {"size": 0.15}, 0.12)]
+    # limits + close + end card
+    ev += [(S.T_LIM - 0.3, "whoosh", {"dur": 1.6}, 0.24), (S.T_THIN - 0.6, "whoosh", {"dur": 1.2}, 0.18), (S.T_CLOSE - 0.4, "whoosh", {"dur": 2.2}, 0.2),
+           (127.6, "metal_hit", {"size": 0.6, "hardness": 1.1}, 0.45), (127.62, "thud", {"mass": 1.2}, 0.35), (END_T, "whoosh", {"dur": 1.2}, 0.2), (END_T + 0.8, "metal_hit", {"size": 0.5}, 0.22)]
+    beds.append((S.T_CLOSE, END_T, "roll", {"speed": 0.1}, 0.035))
+    sfx.track(150.0, ev, f"{WORK}/sfx.wav", beds=beds)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{ROOT}/voice/voice.mp3", "-i", f"{WORK}/sfx.wav", "-filter_complex",
+                    "[0:a]aresample=48000[v];[1:a]aresample=48000,volume=0.32[s];[v][s]amix=inputs=2:duration=first:normalize=0,atrim=0:150,"
+                    "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", f"{WORK}/mix.wav"], check=True)
+    print("mix.wav")
+
+
+def final():
+    out = f"{WORK}/CAN_EMPTY_BE_STIFFER.mp4"
+    with open(f"{WORK}/parts.txt", "w") as fh:
+        for n in PARTS: fh.write(f"file '{ROOT}/parts/part{n}.mp4'\n")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/parts.txt", "-i", f"{WORK}/mix.wav",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "60",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", "150", out], check=True)
+    print(out)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "part": part(int(sys.argv[2]))
+    elif cmd == "audio": audio()
+    elif cmd == "final": final()
     elif cmd == "still":
         os.makedirs(f"{WORK}/ov", exist_ok=True)
         for s in sys.argv[2].split(","):
