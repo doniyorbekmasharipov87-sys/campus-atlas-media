@@ -23,6 +23,8 @@ Honesty labels: "Deflection exaggerated ×N" always on when shown enlarged (sugg
 Facts to cite: Millennium Bridge (London, reopened 2002): 37 viscous dampers (plus tuned mass dampers), lateral sway caused by walking = synchronised lateral excitation, not our vertical case → say "sideways sway" only. Tacoma Narrows 1940: torsional flutter (self-excited), not simple resonance.
 Sources: HiVoSS Footbridge Guidelines EN03 https://www.stahlbau.stb.rwth-aachen.de/projekte/2007/HIVOSS/docs/Footbridge_Guidelines_EN03.pdf · OpenStax University Physics Vol. 1 §15.6 Forced Oscillations · Univ. Manchester structural concepts (Millennium Bridge, 37 viscous dampers) https://epsassets.manchester.ac.uk/structural-concepts/Dynamics/damping/damping_pra3.php · APS News Nov 2016 (Tacoma Narrows, flutter) https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge
 
+**CLAIM 21 Dec 12:25 (12:13 long run): building `scenes/resonance.py` + `scenes/composite.py` (master scene) now — IN_PROGRESS; do not start a second scene file.**
+
 ## Files
 `narration.json` (10 sections, 259 words) · `voice/make_voice.py`, `voice/sec_*.mp3`, `voice/sections.json`, `voice/w.json` (same format as 24.12: starts, words[sec,text,start,end], total 144) · `voice/voice.mp3` (assembled 144 s).
 
