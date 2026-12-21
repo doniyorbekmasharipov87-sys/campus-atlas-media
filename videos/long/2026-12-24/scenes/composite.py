@@ -48,7 +48,9 @@ add(T("section", "twenty"), 44.8, [(r"$R_o = 20\ \mathrm{mm},\ R_i = 16\ \mathrm
 add(T("section", "twenty", 2), 44.8, [(r"$20^2 - 16^2 = 144 = 12^2$", w)], size=44)
 add(T("section", "same"), 44.8, [(r"$A = 144\pi = 452.4\ \mathrm{mm^2}$", e)], "equal area → equal mass", size=40)
 add(T("section", "weigh"), 44.8, [(r"$m = 7850 \times 452.4{\times}10^{-6} \times 0.5 = 1.776\ \mathrm{kg}$", w)], size=32)
-add(T("polar", "polar"), 70.6, [(r"$J = \int_A \rho^2\, dA$", w)], "polar second moment of area", size=44)
+add(T("polar", "shears"), T("polar", "solid"), [(r"$\gamma(\rho) = \rho\,\frac{d\theta}{dx}$", e)], "shear strain grows with the radius", size=40)
+add(T("polar", "longer"), T("polar", "solid"), [(r"$dT = \rho\,\tau\,dA$", w)], "ρ = lever arm of each ring", size=42)
+add(T("polar", "polar"), 70.6, [(r"$J = \int\,\rho^2\, dA$", w)], "polar second moment of area", size=32)
 add(T("polar", "solid"), 70.6, [(r"$J_s = \frac{\pi r^4}{2} = $", w), (r"$32\,572\ \mathrm{mm^4}$", c)], size=38)
 add(T("polar", "tube"), 70.6, [(r"$J_h = \frac{\pi (R_o^4 - R_i^4)}{2} = $", w), (r"$148\,384\ \mathrm{mm^4}$", (190, 140, 255))], size=36)
 add(T("polar", "four", 2), 70.6, [(r"$J_h / J_s = 41/9 = $", w), (r"$4.556$", e)], size=42)
@@ -64,9 +66,10 @@ add(T("limits", "thin"), 118.6, [(r"$t = 4\ \mathrm{mm},\ D/t = 10$", w)], "chec
 add(T("close", "torsional"), END_T, [(r"$k = \frac{GJ}{L}:\ 91.0 \rightarrow 414.4\ \mathrm{N\,m/^\circ}$", e)], "same mass · elastic torsional stiffness", size=36)
 
 NOTES = [(14.0, 23.4, "Ideal linear-elastic torsion · equal T, L, G for both shafts"),
-         (S.T_CUT + 3.8, 45.3, "Cross-sections magnified ×3 for readability (true proportions)"),
-         (45.3, 70.6, "Ring brightness ∝ ρ²: each ring's weight in J"),
-         (91.8, S.T_LIM - 0.3, "Arrow length ∝ τ on one common scale (18.42 MPa = longest)"),
+         (S.T_CUT + 3.8, S.T_BAL, "Cross-sections magnified ×3 for readability (true proportions)"),
+         (S.T_BAL, 45.3, "Equal-arm balance · slices of equal thickness, same steel → settles level"),
+         (45.3, 70.6, "Ring brightness ~ ρ²: the weight of each ring in J"),
+         (91.8, S.T_LIM - 0.3, "Arrow length proportional to τ on one common scale (18.42 MPa = longest)"),
          (S.T_LIM - 0.3, S.T_CLOSE - 0.4, "Stiffness comparison only — not a strength or safety rating")]
 
 
@@ -153,16 +156,17 @@ def overlay(f):
         for nm, txt, col, t0 in (("r_s", "r = 12 mm", WH, T("section", "twelve")), ("ro_h", "Ro = 20 mm", WH, T("section", "twenty")), ("ri_h", "Ri = 16 mm", WH, T("section", "sixteen"))):
             p = anchor(f, nm)
             if p and t >= t0 and t < T("section", "same"): tag(d, p, txt, col, 24)
-        if t >= T("section", "same"):
-            for nm in ("slice_s", "slice_h"):
+        if t >= S.T_SW0:                                   # live swept area (same angle -> same area)
+            full = t >= S.T_SW1; txt = "A = 144π mm²" if full else f"A = {452.389 * S.sweep(t):5.1f} mm²"
+            for nm in ("slice_s", "hole_h"):
                 p = anchor(f, nm)
-                if p: tag(d, p, "A = 144π mm²", EM, 28)
+                if p: tag(d, p, txt, EM, 28)
     if S.T_JS - 0.3 <= t < 70.6:
         for nm, txt, col, t0 in (("bar_s", "Jₛ = 32 572 mm⁴", CY, S.T_JS), ("bar_h", "Jₕ = 148 384 mm⁴ (×4.556)", (190, 140, 255), S.T_JH)):
             p = anchor(f, nm)
             if p and t >= t0: tag(d, (p[0], p[1] - 52), txt, col, 26)
     if 91.8 <= t < S.T_LIM - 0.3:
-        for nm, txt, col, t0 in (("slice_s", "τmax = 18.42 MPa", EM, S.T_STRESS + 0.8), ("slice_h", "τ = 5.39 → 6.74 MPa", EM, S.T_ST_TUBE - 0.6)):
+        for nm, txt, col, t0 in (("slice_s", "τmax = 18.42 MPa", EM, S.T_STRESS + 0.8), ("hole_h", "τ = 5.39 → 6.74 MPa", EM, S.T_ST_TUBE - 0.6)):
             p = anchor(f, nm)
             if p and t >= t0: tag(d, p, txt, col, 28)
     if S.T_LIM - 0.3 <= t < S.T_THIN - 0.6:
@@ -181,7 +185,7 @@ def overlay(f):
             im.alpha_composite(fi, (1280, top + 124 * j))
     note = next((n for a, b, n in NOTES if a <= t < b), None)
     if note and not end:
-        ft = fI(22); tw = d.textlength(note, font=ft); d.text((W - 56 - tw, 1040), note, font=ft, fill=(160, 166, 176))
+        ft = fI(22); tw = d.textlength(note, font=ft); d.rounded_rectangle([W - 70 - tw, 1032, W - 42, 1072], radius=14, fill=(0, 0, 0, 165)); d.text((W - 56 - tw, 1040), note, font=ft, fill=(160, 166, 176))
     if 128.6 <= t < END_T:     # takeaway title
         a = int(255 * min(1, (t - 128.6) / 0.5, (END_T - t) / 0.4))
         s = "SAME MASS."; ft = fB(96); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2 - 200, 300), s, font=ft, fill=WH + (a,))
