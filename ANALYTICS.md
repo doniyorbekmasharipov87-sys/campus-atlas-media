@@ -576,3 +576,9 @@ Format: views · avg watch · skip · reach · likes · shares · saves.
 7 d: none (oldest post 15 Dec 23:20, ~6.0 d; the first 7-day read is due 22 Dec late evening).
 Reading: the total-internal-reflection reel is slowing down at about 1 150 views, close to where cocoa (1 157) and gingerbread (1 185) levelled off. Its average watch is 4.6 s shorter than cocoa's. Realistic 3D on IG is still n = 2 (142 vs 1 152) → no new rule; re-read at ~24 h tomorrow evening.
 YT channel: 7 subscribers (20 Dec); 19–21 Dec daily views N/A. Subscribers / follows gained per post: N/A. Retention %: N/A.
+
+## 2026-12-22 00:45 — team run (monitor duties, economy mode)
+Source: IG from Windsor.ai (fresh, cache age empty; field is `timestamp`, not `media_timestamp`). YT per-video: N/A.
+- IG 21 Dec 17:10 total internal reflection, realistic 3D (~7.5 h): 1 158 · 10.9 s · 36.9 % · 1 044 · 12 · 0 · 1, 1 comment (+6 views since 22:14) → levelled off near cocoa/gingerbread (~1 160–1 190).
+- IG 20 Dec reels at ~28–31 h: cocoa 1 157 (+0), gingerbread 1 186 (+1), slinky 142 (+0), "99 %" 173 (+0). Gift boxes (20 Dec 09:53, ~39 h) 1 065 · 17.1 s.
+- Metricool: 0 ERROR, 0 draft; next 36 h all PENDING (see CLAUDE_2026-12-22_00-40). Subscribers/follows per post: N/A.
