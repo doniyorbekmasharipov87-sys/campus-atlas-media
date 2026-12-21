@@ -13,7 +13,7 @@ def phi(t):                                                       # drill angle,
     if t < B_: return 90.0
     if t < C_: return 90 - 130.0 * (t - B_)
     if t < D_: return 90 - 95.0 * (t - C_)
-    if t < E_: return 40 - 240.0 * (t - D_)
+    if t < E_: return 40 - 360.0 * (t - D_)
     return 90.0
 def zd(t):                                                        # height of the drill tip above the top face of the block (units of 2 mm)
     if t < A_: return -5.0 - 0.5 * min(t, 0.95) / 0.95 if t < 0.95 else -5.5 + 12.5 * sm((t - 0.95) / 0.85)
