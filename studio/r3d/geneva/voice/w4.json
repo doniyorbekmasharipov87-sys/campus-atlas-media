@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.1,
+   "end": 0.26591600000000004
+  },
+  {
+   "type": "word",
+   "text": "rests",
+   "start": 0.277,
+   "end": 0.509291
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 0.520333,
+   "end": 0.664124
+  },
+  {
+   "type": "word",
+   "text": "quarters",
+   "start": 0.675208,
+   "end": 1.040249
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.051333,
+   "end": 1.106624
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.117708,
+   "end": 1.184083
+  },
+  {
+   "type": "word",
+   "text": "time:",
+   "start": 1.195125,
+   "end": 1.515916
+  },
+  {
+   "type": "word",
+   "text": "thirty-one",
+   "start": 1.825666,
+   "end": 2.223916
+  },
+  {
+   "type": "word",
+   "text": "milliseconds",
+   "start": 2.234958,
+   "end": 2.776999
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 2.788041,
+   "end": 2.931832
+  },
+  {
+   "type": "word",
+   "text": "picture.",
+   "start": 2.942916,
+   "end": 3.341166
+  }
+ ]
+}

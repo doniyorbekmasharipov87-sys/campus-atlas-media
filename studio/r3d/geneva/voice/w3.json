@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Then",
+   "start": 0.1,
+   "end": 0.26591600000000004
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.277,
+   "end": 0.3101659
+  },
+  {
+   "type": "word",
+   "text": "round",
+   "start": 0.32125,
+   "end": 0.531416
+  },
+  {
+   "type": "word",
+   "text": "lock",
+   "start": 0.542458,
+   "end": 0.774749
+  },
+  {
+   "type": "word",
+   "text": "holds",
+   "start": 0.785833,
+   "end": 1.007083
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.018125,
+   "end": 1.073416
+  },
+  {
+   "type": "word",
+   "text": "still.",
+   "start": 1.0845,
+   "end": 1.405291
+  }
+ ]
+}

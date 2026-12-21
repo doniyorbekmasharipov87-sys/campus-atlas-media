@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26591600000000004
+  },
+  {
+   "type": "word",
+   "text": "pin",
+   "start": 0.277,
+   "end": 0.487166
+  },
+  {
+   "type": "word",
+   "text": "slides",
+   "start": 0.49825,
+   "end": 0.8411660000000001
+  },
+  {
+   "type": "word",
+   "text": "in,",
+   "start": 0.852208,
+   "end": 1.040249
+  },
+  {
+   "type": "word",
+   "text": "swings",
+   "start": 1.35,
+   "end": 1.648666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.65975,
+   "end": 1.737166
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.74825,
+   "end": 1.892041
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.903083,
+   "end": 1.947333
+  },
+  {
+   "type": "word",
+   "text": "quarter",
+   "start": 1.958416,
+   "end": 2.301332
+  },
+  {
+   "type": "word",
+   "text": "turn,",
+   "start": 2.312375,
+   "end": 2.6331659999999997
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.965041,
+   "end": 3.020332
+  },
+  {
+   "type": "word",
+   "text": "slides",
+   "start": 3.031416,
+   "end": 3.451749
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 3.462833,
+   "end": 3.7062079999999997
+  }
+ ]
+}
