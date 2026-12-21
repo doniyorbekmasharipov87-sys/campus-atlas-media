@@ -574,3 +574,8 @@ EMPTY SLOTS (next 36 h, nothing in Metricool yet): 21 Dec 09:00 YT Short · 21 D
 Metricool 20 Dec 04:00 → 22 Dec 18:30: 12 posts, 9 PUBLISHED (all 20 Dec, URLs in the entries above), 3 pending, 0 ERROR, 0 drafts; IG, YT and TikTok still connected. No new publications since the 04:12 monitor.
 Pending (unchanged, auto-publish, not draft): 21 Dec 11:00 YT video "3 Machines" (id 477734110) · 21 Dec 17:00 YT gyroscope (id 477581005) · 21 Dec 17:00 IG total internal reflection (id 477695707).
 EMPTY SLOTS (next 36 h, nothing in Metricool): 21 Dec 09:00 YT Short + IG Reel (< 3 h away, likely to be missed) · 22 Dec 09:00 YT Short + IG Reel · 22 Dec 17:00 YT Short + IG Reel. No long-video slot falls in the window (next: 24 Dec 11:00, part 1/6 rendered per the log). Creation tasks fill them; monitor made no video.
+
+## Owner chat 21 Dec 07:40–07:52 — 168 h reserve order (PLAYBOOK "OWNER ORDER 21 Dec 2026 07:40")
+Tasks re-set (V3.8): 4 daily creation tasks fill the earliest free slot within 7 days; new reserve builder 02:33/09:33/14:33/21:33; long builder 4×/day (part 2 of 24.12 started 07:40); team run feeds ideas into PLANNED.md. YouTube quota reset verified = 10:00 Helsinki; 22 Dec coin Short stays 10:12 (owner).
+Today's queue checked on Metricool media (ffprobe): 11:00 YT long 1920x1080 60 fps 60.0 s · 17:00 YT gyroscope 1080x1920 60 fps 33.6 s · 17:00 IG TIR 1080x1920 60 fps 33.4 s — all PENDING, no error.
+Team doc: CLAUDE_2026-12-21_07-50 (Drive id 1SnKsVu7Ppwk5UJNw4zlLnIL8rmS8YLfu6x9khZ2OGhs). Spend €0.
