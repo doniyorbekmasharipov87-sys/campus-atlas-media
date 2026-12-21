@@ -54,7 +54,7 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 | 3 | 3000–4499 | 50.000–74.983 | 21 Dec 07:40 run | **DONE** 10:38 | 1500 fr · 79.5 min · 3.2 s/frame (upscaled) | parts/part3.mp4 |
 | 4 | 4500–5999 | 75.000–99.983 | 21 Dec 07:40 run | **DONE** 12:27 | 1500 fr · 108 min · 4.3 s/frame (macro shots; upscaled) | parts/part4.mp4 |
 | 5 | 6000–7499 | 100.000–124.983 | 21 Dec 12:13 run | **IN_PROGRESS** since 12:14 (21 Dec), ETA ≈ 16:15 (slow server: ≈ 9 s/frame, measured) | | parts/part5.mp4 |
-| 6 | 7500–8999 | 125.000–149.983 | 21 Dec 07:40 run | **IN_PROGRESS** since 12:27  + audio mix, end card, concat, full QA, Metricool schedule | | parts/part6.mp4 |
+| 6 | 7500–8999 | 125.000–149.983 | 21 Dec 07:40 run | **DONE** 14:24 · audio mix, end card, concat, QA, schedule → the 07:40 run does it when part 5 is in | 1500 fr · 117 min · 4.7 s/frame (upscaled) | parts/part6.mp4 |
 
 ## Known issues to fix in later parts (stills checked 21 Dec 00:30)
 - 58–70 s: J bars moved to x = 17.5 / 21.5 beside the slices and FRONT VIEW widened (lens 35) on 21 Dec 01:00 — re-check with stills (part 3).

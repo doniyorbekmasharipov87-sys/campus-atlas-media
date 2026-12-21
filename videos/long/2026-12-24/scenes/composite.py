@@ -284,9 +284,10 @@ def final():
     out = f"{WORK}/CAN_EMPTY_BE_STIFFER.mp4"
     with open(f"{WORK}/parts.txt", "w") as fh:
         for n in PARTS: fh.write(f"file '{ROOT}/parts/part{n}.mp4'\n")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/parts.txt", "-i", f"{WORK}/mix.wav",
-                    "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "60",
-                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", "150", out], check=True)
+    src = ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/parts.txt"]
+    v = ["-c:v", "libx264", "-preset", "slow", "-b:v", "4850k", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p", "-r", "60", "-passlogfile", f"{WORK}/x264"]   # two-pass, file < 95 MB (GitHub limit 100 MB)
+    subprocess.run(src + ["-map", "0:v", *v, "-pass", "1", "-an", "-f", "null", "/dev/null"], check=True)
+    subprocess.run(src + ["-i", f"{WORK}/mix.wav", "-map", "0:v", "-map", "1:a", *v, "-pass", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", "150", out], check=True)
     print(out)
 
 
