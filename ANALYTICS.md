@@ -504,3 +504,16 @@ IG 20 Dec reels, Windsor 12:15 (views · avg watch · skip · reach · likes · 
 ~72 h: rope around the Earth, 18 Dec 09:35 (~74.5 h) 679 · 16.2 s · 35.9 % · 547 · 10 · 0 · 2 | Paper Bridge, 18 Dec 13:05 (~71 h) 133 · 6.1 s · 39.2 % · 125 · 2 · 0 · 2. Same-age comparison: IG 17 Dec 21:26 DhD7ORbsJ-r at ~72.5 h 1 243 · 22.2 s · 31.8 % · 1 042 · 11 likes.
 Reading (small sample): cocoa's 7 shares are the most of the 23 reels in this read (next: Archimedes 4). Gingerbread rose from 246 to 1 151 views between the two reads, so reads under ~10 h can badly understate a reel; judge at 24 h or later. The first realistic-3D reel (slinky) has stalled at ~138 views while the everyday-object questions of the same day reached 1 064–1 155 (n=1 vs 3) → no rule change yet; the 17:00 total-internal-reflection reel is the next data point.
 Subscribers / follows gained per post: N/A (not available for this account in Metricool; the Windsor query failed). Retention %: N/A.
+
+## 2026-12-21 14:12 — monitor
+Sources: IG from Windsor.ai (served from its cache, age not stated); YT from Metricool, whose per-video rows still end at 17 Dec 21:21 → 18–21 Dec YT videos N/A.
+2 h: no post is ~2 h old (nearest: YT video "3 Machines" 21 Dec 11:00, ~3.2 h: N/A). 24 h: none (nearest: IG gingerbread ~20 h, IG gift wrap ~28 h). 7 d: none (oldest post 15 Dec 23:20, ~5.6 d).
+~72 h: IG Paper Bridge (external), 18 Dec 13:05 (~73 h) 133 views · 6.1 s avg · skip 39.2 % · reach 125 · 2 likes · 0 shares · 2 saves. Same-age comparison: rope around the Earth at ~72.5 h 679 · 16.2 s · 35.9 % · 547 · 10 likes · 0 · 2; 17 Dec 21:26 DhD7ORbsJ-r at ~72.5 h 1 243 · 22.2 s · 31.8 % · 1 042 · 11 likes → Paper Bridge has the fewest views and the shortest average watch of the three. YT 18 Dec 15:40 slot (~70.5 h): N/A.
+IG 20 Dec reels, not at a set age (views · avg watch · skip · reach · likes · shares · saves; change in views vs the 12:15 read):
+- 09:53 gift wrap (~28 h) 1 064 · 17.1 s · 41.9 % · 934 · 18 · 0 · 2 (0)
+- 18:08 gingerbread (~20 h) 1 161 · 12.0 s · 39.2 % · 1 039 · 12 · 0 · 2 (+10)
+- 18:09 external "99% accurate" (~20 h) 155 · 10.0 s · 47.5 % · 122 · 3 · 0 · 1 (+1)
+- 19:23 slinky, realistic 3D (~19 h) 138 · 9.1 s · 35.8 % · 122 · 3 · 0 · 2 (0)
+- 21:12 cocoa mugs (~17 h) 1 155 · 15.5 s · 29.5 % · 1 024 · 9 · 7 · 1 (0)
+Reading: nearly flat since 12:15; because the data is cached, this may be a plateau or simply no refresh. n is small → no new rule. Next data points: 17:00 total-internal-reflection reel (second realistic-3D IG reel) and gingerbread / slinky / cocoa at ~24 h this evening.
+YT channel: 7 subscribers (20 Dec); 19–20 Dec daily views N/A. Subscribers gained per post: N/A. Retention %: N/A.
