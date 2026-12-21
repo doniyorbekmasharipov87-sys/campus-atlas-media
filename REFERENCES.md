@@ -167,6 +167,9 @@ Script: scripts/glass_flicker.py. TIR glass-rod scene, frames 900–939 in a row
 - Servers differ: the 12:13 run measured ≈ 9 s/frame on the SHAFT scene where other runs had 3.2–4.7 s. **Time 3 frames right after the install and write the honest ETA in PLANNED/plan.md; on a slow server take the shorter job or a sub-range of a part.**
 - NOT tested: a full Short at this setting, other glass scenes, playback judged by a person.
 
+### Reserve run note — 21 Dec 2026 15:03 Helsinki (Short, 540×960, differential scene, same frame region)
+Where the time goes at 6 spp: denoising was the biggest part (1 spp: 4.5 s with OIDN, 0.75 s without). `denoising_quality = "BALANCED"`: 5.75 s against 7.74 s with HIGH (2 frames each, −26 %); prefilter FAST: 3.9 s, not used (blotches seen in run 3). SSIM not measured here. Start long renders with `setsid`, otherwise a tool-call timeout kills them.
+
 ### Next runs (rotate) — list from run 1; items 1, 2 and the Actions part of 4 were done in run 2 above
 1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
 2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
