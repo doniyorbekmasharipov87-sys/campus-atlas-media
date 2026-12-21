@@ -2,7 +2,7 @@
 
 **Slot:** YouTube @campusatlaseurope, **2026-12-30 11:00 Europe/Helsinki**, regular video, public, madeForKids false, AI content yes.
 **Format:** 136.0 s · 1920×1080 · native 60 fps (8160 frames) · voice en-US-AndrewNeural (free Edge TTS, −13 %) · 0 % music · natural SFX · −14 LUFS.
-**Status:** PLANNED — numbers, narration, voice and word timings done (21 Dec 16:40, 12:13 long run). Scene NOT built. Build it after all 27.12 parts are claimed.
+**Status:** PLANNED — numbers, narration, voice and word timings done (21 Dec 16:35, 12:13 long run). Scene NOT built. Build it after all 27.12 parts are claimed.
 **Brief:** CHATGPT_ALOQA 30.12 (BERNOULLI 82→93) with the corrections at the top of PLANNED.md. Changed by Claude: the 2 → 4 m/s water pipe and the 50 → 60 m/s example are left out (they do not explain a wing); one computed aerofoil flow carries the whole film. Not in POSTED.md: no lift/aerofoil video before (Magnus Reel is only planned, IG 23.12).
 
 ## Model and verified numbers — `python3 scenes/flow.py` prints all of them (21 Dec 16:28)
@@ -19,7 +19,7 @@ Generic light aircraft: 1100 kg, wing area 16 m², chord 1.6 m, span 10 m, 60 m/
 | lowest / highest pressure | −1404 Pa / +2205 Pa (stagnation) |
 | two tracers released one chord ahead, 1 cm above and below the dividing streamline, timed to the trailing edge | 52.3 ms above, 55.3 ms below → top arrives **3.0 ms earlier** (the myth says "at the same time"); 3 ms at 60 m/s = 18 cm |
 Honesty labels: "2D ideal flow: no friction, no wing tips" always on; flow angles behind the wing are small (≈ 0.5°) → "vertical flow ×N" when enlarged, numbers true; slow motion factor shown (60 m/s cannot be shown in real time: e.g. ×1/40); stall shot = labelled schematic, not calculated. Never say Bernoulli explains WHY the air speeds up; never add pressure lift and momentum lift; never say half of the lift is Newton's.
-Sources: NASA Glenn Beginner's Guide "Bernoulli and Newton" https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bernoulli-and-newton/ · "Equal Transit Theory" https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/ · own calculation scenes/flow.py. (The search found both pages; their text was not opened in this run → open them before writing the description.)
+Sources: NASA Glenn Beginner's Guide "Bernoulli and Newton" https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bernoulli-and-newton/ · "Equal Transit Theory" https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/ · own calculation scenes/flow.py. Both pages opened 21 Dec 16:36: page 1 says "both Bernoulli and Newton are correct" (integrate pressure or velocity, same force); page 2 calls equal transit time incorrect and says the air over the top reaches the trailing edge first.
 
 ## Files
 `narration.json` (10 sections) · `voice/make_voice.py` (resumes after dropped connections) · `voice/assemble.py` → `voice/voice.mp3` (136 s) + `voice/w.json` (starts, words[sec,text,start,end], total) · `scenes/flow.py` (class Flow: vel(z), surface(), inv()).
