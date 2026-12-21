@@ -89,7 +89,7 @@ def audio():
             elif C_ <= t < D_: ev.append((t, "gear_tick", {"size": 0.5}, 0.22))
         q0 = q
     ev += [(0.95, "whoosh", {"dur": 0.9}, 0.30), (F_ + .1, "whoosh", {"dur": 1.0}, 0.22), (F_ + 1.25, "metal_hit", {"size": 0.8}, 0.22)]
-    ev += [(A_ + .95 + .32 * k, "glass_ping", {"size": 0.25 + .1 * k}, 0.10) for k in range(3)] + [(A_ + 2.40, "metal_hit", {"size": 0.5}, 0.22), (D_ + 1.45, "metal_hit", {"size": 0.7}, 0.40)]
+    ev += [(A_ + .60 + .32 * k, "glass_ping", {"size": 0.25 + .1 * k}, 0.10) for k in range(3)] + [(A_ + 2.40, "metal_hit", {"size": 0.5}, 0.22), (D_ + 1.45, "metal_hit", {"size": 0.7}, 0.40)]
     pw = None                                                        # caliper jaw of the ordinary triangle: click at each end of its travel
     for n in range(int(B_ * 600), int(C_ * 600)):
         w = tri_width(phi(n / 600)); w = w[1] - w[0]

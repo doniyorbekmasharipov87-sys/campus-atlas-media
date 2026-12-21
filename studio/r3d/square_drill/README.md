@@ -13,6 +13,7 @@ Real 3D, Blender Cycles 5.3.1, 540x960, 6 spp + OpenImageDenoise (quality BALANC
 - Checks: tip path 0.98770, swept union of 480 positions 0.98744 (0.25° steps); hole outside the square: 0.
 - Oldham coupling: disc centre P = (c·u)u, u = direction of the driving tongue, c = drill centre; spindle, disc and drill turn at the same speed.
 - Top view: the hole grows as the true union of all drill positions so far; full after 120° of turn.
+- Render: 2 h 08 min for 1362 frames on 2 CPU cores (19:32–21:40, incl. about 20 min lost to an accidental duplicate process), plus 98 frames re-rendered (8 min).
 Limits: ideal rigid parts, guide clearance 0.06 mm; 300 rpm shown at ×0.2; feed and chip size exaggerated; the Oldham coupling is our own choice of floating joint (historical and other designs use a floating chuck or a universal joint).
 
 ## Sources
