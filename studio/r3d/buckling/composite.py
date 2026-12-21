@@ -52,9 +52,13 @@ def overlay(t):
         a = fade(t, A_ + .08, B_); card(d, 290, 306, 400, "1 metre", kg(P), " kg", CY, a); card(d, 790, 306, 400, "half a metre", kg(S_["PH"]), " kg", EM, a)
         a = fade(t, 8.35, B_); d.rounded_rectangle((610, 520, 970, 690), 30, fill=(4, 4, 6, int(205 * a))) if a > 0 else None; ctext(d, 520, [("× 4", EM)], fB(130), a, cx=790)
     elif t < C_:
-        a = fade(t, B_ + .9, C_); y = S_["aL"]; d.rounded_rectangle((110, 306, 970, 500), 30, fill=(4, 4, 6, int(200 * a))) if a > 0 else None
+        a = fade(t, B_ + .05, B_ + 1.32)
+        if a > 0:                                                          # squeeze stress P/A against the yield limit, bar to scale
+            q = P / G.AREA / 1e6; d.rounded_rectangle((110, 560, 970, 800), 30, fill=(4, 4, 6, int(205 * a))); ctext(d, 572, [(f"squeezed to {q:.0f} MPa", CY)], fB(66), a); ctext(d, 656, [("steel limit: 1650 MPa", WH)], fB(46), a)
+            d.rounded_rectangle((160, 734, 920, 764), 15, outline=GR + (int(230 * a),), width=3); d.rectangle((166, 740, 166 + 748 * q / 1650, 758), fill=CY + (int(255 * a),))
+        a = fade(t, B_ + 1.4, C_); y = S_["aL"]; d.rounded_rectangle((110, 306, 970, 500), 30, fill=(4, 4, 6, int(200 * a))) if a > 0 else None
         ctext(d, 312, [("bending = ", WH), ("load", CY), (" × ", WH), ("lever", VI)], fB(66), a); ctext(d, 400, [(f"{P:.0f} N", CY), (" × ", WH), (f"{y:.3f} m", VI), (f" = {P * y:.0f} N·m", WH)], fB(56), a)
-        a = fade(t, B_ + 1.1, C_)
+        a = fade(t, B_ + 1.4, C_)
         if a > 0: tag(d, i, "arrow", f"lever {y * 1e3:.0f} mm", VI, -20, 60, a)
         a = fade(t, 11.6, C_)
         if a > 0: d.rounded_rectangle((70, 1210, 400, 1340), 22, fill=(4, 4, 6, int(195 * a))); d.text((92, 1222), "● stretched", font=fB(36), fill=(60, 170, 255, int(255 * a))); d.text((92, 1278), "● squeezed", font=fB(36), fill=(176, 90, 255, int(255 * a)))
