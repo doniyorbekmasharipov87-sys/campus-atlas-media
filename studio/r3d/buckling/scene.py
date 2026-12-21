@@ -98,16 +98,16 @@ def build(res, spp):
     for o in WS + CL: o.light_linking.receiver_collection = lc
     cam = rk.camera(sc, (0, -160, 60), (0, 0, 60), lens=40); cam.data.sensor_fit = "VERTICAL"; cam.data.sensor_height = 36; cam.data.dof.use_dof = True; cam.data.clip_end = 3000; cam.rotation_mode = "QUATERNION"
     def polar(az, el, d, c): a, e_ = math.radians(az), math.radians(el); return V(c) + V((d * math.sin(a) * math.cos(e_), -d * math.cos(a) * math.cos(e_), d * math.sin(e_)))
-    K0 = (40, -6, 104, (4, 0, 67))                                                         # loop pose
+    K0 = (34, -9, 84, (5, 0, 97))                                                         # loop pose
     def camera(t):                                                                         # location, target, focus, f-stop
         if t < A_:
-            k = seg(t, -0.6, A_ + .6); k0 = seg(0, -0.6, A_ + .6); k = (k - k0) / (1 - k0); c = V((lerp(4, 5, k), 0, lerp(60, 62, k))); return polar(lerp(K0[0], 4, k), lerp(K0[1], 7, k), lerp(K0[2], 146, k), c), c, V((6, 0, 60)), 5
+            k = seg(t, -0.6, A_ + .6); k0 = seg(0, -0.6, A_ + .6); k = (k - k0) / (1 - k0); c = V((lerp(K0[3][0], 5, k), 0, lerp(K0[3][2], 62, k))); return polar(lerp(K0[0], 4, k), lerp(K0[1], 7, k), lerp(K0[2], 146, k), c), c, V((4, 0, c.z)), 6
         if t < B_: k = seg(t, A_ - .3, B_ + .3); c = V((29, 0, 70)); return polar(lerp(30, 5, k), lerp(14, 6, k), lerp(214, 200, k), c), c, V((28, 0, 60)), 8
         if t < C_: k = seg(t, B_ - .4, C_ + .3); c = V((lerp(3, 6, k), 0, lerp(66, 65, k))); return polar(lerp(-22, 24, k), lerp(1, 5, k), lerp(98, 134, k), c), c, V((5, 0, 64)), 5
         if t < D_:
             k = seg(t, C_ - .2, TR + .5); q = seg(t, TR + .3, D_ + .4); c = V((lerp(3, 0, k), 0, 65)); return polar(lerp(lerp(34, 16, k), -14, q), lerp(lerp(10, 3, k), 2, q), lerp(lerp(116, 74, k), 128, q), c), c, V((0, 0, 65)), 5
         if t < E_: k = seg(t, D_ - .3, E_ + .5); c = V((lerp(0, 14, k), 0, lerp(52, 118, k))); return polar(lerp(-38, 14, k), lerp(4, -8, k), lerp(92, 205, k), c), c, c, 8
-        k = seg(t, E_ - .3, DUR); c = V((lerp(5, K0[3][0], k), 0, lerp(64, K0[3][2], k))); return polar(lerp(12, K0[0], k), lerp(8, K0[1], k), lerp(140, K0[2], k), c), c, V((6, 0, 60)), 5
+        k = seg(t, E_ - .3, DUR); c = V((lerp(5, K0[3][0], k), 0, lerp(64, K0[3][2], k))); return polar(lerp(12, K0[0], k), lerp(8, K0[1], k), lerp(140, K0[2], k), c), c, V((4, 0, c.z)), 6
     def show(o, on):
         if o.type in ("MESH",): o.hide_render = not on
         for c in o.children: show(c, on)

@@ -46,8 +46,8 @@ def overlay(t):
     i = int(round(t * FPS))
     S_ = state(t); P = S_["PLn"]
     if t < A_:
-        a = fade(t, 0, A_); d.rounded_rectangle((110, 306, 970, 506), 30, fill=(4, 4, 6, int(185 * a))); ctext(d, 312, [("13-TONNE STEEL.", WH)], fB(84), a); ctext(d, 402, [("FOLDS AT 104 KG?", EM)], fB(84), a)
-        a = fade(t, 1.0, A_); card(d, 250, 1170, 340, "load now", kg(P), " kg", CY, a)
+        a = fade(t, 0, A_); d.rounded_rectangle((110, 1150, 970, 1350), 30, fill=(4, 4, 6, int(185 * a))); ctext(d, 1156, [("13-TONNE STEEL.", WH)], fB(84), a); ctext(d, 1246, [("FOLDS AT 104 KG?", EM)], fB(84), a)
+        a = fade(t, 1.0, A_); card(d, 250, 640, 340, "load now", kg(P), " kg", CY, a)
     elif t < B_:
         a = fade(t, A_ + .08, B_); card(d, 290, 306, 400, "1 metre", kg(P), " kg", CY, a); card(d, 790, 306, 400, "half a metre", kg(S_["PH"]), " kg", EM, a)
         a = fade(t, 8.35, B_); d.rounded_rectangle((610, 520, 970, 690), 30, fill=(4, 4, 6, int(205 * a))) if a > 0 else None; ctext(d, 520, [("× 4", EM)], fB(130), a, cx=790)
