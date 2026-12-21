@@ -145,6 +145,18 @@ SHAFT scene, consecutive frames from 4500, 6 spp + OIDN, 2 CPU cores. Script: sc
 - **Recommendation for 27.12 RESONANCE: native 1920×1080, `use_light_tree = False`, 6 spp + OIDN, for the whole film.** 8 640 frames × 10.45 s ≈ 25 h, ≈ 4.2 h per 1 440-frame part (extrapolated); a part fits between two builder runs 6 h apart. Before part 1, time 20 frames of the real bridge scene; if > 12 s/frame use 1440×810 for all parts. SHAFT stays as it is.
 - Shorts: 1080×1920 has the same pixel count, so native would be ≈ 5.2 h for 1 800 frames → too long for the present reserve pace; keep the present Shorts setting.
 
+### Run 5 — 21 Dec 2026 12:45 Helsinki (T-CL-1221-RC5: bridge scene timing, glass scene)
+Script: scripts/scene_bench.py. 2 CPU cores, nothing else rendering, 6 spp + OIDN.
+| Scene | Setting | frames | mean s/frame | min–max | PSNR vs 64 spp (4 frames) |
+|---|---|---|---|---|---|
+| **RESONANCE 27.12** | native 1920×1080, light tree OFF (as built, commit 305648a) | 20, spread over the film | **9.87** (median 9.63) | 8.51–12.01 | not run |
+| TIR glass rod | 540×960, light tree ON | 8 | 3.13 | 2.62–3.41 | 35.6 dB |
+| TIR glass rod | 540×960, light tree OFF | 8 | **2.55** | 2.12–3.02 | 34.7 dB |
+| TIR glass rod | 540×960, 64 spp reference | 4 | 28.6 | 25.6–32.4 | – |
+- **27.12: below the 12 s/frame limit → go native 1920×1080 for the whole film.** 8 640 frames × 9.87 s ≈ 23.7 h, ≈ 3.9 h per 1 440-frame part (extrapolated from 20 frames). The timing step in plan.md is done; no need to repeat it unless the scene changes a lot.
+- Shorts: light tree OFF saves about 19 % in the glass scene and costs 0.1–2.4 dB per frame (mean 0.9); SSIM 0.979–0.992 vs 0.982–0.995. One frame compared by eye: no visible difference. Good default for new Shorts; flicker in a glass scene is NOT tested.
+- EEVEE (ChatGPT's DS-02): NOT run. No GPU in these servers, and the glass/reflection scenes depend on Cycles' ray tracing. A software-rendered smoke test is a possible next step.
+
 ### Next runs (rotate) — list from run 1; items 1, 2 and the Actions part of 4 were done in run 2 above
 1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
 2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
