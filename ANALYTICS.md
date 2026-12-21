@@ -474,3 +474,11 @@ Same-age comparison: N/A (no new data). No new rule.
 Exact-age reads: no post is ~2 h, ~24 h, ~72 h or 7 d old now (nearest: YT 20 Dec 22:23 drop race ~7.8 h, IG 20 Dec 09:52 gift wrap ~20 h, IG 18 Dec 09:35 rope ~69 h; log starts 15 Dec).
 Metricool re-read: IG 19–20 Dec reel rows are still identical to the 02:10 read (e.g. gift wrap 1 021, cocoa 900, slinky 137 views) → not refreshed, no growth can be inferred. YT per-video rows still end at 17 Dec 21:21 → 18–20 Dec videos N/A. YT channel: 7 subscribers (20 Dec), 19–20 Dec daily views N/A. Subscribers gained per video: N/A.
 Same-age comparison: N/A (no new data). No new rule.
+
+## 2026-12-21 08:11 — monitor
+Metricool re-read: IG 19–20 Dec reel rows are still identical to the 02:10 read → not refreshed, so the numbers below may be several hours older than the stated age. YT per-video rows still end at 17 Dec 21:21 → 18–20 Dec videos N/A.
+2 h: no post is ~2 h old (nearest: YT 20 Dec 22:23 drop race ~9.8 h). 7 d: none (oldest post in the read is from 15 Dec, ~5.5 d).
+~24 h: IG 20 Dec 09:52 gift wrap (~22 h) 1 021 views · 17.4 s avg · skip 41.5 % · reach 889 · 16 likes · 0 shares · 2 saves. Same-age comparison: IG 19 Dec 10:15 cookie tins at ~22 h 1 422 · 15.0 s · skip 31.6 % · reach 1 127 · 18 likes · 1 save → gift wrap has fewer views (−28 %) and a higher skip rate, but a longer average watch. YT 20 Dec 10:24 Gear Puzzles #2 (~22 h): N/A.
+~72 h: IG 18 Dec 09:35 rope around the Earth (~71 h) 679 · 16.2 s · skip 35.9 % · reach 547 · 10 likes · 0 shares · 2 saves. Same-age comparison: IG 17 Dec 21:26 reel DhD7ORbsJ-r at ~72.5 h 1 243 · 22.2 s · skip 31.8 % · reach 1 042 · 11 likes. YT 18 Dec 11:25 pendulum (~69 h): N/A.
+Retention %: N/A (empty in Metricool). Subscribers gained per post: N/A. YT channel: 7 subscribers (20 Dec); 19–20 Dec daily views N/A.
+n = 1 per comparison → no new rule.
