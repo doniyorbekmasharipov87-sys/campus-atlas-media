@@ -53,7 +53,7 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 | 2 | 1500–2999 | 25.000–49.983 | 21 Dec 07:40 | **DONE** 09:18 | 1500 fr · 88 min · 3.5 s/frame (incl. ~25 min of still tests on the same CPU; upscaled) | parts/part2.mp4 |
 | 3 | 3000–4499 | 50.000–74.983 | 21 Dec 07:40 run | **DONE** 10:38 | 1500 fr · 79.5 min · 3.2 s/frame (upscaled) | parts/part3.mp4 |
 | 4 | 4500–5999 | 75.000–99.983 | 21 Dec 07:40 run | **IN_PROGRESS** since 10:38 | | parts/part4.mp4 |
-| 5 | 6000–7499 | 100.000–124.983 | 23 Dec 00:13 | TODO | | parts/part5.mp4 |
+| 5 | 6000–7499 | 100.000–124.983 | 21 Dec 12:13 run | **IN_PROGRESS** since 12:14 (21 Dec) | | parts/part5.mp4 |
 | 6 | 7500–8999 | 125.000–149.983 | 23 Dec 12:13 | TODO + audio mix, end card, concat, full QA, Metricool schedule | | parts/part6.mp4 |
 
 ## Known issues to fix in later parts (stills checked 21 Dec 00:30)
