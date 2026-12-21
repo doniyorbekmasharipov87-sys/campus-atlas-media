@@ -27,3 +27,8 @@
 - Render: 1500 frames, 79.5 min wall, 3.2 s/frame, same settings, **upscaled**; €0.
 - ffprobe: h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14. Duplicate frames 0; no unexplained jumps.
 - Checked: ring order and shear arrows ∝ ρ, J bar heights 3.0 : 13.67 = 4.556 ✓, lever/torque arrow directions agree (force down at −Y tip → positive rotation about +X) ✓, ×20 tag on whenever load > 0 ✓. Tag clipped at the left edge at 75 s → fixed (pills clamped inside the frame) and re-composited.
+
+## Part 4 (frames 4500–5999) — DONE 21 Dec 12:30
+- Render: 1500 frames, 108 min wall, 4.3 s/frame (macro shots with depth of field), same settings, **upscaled**; €0.
+- ffprobe: h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14 · 53.0 MB. Duplicate frames 0.
+- Checked: θ readouts are true values (0.550° / 0.121°) at every display factor; live tag follows the display factor ×20 → ×1 → ×20; shear arrows tangential, clockwise/anticlockwise consistent, lengths on one scale ✓.
