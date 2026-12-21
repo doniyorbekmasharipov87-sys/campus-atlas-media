@@ -555,3 +555,6 @@ QA honest note: V3.8 asks QA ≥ 90; technical QA (format, 60 fps, numbers, sync
 Render: gyroscope 2 × 2016 frames ≈ 2.5 s/frame, TIR 2004 frames ≈ 2.7 s/frame on the 2-core cloud CPU; cost €0 (free local tools only).
 21 Dec 09:00 YT/IG slots: empty (nothing in Metricool at 02:13) — not filled by this run.
 Drive report: CLAUDE_HISOBOT_2026-12-21_kechki_short (id 1IoJZ57gyqol0hwWXlCRHxuw82U1t-e2opR63y4MQURU) written 02:14.
+
+## LONG 2026-12-21 00:13 run (Helsinki) — CAE-L-20261224-SHAFT "CAN EMPTY BE STIFFER?" (YT 24 Dec 11:00, 150 s 1080p60)
+PART 1/6 DONE: frames 0–1499 rendered (99.1 min, 3.97 s/frame, Cycles 960×540 6 spp + OIDN, upscaled), videos/long/2026-12-24/parts/part1.mp4 (CRF 14, 1500 frames, 25.000 s). Plan, verified numbers, narration + Edge voice (en-US-AndrewNeural) + word timings, master scene, composite + audio function committed. Not scheduled yet (parts 2–6 in the next five runs). Drive report CLAUDE_2026-12-21_02-22_LONG (id 1yEItEglJ1cc32AEDTQ1w8dIFkr-7W5dHSGAUXRSC-rg). Spend €0.
