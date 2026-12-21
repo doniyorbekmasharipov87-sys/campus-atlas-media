@@ -23,6 +23,8 @@ YS, YH, ZA = -7.0, 7.0, 6.0            # solid shaft axis y, hollow shaft axis y
 X0, X1 = -25.0, 25.0                   # fixed end, free end
 STAGE = {"s": Vector((-8.0, -30.0, 10.0)), "h": Vector((8.0, -30.0, 10.0))}
 MAG = 3.0                              # magnified cross-sections on the stage
+STAGE_DX = {"s": 2.0, "h": -0.5}       # after 25.1 s the solid slice lands 2 BU closer, so both slices clear the formula panel
+BAL_X, BAL_Z, BAL_ARM = 0.75, 18.3, 6.75 # equal-arm balance (pivot x, beam height, arm) hanging over the stage slices
 
 W = json.load(open(os.path.join(HERE, "..", "voice", "w.json")))
 
@@ -56,6 +58,18 @@ T_LIM = WT("limits", "two"); T_THIN = WT("limits", "thin")
 T_CLOSE = WT("close", "same")
 
 
+T_SW0, T_SW1 = WT("section", "twenty", 2), WT("section", "same") + 0.2          # area sweep: same angle -> same area
+T_BAL = WT("section", "weigh") - 0.3                                             # slices hang on the balance
+
+
+def sweep(t): return seg(t, T_SW0, T_SW1)
+def bal_in(t): return seg(t, T_BAL - 1.3, T_BAL) * (1 - seg(t, 44.7, 45.9))
+def bal_tilt(t):
+    """Damped swing of a loaded equal-arm balance (small nudge at t = T_BAL); equal masses -> settles level. Radians."""
+    u = t - T_BAL
+    return 0.0 if u <= 0 else math.radians(3.4) * math.exp(-0.95 * u) * math.sin(2 * math.pi * 0.62 * u) * (1 - seg(t, 44.0, 44.7))
+
+
 def load(t):
     if t < T_LOAD_ZERO1:
         return seg(t, T_LOAD_ON1, T_LOAD_FULL1) * (1 - seg(t, T_LOAD_OFF1, T_LOAD_ZERO1))
@@ -87,6 +101,19 @@ def radial_decal_mat(name, k, power, c0, c1, strength=2.5, alpha_floor=0.0):
     return m
 
 
+def sweep_mat(name, col, strength):
+    """Emission shown only where the clockwise angle from the top is < phi (value node 'phi', radians); transparent elsewhere."""
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); N = nt.nodes.new; L = nt.links.new
+    tc = N("ShaderNodeTexCoord"); sp = N("ShaderNodeSeparateXYZ"); at = N("ShaderNodeMath"); at.operation = "ARCTAN2"
+    wr = N("ShaderNodeMath"); wr.operation = "WRAP"; wr.inputs[1].default_value = 2 * math.pi; wr.inputs[2].default_value = 0.0
+    ph = N("ShaderNodeValue"); ph.name = "phi"; lt = N("ShaderNodeMath"); lt.operation = "LESS_THAN"
+    em = N("ShaderNodeEmission"); em.inputs["Color"].default_value = (*col, 1); em.inputs["Strength"].default_value = strength
+    tr = N("ShaderNodeBsdfTransparent"); mx = N("ShaderNodeMixShader"); out = N("ShaderNodeOutputMaterial")
+    L(tc.outputs["Object"], sp.inputs[0]); L(sp.outputs["X"], at.inputs[0]); L(sp.outputs["Z"], at.inputs[1]); L(at.outputs[0], wr.inputs[0])
+    L(wr.outputs[0], lt.inputs[0]); L(ph.outputs[0], lt.inputs[1]); L(lt.outputs[0], mx.inputs[0]); L(tr.outputs[0], mx.inputs[1]); L(em.outputs[0], mx.inputs[2])
+    L(mx.outputs[0], out.inputs["Surface"]); return m
+
+
 def mats():
     M = {}
     M["chrome"] = rk.material("chrome", (0.93, 0.93, 0.95), metal=1.0, rough=0.05)
@@ -98,9 +125,9 @@ def mats():
     M["cyanE"] = emissive("cyE", CYAN, 4.0); M["violetE"] = emissive("viE", (0.55, 0.25, 1.0), 4.0); M["emerald"] = emissive("emE", EMERALD, 5.0)
     M["white"] = emissive("whE", (0.9, 0.95, 1.0), 3.0)
     M["cyanmet"] = rk.material("cyanmet", CYAN, metal=1.0, rough=0.22); M["violetmet"] = rk.material("violetmet", VIOLET, metal=1.0, rough=0.22)
-    M["fill"] = emissive("fill", EMERALD, 1.6)
+    M["fill"] = sweep_mat("fill", EMERALD, 0.8)
     # r^2 weighting (both slices on one scale: rho/20 mm), tau = T rho / J on one scale (18.42 MPa = 1)
-    M["r2"] = radial_decal_mat("r2", 1 / 2.0, 2.0, VIOLET, CYAN, 3.0)
+    M["r2"] = radial_decal_mat("r2", 1 / 2.0, 2.0, VIOLET, CYAN, 1.0)
     M["tau_s"] = radial_decal_mat("tau_s", 1 / 1.2, 1.0, (0.01, 0.01, 0.02), EMERALD, 3.2)
     M["tau_h"] = radial_decal_mat("tau_h", 6.7393 / 18.4207 / 2.0, 1.0, (0.01, 0.01, 0.02), EMERALD, 3.2)
     return M
@@ -308,7 +335,7 @@ def build(spp):
             rg = disc(f"ring_{key}", b - 0.012, a + 0.012 if a > 0 else 0.0, 0.3, M["r2"]); rg.parent = root; rings.append(rg)
         # dimension arrows (white): solid r at 45 deg; tube Ro at 135 deg, Ri at -45 deg
         dims = []
-        for (rad, ang) in ([(1.2, 45)] if key == "s" else [(2.0, 135), (1.6, -45)]):
+        for (rad, ang) in ([(1.2, 45)] if key == "s" else [(2.0, 135), (1.6, 25)]):
             e = arrow(rad, 0.022, M["white"], "dim"); e.parent = root; e.location = (0, -0.2, 0)
             e.rotation_euler = (0, math.radians(90 - ang), 0); dims.append(e)
         # shear-stress arrows tau(rho) on two radial lines (up: +x direction, down: -x) — same scale: 18.42 MPa = 0.9 BU
@@ -320,12 +347,28 @@ def build(spp):
             for sgn in (1, -1):
                 a = arrow(max(0.05, tau / 18.4207 * 0.9), 0.02, M["emerald"], "tau"); a.parent = root
                 a.location = (0, -0.22, sgn * rho); a.rotation_euler = (0, sgn * math.pi / 2, 0); tarr.append((a, tau))
+        # ring explanation: shear arrow (length ~ rho, equal twist rate) + lever arm rho on every 2-mm ring
+        gam, arms = [], []
+        for rg, b in zip(rings, edges[1:]):
+            a = arrow(0.62 * b, 0.03, M["emerald"], "gam"); a.parent = rg; a.location = (0, -0.2, b - 0.1); a.rotation_euler = (0, math.pi / 2, 0); gam.append(a)
+            c = link(bpy.data.objects.new("arm", None)); c.parent = rg; c.location = (0, -0.2, 0)
+            cc = cyl(0.02, b - 0.1, (0, 0, (b - 0.1) / 2), M["white"], v=12); cc.parent = c; arms.append(c)
+        S[key].update(gam=gam, arms=arms)
         S[key].update(slice=root, body=body, edge=edge, dec=dec, rings=rings, dims=dims, tarr=tarr)
     # J bars (heights proportional to J: 32 572 vs 148 384 mm^4 -> 3.0 vs 13.667 BU)
     bars = {}
     for key, x, hgt, m in (("s", 17.5, 3.0, M["cyanE"]), ("h", 21.5, 3.0 * 148383.70 / 32572.03, M["violetE"])):
         bb = cyl(0.9, 1.0, (x, -30.0, 0.0), m, v=48); bb["H"] = hgt; bars[key] = bb
         gl = cyl(1.05, 1.0, (x, -30.0, 0.0), M["glass"], v=48); gl["H"] = hgt; bars[key + "g"] = gl
+    # equal-arm balance: column + beam (knife edge) + hangers down to the slice tops
+    bal = dict(col=cyl(0.28, BAL_Z + 0.4, (BAL_X, -28.6, 0), M["titan"]), foot=cyl(1.3, 0.5, (BAL_X, -28.6, 0), M["chrome"]))
+    beam = link(bpy.data.objects.new("beam", None)); bm_ = box(BAL_ARM + 0.4, 0.22, 0.3, (0, 0, 0), M["chrome"], 0.1); bm_.parent = beam
+    hub = cyl(0.62, 1.0, (0, 0, 0), M["cyanmet"], rot=(math.pi / 2, 0, 0)); hub.parent = beam
+    nd = cyl(0.07, 2.6, (0, -0.3, -1.6), M["white"], v=16); nd.parent = beam          # pointer (moves with the beam)
+    bal["beam"] = beam; bal["hang"] = {}
+    for key, ro in (("s", 1.2), ("h", 2.0)):
+        bal["hang"][key] = (cyl(0.12, 1.0, (0, -30, 0), M["chrome"], v=16), cyl(0.3, 0.7, (0, -30, 0), M["cyanmet" if key == "s" else "violetmet"], rot=(math.pi / 2, 0, 0)))
+    S["bal"] = bal
     lights(sc)
     cam = rk.camera(sc, (0, -60, 14), (0, 0, 5), lens=40); cam.data.dof.use_dof = True; cam.data.dof.aperture_fstop = 8.0
     cam.data.shift_x = 0.07; cam.data.clip_end = 2000
@@ -336,6 +379,25 @@ def build(spp):
 def orbit(t, t0, t1, a0, a1, rad, z, tgt, lens=40):
     u = seg(t, t0, t1) if t1 > t0 else 1.0; a = math.radians(lerp(a0, a1, u))
     return (tgt[0] + rad * math.cos(a), tgt[1] + rad * math.sin(a), z), tgt, lens
+
+
+CAM_ST0, CAM_ST1, TGT_ST = (1.5, -75.5, 13.0), (4.9, -72.5, 12.0), (4.5, -30, 10)      # stage (section) camera
+
+
+def slice_pos(key, t):
+    """Slice centre: free end of the shaft -> stage (arc), plus the small vertical swing while it hangs on the balance."""
+    u = slice_out(t); home = Vector((X1 + 0.4, YS if key == "s" else YH, ZA))
+    dest = STAGE[key] + Vector((STAGE_DX[key] * seg(t, 25.1, 27.2), 0, 0))
+    p = home.lerp(dest, u) + Vector((0, 0, lerp(9.0, 5.0, seg(t, 25.02, 26.2)) * math.sin(math.pi * u)))
+    p.z -= (-1 if key == "s" else 1) * BAL_ARM * math.sin(bal_tilt(t)); return p
+
+
+def ring_cam(t):
+    """3/4 orbit of the exploded rings: fast swing to the side, then a slow continuous drift (never static)."""
+    u = seg(t, 45.3, T_EXPL1 + 0.4); w = max(0.0, min(1.0, (t - 45.3) / (T_JS - 1.0 - 45.3)))
+    a = math.radians(lerp(math.degrees(math.atan2(CAM_ST1[1] - TGT_ST[1], CAM_ST1[0] - TGT_ST[0])), -140, u) + 16 * w * u); r = lerp(42.0, 41.0, u)
+    tgt = vlerp(TGT_ST, (4.5, -33, 9.5), u)
+    return (tgt[0] + r * math.cos(a), tgt[1] + r * math.sin(a), lerp(CAM_ST1[2], 21.0, u)), tgt, 40, 11
 
 
 def camera_at(t):
@@ -353,15 +415,19 @@ def camera_at(t):
         u = seg(t, 23.4, T_CUT + 3.8)
         p0, q0 = orbit(23.4, 14.0, 23.4, -80, 280, 52, 24.0, (0, 0, 4.5))[:2]
         mid = (44, -40, 16)
-        if u < 0.5: return vlerp(p0, mid, u * 2), vlerp(q0, (22, -12, 6), u * 2), 40, 11
-        return vlerp(mid, (0, -72, 13), (u - 0.5) * 2), vlerp((22, -12, 6), (1, -30, 10), (u - 0.5) * 2), 40, 11
+        if u < 0.5:
+            c = (slice_pos("s", t) + slice_pos("h", t)) / 2
+            return vlerp(p0, mid, u * 2), vlerp(vlerp(q0, (22, -12, 6), u * 2), tuple(c), seg(t, 25.0, 25.9)), 40, 11
+        v = (u - 0.5) * 2; q = vlerp((22, -12, 6), TGT_ST, smooth(v))
+        c = (slice_pos("s", t) + slice_pos("h", t)) / 2; w = seg(t, 25.0, 25.9) * (1 - seg(t, 26.2, 27.4))        # keep both flying slices in frame
+        return vlerp(mid, CAM_ST0, v), vlerp(q, tuple(c), w), 40, 11
     if t < 45.3:                                                    # SECTION VIEW (front, magnified)
-        u = seg(t, T_CUT + 3.8, 45.3); return vlerp((0, -72, 13), (2, -66, 12), u), (1, -30, 10), 40, 11
+        u = seg(t, T_CUT + 3.8, 45.3); return vlerp(CAM_ST0, CAM_ST1, u), TGT_ST, 40, 11
     if t < T_JS - 1.0:                                              # 3/4 ORBIT: exploded rings
-        loc, tgt, lens = orbit(t, 45.3, T_EXPL1 + 0.6, -88, -132, 38, lerp(13, 19, seg(t, 45.3, T_EXPL1)), (2, -30, 10), 45); return loc, tgt, lens, 11
+        return ring_cam(t)
     if t < 70.6:                                                    # FRONT RAISED VIEW: J bars
-        p0 = orbit(T_JS - 1.0, 45.3, T_EXPL1 + 0.6, -88, -132, 38, 19, (2, -30, 10))[0]
-        u = seg(t, T_JS - 1.0, T_JS + 0.8); return vlerp(p0, (5, -76, 17), u), vlerp((2, -30, 10), (5, -30, 10), u), lerp(45, 35, u), 11
+        p0, q0, l0, _ = ring_cam(T_JS - 1.0)
+        u = seg(t, T_JS - 1.0, T_JS + 0.8); return vlerp(p0, (5, -76, 17), u), vlerp(q0, (5, -30, 10), u), lerp(l0, 35, u), 11
     if t < T_SOLID - 0.3:                                           # SIDE VIEW: load applied
         u = seg(t, 70.6, 72.6); return vlerp((5, -76, 17), (10, -54, 13), u), vlerp((5, -30, 10), (4, 0, 5), u), 40, 11
     if t < T_TUBE - 0.3:                                            # MACRO: solid lever + scale
@@ -371,9 +437,9 @@ def camera_at(t):
     if t < 91.8:                                                    # TOP VIEW: helices of the enlarged twist
         u = seg(t, T_ENL, T_ENL + 1.4); return vlerp((40, -20, 22), (2, -6, 64), u), vlerp((25, 1, 5), (2, 0, 6), u), lerp(50, 36, u), 16
     if t < T_LIM - 0.3:                                             # SECTION VIEW: shear stress on the slices
-        u = seg(t, 91.8, 93.6); return vlerp((2, -6, 64), (0, -70, 12.5), u), vlerp((2, 0, 6), (1, -30, 10), u), 40, 11
+        u = seg(t, 91.8, 93.6); return vlerp((2, -6, 64), vlerp(CAM_ST0, CAM_ST1, seg(t, 91.8, T_LIM)), u), vlerp((2, 0, 6), TGT_ST, u), 40, 11
     if t < T_THIN - 0.6:                                            # END VIEW: 24 vs 40 mm
-        u = seg(t, T_LIM - 0.3, T_LIM + 1.3); return vlerp((0, -70, 12.5), (66, 0, 8.0), u), vlerp((1, -30, 10), (25, 0, 6), u), lerp(40, 60, u), 11
+        u = seg(t, T_LIM - 0.3, T_LIM + 1.3); return vlerp(vlerp(CAM_ST0, CAM_ST1, seg(T_LIM - 0.3, 91.8, T_LIM)), (66, 0, 8.0), u), vlerp(TGT_ST, (25, 0, 6), u), lerp(40, 60, u), 11
     if t < T_CLOSE - 0.4:                                           # MACRO: 4 mm tube wall
         u = seg(t, T_THIN - 0.6, T_THIN + 0.8); return vlerp((66, 0, 8.0), (44, 20, 16), u), vlerp((25, 0, 6), (25.0, 7.0, 6.0), u), lerp(60, 55, u), 5.6
     # closing 360 ORBIT (loaded), title and end card on top
@@ -392,6 +458,7 @@ def slice_out(t):
 
 
 def make_update(sc, cam, S, bars):
+    M_fill = bpy.data.materials["fill"].node_tree.nodes["phi"].outputs[0]
     def update(t):
         ld = load(t)
         for key, th in (("s", TH_S), ("h", TH_H)):
@@ -407,8 +474,7 @@ def make_update(sc, cam, S, bars):
             # slices
             u = slice_out(t); vis = u > 0.002
             set_vis([d["slice"]], vis)
-            home = Vector((X1 + 0.4, d["y"], ZA)); dest = STAGE[key]
-            p = home.lerp(dest, u) + Vector((0, 0, 9.0 * math.sin(math.pi * u)))
+            p = slice_pos(key, t)
             d["slice"].location = p
             d["slice"].rotation_euler = (0, 0, lerp(math.pi / 2, 0.0, u))      # face +X at the shaft end -> face -Y (camera) on stage
             sc_ = lerp(1.0, MAG, u); d["slice"].scale = (sc_, sc_, sc_)
@@ -417,12 +483,17 @@ def make_update(sc, cam, S, bars):
             on_rings = 0 < ex
             d["body"].hide_render = (not vis) or on_rings
             d["edge"].hide_render = (not vis) or on_rings
-            d["dec"]["fill"].hide_render = not (vis and not stress_phase and WT("section", "same") - 0.3 <= t < T_EXPL0)
+            d["dec"]["fill"].hide_render = not (vis and not stress_phase and T_SW0 <= t < T_EXPL0)
             d["dec"]["r2"].hide_render = not (vis and not stress_phase and t >= T_EXPL0 and not on_rings)
             d["dec"]["tau"].hide_render = not (vis and stress_phase)
             for k, rg in enumerate(d["rings"]):
                 rg.hide_render = not (vis and on_rings)
-                rg.location = (0, -ex * 0.55 * (k + 1) * (1.2 if key == "h" else 0.6), 0)
+                n_ = len(d["rings"]); wave = 0.35 * math.exp(-((t - (WT("polar", "adds") + 0.33 * (k if key == "s" else k + 4))) / 0.28) ** 2)
+                rg.location = (0, -ex * (0.62 * (n_ - 1 - k) + wave), 0)          # core comes forward, 2-mm rings separate along the axis
+                g1 = seg(t, WT("polar", "shears") - 0.6 + 0.1 * k, WT("polar", "shears") + 0.5 + 0.1 * k) * (1 if t < T_REASM0 else 0)
+                d["gam"][k].scale = (1, 1, max(1e-3, g1)); set_vis([d["gam"][k]], vis and on_rings and g1 > 0.01)
+                g2 = seg(t, WT("polar", "longer") - 0.4, WT("polar", "longer") + 0.5) * (1 if t < T_REASM0 else 0)
+                d["arms"][k].scale = (1, 1, max(1e-3, g2)); set_vis([d["arms"][k]], vis and on_rings and g2 > 0.01)
             # dimension arrows during the section narration
             tdim = {"s": [WT("section", "twelve")], "h": [WT("section", "twenty"), WT("section", "sixteen", 1)]}[key]
             for e, t0 in zip(d["dims"], tdim):
@@ -432,6 +503,17 @@ def make_update(sc, cam, S, bars):
             t_on = T_STRESS + 0.8 if key == "s" else T_ST_TUBE - 0.6
             for a, tau in d["tarr"]:
                 g = seg(t, t_on, t_on + 1.4); a.scale = (1, 1, max(1e-3, g)); set_vis([a], vis and stress_phase and g > 0.01)
+        M_fill.default_value = sweep(t) * (2 * math.pi + 0.01)
+        bi = bal_in(t); th = bal_tilt(t); bal = S["bal"]; on = bi > 0.002
+        set_vis([bal["col"], bal["foot"], bal["beam"]] + [o for h in bal["hang"].values() for o in h], on)
+        bal["col"].location.z = lerp(-(BAL_Z + 0.4) / 2 - 0.4, (BAL_Z + 0.4) / 2, bi); bal["foot"].location.z = lerp(-0.6, 0.25, min(1, bi * 4))
+        top = lerp(27.0, BAL_Z, bi)                                       # beam comes down from above
+        bal["beam"].location = (BAL_X, -30, top); bal["beam"].rotation_euler = (0, th, 0)
+        for key, sg in (("s", -1), ("h", 1)):
+            xe = BAL_X + sg * BAL_ARM * math.cos(th); ze = top - sg * BAL_ARM * math.sin(th)
+            zs = S[key]["slice"].location.z + MAG * (S[key]["ro"] + 0.06) + lerp(9.0, 0.0, bi)
+            rod, clip = bal["hang"][key]; h = max(0.05, ze - zs)
+            rod.scale = (1, 1, h); rod.location = (xe, -30, zs + h / 2); clip.location = (xe, -30, zs + 0.1)
         # J bars rise with the numbers
         for key, t0 in (("s", T_JS), ("h", T_JH)):
             for kk in (key, key + "g"):
@@ -446,9 +528,10 @@ def make_update(sc, cam, S, bars):
 ANCHORS = {   # name -> function(S) giving a world point
     "r_s": lambda S: S["s"]["slice"].matrix_world @ Vector((0.6 * math.cos(math.radians(45)) + 0.25, -0.3, 0.6 * math.sin(math.radians(45)) + 0.25)),
     "ro_h": lambda S: S["h"]["slice"].matrix_world @ Vector((2.0 * math.cos(math.radians(135)) - 0.2, -0.3, 2.0 * math.sin(math.radians(135)) + 0.35)),
-    "ri_h": lambda S: S["h"]["slice"].matrix_world @ Vector((1.6 * math.cos(math.radians(-45)) + 0.3, -0.3, 1.6 * math.sin(math.radians(-45)) - 0.3)),
+    "ri_h": lambda S: S["h"]["slice"].matrix_world @ Vector((0.75, -0.3, -0.45)),
     "slice_s": lambda S: S["s"]["slice"].matrix_world @ Vector((0, 0, -1.7)),
     "slice_h": lambda S: S["h"]["slice"].matrix_world @ Vector((0, 0, -2.5)),
+    "hole_h": lambda S: S["h"]["slice"].matrix_world @ Vector((0, 0, -0.95)),
     "tip_s": lambda S: Vector((X1, YS - 10.0, ZA + 1.5)),
     "tip_h": lambda S: Vector((X1, YH - 10.0, ZA + 1.5)),
     "end_s": lambda S: Vector((X1 + 0.5, YS, ZA - 3.0)),
