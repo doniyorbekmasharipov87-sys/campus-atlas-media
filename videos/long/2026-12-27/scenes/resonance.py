@@ -405,7 +405,9 @@ def camera_at(t):
     sx, sy = -4.0, -11.0
     if t < T_TAP - 0.5:
         u = seg(t, T_SETUP, 17.0); v = seg(t, T_PUSH - 1.0, T_PUSH + 1.4)
-        a = vlerp(orb((sx, sy), 24, -112, 9.5), orb((sx, sy), 18.5, -84, 7.0), u); b = orb((sx, sy), 11.5, -74, 6.6)
+        a = vlerp(orb((sx, sy), 24, -112, 9.5), orb((sx, sy), 18.5, -84, 7.0), u)
+        if t > 15.2: w = seg(t, 15.2, 22.7); a0 = orb((sx, sy), 18.5, -84, 7.0); a1 = orb((sx, sy), 16.9, -66, 8.4); a = tuple(q + (n - m) * w for q, m, n in zip(a, a0, a1))   # keeps drifting while m and k are read (no frozen picture); gone when v = 1
+        b = orb((sx, sy), 11.5, -74, 6.6)
         if t > 24.0:                                             # slow eased orbit: no frozen picture while the sag is read (part 2; ends in the cut at T_TAP - .5)
             w = seg(t, 24.0, T_TAP + 1.5); return orb((sx, sy), lerp(11.5, 9.9, w), lerp(-74, -90, w), lerp(6.6, 7.1, w)), (sx + lerp(2.0, 1.7, w), sy, 5.6), 34, 11
         return vlerp(a, b, v), vlerp((sx + 3.4, sy + 3, 4.6), (sx + 2.0, sy, 5.6), v), 34, 11

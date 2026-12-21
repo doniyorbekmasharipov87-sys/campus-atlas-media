@@ -23,7 +23,7 @@ Honesty labels: "Deflection exaggerated ×N" always on when shown enlarged (sugg
 Facts to cite: Millennium Bridge (London, reopened 2002): 37 viscous dampers (plus tuned mass dampers), lateral sway caused by walking = synchronised lateral excitation, not our vertical case → say "sideways sway" only. Tacoma Narrows 1940: torsional flutter (self-excited), not simple resonance.
 Sources: HiVoSS Footbridge Guidelines EN03 https://www.stahlbau.stb.rwth-aachen.de/projekte/2007/HIVOSS/docs/Footbridge_Guidelines_EN03.pdf · OpenStax University Physics Vol. 1 §15.6 Forced Oscillations · Univ. Manchester structural concepts (Millennium Bridge, 37 viscous dampers) https://epsassets.manchester.ac.uk/structural-concepts/Dynamics/damping/damping_pra3.php · APS News Nov 2016 (Tacoma Narrows, flutter) https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge
 
-**21 Dec 18:23, one camera change (18:13 run):** the picture was completely frozen 23.68–26.0 s (sag held, camera at rest). From t = 24.0 s to the cut at 27.75 s the camera now orbits slowly (eased from zero speed, so it joins part 1 without a jump). Nothing else changed; frames before 24.0 and after 27.75 s are identical. Use the current `resonance.py` for anchors. Known issue for the final QA: 17.35–20.27 s (part 1) is also a still picture, only captions and formula panel change.
+**21 Dec 18:23, one camera change (18:13 run):** the picture was completely frozen 23.68–26.0 s (sag held, camera at rest). From t = 24.0 s to the cut at 27.75 s the camera now orbits slowly (eased from zero speed, so it joins part 1 without a jump). Nothing else changed; frames before 24.0 and after 27.75 s are identical. Use the current `resonance.py` for anchors. The same freeze at 17.0–20.3 s (part 1) is being fixed by the 07:40 run (drift 15.2–22.7 s, pose at 22.7–24.0 s unchanged).
 
 **SCENE READY (21 Dec 13:10, 12:13 long run). No more design work: do not change geometry, camera, timing or settings.**
 Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `python3 resonance.py anchors /home/claude/work/anchors27.json` (1–4 min) → `mkdir -p /home/claude/work/fr27` → `./render_part.sh F0 F1` (background, resumable) → `python3 composite.py part N` → check 8 stills → commit. If a run cannot finish a part: `composite.py part N f0 f1` writes parts/partN_f0_f1.mp4 for a sub-range; note the remainder in the table.
@@ -54,7 +54,8 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 ## 6-part breakdown and progress (1440 frames each)
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
-| 1 | 0–1439 | 0–23.983 | **IN_PROGRESS** since 14:27 (21 Dec, 07:40 run) — STILL RUNNING at 18:12, 1277 of 1440 frames, done ≈ 18:40 | | parts/part1.mp4 |
+| 1a | 0–911 | 0–15.183 | **DONE** 18:55 (21 Dec, 07:40 run) | native 1080p · 1440 fr first pass 4.13 h · 10.3 s/frame | parts/part1_0_911.mp4 |
+| 1b | 912–1439 | 15.2–23.983 | **IN_PROGRESS** since 18:55 (07:40 run, done ≈ 20:20): first pass was a frozen picture 17.0–20.3 s, camera now keeps drifting 15.2–22.7 s, 450 frames re-rendered | | parts/part1_912_1439.mp4 |
 | 2a | 1440–2159 | 24–35.983 | **IN_PROGRESS** since 18:23 (21 Dec, 18:13 run; slow server ≈ 26 s/frame, done ≈ 23:40) | | parts/part2_1440_2159.mp4 (240-frame pieces first) |
 | 2b | 2160–2879 | 36–47.983 | TODO — free, take this next (`./render_part.sh 2160 2879`, `composite.py part 2 2160 2879`) | | parts/part2_2160_2879.mp4 |
 | 3 | 2880–4319 | 48–71.983 | TODO | | parts/part3.mp4 |
@@ -65,3 +66,5 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 Render size: REFERENCES.md run 4 (21 Dec) recommends native 1920×1080 with `use_light_tree = False`, 6 spp + OIDN (10.45 s/frame on the SHAFT scene, flicker lower than 960×540 upscaled, restart pixel-identical). Time 20 frames of THIS scene before part 1; if > 12 s/frame use 1440×810. One setting for the whole film.
 Reuse: studio/r3d/realkit.py, 24.12 shaft.py (arrow, curved_arrow, disc, box, cyl, materials, anchors) and composite.py (labels, formula panel, captions, tags, notes, audio).
 Overlay lessons from 24.12: the font has no "∝" glyph; keep objects left of x = 1270 px while the formula panel is on; tags must stay above y = 950 px (captions); notes on a dark pill.
+
+- `composite.py final` accepts sub-range files: `pieces(n)` uses part<n>.mp4 or, if absent, part<n>_<f0>_<f1>.mp4 files that tile the part. Do not commit a full part as well as its pieces (repo size).
