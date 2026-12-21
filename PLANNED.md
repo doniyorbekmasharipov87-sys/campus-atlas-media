@@ -14,7 +14,7 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 | Slot | Page | Topic / hook | Key numbers to verify | Palette | Status |
 |---|---|---|---|---|---|
 | 2026-12-22 09:00 | Instagram | "Straight rod. Curved slot?" hyperbolic slot: a rod leaning 45° passes a curved slot, a straight slot blocks it; ends with 48 straight rods = curved tower | r² = 5² + z² (cm); collision-checked, min gap 0.18 cm | titanium + chrome, cyan/violet | IN_PROGRESS (07:17 run, rendering since 07:31) |
-| 2026-12-22 09:00 → 10:12 | YouTube | Coin rotation paradox: 12-tooth gear round a locked 36-tooth gear turns 4×, not 3 (owner: keep at 10:12) | N = R/r + 1 | titanium + emerald, violet rim | CLAIMED (06:47 run, 21 Dec) |
+| 2026-12-22 09:00 → 10:12 | YouTube | Coin rotation paradox: 12-tooth gear round a locked 36-tooth gear turns 4×, not 3 (owner: keep at 10:12) | N = R/r + 1 | titanium + emerald, violet rim | SCHEDULED 478038110 |
 | 2026-12-22 17:00 | Instagram | "A drill that cuts a SQUARE hole?" Reuleaux triangle rotating in a square | covers ≈ 98.77 % of the square; corners slightly rounded; centre moves on 4 elliptic arcs | chrome + cyan | IDEA |
 | 2026-12-22 17:00 | YouTube | "Why don't car wheels skid in a turn?" open differential, cutaway | outer/inner wheel speed ratio = (R + t/2)/(R − t/2); ring = average of the two | steel + violet | IDEA |
 | 2026-12-23 09:00 | Instagram | Tusi couple: circles that make a straight line | R = 2r; x = 2r cos θ, y = 0 (Gemini 20 Dec 21:06) | chrome ring + emerald disk | CLAIMED (09:33 reserve run, 21 Dec) |
@@ -46,6 +46,6 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 | Slot (Helsinki) | Page | Topic | Palette | Status |
 |---|---|---|---|---|
 | 2026-12-21 08:12 | Instagram | Tusi couple: a disk rolling inside a ring twice its size moves every rim point on a STRAIGHT line (R = 2r, x = 2r cos θ, y = 0; Gemini 20 Dec 21:06 check) | chrome ring + emerald disk + cyan trace | PLANNED |
-| 2026-12-22 10:12 | YouTube | Coin rotation paradox (moved from the unmade 21 Dec 10:12 row): 12-tooth gear rolling once round a LOCKED 36-tooth gear turns 4 times, not 3 (N = R/r + 1); rim unrolled to a straight rack = 3 turns; same +1 in Earth's year (365 days, 366 spins) | titanium + emerald, violet rim | PLANNED (06:47 run, 21 Dec) |
+| 2026-12-22 10:12 | YouTube | Coin rotation paradox (moved from the unmade 21 Dec 10:12 row): 12-tooth gear rolling once round a LOCKED 36-tooth gear turns 4 times, not 3 (N = R/r + 1); rim unrolled to a straight rack = 3 turns; same +1 in Earth's year (365 days, 366 spins) | titanium + emerald, violet rim | SCHEDULED (Metricool 478038110) |
 | 2026-12-21 17:00 (V3.8) | YouTube | Gyroscope precession: a spinning wheel held at one end of its axle does not fall but circles (Ω = m g r / (I ω)) | chrome + cyan/violet rims, emerald vectors | SCHEDULED (Metricool 477581005) |
 | 2026-12-21 17:00 (V3.8) | Instagram | Total internal reflection: light trapped inside a curved glass rod / water jet (critical angle sin θc = 1/n; glass n≈1.5 → 41.8°, water n≈1.33 → 48.8°) | glass + cyan beam on black | SCHEDULED (Metricool 477695707) |
