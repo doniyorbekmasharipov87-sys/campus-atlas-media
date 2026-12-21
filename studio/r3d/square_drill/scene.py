@@ -112,7 +112,7 @@ def build(res, spp):
     def camera(t):                                                    # location, target, focus, f-stop
         if t < A_: k = seg(t, 0.25, A_ + .2); c = V((0, 0, lerp(H0[3], 0.2, k))); return polar(lerp(H0[0], -16, k), lerp(H0[1], 47, k), lerp(H0[2], 50, k), c), c, V((0, -4, 1)), 6
         if t < B_: k = (t - A_) / (B_ - A_); c = V((0, 0, lerp(0.5, 2, k))); return polar(lerp(-24, 16, smooth(k)), lerp(72, 52, smooth(k)), lerp(70, 63, smooth(k)), c), c, V((0, 0, 3)), 8
-        if t < C_: k = (t - B_) / (C_ - B_); c = V((1.0, 0.5, 1)); return polar(lerp(-14, 10, smooth(k)), lerp(58, 68, k), lerp(62, 57, k), c), c, V((0, 0, 3)), 9
+        if t < C_: k = (t - B_) / (C_ - B_); c = V((1.0, -0.6, 1)); return polar(lerp(-14, 10, smooth(k)), lerp(58, 68, k), lerp(65, 60.5, k), c), c, V((0, 0, 3)), 9
         if t < D_: k = (t - C_) / (D_ - C_); q = seg(t, C_ + 1.9, C_ + 3.1); c = V((0, 0, 0)); return polar(lerp(-26, 18, k), lerp(64, 76, k), lerp(lerp(45, 40, k), 27, q), c), c, V((0, 0, 0.6)), 8
         if t < E_: k = (t - D_) / (E_ - D_); q = seg(t, D_ + 1.0, D_ + 2.3); c = V((0, 0, lerp(33, 7.5, q))); return polar(lerp(-34, 14, k), lerp(20, 15, q), lerp(52, 66, q), c), c, V((0, -3, c.z)), 8
         if t < F_: k = (t - E_) / (F_ - E_); q = seg(t, E_ + 1.35, E_ + 2.5); c = V((lerp(0, 4.3, q), lerp(0, 4.3, q), lerp(-1.5, 0, q))); return polar(lerp(-22, 24, k), lerp(50, 62, k), lerp(lerp(50, 44, k), 12.5, q), c), c, V((lerp(0, 4.3, q), lerp(-4, 4.3, q), 0)), 8
