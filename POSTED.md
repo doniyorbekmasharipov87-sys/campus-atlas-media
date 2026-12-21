@@ -569,3 +569,8 @@ QA self-score 91/100 (accuracy 24/25, 3D/material/light 22/25 — upscaled from 
 Metricool 20 Dec 02:00 → 22 Dec 17:30: 12 posts, 9 PUBLISHED (all 20 Dec, URLs in the entries above), 3 pending, 0 ERROR, 0 drafts; IG, YT and TikTok still connected. No publications since 02:10.
 Pending (all auto-publish, not draft): 21 Dec 11:00 YT video "3 Machines" (id 477734110) · 21 Dec 17:00 YT gyroscope (id 477581005) · 21 Dec 17:00 IG total internal reflection (id 477695707).
 EMPTY SLOTS (next 36 h, nothing in Metricool yet): 21 Dec 09:00 YT Short · 21 Dec 09:00 IG Reel (both < 5 h away) · 22 Dec 09:00 YT Short · 22 Dec 09:00 IG Reel. Just outside the window and also empty: 22 Dec 17:00 YT + IG. Long video 24 Dec 11:00 is outside the window (part 1/6 rendered). Creation tasks fill them; monitor made no video.
+
+## Monitor 2026-12-21 06:11 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 20 Dec 04:00 → 22 Dec 18:30: 12 posts, 9 PUBLISHED (all 20 Dec, URLs in the entries above), 3 pending, 0 ERROR, 0 drafts; IG, YT and TikTok still connected. No new publications since the 04:12 monitor.
+Pending (unchanged, auto-publish, not draft): 21 Dec 11:00 YT video "3 Machines" (id 477734110) · 21 Dec 17:00 YT gyroscope (id 477581005) · 21 Dec 17:00 IG total internal reflection (id 477695707).
+EMPTY SLOTS (next 36 h, nothing in Metricool): 21 Dec 09:00 YT Short + IG Reel (< 3 h away, likely to be missed) · 22 Dec 09:00 YT Short + IG Reel · 22 Dec 17:00 YT Short + IG Reel. No long-video slot falls in the window (next: 24 Dec 11:00, part 1/6 rendered per the log). Creation tasks fill them; monitor made no video.

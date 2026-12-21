@@ -469,3 +469,8 @@ Reading: the first realistic-3D IG reel is at 137 views while an everyday-object
 Exact-age reads: no post is ~2 h, ~24 h, ~72 h or 7 d old now (nearest: YT 20 Dec 22:23 drop race ~5.8 h, IG 20 Dec 09:52 gift wrap ~18 h, IG 18 Dec 09:35 rope ~67 h; log starts 15 Dec).
 Metricool re-read (04:12): the 19–20 Dec IG reel rows are identical to the 02:10 read → not refreshed, so no growth can be inferred. YT rows still end at 17 Dec 21:21 → 18–20 Dec videos N/A. Subscribers gained per video: N/A.
 Same-age comparison: N/A (no new data). No new rule.
+
+## 2026-12-21 06:11 — monitor
+Exact-age reads: no post is ~2 h, ~24 h, ~72 h or 7 d old now (nearest: YT 20 Dec 22:23 drop race ~7.8 h, IG 20 Dec 09:52 gift wrap ~20 h, IG 18 Dec 09:35 rope ~69 h; log starts 15 Dec).
+Metricool re-read: IG 19–20 Dec reel rows are still identical to the 02:10 read (e.g. gift wrap 1 021, cocoa 900, slinky 137 views) → not refreshed, no growth can be inferred. YT per-video rows still end at 17 Dec 21:21 → 18–20 Dec videos N/A. YT channel: 7 subscribers (20 Dec), 19–20 Dec daily views N/A. Subscribers gained per video: N/A.
+Same-age comparison: N/A (no new data). No new rule.
