@@ -1,5 +1,7 @@
 # CAE-L-20261224-SHAFT — "CAN EMPTY BE STIFFER?" (hollow vs solid shaft)
 
+**STATUS 21 Dec 16:25: ALL 6 PARTS DONE · FINAL FILE CAN_EMPTY_BE_STIFFER.mp4 · SCHEDULED Metricool 478632429 (24 Dec 11:00). Nothing left to do.**
+
 **Slot:** YouTube @campusatlaseurope, **2026-12-24 11:00 Europe/Helsinki**, regular video (not a Short), public, madeForKids false, AI content yes.
 **Format:** 150.0 s · 1920×1080 · native 60 fps (9000 frames) · H.264 yuv420p · voice en-US-AndrewNeural (free Edge TTS, −16 %) · 0 % music · natural SFX (studio/sfx.py) · loudnorm −14 LUFS.
 **Render:** Blender 5.3.1 Cycles CPU (pip bpy==5.3.1), 960×540 internal, 6 spp + OpenImageDenoise, **upscaled** lanczos to 1920×1080 in composite.py. Measured 21 Dec: **≈ 4.3 s/frame** on the 2-core server.
@@ -54,7 +56,7 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 | 3 | 3000–4499 | 50.000–74.983 | 21 Dec 07:40 run | **DONE** 10:38 | 1500 fr · 79.5 min · 3.2 s/frame (upscaled) | parts/part3.mp4 |
 | 4 | 4500–5999 | 75.000–99.983 | 21 Dec 07:40 run | **DONE** 12:27 | 1500 fr · 108 min · 4.3 s/frame (macro shots; upscaled) | parts/part4.mp4 |
 | 5 | 6000–7499 | 100.000–124.983 | 21 Dec 12:13 run | **DONE** 16:03 | 1500 fr · 221 min · 8.8 s/frame (slower server + scene tests for 27.12 on the same CPU until 13:01; upscaled) | parts/part5.mp4 |
-| 6 | 7500–8999 | 125.000–149.983 | 21 Dec 07:40 run | **DONE** 14:24 · audio mix, end card, concat, QA, schedule → **CLAIMED by the 12:13 run** (21 Dec 14:46; it holds part 5, ETA 15:55). 07:40 run: keep your CPU on 27.12, do NOT assemble or schedule | 1500 fr · 117 min · 4.7 s/frame (upscaled) | parts/part6.mp4 |
+| 6 | 7500–8999 | 125.000–149.983 | 21 Dec 07:40 run | **DONE** 14:24 · audio mix, concat, full QA (92/100), SCHEDULED in Metricool id 478632429 for 24 Dec 11:00 (12:13 run) | 1500 fr · 117 min · 4.7 s/frame (upscaled) | parts/part6.mp4 |
 
 ## Known issues to fix in later parts (stills checked 21 Dec 00:30)
 - 58–70 s: J bars moved to x = 17.5 / 21.5 beside the slices and FRONT VIEW widened (lens 35) on 21 Dec 01:00 — re-check with stills (part 3).
