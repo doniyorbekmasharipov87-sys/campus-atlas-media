@@ -49,7 +49,7 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 ## 6-part breakdown and progress
 | Part | Frames | Time (s) | Run (Helsinki) | Status | Render (frames · wall · s/frame) | File |
 |---|---|---|---|---|---|---|
-| 1 | 0–1499 | 0.000–24.983 | 21 Dec 00:13 | IN PROGRESS | — | parts/part1.mp4 |
+| 1 | 0–1499 | 0.000–24.983 | 21 Dec 00:13 | **DONE** 02:12 | 1500 fr · 99.1 min · 3.97 s/frame (Cycles CPU 2 cores, 6 spp + OIDN, upscaled) | parts/part1.mp4 (61.3 MB, CRF 14, 1500 frames, 25.000 s) |
 | 2 | 1500–2999 | 25.000–49.983 | 21 Dec 12:13 | TODO | | parts/part2.mp4 |
 | 3 | 3000–4499 | 50.000–74.983 | 22 Dec 00:13 | TODO | | parts/part3.mp4 |
 | 4 | 4500–5999 | 75.000–99.983 | 22 Dec 12:13 | TODO | | parts/part4.mp4 |
@@ -57,7 +57,10 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 | 6 | 7500–8999 | 125.000–149.983 | 23 Dec 12:13 | TODO + audio mix, end card, concat, full QA, Metricool schedule | | parts/part6.mp4 |
 
 ## Known issues to fix in later parts (stills checked 21 Dec 00:30)
-- 58–70 s: J bars barely visible behind the slices in the FRONT VIEW — move bars or raise the camera (affects only part 3).
-- ~84 s MACRO hollow lever: camera too close to the hub, confusing frame — re-aim (part 4).
-- ~114 s MACRO 4 mm wall: too close (frame is just a dark ring) — pull back to show wall thickness against the bore (part 5).
+- 58–70 s: J bars moved to x = 17.5 / 21.5 beside the slices and FRONT VIEW widened (lens 35) on 21 Dec 01:00 — re-check with stills (part 3).
+- ~84 s MACRO hollow lever: re-aimed to (40,−20,22)→(25,1,5) on 21 Dec 01:00 — looked fine in a still (part 4).
+- ~114 s MACRO 4 mm wall: pulled back to (44,20,16) lens 55 on 21 Dec 01:00 — not yet re-checked; consider showing the magnified slice instead (part 5).
+- Side view 8.6–14 s (part 1, rendered) is the calmest shot; motion = load hold + release + drift. Keep later shots livelier.
+- Next run (part 2): `pip download bpy==5.3.1` + install, `pip install edge-tts` not needed (voice done), run `python3 scenes/shaft.py anchors /home/claude/work/anchors.json`, check stills 26, 30, 36, 42, 48, then `scenes/render_part.sh 1500 2999` in background (≈ 1 h 40 min), then `python3 scenes/composite.py part 2`.
+- Audio: `composite.py audio` already works (tested 21 Dec, 150.0 s mix.wav); final run: `audio` then `final`, then ffprobe + full QA.
 - Next runs: re-render 4–6 stills of your own range first, then fix only times inside your range.
