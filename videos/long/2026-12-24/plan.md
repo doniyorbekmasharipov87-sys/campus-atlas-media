@@ -43,7 +43,7 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 | 91.8–104 | SECTION VIEW · SHEAR STRESS | τ arrows on one scale, decals ∝ τ |
 | 104–~113 | END VIEW | Ø 24 vs Ø 40 mm |
 | ~113–118.4 | MACRO 4 mm wall | buckling/fatigue limits (words only) |
-| 118.4–137 | 360° ORBIT | "SAME MASS. 4.56× TORSIONAL STIFFNESS." (127.6–137) |
+| 118.4–137 | 360° ORBIT | "SAME MASS. 4.56× TORSIONAL STIFFNESS." (128.6–137) |
 | 137–150 | END CARD | like / subscribe / support + source (YouTube end-screen window) |
 
 ## 6-part breakdown and progress
@@ -66,3 +66,4 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 - Next run (part 2): `pip download bpy==5.3.1` + install, `pip install edge-tts` not needed (voice done), run `python3 scenes/shaft.py anchors /home/claude/work/anchors.json`, check stills 26, 30, 36, 42, 48, then `scenes/render_part.sh 1500 2999` in background (≈ 1 h 40 min), then `python3 scenes/composite.py part 2`.
 - Audio: `composite.py audio` already works (tested 21 Dec, 150.0 s mix.wav); final run: `audio` then `final`, then ffprobe + full QA.
 - Next runs: re-render 4–6 stills of your own range first, then fix only times inside your range.
+- 21 Dec 07:10 (team run): closing line changed to "That is **one reason many** drive shafts are tubes." (ChatGPT 06:00 agreed). Edge voice for section `close` re-made (same voice, −16 %), spliced into voice/voice.mp3 at 118.8 s; w.json, sections.json, narration.json updated; speech now ends 127.88 s, so the takeaway title and its hit moved 127.6 → 128.6 s in composite.py. No other section, no geometry and no camera changed; part 1 is unaffected. Checked: file length 150.024 s, word times in order, silence before and after the new line. NOT checked: karaoke overlay on rendered frames (part 5/6 run must look at stills 124 and 129 s).
