@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.32125000000000004
+  },
+  {
+   "type": "word",
+   "text": "hold",
+   "start": 0.332291,
+   "end": 0.5535410000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.564583,
+   "end": 0.6198739999999999
+  },
+  {
+   "type": "word",
+   "text": "middle!",
+   "start": 0.630958,
+   "end": 0.9074990000000001
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 1.222583,
+   "end": 1.454874
+  },
+  {
+   "type": "word",
+   "text": "small",
+   "start": 1.465916,
+   "end": 1.709291
+  },
+  {
+   "type": "word",
+   "text": "ring,",
+   "start": 1.720333,
+   "end": 1.930499
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.24025,
+   "end": 2.2845
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.295583,
+   "end": 2.372999
+  },
+  {
+   "type": "word",
+   "text": "long",
+   "start": 2.384083,
+   "end": 2.704874
+  },
+  {
+   "type": "word",
+   "text": "rod",
+   "start": 2.715916,
+   "end": 2.926082
+  },
+  {
+   "type": "word",
+   "text": "carries",
+   "start": 2.937166,
+   "end": 3.291166
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 3.302208,
+   "end": 3.468124
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 3.479208,
+   "end": 3.7778739999999997
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 3.788958,
+   "end": 3.877458
+  },
+  {
+   "type": "word",
+   "text": "much.",
+   "start": 3.8885,
+   "end": 4.297791
+  }
+ ]
+}

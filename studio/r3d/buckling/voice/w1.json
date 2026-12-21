@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Same",
+   "start": 0.1,
+   "end": 0.40975000000000006
+  },
+  {
+   "type": "word",
+   "text": "rod,",
+   "start": 0.420791,
+   "end": 0.719457
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 1.029208,
+   "end": 1.1951239999999999
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 1.206208,
+   "end": 1.316833
+  },
+  {
+   "type": "word",
+   "text": "long:",
+   "start": 1.327875,
+   "end": 1.670791
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.969458,
+   "end": 2.024749
+  },
+  {
+   "type": "word",
+   "text": "holds",
+   "start": 2.035833,
+   "end": 2.2792079999999997
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 2.29025,
+   "end": 2.478291
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 2.489375,
+   "end": 2.8101659999999997
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.82125,
+   "end": 2.898666
+  },
+  {
+   "type": "word",
+   "text": "fifteen.",
+   "start": 2.90975,
+   "end": 3.429666
+  },
+  {
+   "type": "word",
+   "text": "Four",
+   "start": 3.744708,
+   "end": 3.9327490000000003
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 3.943791,
+   "end": 4.187166
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 4.19825,
+   "end": 4.28675
+  },
+  {
+   "type": "word",
+   "text": "much!",
+   "start": 4.297791,
+   "end": 4.651791
+  }
+ ]
+}
