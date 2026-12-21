@@ -57,7 +57,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 | 1a | 0–911 | 0–15.183 | **DONE** 18:41 (21 Dec, 07:40 run) | native 1080p · 1440 fr first pass 4.13 h · 10.3 s/frame | parts/part1_0_911.mp4 |
 | 1b | 912–1439 | 15.2–23.983 | **DONE** 19:55 (07:40 run) | 450 frames re-rendered, 73 min, 9.3 s/frame (first pass froze 17.0–20.3 s; camera now drifts) | parts/part1_912_1439.mp4 |
 | 2a | 1440–2159 | 24–35.983 | **IN_PROGRESS** since 18:23 (21 Dec, 18:13 run; slow server ≈ 26 s/frame, done ≈ 23:40) | | parts/part2_1440_2159.mp4 (240-frame pieces first) |
-| 2b | 2160–2879 | 36–47.983 | **IN_PROGRESS** since 19:57 (21 Dec, 07:40 run; ≈ 10 s/frame, done ≈ 22:15) | | parts/part2_2160_2879.mp4 |
+| 2b | 2160–2879 | 36–47.983 | **IN_PROGRESS** since 19:57 (21 Dec, 07:40 run; 360 frames repeated from 22:12 for a camera fix, done ≈ 23:20) | | parts/part2_2160_2879.mp4 |
 | 3 | 2880–4319 | 48–71.983 | TODO | | parts/part3.mp4 |
 | 4 | 4320–5759 | 72–95.983 | TODO | | parts/part4.mp4 |
 | 5 | 5760–7199 | 96–119.983 | TODO | | parts/part5.mp4 |
@@ -68,3 +68,4 @@ Reuse: studio/r3d/realkit.py, 24.12 shaft.py (arrow, curved_arrow, disc, box, cy
 Overlay lessons from 24.12: the font has no "∝" glyph; keep objects left of x = 1270 px while the formula panel is on; tags must stay above y = 950 px (captions); notes on a dark pill.
 
 - `composite.py final` accepts sub-range files: `pieces(n)` uses part<n>.mp4 or, if absent, part<n>_<f0>_<f1>.mp4 files that tile the part. Do not commit a full part as well as its pieces (repo size).
+- **21 Dec 22:12 camera change, 07:40 run (matters for part 3):** the three-bridge shot stood almost still 43.5–46.8 s. The camera now pushes in continuously from 42.0 to 51.5 s. Frames before 42.0 s and after 51.5 s are identical. Part 3 (from 48.0 s) must use the current `resonance.py`, and `anchors` must be run again.
