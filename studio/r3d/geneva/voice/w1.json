@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.243791
+  },
+  {
+   "type": "word",
+   "text": "secret:",
+   "start": 0.254875,
+   "end": 0.6420410000000001
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.973875,
+   "end": 1.173
+  },
+  {
+   "type": "word",
+   "text": "pin,",
+   "start": 1.184083,
+   "end": 1.438499
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.770333,
+   "end": 1.836708
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.847791,
+   "end": 1.903082
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.914166,
+   "end": 2.157541
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 2.168583,
+   "end": 2.279208
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 2.29025,
+   "end": 2.522541
+  },
+  {
+   "type": "word",
+   "text": "slots.",
+   "start": 2.533625,
+   "end": 2.9871659999999998
+  }
+ ]
+}

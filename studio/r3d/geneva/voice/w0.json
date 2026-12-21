@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.332291
+  },
+  {
+   "type": "word",
+   "text": "motor",
+   "start": 0.343375,
+   "end": 0.6199159999999999
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 0.630958,
+   "end": 0.841124
+  },
+  {
+   "type": "word",
+   "text": "stops.",
+   "start": 0.852208,
+   "end": 1.2946659999999999
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 1.60975,
+   "end": 1.831
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 1.842041,
+   "end": 1.952666
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 1.963708,
+   "end": 2.085374
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.096458,
+   "end": 2.173874
+  },
+  {
+   "type": "word",
+   "text": "film",
+   "start": 2.184958,
+   "end": 2.472583
+  },
+  {
+   "type": "word",
+   "text": "stop,",
+   "start": 2.483625,
+   "end": 2.793375
+  },
+  {
+   "type": "word",
+   "text": "twenty-four",
+   "start": 2.970333,
+   "end": 3.3574990000000002
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 3.368583,
+   "end": 3.622999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.634083,
+   "end": 3.678333
+  },
+  {
+   "type": "word",
+   "text": "second?",
+   "start": 3.689375,
+   "end": 4.087625
+  }
+ ]
+}

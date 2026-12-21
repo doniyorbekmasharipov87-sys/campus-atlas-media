@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Without",
+   "start": 0.1,
+   "end": 0.45399999999999996
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 0.465041,
+   "end": 0.586707
+  },
+  {
+   "type": "word",
+   "text": "stop,",
+   "start": 0.597791,
+   "end": 0.940707
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 1.195125,
+   "end": 1.250416
+  },
+  {
+   "type": "word",
+   "text": "would",
+   "start": 1.2615,
+   "end": 1.39425
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 1.416375,
+   "end": 1.593375
+  },
+  {
+   "type": "word",
+   "text": "see",
+   "start": 1.604416,
+   "end": 1.803541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.814583,
+   "end": 1.869874
+  },
+  {
+   "type": "word",
+   "text": "blur.",
+   "start": 1.880958,
+   "end": 2.223874
+  }
+ ]
+}

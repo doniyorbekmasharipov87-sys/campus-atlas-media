@@ -1,0 +1,7 @@
+This motor never stops. So how does the film stop, twenty-four times a second?
+The secret: one pin, and a wheel with four slots.
+The pin slides in, swings the wheel a quarter turn, and slides out.
+Then a round lock holds it still.
+It rests three quarters of the time: thirty-one milliseconds per picture.
+Without that stop, you would only see a blur.
+Thank you for watching! Like and subscribe for more hidden engineering.
