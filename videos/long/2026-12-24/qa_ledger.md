@@ -22,3 +22,8 @@
 - Checked: area counter = 452.389·φ/2π on both sections (same angle → same area ✓, ends at 144π); balance loads hang below the pivot, swing decays, level at the end ✓; rings 2 mm each, shear arrows ∝ ρ.
 - Fixes vs first stills: slices cut off during flight, panel overlap, missing ∝ glyph, "dome" rings, washed-out emission.
 - Interim self-score: accuracy 25/25 · 3D 21/25 · hook/story 18/20 · motion/camera 13/15 · voice 9/10 · export 5/5 → 91.
+
+## Part 3 (frames 3000–4499) — DONE 21 Dec 10:45
+- Render: 1500 frames, 79.5 min wall, 3.2 s/frame, same settings, **upscaled**; €0.
+- ffprobe: h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14. Duplicate frames 0; no unexplained jumps.
+- Checked: ring order and shear arrows ∝ ρ, J bar heights 3.0 : 13.67 = 4.556 ✓, lever/torque arrow directions agree (force down at −Y tip → positive rotation about +X) ✓, ×20 tag on whenever load > 0 ✓. Tag clipped at the left edge at 75 s → fixed (pills clamped inside the frame) and re-composited.

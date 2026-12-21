@@ -121,6 +121,7 @@ def anchor(f, name):
 
 def tag(d, xy, text, col, size=26):
     x, y = xy; f = fB(size); tw = d.textlength(text, font=f)
+    x = min(max(x, tw / 2 + 40), W - tw / 2 - 40)        # keep the pill inside the frame
     d.rounded_rectangle([x - tw / 2 - 16, y - 6, x + tw / 2 + 16, y + size + 12], radius=18, fill=(0, 0, 0, 150), outline=col + (200,), width=2)
     d.text((x - tw / 2, y), text, font=f, fill=col)
 
