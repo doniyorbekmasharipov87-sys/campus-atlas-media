@@ -108,6 +108,29 @@ Sources: https://www.sheepit-renderfarm.com/faq · https://www.sheepit-renderfar
 
 **Next:** (a) measure how long one scheduled session really survives, from start/end times in plan.md; (b) time 1440×810 as a middle option; (c) try speed-ups that keep quality at native size (light tree, adaptive threshold, persistent data) with SSIM against the reference.
 
+### Run 3 — 21 Dec 2026 06:40 Helsinki (T-CL-1221-RC3: session life, 1440×810, speed-ups)
+**How long does a session live?** Anthropic's docs name no fixed maximum run time; a cloud session stops after *inactivity*, its VM is reclaimed and background shell work is lost. Our logs: 00:13 long-video run 2 h 04 min without a stop; 20:45 evening run ≈ 5.5 h (start and finish from POSTED.md); THREE MACHINES ≈ 8 h with 2 interruptions. → Plan parts of ≤ 5 h, commit sub-segments, keep the session polling while it renders. Parallel sessions share the same plan usage limits. Sources: https://code.claude.com/docs/en/claude-code-on-the-web · https://code.claude.com/docs/en/routines
+
+**Speed and quality (measured, SHAFT scene, 6 spp + OIDN, 2 cores, nothing else running).** SSIM/PSNR are against a 64-spp native render of 3 frames (3000, 4500, 6000); smaller sizes were lanczos-upscaled first.
+| Setting | frames | mean s/frame | SSIM | PSNR dB |
+|---|---|---|---|---|
+| 1920×1080, current settings | 6 | 14.02 (repeat 13.96) | 0.990 | 38.3 |
+| **1920×1080, light tree OFF** | 20 | **10.96** (10.85 on the same 6) | 0.988 | 37.7 |
+| 1920×1080, denoise prefilter FAST | 6 | 12.45 | 0.987 | 37.2 |
+| 1920×1080, denoise quality BALANCED | 6 | 13.19 | 0.988 | 37.5 |
+| 1920×1080, light tree OFF + FAST | 6 | 9.53 | 0.985 | 36.7 |
+| 1440×810, current settings | 20 | 8.03 | 0.979 | 34.6 |
+| 1440×810, light tree OFF | 6 | 6.27 | 0.977 | 34.0 |
+| 960×540, current settings | 6 | 3.52 | 0.961 | 30.0 |
+| 960×540, light tree OFF | 6 | 2.77 | 0.958 | 29.5 |
+- Adaptive threshold 0.05: identical image, no real gain at 6 spp. 64 spp: 111 s/frame → not usable. Persistent data was already on.
+- `scene.cycles.use_light_tree = False` saves ≈ 22 % at native size (few lights in our scenes). In the two crops viewed it looks the same as now. With FAST added, the bright shaft shows light blotches → do not use FAST.
+- Native + light tree OFF: 1500 frames ≈ 4.6 h, 9000 ≈ 27.4 h (extrapolated from 20 frames) → a part fits inside the 5.5 h already observed.
+- NOT tested: flicker between consecutive frames, glass-heavy scenes, real wall time of a long run.
+- 24.12 SHAFT: do NOT change settings between parts (keep 960×540, light tree on).
+
+**Next (T-CL-1221-RC4, from ChatGPT's 06:00 advice):** render 500 consecutive SHAFT frames (e.g. 4500–4999) at 1920×1080 with light tree OFF in one team run (≈ 1.5 h); record wall time, stop and resume it once on purpose, check flicker (frame-to-frame difference on a static area) and thin lines. Only then decide 27.12 native vs 1440×810. Test frames stay out of videos/long/2026-12-24/. Script: scripts/render_bench.py.
+
 ### Next runs (rotate) — list from run 1; items 1, 2 and the Actions part of 4 were done in run 2 above
 1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
 2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
