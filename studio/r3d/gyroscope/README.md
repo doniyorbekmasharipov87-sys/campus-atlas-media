@@ -37,4 +37,4 @@ CTA (+6 %): Thank you for watching! If you enjoyed it, a like and a subscribe tr
 
 ## Filter (surprise · first frame · curiosity · 3D · science · originality · motion · SFX · rewatch · clarity)
 Before production: 9·8·9·9·9·7·8·6·7·9 = 81.
-Finished video: 9·8·9·8·9·7·8·6·7·9 = 80 → publish (3D slightly below the 3-machines reference in part density; SFX limited to hum/clicks/whooshes).
+Finished video (re-lit cyan/violet version, brighter cover): 9·9·9·8·9·7·8·6·7·9 = 81 → publish (SFX limited to hum/clicks/whooshes).
