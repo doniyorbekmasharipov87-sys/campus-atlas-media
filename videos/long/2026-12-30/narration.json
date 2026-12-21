@@ -1,0 +1,42 @@
+[
+ [
+  "hook",
+  "This small plane weighs one point one tonnes. The air holds it up with a pressure difference of less than one percent. So what does a wing really do?"
+ ],
+ [
+  "setup",
+  "The wing has sixteen square metres. Each square metre carries about sixty-nine kilograms. That takes six hundred seventy-four pascals. Normal air pressure is one hundred and fifty times bigger."
+ ],
+ [
+  "flow",
+  "Cut the wing open, and send air past it at sixty metres per second. Above the wing, the air speeds up, to almost seventy-seven. Below, the change is much smaller."
+ ],
+ [
+  "pressure",
+  "Along a streamline, faster air means lower pressure. On average, the top loses about seven hundred pascals. The bottom loses only thirty. That difference lifts the wing."
+ ],
+ [
+  "myth",
+  "Maybe you learned that both streams must meet again at the back. They do not. The air on top arrives first, about three milliseconds earlier."
+ ],
+ [
+  "newton",
+  "Now watch the air itself. Ahead of the wing, it rises a little. Behind the wing, it moves down. The wing pushes air down, and the air pushes the wing up. For each metre of wing, that is one thousand and seventy-nine newtons."
+ ],
+ [
+  "same",
+  "Now add up the pressure around the wing. One thousand and seventy-nine again. Not two forces. One force, counted in two ways."
+ ],
+ [
+  "limits",
+  "Two honest limits. This is ideal air: no friction, and no wing tips. And if a real wing tilts too far, the flow breaks away, and lift drops. That is a stall."
+ ],
+ [
+  "close",
+  "A wing bends the air down, and the air holds the wing up. Which part surprised you?"
+ ],
+ [
+  "cta",
+  "If you learned something new, please like, subscribe and support the channel. Thank you!"
+ ]
+]
