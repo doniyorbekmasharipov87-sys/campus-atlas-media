@@ -224,10 +224,23 @@ def audio():
                     f"[0:a]aresample=48000[v];[1:a]aresample=48000,volume=0.32[s];[v][s]amix=inputs=2:duration=longest:normalize=0,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", f"{WORK}/mix27.wav"], check=True); print("mix27.wav")
 
 
+def pieces(n):
+    """Files that make up part n: part<n>.mp4, or the committed sub-ranges part<n>_<f0>_<f1>.mp4 (must tile the part without gap or overlap)."""
+    import glob
+    full = f"{ROOT}/parts/part{n}.mp4"
+    if os.path.exists(full): return [full]
+    r = sorted((int(q[:-4].split("_")[-2]), int(q[:-4].split("_")[-1]), q) for q in glob.glob(f"{ROOT}/parts/part{n}_*_*.mp4")); out, f = [], PARTS[n][0]
+    while f <= PARTS[n][1]:
+        c = [x for x in r if x[0] == f]
+        if not c: raise SystemExit(f"part {n}: no piece starts at frame {f}")
+        out.append(c[-1][2]); f = c[-1][1] + 1
+    return out
+
+
 def final():
     out = f"{WORK}/CAN_ONE_PERSON_SHAKE_A_BRIDGE.mp4"
     with open(f"{WORK}/parts27.txt", "w") as fh:
-        for n in PARTS: fh.write(f"file '{ROOT}/parts/part{n}.mp4'\n")
+        for n in PARTS: fh.write("".join(f"file '{x}'\n" for x in pieces(n)))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/parts27.txt", "-i", f"{WORK}/mix27.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "60", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(DUR), out], check=True); print(out)
 
 
