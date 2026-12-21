@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.23275
+  },
+  {
+   "type": "word",
+   "text": "floating",
+   "start": 0.243791,
+   "end": 0.575666
+  },
+  {
+   "type": "word",
+   "text": "joint",
+   "start": 0.586708,
+   "end": 0.896458
+  },
+  {
+   "type": "word",
+   "text": "lets",
+   "start": 0.907541,
+   "end": 1.062416
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.073458,
+   "end": 1.150874
+  },
+  {
+   "type": "word",
+   "text": "wander,",
+   "start": 1.161958,
+   "end": 1.482749
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.715041,
+   "end": 1.770332
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.781416,
+   "end": 1.8145819
+  },
+  {
+   "type": "word",
+   "text": "square",
+   "start": 1.825666,
+   "end": 2.1132910000000003
+  },
+  {
+   "type": "word",
+   "text": "guide",
+   "start": 2.124333,
+   "end": 2.334499
+  },
+  {
+   "type": "word",
+   "text": "steers",
+   "start": 2.345583,
+   "end": 2.644249
+  },
+  {
+   "type": "word",
+   "text": "it.",
+   "start": 2.655291,
+   "end": 2.776957
+  }
+ ]
+}

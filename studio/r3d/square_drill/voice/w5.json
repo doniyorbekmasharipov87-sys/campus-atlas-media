@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.1,
+   "end": 0.254875
+  },
+  {
+   "type": "word",
+   "text": "cuts",
+   "start": 0.265916,
+   "end": 0.476082
+  },
+  {
+   "type": "word",
+   "text": "ninety-eight",
+   "start": 0.487166,
+   "end": 0.8522069999999999
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 0.863291,
+   "end": 1.128791
+  },
+  {
+   "type": "word",
+   "text": "eight",
+   "start": 1.139833,
+   "end": 1.217249
+  },
+  {
+   "type": "word",
+   "text": "percent.",
+   "start": 1.228333,
+   "end": 1.648666
+  },
+  {
+   "type": "word",
+   "text": "Only",
+   "start": 1.963708,
+   "end": 2.240249
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.251333,
+   "end": 2.3177079999999997
+  },
+  {
+   "type": "word",
+   "text": "corners",
+   "start": 2.32875,
+   "end": 2.6495409999999997
+  },
+  {
+   "type": "word",
+   "text": "stay",
+   "start": 2.660625,
+   "end": 2.85975
+  },
+  {
+   "type": "word",
+   "text": "round.",
+   "start": 2.870791,
+   "end": 3.2026660000000002
+  }
+ ]
+}

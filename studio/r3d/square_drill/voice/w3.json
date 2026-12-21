@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.32125000000000004
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.332291,
+   "end": 0.409707
+  },
+  {
+   "type": "word",
+   "text": "touches",
+   "start": 0.420791,
+   "end": 0.7305410000000001
+  },
+  {
+   "type": "word",
+   "text": "all",
+   "start": 0.741583,
+   "end": 0.9185829999999999
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 0.929666,
+   "end": 1.173041
+  },
+  {
+   "type": "word",
+   "text": "sides",
+   "start": 1.184083,
+   "end": 1.5380829999999999
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.549125,
+   "end": 1.604416
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.6155,
+   "end": 1.670791
+  },
+  {
+   "type": "word",
+   "text": "square,",
+   "start": 1.681875,
+   "end": 2.102208
+  },
+  {
+   "type": "word",
+   "text": "while",
+   "start": 2.367708,
+   "end": 2.478333
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 2.489375,
+   "end": 2.6110409999999997
+  },
+  {
+   "type": "word",
+   "text": "centre",
+   "start": 2.622125,
+   "end": 2.887625
+  },
+  {
+   "type": "word",
+   "text": "circles",
+   "start": 2.898666,
+   "end": 3.296916
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 3.307958,
+   "end": 3.507083
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 3.518125,
+   "end": 3.816791
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 3.827875,
+   "end": 3.9606250000000003
+  },
+  {
+   "type": "word",
+   "text": "turn.",
+   "start": 3.971666,
+   "end": 4.314582
+  }
+ ]
+}
