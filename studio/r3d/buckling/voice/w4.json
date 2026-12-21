@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "That's",
+   "start": 0.1,
+   "end": 0.310166
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 0.32125,
+   "end": 0.45399999999999996
+  },
+  {
+   "type": "word",
+   "text": "cranes",
+   "start": 0.465041,
+   "end": 0.830082
+  },
+  {
+   "type": "word",
+   "text": "are",
+   "start": 0.841166,
+   "end": 0.918582
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 0.929666,
+   "end": 1.184082
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.195125,
+   "end": 1.2615
+  },
+  {
+   "type": "word",
+   "text": "braces.",
+   "start": 1.272583,
+   "end": 1.792499
+  }
+ ]
+}

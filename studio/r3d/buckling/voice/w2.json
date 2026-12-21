@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.1,
+   "end": 0.26591600000000004
+  },
+  {
+   "type": "word",
+   "text": "isn't",
+   "start": 0.277,
+   "end": 0.476125
+  },
+  {
+   "type": "word",
+   "text": "crushed.",
+   "start": 0.487166,
+   "end": 0.885416
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 1.200458,
+   "end": 1.366374
+  },
+  {
+   "type": "word",
+   "text": "escapes",
+   "start": 1.377416,
+   "end": 1.742457
+  },
+  {
+   "type": "word",
+   "text": "sideways,",
+   "start": 1.753541,
+   "end": 2.350874
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.483625,
+   "end": 2.605291
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 2.616375,
+   "end": 2.8155
+  },
+  {
+   "type": "word",
+   "text": "millimetre",
+   "start": 2.826541,
+   "end": 3.280082
+  },
+  {
+   "type": "word",
+   "text": "gives",
+   "start": 3.302208,
+   "end": 3.479208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.49025,
+   "end": 3.567666
+  },
+  {
+   "type": "word",
+   "text": "load",
+   "start": 3.57875,
+   "end": 3.8442499999999997
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.855291,
+   "end": 3.8995409999999997
+  },
+  {
+   "type": "word",
+   "text": "longer",
+   "start": 3.910625,
+   "end": 4.28675
+  },
+  {
+   "type": "word",
+   "text": "lever.",
+   "start": 4.297791,
+   "end": 4.618582
+  }
+ ]
+}

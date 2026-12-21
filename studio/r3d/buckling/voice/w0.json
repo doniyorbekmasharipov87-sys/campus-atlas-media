@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.32125000000000004
+  },
+  {
+   "type": "word",
+   "text": "steel",
+   "start": 0.332291,
+   "end": 0.597791
+  },
+  {
+   "type": "word",
+   "text": "could",
+   "start": 0.608833,
+   "end": 0.752624
+  },
+  {
+   "type": "word",
+   "text": "carry",
+   "start": 0.763708,
+   "end": 1.040249
+  },
+  {
+   "type": "word",
+   "text": "thirteen",
+   "start": 1.051333,
+   "end": 1.493791
+  },
+  {
+   "type": "word",
+   "text": "tonnes.",
+   "start": 1.504875,
+   "end": 1.936291
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.251333,
+   "end": 2.505749
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.516833,
+   "end": 2.671708
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.68275,
+   "end": 2.804416
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.8155,
+   "end": 2.892916
+  },
+  {
+   "type": "word",
+   "text": "fold",
+   "start": 2.904,
+   "end": 3.235875
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 3.246916,
+   "end": 3.313291
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 3.324333,
+   "end": 3.5344990000000003
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 3.545583,
+   "end": 3.645124
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.656208,
+   "end": 3.954874
+  },
+  {
+   "type": "word",
+   "text": "kilos?",
+   "start": 3.965916,
+   "end": 4.452624
+  }
+ ]
+}
