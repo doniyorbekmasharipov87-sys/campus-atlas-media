@@ -354,9 +354,9 @@ def camera_at(t):
         p0, q0 = orbit(23.4, 14.0, 23.4, -80, 280, 52, 24.0, (0, 0, 4.5))[:2]
         mid = (44, -40, 16)
         if u < 0.5: return vlerp(p0, mid, u * 2), vlerp(q0, (22, -12, 6), u * 2), 40, 11
-        return vlerp(mid, (0, -72, 13), (u - 0.5) * 2), vlerp((22, -12, 6), (4, -30, 10), (u - 0.5) * 2), lerp(40, 45, (u - 0.5) * 2), 11
+        return vlerp(mid, (0, -72, 13), (u - 0.5) * 2), vlerp((22, -12, 6), (1, -30, 10), (u - 0.5) * 2), 40, 11
     if t < 45.3:                                                    # SECTION VIEW (front, magnified)
-        u = seg(t, T_CUT + 3.8, 45.3); return vlerp((0, -72, 13), (2, -66, 12), u), (4, -30, 10), 45, 11
+        u = seg(t, T_CUT + 3.8, 45.3); return vlerp((0, -72, 13), (2, -66, 12), u), (1, -30, 10), 40, 11
     if t < T_JS - 1.0:                                              # 3/4 ORBIT: exploded rings
         loc, tgt, lens = orbit(t, 45.3, T_EXPL1 + 0.6, -88, -132, 38, lerp(13, 19, seg(t, 45.3, T_EXPL1)), (2, -30, 10), 45); return loc, tgt, lens, 11
     if t < 70.6:                                                    # FRONT RAISED VIEW: J bars
@@ -371,9 +371,9 @@ def camera_at(t):
     if t < 91.8:                                                    # TOP VIEW: helices of the enlarged twist
         u = seg(t, T_ENL, T_ENL + 1.4); return vlerp((40, -20, 22), (2, -6, 64), u), vlerp((25, 1, 5), (2, 0, 6), u), lerp(50, 36, u), 16
     if t < T_LIM - 0.3:                                             # SECTION VIEW: shear stress on the slices
-        u = seg(t, 91.8, 93.6); return vlerp((2, -6, 64), (0, -70, 12.5), u), vlerp((2, 0, 6), (4, -30, 10), u), 45, 11
+        u = seg(t, 91.8, 93.6); return vlerp((2, -6, 64), (0, -70, 12.5), u), vlerp((2, 0, 6), (1, -30, 10), u), 40, 11
     if t < T_THIN - 0.6:                                            # END VIEW: 24 vs 40 mm
-        u = seg(t, T_LIM - 0.3, T_LIM + 1.3); return vlerp((0, -70, 12.5), (66, 0, 8.0), u), vlerp((4, -30, 10), (25, 0, 6), u), lerp(45, 60, u), 11
+        u = seg(t, T_LIM - 0.3, T_LIM + 1.3); return vlerp((0, -70, 12.5), (66, 0, 8.0), u), vlerp((1, -30, 10), (25, 0, 6), u), lerp(40, 60, u), 11
     if t < T_CLOSE - 0.4:                                           # MACRO: 4 mm tube wall
         u = seg(t, T_THIN - 0.6, T_THIN + 0.8); return vlerp((66, 0, 8.0), (44, 20, 16), u), vlerp((25, 0, 6), (25.0, 7.0, 6.0), u), lerp(60, 55, u), 5.6
     # closing 360 ORBIT (loaded), title and end card on top

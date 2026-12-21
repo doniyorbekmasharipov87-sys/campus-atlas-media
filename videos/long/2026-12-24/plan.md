@@ -60,6 +60,8 @@ Display: twist enlarged ×20 (11.0° / 2.41° shown) by Blender SimpleDeform TWI
 - 58–70 s: J bars moved to x = 17.5 / 21.5 beside the slices and FRONT VIEW widened (lens 35) on 21 Dec 01:00 — re-check with stills (part 3).
 - ~84 s MACRO hollow lever: re-aimed to (40,−20,22)→(25,1,5) on 21 Dec 01:00 — looked fine in a still (part 4).
 - ~114 s MACRO 4 mm wall: pulled back to (44,20,16) lens 55 on 21 Dec 01:00 — not yet re-checked; consider showing the magnified slice instead (part 5).
+- Stage camera (25.5–45 s and 91.8–106 s) re-aimed to target x = 1, lens 40 on 21 Dec 02:20 — solid slice was cut off on the left; stills 36 s and 97 s now show both slices (part 2/4/5). Only frames after 25.45 s are affected; part 1 unchanged.
+- 45–58 s exploded rings: from the 3/4 orbit the stacked solid rings read like a dome/sphere — part 3: increase ring spacing or swing the camera further to the side (e.g. orbit to −150°) so the rings read as separate discs.
 - Side view 8.6–14 s (part 1, rendered) is the calmest shot; motion = load hold + release + drift. Keep later shots livelier.
 - Next run (part 2): `pip download bpy==5.3.1` + install, `pip install edge-tts` not needed (voice done), run `python3 scenes/shaft.py anchors /home/claude/work/anchors.json`, check stills 26, 30, 36, 42, 48, then `scenes/render_part.sh 1500 2999` in background (≈ 1 h 40 min), then `python3 scenes/composite.py part 2`.
 - Audio: `composite.py audio` already works (tested 21 Dec, 150.0 s mix.wav); final run: `audio` then `final`, then ffprobe + full QA.
