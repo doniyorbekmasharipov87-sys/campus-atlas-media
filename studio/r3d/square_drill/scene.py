@@ -137,7 +137,7 @@ def build(res, spp):
             s2 = (v[2] + math.sqrt(v[2]**2 + 2 * g * (x0[2] - ZB - 0.35))) / g; end = s1 if over else s2; s = min(tau, end); X = pos(s); m.location = (X[0], X[1], max(X[2], 0.32) if over else X[2]); m.rotation_euler = [q * s for q in w]
         if b:
             for k in range(3):
-                q = seg(t, A_ + 0.10 + 0.32 * k, A_ + 0.95 + 0.32 * k) * 48
+                q = seg(t, A_ - 0.45 + 0.32 * k, A_ + 0.60 + 0.32 * k) * 48
                 for j, o in enumerate(RG[k]): o.hide_render = j >= q
             q = seg(t, A_ + 1.75, A_ + 2.45); BP.location.z = -5.2 + 5.6 * q; show(BP, q > 0)
         if c_:
