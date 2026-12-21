@@ -608,3 +608,9 @@ Render: 1320 frames, 6 spp + OIDN, 8.3 s/frame, 3 h 03 min on 2 CPU cores (07:31
 QA 93/100, 0 critical errors (self-scored): accuracy 24/25 (geom.py: deviation 0.0 cm, tooth overlap 0, 3 sources) · 3D/material/light 23/25 (rendered 540×960 and upscaled) · hook/story 18/20 · motion/camera 14/15 · voice 9/10 (word timings checked, no overlap; not listened to) · export 5/5 (ffprobe h264 yuv420p 1080×1920 60/1, 1320 frames, 22.000 s, AAC, −14.2 LUFS, peak −1.5 dBFS; no black or frozen section; jumps only at the 6 planned cuts).
 Content filter (surprise · first frame · curiosity · 3D · science · originality · motion · SFX · rewatch · clarity): before 9·9·9·9·9·7·9·7·9·8 = 85; finished 9·9·9·9·9·7·9·7·9·8 = 85.
 Render: 1320 frames, 21 Dec 09:44:50 → 11:00:21 = 75.5 min (3.4 s/frame, 2-core CPU, 6 spp + OIDN, light tree off, no interruption). Cost €0. Source: studio/r3d/tusi/.
+
+## Monitor 2026-12-21 12:12 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 20 Dec 10:00 → 23 Dec 00:30: 13 posts, 9 PUBLISHED, 4 pending, 0 ERROR, 0 drafts.
+NEW PUBLISHED: 21 Dec 11:00 YT video "Hydraulic Press vs Gears vs Glass: The Real Physics Behind 3 Machines (3D)" https://www.youtube.com/watch?v=vLPhJs14ces (id 477734110). The other 8 (all 20 Dec) are unchanged, URLs in the entries above.
+Pending (auto-publish, not draft): 21 Dec 17:00 YT gyroscope (id 477581005) · 21 Dec 17:00 IG total internal reflection (id 477695707) · 22 Dec 09:00 IG straight rod / curved slot (id 478108391) · 22 Dec 10:12 YT coin rotation (id 478038110, counts as the 22 Dec 09:00 YT slot).
+EMPTY SLOTS (next 36 h): 22 Dec 17:00 YT Short (car differential, IDEA only) · 22 Dec 17:00 IG Reel (square-hole drill, IDEA only). No long-video slot falls in the window (next: 24 Dec 11:00, part 3/6 done). Creation tasks fill them; monitor made no video.
