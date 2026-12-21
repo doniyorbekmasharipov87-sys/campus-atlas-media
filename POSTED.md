@@ -554,3 +554,4 @@ Scores: before 8·8·9·8·9·7·8·6·8·9 = 80; finished 8·8·9·8·9·7·8·
 QA honest note: V3.8 asks QA ≥ 90; technical QA (format, 60 fps, numbers, sync, no overlap, safe zone) passed on both; the 10-criteria content filter is 81 / 80 — SFX (6) and originality (7) are the weak points to raise next.
 Render: gyroscope 2 × 2016 frames ≈ 2.5 s/frame, TIR 2004 frames ≈ 2.7 s/frame on the 2-core cloud CPU; cost €0 (free local tools only).
 21 Dec 09:00 YT/IG slots: empty (nothing in Metricool at 02:13) — not filled by this run.
+Drive report: CLAUDE_HISOBOT_2026-12-21_kechki_short (id 1IoJZ57gyqol0hwWXlCRHxuw82U1t-e2opR63y4MQURU) written 02:14.
