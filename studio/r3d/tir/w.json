@@ -1,0 +1,514 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Light",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "travels",
+   "start": 0.352416,
+   "end": 0.773082
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.785083,
+   "end": 0.881249
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 0.89325,
+   "end": 1.20575
+  },
+  {
+   "type": "word",
+   "text": "lines.",
+   "start": 1.217791,
+   "end": 1.674541
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.021166,
+   "end": 2.249541
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 2.261541,
+   "end": 2.3937489999999997
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.40575,
+   "end": 2.5259579999999997
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.538,
+   "end": 2.610125
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 2.622125,
+   "end": 2.922625
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 2.934625,
+   "end": 3.114916
+  },
+  {
+   "type": "word",
+   "text": "bend?",
+   "start": 3.126916,
+   "end": 3.463457
+  },
+  {
+   "type": "word",
+   "text": "Watch:",
+   "start": 3.812,
+   "end": 4.208625
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.376916,
+   "end": 4.436998999999999
+  },
+  {
+   "type": "word",
+   "text": "hits",
+   "start": 4.449041,
+   "end": 4.641332
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.653375,
+   "end": 4.725499999999999
+  },
+  {
+   "type": "word",
+   "text": "wall,",
+   "start": 4.7375,
+   "end": 5.013958
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.146166,
+   "end": 5.218291
+  },
+  {
+   "type": "word",
+   "text": "bounces",
+   "start": 5.230291,
+   "end": 5.650957
+  },
+  {
+   "type": "word",
+   "text": "back.",
+   "start": 5.663,
+   "end": 6.035583
+  },
+  {
+   "type": "word",
+   "text": "Every",
+   "start": 6.384125,
+   "end": 6.660583
+  },
+  {
+   "type": "word",
+   "text": "single",
+   "start": 6.672583,
+   "end": 6.985083
+  },
+  {
+   "type": "word",
+   "text": "time.",
+   "start": 6.997125,
+   "end": 7.333665999999999
+  },
+  {
+   "type": "word",
+   "text": "To",
+   "start": 7.682208,
+   "end": 7.862499000000001
+  },
+  {
+   "type": "word",
+   "text": "escape",
+   "start": 7.8745,
+   "end": 8.271125
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 8.283166,
+   "end": 8.355291
+  },
+  {
+   "type": "word",
+   "text": "glass,",
+   "start": 8.367291,
+   "end": 8.884124
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 9.076458,
+   "end": 9.232708
+  },
+  {
+   "type": "word",
+   "text": "must",
+   "start": 9.244708,
+   "end": 9.436999
+  },
+  {
+   "type": "word",
+   "text": "hit",
+   "start": 9.449041,
+   "end": 9.545207
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 9.557208,
+   "end": 9.629332999999999
+  },
+  {
+   "type": "word",
+   "text": "wall",
+   "start": 9.641333,
+   "end": 9.941832999999999
+  },
+  {
+   "type": "word",
+   "text": "almost",
+   "start": 9.953833,
+   "end": 10.278333
+  },
+  {
+   "type": "word",
+   "text": "head-on.",
+   "start": 10.290375,
+   "end": 10.699041
+  },
+  {
+   "type": "word",
+   "text": "Hit",
+   "start": 11.047583,
+   "end": 11.215833
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 11.227875,
+   "end": 11.312
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 11.324041,
+   "end": 11.408166
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 11.420208,
+   "end": 11.624541
+  },
+  {
+   "type": "word",
+   "text": "than",
+   "start": 11.636541,
+   "end": 11.756749
+  },
+  {
+   "type": "word",
+   "text": "forty-two",
+   "start": 11.76875,
+   "end": 12.261541000000001
+  },
+  {
+   "type": "word",
+   "text": "degrees,",
+   "start": 12.273541,
+   "end": 12.898541
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 13.078833,
+   "end": 13.174999
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 13.187,
+   "end": 13.319208
+  },
+  {
+   "type": "word",
+   "text": "trapped.",
+   "start": 13.33125,
+   "end": 13.727875000000001
+  },
+  {
+   "type": "word",
+   "text": "That's",
+   "start": 14.076458,
+   "end": 14.316833
+  },
+  {
+   "type": "word",
+   "text": "total",
+   "start": 14.328833,
+   "end": 14.653333
+  },
+  {
+   "type": "word",
+   "text": "internal",
+   "start": 14.665375,
+   "end": 15.098082999999999
+  },
+  {
+   "type": "word",
+   "text": "reflection.",
+   "start": 15.110083,
+   "end": 15.674999
+  },
+  {
+   "type": "word",
+   "text": "But",
+   "start": 16.023541,
+   "end": 16.203832000000002
+  },
+  {
+   "type": "word",
+   "text": "bend",
+   "start": 16.227875,
+   "end": 16.372125
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 16.384125,
+   "end": 16.444208
+  },
+  {
+   "type": "word",
+   "text": "rod",
+   "start": 16.45625,
+   "end": 16.708666
+  },
+  {
+   "type": "word",
+   "text": "too",
+   "start": 16.720666,
+   "end": 16.912957000000002
+  },
+  {
+   "type": "word",
+   "text": "tightly,",
+   "start": 16.925,
+   "end": 17.417791
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 17.574041,
+   "end": 17.670207
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 17.682208,
+   "end": 17.778374
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 17.790375,
+   "end": 17.994708
+  },
+  {
+   "type": "word",
+   "text": "hits",
+   "start": 18.00675,
+   "end": 18.187041
+  },
+  {
+   "type": "word",
+   "text": "too",
+   "start": 18.199041,
+   "end": 18.379332
+  },
+  {
+   "type": "word",
+   "text": "steeply.",
+   "start": 18.391333,
+   "end": 18.872083
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 19.220666,
+   "end": 19.412957000000002
+  },
+  {
+   "type": "word",
+   "text": "leaks",
+   "start": 19.425,
+   "end": 19.653375
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 19.665375,
+   "end": 19.917791
+  },
+  {
+   "type": "word",
+   "text": "That's",
+   "start": 20.266333,
+   "end": 20.518749
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 20.53075,
+   "end": 20.687
+  },
+  {
+   "type": "word",
+   "text": "fibre-optic",
+   "start": 20.699041,
+   "end": 21.336041
+  },
+  {
+   "type": "word",
+   "text": "cables",
+   "start": 21.348083,
+   "end": 21.780791
+  },
+  {
+   "type": "word",
+   "text": "carry",
+   "start": 21.792791,
+   "end": 22.129332
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 22.141333,
+   "end": 22.237499
+  },
+  {
+   "type": "word",
+   "text": "internet",
+   "start": 22.2495,
+   "end": 22.682208000000003
+  },
+  {
+   "type": "word",
+   "text": "under",
+   "start": 22.69425,
+   "end": 22.898583
+  },
+  {
+   "type": "word",
+   "text": "oceans.",
+   "start": 22.910583,
+   "end": 23.367333
+  },
+  {
+   "type": "word",
+   "text": "After",
+   "start": 23.715875,
+   "end": 24.088458
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 24.1005,
+   "end": 24.1365409
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 24.148541,
+   "end": 24.497082000000002
+  },
+  {
+   "type": "word",
+   "text": "kilometres,",
+   "start": 24.509125,
+   "end": 25.20625
+  },
+  {
+   "type": "word",
+   "text": "over",
+   "start": 25.422583,
+   "end": 25.650958
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 25.663,
+   "end": 25.81925
+  },
+  {
+   "type": "word",
+   "text": "percent",
+   "start": 25.83125,
+   "end": 26.14375
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 26.15575,
+   "end": 26.215833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 26.227875,
+   "end": 26.312
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 26.324041,
+   "end": 26.576457
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 26.588458,
+   "end": 26.660583
+  },
+  {
+   "type": "word",
+   "text": "still",
+   "start": 26.672583,
+   "end": 26.900958
+  },
+  {
+   "type": "word",
+   "text": "there.",
+   "start": 26.913,
+   "end": 27.2135
+  }
+ ]
+}
