@@ -564,3 +564,8 @@ PART 1/6 DONE: frames 0–1499 rendered (99.1 min, 3.97 s/frame, Cycles 960×540
 QC evidence: ffprobe 1920x1080, h264 yuv420p, 60/1 fps, 3600 frames, 60.0 s, AAC; loudness -14.7 LUFS, peak -4.2 dBFS; stills checked at 1/10/17/37/44/50/55.5/58.5 s; end card re-composited with a dark panel for readability.
 Render: Blender 5.3.1 Cycles CPU (2 cores), 960x540 internal, 6 spp + OIDN, upscaled to 1920x1080 (Lanczos); native 60 fps, no interpolation. 3600 frames 20 Dec 18:43 → 21 Dec 02:54 (≈7.5 h wall clock incl. two session interruptions, resumed from saved frames); ≈7.5 s/frame average (macro/glass up to 12 s). Instagram: not posted (16:9 long video; IG gets separate Reels per V3.8). Cost €0.
 QA self-score 91/100 (accuracy 24/25, 3D/material/light 22/25 — upscaled from 960x540, glass plate faint; hook/story 18/20; motion/camera 14/15; voice 9/10; export 4/5 — 24 MB). 0 critical errors.
+
+## Monitor 2026-12-21 04:12 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 20 Dec 02:00 → 22 Dec 17:30: 12 posts, 9 PUBLISHED (all 20 Dec, URLs in the entries above), 3 pending, 0 ERROR, 0 drafts; IG, YT and TikTok still connected. No publications since 02:10.
+Pending (all auto-publish, not draft): 21 Dec 11:00 YT video "3 Machines" (id 477734110) · 21 Dec 17:00 YT gyroscope (id 477581005) · 21 Dec 17:00 IG total internal reflection (id 477695707).
+EMPTY SLOTS (next 36 h, nothing in Metricool yet): 21 Dec 09:00 YT Short · 21 Dec 09:00 IG Reel (both < 5 h away) · 22 Dec 09:00 YT Short · 22 Dec 09:00 IG Reel. Just outside the window and also empty: 22 Dec 17:00 YT + IG. Long video 24 Dec 11:00 is outside the window (part 1/6 rendered). Creation tasks fill them; monitor made no video.
