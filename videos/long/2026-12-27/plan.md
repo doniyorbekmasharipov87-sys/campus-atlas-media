@@ -1,0 +1,55 @@
+# CAE-L-20261227-RESONANCE — "CAN ONE PERSON SHAKE A 40-TONNE BRIDGE?" (resonance and damping)
+
+**Slot:** YouTube @campusatlaseurope, **2026-12-27 11:00 Europe/Helsinki**, regular video, public, madeForKids false, AI content yes.
+**Format:** 144.0 s · 1920×1080 · native 60 fps (8640 frames) · voice en-US-AndrewNeural (free Edge TTS, −14 %) · 0 % music · natural SFX · −14 LUFS.
+**Brief:** CHATGPT_ALOQA, Gemini 21 Dec 07:48 "CAE-L-20261227-RESONANCE". Changed by Claude: Gemini's title "Why Small Pushes Can Break Steel Bridges" is not used — our numbers show uncomfortable shaking, not failure, and the famous Tacoma case is flutter, not simple resonance. Generic k = 100 N/m example replaced by a footbridge with sourced load and damping values. Topic checked against POSTED.md: no resonance/bridge-vibration video before (18 Dec Paper Bridge = stiffness, 16 Dec pendulum wave = periods). NOTE for Shorts tasks: Gemini also lists "Resonance" for YT 28.12 09:00 → pick another topic there.
+**Status:** PLANNED — numbers, narration, voice and word timings done (21 Dec 08:10). Scene file NOT built yet. Start only when 24.12 is finished and scheduled (or when no 24.12 part is free).
+
+## Model and verified numbers (python, 21 Dec 07:53; closed form + 60 s time integration agree)
+Simply supported steel footbridge, L = 30 m, total mass 40 t (uniform) → first mode φ = sin(πx/L), modal mass m = 40/2 = 20 t. One person steps on the spot at midspan; force = first harmonic of the step, F(t) = F₀ sin(2πft).
+| Quantity | Value |
+|---|---|
+| f₀ | 2.00 Hz (chosen; inside the critical vertical range 1.25–2.3 Hz of the HiVoSS guideline) |
+| k = m(2πf₀)² | 3.158 MN/m (EI = 1.75·10⁹ N·m² for this span and mass — plausible for twin steel girders) |
+| F₀ | 280 N (HiVoSS Table 4-7, vertical, one pedestrian) |
+| static sag F₀/k | 0.0887 mm |
+| ζ | 0.5 % (HiVoSS steel: average 0.40 %, minimum 0.20 % → rounded, conservative) ; with damper 5 % |
+| D(r) = 1/√((1−r²)² + (2ζr)²) | f = 1 Hz: 1.333 → 0.118 mm · f = 3 Hz: 0.800 → 0.071 mm · f = 2 Hz: 1/(2ζ) = **100** → **8.87 mm** |
+| peak acceleration at resonance | ω²A = 1.40 m/s² (HiVoSS CL3 "minimum comfort" 1.0–2.5; damped: 0.14 m/s², CL1) |
+| build-up | A(t) = A∞(1 − e^(−ζω₀t)), τ = 1/(ζω₀) = 15.9 s ≈ 32 steps; 63.2 % at τ; 6.34 mm at 20 s, 8.15 at 40 s |
+| with damper ζ = 5 % | D = 10 → 0.887 mm, τ = 1.6 s |
+| energy | at resonance F is in phase with velocity: W per cycle = πF₀A; loss per cycle = 2πζkA² → equal at A = F₀/(2ζk) ✓ |
+Honesty labels: "Deflection exaggerated ×N" always on when shown enlarged (suggest ×120: 8.87 mm → 1.06 m on a 30 m deck; one common N for all three bridges — off-resonance motion then really looks tiny); "slow motion" / "time compressed" labels on the build-up; "one-mode model: damping values assumed, not measured"; no "FEA/experiment" wording.
+Facts to cite: Millennium Bridge (London, reopened 2002): 37 viscous dampers (plus tuned mass dampers), lateral sway caused by walking = synchronised lateral excitation, not our vertical case → say "sideways sway" only. Tacoma Narrows 1940: torsional flutter (self-excited), not simple resonance.
+Sources: HiVoSS Footbridge Guidelines EN03 https://www.stahlbau.stb.rwth-aachen.de/projekte/2007/HIVOSS/docs/Footbridge_Guidelines_EN03.pdf · OpenStax University Physics Vol. 1 §15.6 Forced Oscillations · Univ. Manchester structural concepts (Millennium Bridge, 37 viscous dampers) https://epsassets.manchester.ac.uk/structural-concepts/Dynamics/damping/damping_pra3.php · APS News Nov 2016 (Tacoma Narrows, flutter) https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge
+
+## Files
+`narration.json` (10 sections, 259 words) · `voice/make_voice.py`, `voice/sec_*.mp3`, `voice/sections.json`, `voice/w.json` (same format as 24.12: starts, words[sec,text,start,end], total 144) · `voice/voice.mp3` (assembled 144 s).
+
+## Storyboard (global time; key words from w.json)
+| Time | Shot (label) | Content |
+|---|---|---|
+| 0–11.8 | MACRO → 3/4 ORBIT | chrome foot-pad actuator taps the deck in rhythm (person = simple titanium mannequin legs or pad, no cartoon), deck already swinging; title "CAN ONE PERSON SHAKE A 40-TONNE BRIDGE?" |
+| 11.8–27.3 | SIDE VIEW · CUTAWAY | deck morphs to mass block on a chrome coil spring beside it (m, k); slow push → 0.0887 mm readout; F₀ = 280 N arrow |
+| 27.3–39.3 | FRONT / 360° | free ring-down after one tap; glass ruler; f₀ = (1/2π)√(k/m) = 2.00 Hz; cycle counter |
+| 39.3–55.3 | TOP → SIDE, three bridges | 1 Hz, 3 Hz, 2 Hz lanes light up in turn, same exaggeration; live true-value readouts; physical response curve (glass ribbon D(f)) rises behind |
+| 55.3–66.8 | MACRO · SLOW MOTION ×1/8 | force arrow and velocity arrow at midspan always point the same way; energy bar +πF₀A per step |
+| 66.8–88.3 | 3/4 ORBIT · TIME ×k | envelope A(t) as emerald ribbon, 63 % mark at 15.9 s, gain vs loss bars meet at 8.87 mm |
+| 88.3–105.3 | CUTAWAY + EXPLODED VIEW | viscous damper: piston, orifices, oil streaks, reassembly under the deck; D 100 → 10; motion drops to 0.887 mm |
+| 105.3–120.3 | TOP / END VIEW | twisting deck model in a wind stream (streamlines), label "FLUTTER — self-excited"; schematic, torsion exaggerated |
+| 120.3–131 | 360° ORBIT | bridge quiet again; title "RIGHT RHYTHM. LITTLE DAMPING." |
+| 131–144 | END CARD | like / subscribe / support + sources |
+
+## 6-part breakdown and progress (1440 frames each)
+| Part | Frames | Time (s) | Status | Render | File |
+|---|---|---|---|---|---|
+| 1 | 0–1439 | 0–23.983 | TODO | | parts/part1.mp4 |
+| 2 | 1440–2879 | 24–47.983 | TODO | | parts/part2.mp4 |
+| 3 | 2880–4319 | 48–71.983 | TODO | | parts/part3.mp4 |
+| 4 | 4320–5759 | 72–95.983 | TODO | | parts/part4.mp4 |
+| 5 | 5760–7199 | 96–119.983 | TODO | | parts/part5.mp4 |
+| 6 | 7200–8639 | 120–143.983 | TODO + audio mix, end card, concat, QA, schedule | | parts/part6.mp4 |
+
+Render size: decide before part 1 from REFERENCES.md run 4 (native 1080p with light tree off ≈ 11 s/frame vs 960×540 ≈ 4 s/frame); one setting for the whole film.
+Reuse: studio/r3d/realkit.py, 24.12 shaft.py (arrow, curved_arrow, disc, box, cyl, materials, anchors) and composite.py (labels, formula panel, captions, tags, notes, audio).
+Overlay lessons from 24.12: the font has no "∝" glyph; keep objects left of x = 1270 px while the formula panel is on; tags must stay above y = 950 px (captions); notes on a dark pill.
