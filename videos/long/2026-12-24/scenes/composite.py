@@ -172,9 +172,9 @@ def overlay(f):
             p = anchor(f, nm)
             if p and t >= t0: tag(d, p, txt, col, 28)
     if S.T_LIM - 0.3 <= t < S.T_THIN - 0.6:
-        for nm, txt, col in (("end_s", "Ø 24 mm", CY), ("end_h", "Ø 40 mm", (190, 140, 255))):
-            p = anchor(f, nm)
-            if p: tag(d, p, txt, col, 30)
+        for nm, txt, col, t0 in (("end_s", "Ø 24 mm", CY, T("limits", "twenty-four") - 0.3), ("end_h", "Ø 40 mm", (190, 140, 255), T("limits", "forty") - 0.3)):
+            p = anchor(f, nm)                              # each tag appears together with its diameter arrow, not during the camera move
+            if p and t >= t0: tag(d, p, txt, col, 30)
     if S.T_THIN + 0.2 <= t < 118.0:
         p = anchor(f, "wall_h")
         if p: tag(d, p, "wall t = 4 mm", EM, 28)

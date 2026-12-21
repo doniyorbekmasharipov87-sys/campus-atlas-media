@@ -36,3 +36,15 @@
 ## Part 6 (frames 7500–8999) — DONE 21 Dec 14:24
 - Render: 1500 frames, 117 min wall, 4.7 s/frame, same settings, **upscaled**; €0. ffprobe h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14 · 43.5 MB; no jumps; the slow orbit end (last frames ease out) has 1 near-identical frame pair, real render, not a duplicate.
 - Title readable on the dark band, captions 126–128 s and CTA synced, end card with source ✓.
+
+## Part 5 (frames 6000–7499) — DONE 21 Dec 16:03 (re-composited 16:12)
+- Render: 1500 frames, 221 min wall, 8.8 s/frame (slower server, plus 27.12 scene tests on the same CPU until 13:01), same settings, **upscaled**; €0. ffprobe h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14.
+- Seams 4→5 and 5→6: frame difference like the neighbouring frames (0.68 vs 0.4; 2.21 vs 2.2) ✓. 0 duplicate frames. Largest changes = the two fast camera moves at 104.7 s and 113.4 s.
+- Fixed: Ø 24 / Ø 40 tags showed during the camera move (104.3–107 s) over the wrong part → each tag now appears with its diameter arrow.
+
+## FINAL FILE — CAN_EMPTY_BE_STIFFER.mp4 — 21 Dec 16:30
+- ffprobe, all frames counted: h264 1920×1080 yuv420p 60/1, **9000 frames, 150.000 s**, AAC 48 kHz stereo, 94.7 MB (two-pass 4.85 Mbit/s).
+- Loudness −14.2 LUFS, peak −1.4 dBFS, LRA 5.7. No black section ≥ 0.2 s, no frozen section ≥ 0.5 s. Voice track vs final mix: 0 ms offset at 10, 60, 115, 140 s.
+- 28 stills over the full length checked: labels, ×20 / TRUE SCALE tags, formulas, captions, title, end card.
+- **Score (self-scored): 92/100, 0 critical errors** — accuracy 24/25 · 3D/material/light 22/25 (960×540 upscaled) · hook/story 18/20 · motion/camera 14/15 · voice/English 9/10 (timing checked, not listened to) · export 5/5.
+- Not checked: real-time playback by a person. Minor: formula panel covers part of the shafts at 12–14 s.
