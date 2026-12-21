@@ -80,7 +80,35 @@ Goal: more machines for Blender Cycles, same quality (no lower resolution/sample
 - Manager + workers "running on your own hardware"; workers need **shared storage** (file-sync tools like Drive/Dropbox/Syncthing not supported); designed for a LAN (manager at e.g. 192.168.0.1:8080).
 - Our cloud sessions are isolated, short-lived and cannot accept inbound connections → Flamenco does not fit the current setup. Only useful if the owner has his own PCs on one network (question below). Source: https://flamenco.blender.org/faq/ · https://flamenco.blender.org/usage/shared-storage/
 
-### Next runs (rotate)
+### Run 2 — 21 Dec 2026 03:40 Helsinki (T-CL-1221-RC2: benchmark + official SheepIt rules)
+**Native 1080p benchmark (measured, 2-core CPU session, nothing else rendering).** Same shaft.py scene, 6 spp + OIDN, same 20 frames (1500…8625, every 375th):
+| Internal size | mean s/frame | median | min–max | 1500 frames (1 part) | 9000 frames |
+|---|---|---|---|---|---|
+| 960×540 | 3.50 | 3.38 | 2.61–4.88 | 1.46 h | 8.7 h |
+| 1920×1080 native | 13.59 | 13.46 | 10.75–19.5 | 5.66 h | 34.0 h |
+(Hours = mean × frames, extrapolated from 20 frames.) Native costs 3.9×. Upscaled vs native SSIM ≈ 0.95–0.96 on 5 frames; by eye native has cleaner thin edges and grid lines, shading is the same.
+→ Native 1080p fits the existing builder pace on paper: 5.7 h per part, runs 12 h apart, no new tasks. NOT proven: that one session stays alive ~6 h (THREE MACHINES needed ~8 h with 2 interruptions). Resumable frames + committing sub-segments (e.g. 500 frames ≈ 1.9 h) would limit the loss.
+→ Proposal: 24.12 SHAFT stays 960×540 upscaled for all 6 parts (part 1 is done; mixing would show a sharpness jump at 25 s inside one shot) and is always described as "upscaled". 27.12 is native 1080p from part 1.
+
+**SheepIt — official sources read (site FAQ, terms of use, upload-page text and Blender list, 21 Dec 03:45).** Corrects/confirms Option B:
+- Blender **5.3.1 is supported** (Windows/Linux/macOS) → our version matches.
+- Project scripts are disabled: Python-expression drivers and text blocks do not run. shaft.py sets every frame from Python → we would have to bake all motion (camera, twist, arrows, visibility, material values) to keyframes in a .blend first. Not built.
+- Max 2 048 MB per project, max 3 projects rendering at once, animations only, tile size is overwritten.
+- Points: ordering costs 10 per reference-CPU minute (180 GPU); rendering for others earns 38 (684 GPU). Too negative a balance soft-pauses the project.
+- Splits: "layers" mode renders 1/n samples with different seeds and blends them. With only 6 spp + OIDN the result could differ from ours → one test shot needed before any real use.
+- **The render client may only run on computers you own or are authorised to use** (terms) → do NOT run it in our cloud sessions to earn points. Points would have to come from the owner's own PC. Multiple accounts are forbidden.
+- Copyright stays with us. The FAQ/terms do not promise project confidentiality → treat uploads as public.
+- Verdict: technically possible, but needs an owner account, a baking step and a queue of unknown length. Backup option, not for a fixed deadline.
+
+**GitHub Actions — rejected.** GitHub's terms forbid hosted runners for activity unrelated to producing/testing/deploying the repository's software project; bulk video rendering is at best a grey zone and could put the account at risk.
+
+**Repo size warning.** `.git` is 563 MB (the repo is public). One 25 s part is 61 MB → ~370 MB per long video → ~3.7 GB/month at 10 videos. Proposal (not done): commit parts at a higher CRF, or keep them on a temporary branch and only the final MP4 on main.
+
+Sources: https://www.sheepit-renderfarm.com/faq · https://www.sheepit-renderfarm.com/termsofuse · https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features
+
+**Next:** (a) measure how long one scheduled session really survives, from start/end times in plan.md; (b) time 1440×810 as a middle option; (c) try speed-ups that keep quality at native size (light tree, adaptive threshold, persistent data) with SSIM against the reference.
+
+### Next runs (rotate) — list from run 1; items 1, 2 and the Actions part of 4 were done in run 2 above
 1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
 2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
 3. Check scheduled-session max wall time and the git size of one 25 s CRF 14 part.
