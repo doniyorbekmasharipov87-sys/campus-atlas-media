@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "In",
+   "start": 0.1,
+   "end": 0.254875
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.265916,
+   "end": 0.32120699999999996
+  },
+  {
+   "type": "word",
+   "text": "turn,",
+   "start": 0.332291,
+   "end": 0.6530819999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.819041,
+   "end": 0.907541
+  },
+  {
+   "type": "word",
+   "text": "small",
+   "start": 0.918583,
+   "end": 1.217249
+  },
+  {
+   "type": "word",
+   "text": "gears",
+   "start": 1.228333,
+   "end": 1.5048739999999998
+  },
+  {
+   "type": "word",
+   "text": "roll:",
+   "start": 1.515916,
+   "end": 1.7592910000000002
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.002666,
+   "end": 2.124332
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 2.135416,
+   "end": 2.2681660000000003
+  },
+  {
+   "type": "word",
+   "text": "slows",
+   "start": 2.279208,
+   "end": 2.633208
+  },
+  {
+   "type": "word",
+   "text": "down,",
+   "start": 2.64425,
+   "end": 2.920791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.042458,
+   "end": 3.1309579999999997
+  },
+  {
+   "type": "word",
+   "text": "other",
+   "start": 3.142041,
+   "end": 3.374332
+  },
+  {
+   "type": "word",
+   "text": "gains",
+   "start": 3.385416,
+   "end": 3.6177070000000002
+  },
+  {
+   "type": "word",
+   "text": "exactly",
+   "start": 3.62875,
+   "end": 4.115458
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 4.126541,
+   "end": 4.226082
+  },
+  {
+   "type": "word",
+   "text": "much.",
+   "start": 4.237166,
+   "end": 4.635416
+  }
+ ]
+}

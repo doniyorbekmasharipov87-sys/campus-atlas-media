@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "In",
+   "start": 0.1,
+   "end": 0.254875
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.265916,
+   "end": 0.310166
+  },
+  {
+   "type": "word",
+   "text": "turn,",
+   "start": 0.32125,
+   "end": 0.6199159999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.741583,
+   "end": 0.818999
+  },
+  {
+   "type": "word",
+   "text": "outer",
+   "start": 0.830083,
+   "end": 1.095583
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.106625,
+   "end": 1.250416
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 1.2615,
+   "end": 1.39425
+  },
+  {
+   "type": "word",
+   "text": "farther",
+   "start": 1.405291,
+   "end": 1.7260820000000001
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 1.737166,
+   "end": 1.803541
+  },
+  {
+   "type": "word",
+   "text": "go.",
+   "start": 1.814583,
+   "end": 2.091124
+  }
+ ]
+}

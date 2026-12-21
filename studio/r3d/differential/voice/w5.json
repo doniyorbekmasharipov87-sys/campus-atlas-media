@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.310166
+  },
+  {
+   "type": "word",
+   "text": "stop",
+   "start": 0.32125,
+   "end": 0.58675
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.597791,
+   "end": 0.741582
+  },
+  {
+   "type": "word",
+   "text": "wheel,",
+   "start": 0.752666,
+   "end": 1.007082
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.2615,
+   "end": 1.30575
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.316833,
+   "end": 1.405333
+  },
+  {
+   "type": "word",
+   "text": "other",
+   "start": 1.416375,
+   "end": 1.604416
+  },
+  {
+   "type": "word",
+   "text": "spins",
+   "start": 1.6155,
+   "end": 1.903125
+  },
+  {
+   "type": "word",
+   "text": "twice",
+   "start": 1.914166,
+   "end": 2.234957
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 2.246,
+   "end": 2.345541
+  },
+  {
+   "type": "word",
+   "text": "fast!",
+   "start": 2.356625,
+   "end": 2.7990830000000004
+  }
+ ]
+}
