@@ -42,7 +42,7 @@
 - Seams 4→5 and 5→6: frame difference like the neighbouring frames (0.68 vs 0.4; 2.21 vs 2.2) ✓. 0 duplicate frames. Largest changes = the two fast camera moves at 104.7 s and 113.4 s.
 - Fixed: Ø 24 / Ø 40 tags showed during the camera move (104.3–107 s) over the wrong part → each tag now appears with its diameter arrow.
 
-## FINAL FILE — CAN_EMPTY_BE_STIFFER.mp4 — 21 Dec 16:30
+## FINAL FILE — CAN_EMPTY_BE_STIFFER.mp4 — 21 Dec 16:24
 - ffprobe, all frames counted: h264 1920×1080 yuv420p 60/1, **9000 frames, 150.000 s**, AAC 48 kHz stereo, 94.7 MB (two-pass 4.85 Mbit/s).
 - Loudness −14.2 LUFS, peak −1.4 dBFS, LRA 5.7. No black section ≥ 0.2 s, no frozen section ≥ 0.5 s. Voice track vs final mix: 0 ms offset at 10, 60, 115, 140 s.
 - 28 stills over the full length checked: labels, ×20 / TRUE SCALE tags, formulas, captions, title, end card.
