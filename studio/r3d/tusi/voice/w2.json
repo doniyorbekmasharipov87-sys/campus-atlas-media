@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.36787499999999995
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 0.379,
+   "end": 0.579875
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 0.591083,
+   "end": 0.858958
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 0.870083,
+   "end": 0.948208
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 0.959375,
+   "end": 1.082125
+  },
+  {
+   "type": "word",
+   "text": "rim",
+   "start": 1.093291,
+   "end": 1.249541
+  },
+  {
+   "type": "word",
+   "text": "runs",
+   "start": 1.260708,
+   "end": 1.428124
+  },
+  {
+   "type": "word",
+   "text": "straight.",
+   "start": 1.439291,
+   "end": 1.785291
+  }
+ ]
+}

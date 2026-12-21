@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Around",
+   "start": 0.1,
+   "end": 0.457125
+  },
+  {
+   "type": "word",
+   "text": "eighteen",
+   "start": 0.53525,
+   "end": 0.959375
+  },
+  {
+   "type": "word",
+   "text": "oh",
+   "start": 0.970541,
+   "end": 1.0486659999999999
+  },
+  {
+   "type": "word",
+   "text": "five,",
+   "start": 1.059833,
+   "end": 1.383499
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.673666,
+   "end": 1.684832
+  },
+  {
+   "type": "word",
+   "text": "real",
+   "start": 1.696,
+   "end": 1.9527079999999999
+  },
+  {
+   "type": "word",
+   "text": "steam",
+   "start": 1.963833,
+   "end": 2.209374
+  },
+  {
+   "type": "word",
+   "text": "engine",
+   "start": 2.220541,
+   "end": 2.432582
+  },
+  {
+   "type": "word",
+   "text": "ran",
+   "start": 2.44375,
+   "end": 2.6223330000000002
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 2.6335,
+   "end": 2.75625
+  },
+  {
+   "type": "word",
+   "text": "this.",
+   "start": 2.767416,
+   "end": 3.046416
+  }
+ ]
+}
