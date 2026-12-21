@@ -531,3 +531,18 @@ Older: gift wrap 20 Dec 09:53 (~30 h) 1 064 · 17.1 s · 41.9 % · 934 · 18 · 
 ~69 h: IG snowflake, 18 Dec 18:52 156 · 9.7 s · 41.0 % · 141 · 4 · 0 · 3. Near-age comparison: Paper Bridge at ~73 h 133 · 6.1 s · 39.2 % · 125; rope around the Earth at ~72.5 h 679 · 16.2 s · 35.9 % · 547.
 Reading: gingerbread is the only reel that moved, so the cache was refreshed for at least that one; the others look flat, but a stale cache cannot be excluded. Small sample → no new rule. Next: the 17:00 gyroscope (YT) and total-internal-reflection (IG) posts at ~2 h.
 YT channel: 7 subscribers (20 Dec); 19–20 Dec daily views N/A. Subscribers gained per post: N/A. Retention %: N/A.
+
+## 2026-12-21 18:12 — monitor
+Sources: IG from Windsor.ai (no cache age reported; it already includes the 17:10 reel, so the read is fresh at least for that one); YT from Metricool, whose per-video rows still end at 17 Dec 21:21 → 18–21 Dec YT videos N/A.
+Format: views · avg watch · skip · reach · likes · shares · saves.
+~2 h (in fact ~1 h): IG total internal reflection, realistic 3D, live 17:10: 321 · 10.3 s · 12.2 % · 100 · 6 · 0 · 1. YT gyroscope 17:00 (~1.2 h): N/A. Same-age comparison: N/A (no earlier reel was read successfully at 1–2 h; the youngest is cocoa at ~5 h: 900 · 15.4 s · 24.0 % · 670).
+~24 h, IG 20 Dec reels (change in views vs the 16:12 read):
+- 18:08 gingerbread (~24 h) 1 182 · 12.0 s · 39.5 % · 1 056 · 13 · 0 · 2 (+4)
+- 18:09 external "99% accurate" (~24 h) 169 · 9.7 s · 45.1 % · 130 · 3 · 0 · 1 (+14)
+- 19:23 slinky, realistic 3D (~23 h) 138 · 9.0 s · 35.8 % · 122 · 3 · 0 · 2 (0)
+- 21:12 cocoa mugs (~21 h) 1 155 · 15.5 s · 29.5 % · 1 024 · 9 · 7 · 1 (0)
+~24 h comparison with cookie tins (19 Dec, at ~24 h 1 422 · 15.0 s · 31.6 % · 1 127 · 1 save): gingerbread −17 % views, slinky −90 %. YT 20 Dec 18:01 tautochrone (~24 h): N/A.
+~72 h: IG snowflake, 18 Dec 18:52 (~71 h) 156 · 9.7 s · 41.0 % · 141 · 4 · 0 · 3. Same-age comparison: Paper Bridge at ~71 h 133 · 6.1 s · 39.2 % · 125; rope around the Earth at ~72.5 h 679 · 16.2 s · 35.9 % · 547. YT 18 Dec 17:35 slot (~72.5 h): N/A.
+7 d: none (oldest post 15 Dec 23:20, ~5.8 d).
+Reading: the total-internal-reflection reel passed the slinky's ~23 h views in its first hour, and its 12.2 % skip rate is the lowest in the log. Caution: only 100 accounts reached, 3.2 views per account (repeat views; who they come from is unknown), and skip rates can rise with reach (cocoa: 24.0 % at ~5 h → 29.5 %). n = 1 → no new rule; re-read at ~24 h tomorrow evening.
+YT channel: 7 subscribers (20 Dec); 19–21 Dec daily views N/A. Subscribers / follows gained per post: N/A. Retention %: N/A.
