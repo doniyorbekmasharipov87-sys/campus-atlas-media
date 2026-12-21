@@ -55,7 +55,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
 | 1a | 0–911 | 0–15.183 | **DONE** 18:41 (21 Dec, 07:40 run) | native 1080p · 1440 fr first pass 4.13 h · 10.3 s/frame | parts/part1_0_911.mp4 |
-| 1b | 912–1439 | 15.2–23.983 | **IN_PROGRESS** since 18:41 (07:40 run, done ≈ 20:20): first pass was a frozen picture 17.0–20.3 s, camera now keeps drifting 15.2–22.7 s, 450 frames re-rendered | | parts/part1_912_1439.mp4 |
+| 1b | 912–1439 | 15.2–23.983 | **DONE** 19:55 (07:40 run) | 450 frames re-rendered, 73 min, 9.3 s/frame (first pass froze 17.0–20.3 s; camera now drifts) | parts/part1_912_1439.mp4 |
 | 2a | 1440–2159 | 24–35.983 | **IN_PROGRESS** since 18:23 (21 Dec, 18:13 run; slow server ≈ 26 s/frame, done ≈ 23:40) | | parts/part2_1440_2159.mp4 (240-frame pieces first) |
 | 2b | 2160–2879 | 36–47.983 | TODO — free, take this next (`./render_part.sh 2160 2879`, `composite.py part 2 2160 2879`) | | parts/part2_2160_2879.mp4 |
 | 3 | 2880–4319 | 48–71.983 | TODO | | parts/part3.mp4 |
