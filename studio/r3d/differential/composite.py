@@ -22,11 +22,12 @@ LABELS = [(0, A_, "ROLLING CHASSIS · SLOW MOTION ×0.5"), (A_, B_, "TOP VIEW ·
           (D_, E_, "IN A TURN · CAMERA RIDES WITH THE CAGE"), (E_, F_, "TEST BENCH · SLOW MOTION ×0.2")]
 def fade(t, a, b, q=0.15): return 0.0 if t < a or t > b else max(0.0, min(1.0, (t - a) / q if a > 0 else 1.0, (b - t) / q))
 def ctext(d, y, parts, f, a=1.0, stroke=True, cx=540):
+    if a <= 0.004: return
     x = cx - sum(d.textlength(s, font=f) for s, _ in parts) / 2
     for s, c in parts:
         d.text((x, y), s, font=f, fill=c[:3] + (int(255 * a),), stroke_width=max(2, f.size // 18) if stroke else 0, stroke_fill=(0, 0, 0, int(230 * a))); x += d.textlength(s, font=f)
 def cols(d, t, a, names=("inner wheel", "cage", "outer wheel"), y=304):
-    d.rounded_rectangle((60, y - 4, 1020, y + 172), 26, fill=(4, 4, 6, int(150 * a)))
+    d.rounded_rectangle((60, y - 4, 1020, y + 172), 26, fill=(4, 4, 6, int(195 * a)))
     for cx, n, v, c in zip((215, 540, 865), names, rpm(t), (CY, WH, EM)):
         ctext(d, y, [(n, GR)], fI(34), a, cx=cx); ctext(d, y + 38, [(f"{v:.0f}", c)], fB(84), a, cx=cx); ctext(d, y + 130, [("rpm", GR)], fI(28), a, cx=cx)
 def tag(d, i, key, txt, col, dx, dy, a):
@@ -58,9 +59,9 @@ def overlay(t):
     elif t < E_:
         cols(d, t, fade(t, D_, E_)); a = fade(t, D_ + .75, 13.3)
         if a > 0: tag(d, i, "spider2", "small gears", VI, -60, 90, a)
-        a = fade(t, 13.1, E_); ctext(d, 1252, [("90", CY), (" + ", WH), ("110", EM), (" = 2 × 100", WH)], fB(70), a); ctext(d, 1338, [("n(left) + n(right) = 2 · n(cage)", GR)], fI(34), a)
+        a = fade(t, 13.4, E_); d.rounded_rectangle((225, 1240, 855, 1392), 26, fill=(4, 4, 6, int(200 * a))) if a > 0 else None; ctext(d, 1252, [("90", CY), (" + ", WH), ("110", EM), (" = 2 × 100", WH)], fB(70), a); ctext(d, 1338, [("n(left) + n(right) = 2 · n(cage)", GR)], fI(34), a)
     elif t < F_:
-        cols(d, t, fade(t, E_, F_), ("held wheel" if t > T_STOP else "left wheel", "cage", "free wheel" if t > T_STOP else "right wheel")); a = fade(t, 17.05, F_); ctext(d, 1252, [("0", CY), (" + ", WH), ("200", EM), (" = 2 × 100", WH)], fB(70), a)
+        cols(d, t, fade(t, E_, F_), ("held wheel" if t > T_STOP else "left wheel", "cage", "free wheel" if t > T_STOP else "right wheel")); a = fade(t, 17.05, F_); d.rounded_rectangle((225, 1240, 855, 1342), 26, fill=(4, 4, 6, int(200 * a))) if a > 0 else None; ctext(d, 1252, [("0", CY), (" + ", WH), ("200", EM), (" = 2 × 100", WH)], fB(70), a)
     if t >= CTA:
         a = fade(t, CTA, 22.45, 0.3); pulse = 1 + 0.08 * math.sin((t - CTA) * 6)
         d.rounded_rectangle((150, 250, 930, 500), 40, fill=(8, 8, 10, int(215 * a)), outline=CY + (int(220 * a),), width=3)
@@ -99,7 +100,7 @@ def audio():
         f"[{n}:a]aresample=48000,volume=0.34[s];[v][s]amix=inputs=2:duration=first:normalize=0,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", f"{D}/mix.wav"], check=True); print("mix ok")
 def video(out):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W_}x{H_}", "-r", "60", "-i", "-", "-i", f"{D}/mix.wav", "-map", "0:v", "-map", "1:a",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709:out_range=tv",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709:out_range=tv",
         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(DUR), out], stdin=subprocess.PIPE)
     for i in range(NF): p.stdin.write(frame(i).tobytes())
     p.stdin.close(); p.wait(); print("done", out)
