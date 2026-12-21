@@ -445,3 +445,22 @@ Sample small (n≈10 IG reels, 0 YT per-video rows) → no new rule; the skip-ra
 2 h: YT 20 Dec 22:23 drop-race test (~1.8 h) → YT per-video metrics deprecated in Metricool → N/A (views, watch time, retention, likes, shares, subs gained). Same-age comparison: N/A.
 24 h: no post is ~24 h old (nearest: 20 Dec 09:52 IG gift wrap ~14 h). 72 h: none ~72 h old (17 Dec 21:20/21:25 read at 22:10 monitor). 7 d: none (log starts 16 Dec).
 IG 20 Dec reels (09:52, 18:01, 19:23 slinky, 21:12 cocoa): Metricool still returns 0 rows for 20 Dec (read ~00:15) → N/A, not zero. No new data → no new rule.
+
+## 2026-12-21 02:10 — monitor
+**Source fix: YouTube per-video data IS available in Metricool.** Only the YTVI* fields are deprecated; use YTVP02,05,17,06,07,08,09,11,12 (published in range) or the YTVV* equivalents. The earlier "YT per-video N/A" notes came from using the deprecated fields. Rows lag: read today they end at 17 Dec 21:21, so 18–20 Dec videos are still N/A. Subscribers gained per video: N/A (channel level only).
+Exact-age reads: no post is ~2 h, ~24 h, ~72 h or 7 d old now (nearest: YT 22:23 drop race ~3.8 h, IG 19 Dec 21:20 coin stacks ~29 h, IG/YT 17 Dec evening ~77 h). Below are first available reads with nominal ages; the platform data may be older than the read.
+IG 20 Dec reels (views · avg watch · skip · reach · likes · shares · saves):
+- 09:52 gift wrap (~16 h) 1 021 · 17.4 s · 41.5 % · 889 · 16 · 0 · 2
+- 18:01 gingerbread (~8 h) 246 · 12.1 s · 41.7 % · 204 · 3 · 0 · 1
+- 18:09 external "99% accurate" (~8 h) 150 · 10.3 s · 47.0 % · 116 · 3 · 0 · 1
+- 19:23 slinky, realistic 3D (~7 h) 137 · 9.1 s · 36.1 % · 121 · 3 · 0 · 2
+- 21:12 cocoa mugs (~5 h) 900 · 15.4 s · 24.0 % · 670 · 8 · 0 · 1 (lowest skip rate in the log)
+IG 19 Dec, same read: tins (~40 h) 1 424 · 14.9 s · 31.7 % · 2 saves; sticks (~31 h) 1 294 · 11.8 s · 31.2 % · 2 saves; coin stacks (~29 h) 171 · 9.8 s · 51.7 % · 2 saves.
+Closest same-age pair on IG: cocoa ~5 h 900 vs slinky ~7 h 137 (both 20 Dec evening).
+YT 15–17 Dec Shorts (views · avg view duration · likes · shares), 17 Dec set ~77–83 h old, but rows likely cover only to ~18 Dec:
+- 17 Dec: percent trap 970 · 12 s · 8 · 0 | xmas lights 884 · 10 s · 9 · 0 | rolling race 602 · 12 s · 5 · 0 | gears 556 · 10 s · 6 · 0 | steel strip 100 · 10 s · 1 · 0
+- 16 Dec: pendulum wave 1 116 · 6 s · 4 · 0 | cardioid 637 · 7 s · 9 · 0 | Möbius 567 · 7 s · 7 · 0 | Lorenz 179 · 9 s · 3 · 0 | A4 paper 160 · 7 s · 3 · 0 | find a number 100 · 9 s · 2 · 0 | skydive 94 · 7 s · 2 · 3
+- 15 Dec: parity bit 278 · 6 s · 4 · 0 | 99% accuracy 47 · 9 s · 3 · 1
+Similar-age group averages: 17 Dec (n=5) watch time 10–12 s vs 16 Dec (n=7) 6–9 s. Retention %: N/A (needs video length; not returned).
+YT channel: 7 subscribers on 20 Dec (5 on 19 Dec); daily views 18 Dec 6 270, 17 Dec 4 891, 16 Dec 1 092; 19–20 Dec daily views N/A.
+Reading: the first realistic-3D IG reel is at 137 views while an everyday-object question posted the same evening is at 900. n=1 and < 10 h, so no rule change; re-read at 24 h and 72 h.
