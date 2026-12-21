@@ -590,3 +590,9 @@ EMPTY SLOTS (next 36 h, nothing in Metricool): 21 Dec 09:00 YT Short + IG Reel (
 Scores (surprise · first frame · curiosity · 3D · science · originality · motion · SFX · rewatch · clarity): before 9·8·9·8·8·7·8·8·8·9 = 82; finished 9·8·9·8·9·7·8·8·8·9 = 83 → publish.
 QA (from the final MP4): ffprobe 1080x1920, H.264 yuv420p, 60 fps, 1800 frames, 30.000 s; −14.0 LUFS, peak −1.5 dBFS; no freeze or black segment; spoken numbers start within 0.08 s of each finished turn; stills checked every second. 100-point self-score 91 (accuracy 24/25, 3D 22/25 — upscaled from 540x960, hook/story 18/20, motion/camera 14/15, voice 9/10 — checked by timing only, not by ear, export 4/5), 0 critical errors.
 Render: 1800 frames, 6 spp + OIDN, about 2.5 h wall clock on 2 CPU cores incl. a full re-render of the unrolled-rim shot (first version overexposed and flat). Cost €0.
+
+## Monitor 2026-12-21 10:12 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 20 Dec 08:00 → 22 Dec 23:00: 13 posts, 9 PUBLISHED (all 20 Dec, URLs in the entries above), 4 pending, 0 ERROR, 0 drafts; IG, YT and TikTok still connected. No new publications since the 08:11 monitor.
+Pending (auto-publish, not draft): 21 Dec 11:00 YT video "3 Machines" (id 477734110) · 21 Dec 17:00 YT gyroscope (id 477581005) · 21 Dec 17:00 IG total internal reflection (id 477695707) · 22 Dec 10:12 YT coin rotation (id 478038110, counts as the 22 Dec 09:00 YT slot).
+MISSED: 21 Dec 09:00 YT Short + IG Reel — nothing was scheduled in Metricool, so nothing was published.
+EMPTY SLOTS (next 36 h): 22 Dec 09:00 IG Reel (hyperbolic slot, IN_PROGRESS in PLANNED.md) · 22 Dec 17:00 YT Short (car differential, IDEA only) · 22 Dec 17:00 IG Reel (square-hole drill, IDEA only). No long-video slot is empty in the window (next: 24 Dec 11:00). Creation tasks fill them; monitor made no video.
