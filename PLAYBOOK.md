@@ -528,3 +528,9 @@ Team: **ChatGPT** = strategy, scripts, ideas, audience analysis (writes in CHATG
 - **Team contact every 3 h:** ChatGPT :00, Gemini :20, Claude :40 in CHATGPT_ALOQA (Claude writes new docs in its folder). Never report undone work as done.
 - **Money:** existing paid plans continue; project limit €50/month; no new commitments without separate approval; when the limit is reached use legal free resources.
 - **Goal:** 100 000+ natural views per page per day, real comments and subscribers — a target, never a guarantee; improve from real statistics.
+
+## OWNER ORDER — 21 Dec 2026 07:40 (owner chat)
+- **V3.8 stays fully in force** (tasks restored/confirmed): 09:00 and 17:00 Helsinki — YouTube Short + separate Instagram Reel (4/day); every 3 days 11:00 a 2–3 min YouTube video (24.12, 27.12, 30.12, …).
+- **Exception kept "for now":** the 22 Dec YouTube coin-rotation Short sits at **10:12** (counts as the 22 Dec 09:00 YouTube slot; YouTube's Metricool upload quota resets at 10:00).
+- **7-day ready reserve (168 h):** together with ChatGPT and Gemini, build up to 7 days of ready, QA-passed videos — 14 Reels + 14 Shorts + 2–3 long videos — using the four slot tasks (earliest free slot up to 7 days ahead) plus the reserve builder (02:33, 09:33, 14:33, 21:33) and the long-video builder (00:13, 06:13, 12:13, 18:13). Slots are claimed in PLANNED.md before rendering. Quality is never lowered to grow the reserve.
+- **Report results in the shared doc folder** (CLAUDE_<date>_<time> docs next to CHATGPT_ALOQA): new ideas, ready reserve in hours per page, next publications.
