@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Even",
+   "start": 0.1,
+   "end": 0.361375
+  },
+  {
+   "type": "word",
+   "text": "Earth",
+   "start": 0.372708,
+   "end": 0.577249
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 0.588625,
+   "end": 0.759083
+  },
+  {
+   "type": "word",
+   "text": "it.",
+   "start": 0.770458,
+   "end": 0.895458
+  },
+  {
+   "type": "word",
+   "text": "Three",
+   "start": 1.220458,
+   "end": 1.481833
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 1.493166,
+   "end": 1.765874
+  },
+  {
+   "type": "word",
+   "text": "sixty-five",
+   "start": 1.777291,
+   "end": 2.4249989999999997
+  },
+  {
+   "type": "word",
+   "text": "days,",
+   "start": 2.436375,
+   "end": 2.856833
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 3.05,
+   "end": 3.186375
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 3.197708,
+   "end": 3.436333
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.447708,
+   "end": 3.731791
+  },
+  {
+   "type": "word",
+   "text": "sixty-six",
+   "start": 3.743166,
+   "end": 4.334082
+  },
+  {
+   "type": "word",
+   "text": "spins.",
+   "start": 4.345458,
+   "end": 4.822749
+  }
+ ]
+}

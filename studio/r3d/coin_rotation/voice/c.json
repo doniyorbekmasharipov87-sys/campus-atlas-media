@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "But",
+   "start": 0.1,
+   "end": 0.270458
+  },
+  {
+   "type": "word",
+   "text": "unroll",
+   "start": 0.281833,
+   "end": 0.611374
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.622708,
+   "end": 0.713624
+  },
+  {
+   "type": "word",
+   "text": "rim:",
+   "start": 0.725,
+   "end": 0.997708
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 1.315916,
+   "end": 1.418207
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 1.429541,
+   "end": 1.668166
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 1.679541,
+   "end": 1.929541
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 1.940916,
+   "end": 2.281832
+  },
+  {
+   "type": "word",
+   "text": "long.",
+   "start": 2.293166,
+   "end": 2.634082
+  }
+ ]
+}

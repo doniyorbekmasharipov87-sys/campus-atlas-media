@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "One",
+   "start": 0.1,
+   "end": 0.338625
+  },
+  {
+   "type": "word",
+   "text": "lap",
+   "start": 0.35,
+   "end": 0.531833
+  },
+  {
+   "type": "word",
+   "text": "around",
+   "start": 0.543166,
+   "end": 0.7704570000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.781833,
+   "end": 0.815916
+  },
+  {
+   "type": "word",
+   "text": "gear",
+   "start": 0.827291,
+   "end": 1.065916
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 1.077291,
+   "end": 1.281832
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 1.293166,
+   "end": 1.599999
+  },
+  {
+   "type": "word",
+   "text": "bigger.",
+   "start": 1.611375,
+   "end": 1.963666
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 2.288625,
+   "end": 2.447708
+  },
+  {
+   "type": "word",
+   "text": "many",
+   "start": 2.459083,
+   "end": 2.629541
+  },
+  {
+   "type": "word",
+   "text": "turns:",
+   "start": 2.640916,
+   "end": 3.084082
+  },
+  {
+   "type": "word",
+   "text": "three,",
+   "start": 3.390916,
+   "end": 3.7545409999999997
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 4.038625,
+   "end": 4.129541
+  },
+  {
+   "type": "word",
+   "text": "four?",
+   "start": 4.140916,
+   "end": 4.515916
+  }
+ ]
+}
