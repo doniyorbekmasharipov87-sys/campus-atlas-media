@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "One",
+   "start": 0.1,
+   "end": 0.32125000000000004
+  },
+  {
+   "type": "word",
+   "text": "engine",
+   "start": 0.332291,
+   "end": 0.531416
+  },
+  {
+   "type": "word",
+   "text": "drives",
+   "start": 0.542458,
+   "end": 0.830083
+  },
+  {
+   "type": "word",
+   "text": "both",
+   "start": 0.841166,
+   "end": 1.0955819999999998
+  },
+  {
+   "type": "word",
+   "text": "rear",
+   "start": 1.106625,
+   "end": 1.316791
+  },
+  {
+   "type": "word",
+   "text": "wheels.",
+   "start": 1.327875,
+   "end": 1.7150409999999998
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.030083,
+   "end": 2.262374
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.273458,
+   "end": 2.417249
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.428333,
+   "end": 2.538958
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.55,
+   "end": 2.704875
+  },
+  {
+   "type": "word",
+   "text": "spin",
+   "start": 2.715916,
+   "end": 2.915041
+  },
+  {
+   "type": "word",
+   "text": "faster?",
+   "start": 2.926125,
+   "end": 3.401791
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.254875
+  },
+  {
+   "type": "word",
+   "text": "secret",
+   "start": 0.265916,
+   "end": 0.586707
+  },
+  {
+   "type": "word",
+   "text": "hides",
+   "start": 0.597791,
+   "end": 0.863291
+  },
+  {
+   "type": "word",
+   "text": "inside",
+   "start": 0.874333,
+   "end": 1.250458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.2615,
+   "end": 1.3278750000000001
+  },
+  {
+   "type": "word",
+   "text": "axle:",
+   "start": 1.338958,
+   "end": 1.737208
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.024791,
+   "end": 2.0579569
+  },
+  {
+   "type": "word",
+   "text": "differential.",
+   "start": 2.069041,
+   "end": 2.622124
+  }
+ ]
+}
