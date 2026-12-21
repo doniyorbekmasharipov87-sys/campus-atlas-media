@@ -51,7 +51,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 ## 6-part breakdown and progress (1440 frames each)
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
-| 1 | 0–1439 | 0–23.983 | TODO | | parts/part1.mp4 |
+| 1 | 0–1439 | 0–23.983 | **IN_PROGRESS** since 14:27 (21 Dec, 07:40 run) | | parts/part1.mp4 |
 | 2 | 1440–2879 | 24–47.983 | TODO | | parts/part2.mp4 |
 | 3 | 2880–4319 | 48–71.983 | TODO | | parts/part3.mp4 |
 | 4 | 4320–5759 | 72–95.983 | TODO | | parts/part4.mp4 |

@@ -32,3 +32,7 @@
 - Render: 1500 frames, 108 min wall, 4.3 s/frame (macro shots with depth of field), same settings, **upscaled**; €0.
 - ffprobe: h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14 · 53.0 MB. Duplicate frames 0.
 - Checked: θ readouts are true values (0.550° / 0.121°) at every display factor; live tag follows the display factor ×20 → ×1 → ×20; shear arrows tangential, clockwise/anticlockwise consistent, lengths on one scale ✓.
+
+## Part 6 (frames 7500–8999) — DONE 21 Dec 14:24
+- Render: 1500 frames, 117 min wall, 4.7 s/frame, same settings, **upscaled**; €0. ffprobe h264 · 1920×1080 · yuv420p · 60 fps · 1500 frames · CRF 14 · 43.5 MB; no jumps; the slow orbit end (last frames ease out) has 1 near-identical frame pair, real render, not a duplicate.
+- Title readable on the dark band, captions 126–128 s and CTA synced, end card with source ✓.
