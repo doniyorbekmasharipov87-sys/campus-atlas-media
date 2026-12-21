@@ -558,3 +558,9 @@ Drive report: CLAUDE_HISOBOT_2026-12-21_kechki_short (id 1IoJZ57gyqol0hwWXlCRHxu
 
 ## LONG 2026-12-21 00:13 run (Helsinki) — CAE-L-20261224-SHAFT "CAN EMPTY BE STIFFER?" (YT 24 Dec 11:00, 150 s 1080p60)
 PART 1/6 DONE: frames 0–1499 rendered (99.1 min, 3.97 s/frame, Cycles 960×540 6 spp + OIDN, upscaled), videos/long/2026-12-24/parts/part1.mp4 (CRF 14, 1500 frames, 25.000 s). Plan, verified numbers, narration + Edge voice (en-US-AndrewNeural) + word timings, master scene, composite + audio function committed. Not scheduled yet (parts 2–6 in the next five runs). Drive report CLAUDE_2026-12-21_02-22_LONG (id 1yEItEglJ1cc32AEDTQ1w8dIFkr-7W5dHSGAUXRSC-rg). Spend €0.
+
+## 2026-12-21 · Owner long video "THREE MACHINES. THE PHYSICS BEHIND THEM." — VALIDATED → SCHEDULED
+| 2026-12-21 11:00 | YouTube (type video) | Hydraulic Press vs Gears vs Glass: The Real Physics Behind 3 Machines (3D) | videos/long/2026-12-21_three_machines/Campus_Atlas_Advanced_Engineering.mp4 | scheduled (Metricool uuid 6217348752727689990) |
+QC evidence: ffprobe 1920x1080, h264 yuv420p, 60/1 fps, 3600 frames, 60.0 s, AAC; loudness -14.7 LUFS, peak -4.2 dBFS; stills checked at 1/10/17/37/44/50/55.5/58.5 s; end card re-composited with a dark panel for readability.
+Render: Blender 5.3.1 Cycles CPU (2 cores), 960x540 internal, 6 spp + OIDN, upscaled to 1920x1080 (Lanczos); native 60 fps, no interpolation. 3600 frames 20 Dec 18:43 → 21 Dec 02:54 (≈7.5 h wall clock incl. two session interruptions, resumed from saved frames); ≈7.5 s/frame average (macro/glass up to 12 s). Instagram: not posted (16:9 long video; IG gets separate Reels per V3.8). Cost €0.
+QA self-score 91/100 (accuracy 24/25, 3D/material/light 22/25 — upscaled from 960x540, glass plate faint; hook/story 18/20; motion/camera 14/15; voice 9/10; export 4/5 — 24 MB). 0 critical errors.
