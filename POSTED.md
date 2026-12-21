@@ -537,3 +537,10 @@ Since 22:10: PUBLISHED YT 22:23 drop-race test https://www.youtube.com/shorts/ur
 20 Dec final: IG 4 (09:52, 18:01, 19:23, 21:12) · YT 5 (10:24, 18:01, 20:07, 21:37, 22:23) — all PUBLISHED.
 Pending: YT 21 Dec 17:00 gyroscope precession (id 477581005, PENDING).
 EMPTY SLOTS (V3.8, next 36 h, nothing in Metricool yet): 21 Dec 09:00 YT Short · 21 Dec 09:00 IG Reel · 21 Dec 17:00 IG Reel (total internal reflection — IN PRODUCTION per PLANNED.md) · 22 Dec 09:00 YT Short · 22 Dec 09:00 IG Reel. Long video 24 Dec 11:00 is outside the 36 h window. Creation tasks fill them; monitor made no video.
+
+## Monitor 2026-12-21 02:10 (Helsinki) — 2-hourly monitor (no creation)
+Metricool 20 Dec 00:00 → 22 Dec 14:30: 10 posts, 9 PUBLISHED, 1 pending, 0 ERROR, 0 drafts. No publications since 00:10.
+Pending: YT 21 Dec 17:00 gyroscope precession (id 477581005, PENDING, not draft).
+EMPTY SLOTS (V3.8, next 36 h, nothing in Metricool yet): 21 Dec 09:00 YT Short · 21 Dec 09:00 IG Reel · 21 Dec 17:00 IG Reel (total internal reflection — IN PRODUCTION per PLANNED.md) · 22 Dec 09:00 YT Short · 22 Dec 09:00 IG Reel. Long video 24 Dec 11:00 is outside the window. Creation tasks fill them; monitor made no video.
+External reel found (not made by us, not in the Metricool planner): IG 20 Dec 18:09 "99% accurate. Zero damaged boxes caught" https://www.instagram.com/reel/DhLS_O9NmeD/ → Instagram published 5 reels on 20 Dec, not 4. Published 1 min after our 18:01 gingerbread reel.
+Caption note: the published gingerbread reel https://www.instagram.com/reel/DhLS5hbh_wf/ contains a link to another account (instagram.com/philosophyofphys); origin unknown, left as is (published post). Creation tasks: check captions for stray links before scheduling.
