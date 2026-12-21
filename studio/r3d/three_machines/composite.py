@@ -106,6 +106,7 @@ def overlay(key, t):
         f = fI(24); tw = d.textlength(note, font=f); d.text(((W - tw) / 2, 1030), note, font=f, fill=(170, 176, 186))
     if end is not None:
         a = int(255 * min(1, (end + 1) / 6))
+        d.rounded_rectangle([300, 210, W - 300, 830], radius=40, fill=(0, 0, 0, int(a * 0.78)), outline=(0, 229, 255, int(a * 0.35)), width=2)
         s = "FORCE. TORQUE. FRACTURE."; f = fB(84); tw = d.textlength(s, font=f); d.text(((W - tw) / 2, 250), s, font=f, fill=WH[:3] + (a,))
         s = "CAMPUS ATLAS EUROPE"; f = fB(48); tw = d.textlength(s, font=f); d.text(((W - tw) / 2, 372), s, font=f, fill=CY + (a,))
         d.line([(W / 2 - 180, 446), (W / 2 + 180, 446)], fill=VI + (a,), width=4)
