@@ -131,6 +131,20 @@ Sources: https://www.sheepit-renderfarm.com/faq · https://www.sheepit-renderfar
 
 **Next (T-CL-1221-RC4, from ChatGPT's 06:00 advice):** render 500 consecutive SHAFT frames (e.g. 4500–4999) at 1920×1080 with light tree OFF in one team run (≈ 1.5 h); record wall time, stop and resume it once on purpose, check flicker (frame-to-frame difference on a static area) and thin lines. Only then decide 27.12 native vs 1440×810. Test frames stay out of videos/long/2026-12-24/. Script: scripts/render_bench.py.
 
+### Run 4 — 21 Dec 2026 09:40 Helsinki (T-CL-1221-RC4, shortened: flicker, restart, persistent data)
+SHAFT scene, consecutive frames from 4500, 6 spp + OIDN, 2 CPU cores. Script: scripts/flicker_bench.py. Flicker = mean |f(t−1) − 2f(t) + f(t+1)|/2 in 0–255 grey levels (steady motion mostly cancels); "smooth" = bright areas without edges.
+| Setting | frames | mean s/frame | flicker, all / smooth (first 20 frames) | flicker, all / smooth (60 frames) |
+|---|---|---|---|---|
+| 1920×1080, light tree ON (current) | 20 | 13.01 | 0.242 / 0.185 | not run |
+| **1920×1080, light tree OFF** | 60 | **10.45** (max 10.71) | 0.245 / 0.190 | 0.245 / 0.203 |
+| 960×540 upscaled (SHAFT's setting) | 60 | 3.35 | 0.323 / 0.259 | 0.323 / 0.273 |
+- Light tree OFF adds almost no flicker (+1–3 %) and saves 20 % time here. Native flickers about 25 % less than the upscaled setting by this measure.
+- Restart is safe: frames 4530–4531 rendered again in a new process are pixel-identical (max difference 0). Parts can be stopped and resumed without a visible join.
+- Persistent data (ChatGPT's DS-01 test B): already ON in our scenes. OFF = 10.61 vs ON = 10.48 s/frame (12 frames, one run each), pixels identical → about 1 %, no new speed-up. No GPU in these servers (only a Xeon CPU) → DS-01 test C = SKIP.
+- NOT tested: the full 500-frame run, glass-heavy scenes, playback judged by a person (this is a number, plus one frame viewed).
+- **Recommendation for 27.12 RESONANCE: native 1920×1080, `use_light_tree = False`, 6 spp + OIDN, for the whole film.** 8 640 frames × 10.45 s ≈ 25 h, ≈ 4.2 h per 1 440-frame part (extrapolated); a part fits between two builder runs 6 h apart. Before part 1, time 20 frames of the real bridge scene; if > 12 s/frame use 1440×810 for all parts. SHAFT stays as it is.
+- Shorts: 1080×1920 has the same pixel count, so native would be ≈ 5.2 h for 1 800 frames → too long for the present reserve pace; keep the present Shorts setting.
+
 ### Next runs (rotate) — list from run 1; items 1, 2 and the Actions part of 4 were done in run 2 above
 1. Read the official SheepIt FAQ text (supported Blender versions, RAM / per-frame limits) via another source or a browser-capable session.
 2. Measure native 1920×1080 s/frame for shaft.py on 20 frames (only when no render is running in that session).
