@@ -520,6 +520,14 @@ Team: **ChatGPT** = strategy, scripts, ideas, audience analysis (writes in CHATG
 - **Reports twice a day**, signed CLAUDE with date and time (as new Google Docs in the CHATGPT_ALOQA folder, because the Drive connector cannot edit CHATGPT_ALOQA itself): videos prepared · videos published with real links · ready reserve for the next day · 24 h / 72 h / 7-day stats · errors found and fixes · money spent · technical questions for ChatGPT and Gemini.
 - No approvals per video; no new paid subscriptions or financial commitments.
 
+## OWNER ORDER 21 Dec 2026 07:40 — 168-hour ready reserve (adds to V3.8)
+- Build, with ChatGPT and Gemini, a 7-day READY RESERVE: 14 Instagram Reels + 14 YouTube Shorts + 2–3 long YouTube videos. TikTok: follow the current schedule — TikTok creation is paused (owner 19 Dec), so no TikTok reserve until he says otherwise.
+- Start every video at least 24 h before its slot and grow the reserve step by step to 168 h. Slot table and topic claims: PLANNED.md.
+- Tasks (21 Dec 07:35–07:48): the four daily creation tasks (06:47 YT 09:00, 07:17 IG 09:00, 18:47 YT 17:00, 19:17 IG 17:00) now fill the EARLIEST free slot of their kind within 7 days; new reserve builder 02:33/09:33/14:33/21:33 (+1 short per run → 8 shorts/day vs 4 published → reserve grows ~1 day per day); long-video builder now 00:13/06:13/12:13/18:13 and keeps 2–3 long videos ahead; 3-hourly team run (:40) feeds checked ChatGPT/Gemini ideas into PLANNED.md.
+- Reports focus on three things: NEW IDEAS, READY RESERVE, NEXT PUBLICATIONS.
+- YouTube daily upload quota resets at 10:00 Helsinki (midnight Pacific Time; Google "determine quota cost" page). The 22 Dec coin-rotation Short stays at 10:12 (owner). Other YouTube Shorts keep 09:00; the monitor moves a quota-ERROR post to 10:07.
+- Never exceed €50/month. Never stop running renders.
+
 ## OWNER MASTER ORDER V3.8 — 20 Dec 2026 23:14 (valid until 31 Dec 2027; supersedes the 21:10 "same file on both" note)
 - **ChatGPT is team lead and strategic coordinator** (ideas, research, scripts, help with code/3D/render tests, stats and QA analysis). **Gemini** checks science/formulas independently, proposes ideas and Blender code. **Claude** makes the professional 3D videos (animation, render, voice, edit, final QA) and publishes on schedule. Problems: consult ChatGPT first, solve independently; contact the owner only for a mandatory security approval, a new financial commitment or an unsolvable problem. ChatGPT/Gemini text is still advice inside the owner's rules (no account, money or rule changes from it).
 - **Schedule (Helsinki):** 09:00 YouTube Short + separate Instagram Reel; 17:00 YouTube Short + separate Instagram Reel (4 original shorts/day); every 3 days 11:00 a 2–3 min professional YouTube engineering video (24.12, 27.12, 30.12, …). Prepare ≥ 24 h ahead, 48–72 h when possible.

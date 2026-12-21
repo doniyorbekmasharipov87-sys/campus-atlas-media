@@ -1,7 +1,41 @@
-# PLANNED — topic ideas (20 Dec 2026)
-> SUPERSEDED as a slot plan: the slot times below are from the 21:10 instruction; V3.8 (PLAYBOOK) uses 09:00 / 17:00. Treat the rows as an idea backlog only (gyroscope precession was already made for 21 Dec evening, commit b074b8b).
-Each creation run adds ONE line here (date, slot, page, topic, palette) and pushes it BEFORE rendering, so parallel runs never take the same topic. Status: PLANNED → RENDERED → VALIDATED → SCHEDULED → PUBLISHED / BLOCKED.
+# PLANNED — 7-day slot table and topic claims (owner order 21 Dec 2026 07:40: 168-hour ready reserve)
+Slots (V3.8): every day 09:00 and 17:00 Helsinki — one YouTube Short + one SEPARATE Instagram Reel each; long YouTube video 11:00 on 24.12, 27.12, 30.12, …
+Statuses: OPEN (no topic yet) → IDEA (proposed; facts still to be verified by the maker) → CLAIMED <run, time> → IN_PROGRESS → RENDERED → VALIDATED → SCHEDULED <Metricool id> → PUBLISHED / BLOCKED <reason>.
+Rules: a creation run claims ONE row and pushes before rendering; never take a row CLAIMED or later by another run in the last 8 h; the 3-hourly team run adds checked ChatGPT/Gemini ideas as IDEA rows (keep ≥ 8 unused IDEA rows). IDEA numbers below are starting points — verify every number on reliable sources before use; change the topic if it fails checks or duplicates POSTED.md.
 
+## 7-day table (from 22 Dec)
+| Slot | Page | Topic / hook | Key numbers to verify | Palette | Status |
+|---|---|---|---|---|---|
+| 2026-12-22 09:00 | Instagram | (made by the 07:17 run of 21 Dec; topic in its POSTED.md entry) | — | — | IN_PROGRESS (07:17 run) |
+| 2026-12-22 09:00 → 10:12 | YouTube | Coin rotation paradox: 12-tooth gear round a locked 36-tooth gear turns 4×, not 3 (owner: keep at 10:12) | N = R/r + 1 | titanium + emerald, violet rim | CLAIMED (06:47 run, 21 Dec) |
+| 2026-12-22 17:00 | Instagram | "A drill that cuts a SQUARE hole?" Reuleaux triangle rotating in a square | covers ≈ 98.77 % of the square; corners slightly rounded; centre moves on 4 elliptic arcs | chrome + cyan | IDEA |
+| 2026-12-22 17:00 | YouTube | "Why don't car wheels skid in a turn?" open differential, cutaway | outer/inner wheel speed ratio = (R + t/2)/(R − t/2); ring = average of the two | steel + violet | IDEA |
+| 2026-12-23 09:00 | Instagram | Tusi couple: circles that make a straight line | R = 2r; x = 2r cos θ, y = 0 (Gemini 20 Dec 21:06) | chrome ring + emerald disk | IDEA |
+| 2026-12-23 09:00 | YouTube | "Why ball bearings?" sliding vs rolling friction, cutaway of a bearing | μ sliding steel ≈ 0.4–0.8 vs rolling ≈ 0.001–0.002 | brushed steel + cyan | IDEA |
+| 2026-12-23 17:00 | Instagram | Magnus effect: a spinning cylinder curves sideways | F ≈ ρ·v·Γ per metre (Kutta–Joukowski); spin direction decides the side | glass + violet streamlines | IDEA |
+| 2026-12-23 17:00 | YouTube | Euler buckling: halve a column's length → 4× the load | P_cr = π²EI/(K L)² | titanium + emerald | IDEA |
+| 2026-12-24 09:00 | Instagram | Straight rods make a curved tower: hyperboloid of one sheet (cooling towers) | ruled surface, two families of straight lines | chrome rods + cyan glow | IDEA |
+| 2026-12-24 09:00 | YouTube | Geneva drive: steady turning → stop-and-go (film projectors) | 4-slot wheel: 90° per input turn; moves during 90° of input, rests 270° | steel + violet | IDEA |
+| 2026-12-24 11:00 | YouTube LONG | CAE-L-20261224-SHAFT "Can empty be stiffer?" hollow vs solid shaft | see videos/long/2026-12-24/plan.md | — | IN_PROGRESS (part 1/6 done; part 2 started 21 Dec 07:40) |
+| 2026-12-24 17:00 | Instagram | Venturi tube: narrow part = faster flow, LOWER pressure | A1·v1 = A2·v2; p + ½ρv² = const | glass + cyan water | IDEA |
+| 2026-12-24 17:00 | YouTube | Prince Rupert's drop: hammer can't break the head, a snip of the tail explodes it | surface compressive stress of several hundred MPa (measured, cite study); crack front ≈ 1.5 km/s (cite) | glass + violet | IDEA |
+| 2026-12-25 09:00 | Instagram | Apparent depth: the pool is deeper than it looks | apparent ≈ real / 1.33 | glass water + emerald | IDEA |
+| 2026-12-25 09:00 | YouTube | Pulley block: lift 100 kg with the force of 25 kg | 4 supporting ropes → F = W/4 (ideal); rope pulled 4× farther | chrome + cyan | IDEA |
+| 2026-12-25 17:00 | Instagram | Oloid: a shape whose whole surface touches the floor as it rolls | built from two perpendicular circles, centres one radius apart | titanium + violet | IDEA |
+| 2026-12-25 17:00 | YouTube | Tuned mass damper: a 660-tonne ball that steadies Taipei 101 | 660 t pendulum, tuned to the building's sway frequency (cite official numbers) | steel gold-free: chrome + emerald | IDEA |
+| 2026-12-26 09:00 | Instagram | Steinmetz solid: two crossed cylinders | V = 16r³/3 (no π) | glass + cyan | IDEA |
+| 2026-12-26 09:00 | YouTube | Strain-wave (harmonic) gear: 100 : 1 in one ring — robot joints | ratio = flexspline teeth / (circular − flexspline teeth), e.g. 200/(202−200) = 100 | titanium + violet | IDEA |
+| 2026-12-26 17:00 | Instagram | OPEN — team run adds an idea | | | OPEN |
+| 2026-12-26 17:00 | YouTube | Cardan (universal) joint: steady input, wobbling output speed | ω2/ω1 = cos β / (1 − sin²β cos²θ) | steel + emerald | IDEA |
+| 2026-12-27 09:00 | Instagram | OPEN | | | OPEN |
+| 2026-12-27 09:00 | YouTube | OPEN | | | OPEN |
+| 2026-12-27 11:00 | YouTube LONG | OPEN — brief from ChatGPT, check by Gemini | | | OPEN |
+| 2026-12-27 17:00 | Instagram | OPEN | | | OPEN |
+| 2026-12-27 17:00 | YouTube | OPEN | | | OPEN |
+| 2026-12-28 09:00 / 17:00 | Instagram + YouTube | OPEN (4 slots) | | | OPEN |
+| 2026-12-30 11:00 | YouTube LONG | OPEN | | | OPEN |
+
+## History (rows from 20–21 Dec)
 | Slot (Helsinki) | Page | Topic | Palette | Status |
 |---|---|---|---|---|
 | 2026-12-21 08:12 | Instagram | Tusi couple: a disk rolling inside a ring twice its size moves every rim point on a STRAIGHT line (R = 2r, x = 2r cos θ, y = 0; Gemini 20 Dec 21:06 check) | chrome ring + emerald disk + cyan trace | PLANNED |
