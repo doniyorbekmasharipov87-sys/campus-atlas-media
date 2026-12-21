@@ -23,7 +23,7 @@ Honesty labels: "Deflection exaggerated ×N" always on when shown enlarged (sugg
 Facts to cite: Millennium Bridge (London, reopened 2002): 37 viscous dampers (plus tuned mass dampers), lateral sway caused by walking = synchronised lateral excitation, not our vertical case → say "sideways sway" only. Tacoma Narrows 1940: torsional flutter (self-excited), not simple resonance.
 Sources: HiVoSS Footbridge Guidelines EN03 https://www.stahlbau.stb.rwth-aachen.de/projekte/2007/HIVOSS/docs/Footbridge_Guidelines_EN03.pdf · OpenStax University Physics Vol. 1 §15.6 Forced Oscillations · Univ. Manchester structural concepts (Millennium Bridge, 37 viscous dampers) https://epsassets.manchester.ac.uk/structural-concepts/Dynamics/damping/damping_pra3.php · APS News Nov 2016 (Tacoma Narrows, flutter) https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge
 
-**21 Dec 18:35, one camera change (18:13 run):** the picture was completely frozen 23.68–26.0 s (sag held, camera at rest). From t = 24.0 s to the cut at 27.75 s the camera now orbits slowly (eased from zero speed, so it joins part 1 without a jump). Nothing else changed; frames before 24.0 and after 27.75 s are identical. Use the current `resonance.py` for anchors. Known issue for the final QA: 17.35–20.27 s (part 1) is also a still picture, only captions and formula panel change.
+**21 Dec 18:23, one camera change (18:13 run):** the picture was completely frozen 23.68–26.0 s (sag held, camera at rest). From t = 24.0 s to the cut at 27.75 s the camera now orbits slowly (eased from zero speed, so it joins part 1 without a jump). Nothing else changed; frames before 24.0 and after 27.75 s are identical. Use the current `resonance.py` for anchors. Known issue for the final QA: 17.35–20.27 s (part 1) is also a still picture, only captions and formula panel change.
 
 **SCENE READY (21 Dec 13:10, 12:13 long run). No more design work: do not change geometry, camera, timing or settings.**
 Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `python3 resonance.py anchors /home/claude/work/anchors27.json` (1–4 min) → `mkdir -p /home/claude/work/fr27` → `./render_part.sh F0 F1` (background, resumable) → `python3 composite.py part N` → check 8 stills → commit. If a run cannot finish a part: `composite.py part N f0 f1` writes parts/partN_f0_f1.mp4 for a sub-range; note the remainder in the table.
@@ -55,7 +55,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
 | 1 | 0–1439 | 0–23.983 | **IN_PROGRESS** since 14:27 (21 Dec, 07:40 run) — STILL RUNNING at 18:12, 1277 of 1440 frames, done ≈ 18:40 | | parts/part1.mp4 |
-| 2a | 1440–2159 | 24–35.983 | **IN_PROGRESS** since 18:40 (21 Dec, 18:13 run; slow server ≈ 26 s/frame, done ≈ 00:00) | | parts/part2_1440_2159.mp4 (240-frame pieces first) |
+| 2a | 1440–2159 | 24–35.983 | **IN_PROGRESS** since 18:23 (21 Dec, 18:13 run; slow server ≈ 26 s/frame, done ≈ 23:40) | | parts/part2_1440_2159.mp4 (240-frame pieces first) |
 | 2b | 2160–2879 | 36–47.983 | TODO — free, take this next (`./render_part.sh 2160 2879`, `composite.py part 2 2160 2879`) | | parts/part2_2160_2879.mp4 |
 | 3 | 2880–4319 | 48–71.983 | TODO | | parts/part3.mp4 |
 | 4 | 4320–5759 | 72–95.983 | TODO | | parts/part4.mp4 |
