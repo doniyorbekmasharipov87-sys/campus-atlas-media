@@ -14,3 +14,11 @@
 - Stills from the MP4 (2, 6, 11, 17, 22, 24.5 s): hook title + MACRO, MACRO TRACKING grid helices, SIDE VIEW with ×20 tag and formulas L, m, T; 360° ORBIT with anchored tags SOLID r = 12 mm / HOLLOW 20/16 mm, formulas θ(0) = 0, L = 0.5 m, G = 80 GPa; SECTION CUT with slices leaving the free ends. Captions synced (cyan word highlight).
 - Notes: tags can overlap where the two shafts line up in depth (orbit, brief); side view 8.6–14 s is calm but moving (load hold/release + drift). No critical error found.
 - Interim self-score for this part (rubric weights): accuracy 24/25 · 3D/material/light 21/25 · hook/story 17/20 · motion/camera 12/15 · voice 9/10 · export 5/5 → 88 (final score is given on the full film).
+
+## Part 2 (frames 1500–2999) — DONE 21 Dec 09:20
+- Render: 1500 frames, 88 min wall (07:49–09:18), 3.5 s/frame incl. still tests on the same CPU; 960×540 Cycles 6 spp + OIDN → **upscaled** lanczos 1920×1080; €0.
+- ffprobe parts/part2.mp4: h264 · 1920×1080 · yuv420p · 60/1 fps · 1500 frames · CRF 14 · 35.3 MB. Frame-difference scan: 0 duplicate frames; jumps only at overlay/shot changes (45.3 s, 47.5 s).
+- Seam part 1 → 2: slice speed continuous at frame 1499/1500 (30 px/frame both sides, anchors).
+- Checked: area counter = 452.389·φ/2π on both sections (same angle → same area ✓, ends at 144π); balance loads hang below the pivot, swing decays, level at the end ✓; rings 2 mm each, shear arrows ∝ ρ.
+- Fixes vs first stills: slices cut off during flight, panel overlap, missing ∝ glyph, "dome" rings, washed-out emission.
+- Interim self-score: accuracy 25/25 · 3D 21/25 · hook/story 18/20 · motion/camera 13/15 · voice 9/10 · export 5/5 → 91.
