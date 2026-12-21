@@ -13,7 +13,7 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 ## 7-day table (from 22 Dec)
 | Slot | Page | Topic / hook | Key numbers to verify | Palette | Status |
 |---|---|---|---|---|---|
-| 2026-12-22 09:00 | Instagram | (made by the 07:17 run of 21 Dec; topic in its POSTED.md entry) | — | — | IN_PROGRESS (07:17 run) |
+| 2026-12-22 09:00 | Instagram | "Straight rod. Curved slot?" hyperbolic slot: a rod leaning 45° passes a curved slot, a straight slot blocks it; ends with 48 straight rods = curved tower | r² = 5² + z² (cm); collision-checked, min gap 0.18 cm | titanium + chrome, cyan/violet | IN_PROGRESS (07:17 run, rendering since 07:31) |
 | 2026-12-22 09:00 → 10:12 | YouTube | Coin rotation paradox: 12-tooth gear round a locked 36-tooth gear turns 4×, not 3 (owner: keep at 10:12) | N = R/r + 1 | titanium + emerald, violet rim | CLAIMED (06:47 run, 21 Dec) |
 | 2026-12-22 17:00 | Instagram | "A drill that cuts a SQUARE hole?" Reuleaux triangle rotating in a square | covers ≈ 98.77 % of the square; corners slightly rounded; centre moves on 4 elliptic arcs | chrome + cyan | IDEA |
 | 2026-12-22 17:00 | YouTube | "Why don't car wheels skid in a turn?" open differential, cutaway | outer/inner wheel speed ratio = (R + t/2)/(R − t/2); ring = average of the two | steel + violet | IDEA |
@@ -21,7 +21,7 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 | 2026-12-23 09:00 | YouTube | "Why ball bearings?" sliding vs rolling friction, cutaway of a bearing | μ sliding steel ≈ 0.4–0.8 vs rolling ≈ 0.001–0.002 | brushed steel + cyan | IDEA |
 | 2026-12-23 17:00 | Instagram | Magnus effect: a spinning cylinder curves sideways | F ≈ ρ·v·Γ per metre (Kutta–Joukowski); spin direction decides the side | glass + violet streamlines | IDEA |
 | 2026-12-23 17:00 | YouTube | Euler buckling: halve a column's length → 4× the load | P_cr = π²EI/(K L)² | titanium + emerald | IDEA |
-| 2026-12-24 09:00 | Instagram | Straight rods make a curved tower: hyperboloid of one sheet (cooling towers) | ruled surface, two families of straight lines | chrome rods + cyan glow | IDEA |
+| 2026-12-24 09:00 | Instagram | OPEN (the hyperboloid-tower idea was used in the 22 Dec 09:00 Reel) | | | OPEN |
 | 2026-12-24 09:00 | YouTube | Geneva drive: steady turning → stop-and-go (film projectors) | 4-slot wheel: 90° per input turn; moves during 90° of input, rests 270° | steel + violet | IDEA |
 | 2026-12-24 11:00 | YouTube LONG | CAE-L-20261224-SHAFT "Can empty be stiffer?" hollow vs solid shaft | see videos/long/2026-12-24/plan.md | — | IN_PROGRESS (part 1/6 done; part 2 started 21 Dec 07:40) |
 | 2026-12-24 17:00 | Instagram | Venturi tube: narrow part = faster flow, LOWER pressure | A1·v1 = A2·v2; p + ½ρv² = const | glass + cyan water | IDEA |
@@ -49,4 +49,3 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 | 2026-12-22 10:12 | YouTube | Coin rotation paradox (moved from the unmade 21 Dec 10:12 row): 12-tooth gear rolling once round a LOCKED 36-tooth gear turns 4 times, not 3 (N = R/r + 1); rim unrolled to a straight rack = 3 turns; same +1 in Earth's year (365 days, 366 spins) | titanium + emerald, violet rim | PLANNED (06:47 run, 21 Dec) |
 | 2026-12-21 17:00 (V3.8) | YouTube | Gyroscope precession: a spinning wheel held at one end of its axle does not fall but circles (Ω = m g r / (I ω)) | chrome + cyan/violet rims, emerald vectors | SCHEDULED (Metricool 477581005) |
 | 2026-12-21 17:00 (V3.8) | Instagram | Total internal reflection: light trapped inside a curved glass rod / water jet (critical angle sin θc = 1/n; glass n≈1.5 → 41.8°, water n≈1.33 → 48.8°) | glass + cyan beam on black | SCHEDULED (Metricool 477695707) |
-| 2026-12-22 09:00 (V3.8) | Instagram | Straight rod through a CURVED slot (hyperbolic slot): a rod leaning 45°, turning about a vertical axis, passes a hyperbola-shaped slot, r² = a² + z²; a straight slot blocks it; 24 straight rods = hyperboloid tower (Shukhov 1896). Tusi couple stays in the backlog (too close to the YT coin/gear video of the same morning) | titanium plate + cyan slot edges, chrome rod, violet/emerald | IN PRODUCTION (07:17 run, 21 Dec) |
