@@ -29,6 +29,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 - `scenes/composite.py`: labels, formulas, live readouts, captions, end card, `audio` (tested: 144.0 s mix27.wav) and `final`.
 - Changed against the storyboard below: person = titanium mannequin stepping on the spot; one exaggeration ×100 (×5000 only for the slow push, labelled); response curve is a 3D line; Millennium shot = TOP VIEW schematic sideways sway with 37 damper symbols (labelled "not real positions"); flutter = schematic, labelled "not calculated".
 - Checked by integration (dt = 1/960 s): steady 0.118 mm (1 Hz), 0.071 mm (3 Hz); growth 5.6 mm at 15.9 s, 6.34 at 20 s, 8.15 at 40 s; damped 0.888 mm; gain/step πF₀A = 7.80 J = loss 2πζkA² at 8.87 mm. Force and velocity arrows come from the same solution (same sign).
+- 21 Dec 16:30: the 12:13 run's server needs ≈ 27 s/frame for this scene (4 frames, 1440–1443; the team run measured 9.87 on a normal one), so it does NOT take a part. Servers differ ≈ 2.5×: time 4 frames before you claim; above ≈ 15 s/frame claim only a sub-range.
 - Stills + overlays checked at 40 % size at 1–137 s (35 times). NOT checked: full-size frame time, motion playback; do a 20-frame timing first.
 
 ## Files
