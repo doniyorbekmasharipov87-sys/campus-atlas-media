@@ -561,3 +561,18 @@ Format: views · avg watch · skip · reach · likes · shares · saves.
 7 d: none (oldest post 15 Dec 23:20, ~5.9 d).
 Reading: the total-internal-reflection reel is the first realistic-3D reel above 1 000 views, about 8× the slinky's ~25 h total within 3 h. The 12.2 % skip rate seen at ~1 h did not last: it rose to 35.2 % once reach went from 100 to 928, so skip rates read at about 1 h (reach ~100) should not be used for decisions. Realistic 3D on IG now stands at n = 2 (138 vs 1 083) → no new rule; re-read at ~24 h tomorrow evening.
 YT channel: 7 subscribers (20 Dec); 19–21 Dec daily views N/A. Subscribers / follows gained per post: N/A. Retention %: N/A.
+
+## 2026-12-21 22:14 — monitor
+Sources: IG from Windsor.ai, fresh (cache age empty). Tip: the usual request (date_from/date_to, 9 fields) returned a 4 h old copy; the same request with `date_preset: last_4dT` plus `media_comments_count` returned fresh rows. Always check `cache_age`. YT from Metricool, whose per-video rows still end at 17 Dec 21:21 → 18–21 Dec YT videos N/A.
+Format: views · avg watch · skip · reach · likes · shares · saves.
+2 h: none. Nearest: IG total internal reflection, realistic 3D, live 17:10 (~5 h): 1 152 · 10.9 s · 36.8 % · 1 033 · 12 · 0 · 1, 1 comment (+69 views in 2 h, after +762 in the 2 h before). Same-age comparison: cocoa at ~5 h 900 · 15.4 s · 24.0 % · 670 → +28 % views, but shorter watch and higher skip. YT gyroscope 17:00 (~5.2 h): N/A.
+~24 h, IG 20 Dec reels (change in views vs the 20:15 read):
+- 21:12 cocoa mugs (~25 h) 1 157 · 15.5 s · 29.5 % · 1 028 · 10 · 7 · 1 (+2)
+- 19:23 slinky, realistic 3D (~27 h) 142 · 9.0 s · 35.2 % · 124 · 4 · 0 · 2 (+4)
+- 18:08 gingerbread (~28 h) 1 185 · 12.0 s · 39.7 % · 1 060 · 13 · 0 · 2 (+2)
+- 18:09 external "99% accurate" (~28 h) 173 · 9.4 s · 50.4 % · 138 · 4 · 0 · 1 (+3)
+~24 h comparison with cookie tins (19 Dec, at ~24 h 1 422 · 15.0 s · 31.6 % · 1 127 · 1 save): cocoa −19 % views, longer watch (15.5 vs 15.0 s), lower skip, 7 shares. YT 20 Dec 20:07 gear train (~26 h), 21:37 "64 = 65" (~24.6 h), 22:23 rolled or dropped (~24 h): N/A.
+~72 h: IG snowflake, 18 Dec 18:52 (~75 h) 157 · 9.6 s · 41.4 % · 142 · 5 · 0 · 3. Same-age comparison: rope around the Earth at ~74.5 h 679 · 16.2 s · 35.9 % · 547.
+7 d: none (oldest post 15 Dec 23:20, ~6.0 d; the first 7-day read is due 22 Dec late evening).
+Reading: the total-internal-reflection reel is slowing down at about 1 150 views, close to where cocoa (1 157) and gingerbread (1 185) levelled off. Its average watch is 4.6 s shorter than cocoa's. Realistic 3D on IG is still n = 2 (142 vs 1 152) → no new rule; re-read at ~24 h tomorrow evening.
+YT channel: 7 subscribers (20 Dec); 19–21 Dec daily views N/A. Subscribers / follows gained per post: N/A. Retention %: N/A.
