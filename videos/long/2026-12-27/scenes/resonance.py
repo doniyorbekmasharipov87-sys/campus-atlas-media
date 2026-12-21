@@ -414,8 +414,8 @@ def camera_at(t):
     if t < T_TEST:
         u = seg(t, T_TAP - 0.5, T_TEST + 0.4); return orb((sx - 1.5, sy), lerp(17, 20, u), lerp(-100, -72, u), lerp(6.4, 8.2, u)), (lerp(sx - 0.2, sx + 0.8, u), sy, 5.0), 34, 14
     if t < T_WHY:
-        u = seg(t, T_TEST, 43.5); v = seg(t, 46.8, 51.5)
-        a = vlerp((-24, -30, 27), (-12, -36, 19.5), u); b = (-7, -31, 14.0); return vlerp(a, b, v), vlerp((3.0, 9, 6.5), (4.0, 8, 8.4), max(v, 0.4 * u)), 32, 22
+        u = seg(t, T_TEST, 43.5); v = seg(t, 42.0, 51.5)       # one continuous push-in (was at rest 43.5-46.8 s)
+        a = vlerp((-24, -30, 27), (-12, -36, 19.5), u); b = (-7, -31, 14.0); return vlerp(a, b, v), vlerp((3.0, 9, 6.5), (4.0, 8, 8.4), 0.4 * u + (1 - 0.4 * u) * v), 32, 22
     if t < T_BUILD:
         u = seg(t, T_WHY - .5, T_BUILD); return orb((0.4, 0), lerp(9.2, 8.2, u), lerp(-104, -74, u), lerp(6.9, 7.6, u)), (1.5, 0, 6.6), 32, 8
     if t < T_DAMP:
