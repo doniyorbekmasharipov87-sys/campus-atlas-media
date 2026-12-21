@@ -50,6 +50,6 @@ Sources: HiVoSS Footbridge Guidelines EN03 https://www.stahlbau.stb.rwth-aachen.
 | 5 | 5760–7199 | 96–119.983 | TODO | | parts/part5.mp4 |
 | 6 | 7200–8639 | 120–143.983 | TODO + audio mix, end card, concat, QA, schedule | | parts/part6.mp4 |
 
-Render size: decide before part 1 from REFERENCES.md run 4 (native 1080p with light tree off ≈ 11 s/frame vs 960×540 ≈ 4 s/frame); one setting for the whole film.
+Render size: REFERENCES.md run 4 (21 Dec) recommends native 1920×1080 with `use_light_tree = False`, 6 spp + OIDN (10.45 s/frame on the SHAFT scene, flicker lower than 960×540 upscaled, restart pixel-identical). Time 20 frames of THIS scene before part 1; if > 12 s/frame use 1440×810. One setting for the whole film.
 Reuse: studio/r3d/realkit.py, 24.12 shaft.py (arrow, curved_arrow, disc, box, cyl, materials, anchors) and composite.py (labels, formula panel, captions, tags, notes, audio).
 Overlay lessons from 24.12: the font has no "∝" glyph; keep objects left of x = 1270 px while the formula panel is on; tags must stay above y = 950 px (captions); notes on a dark pill.
