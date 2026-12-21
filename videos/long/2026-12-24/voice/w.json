@@ -1693,72 +1693,86 @@
 },
 {
 "type": "word",
-"text": "why",
+"text": "one",
 "start": 123.88,
-"end": 124.058,
+"end": 124.103,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "reason",
+"start": 124.118,
+"end": 124.475,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "many",
+"start": 124.49,
+"end": 124.862,
 "sec": "close"
 },
 {
 "type": "word",
 "text": "drive",
-"start": 124.073,
-"end": 124.445,
+"start": 124.877,
+"end": 125.219,
 "sec": "close"
 },
 {
 "type": "word",
 "text": "shafts",
-"start": 124.46,
-"end": 124.921,
-"sec": "close"
-},
-{
-"type": "word",
-"text": "are",
-"start": 124.936,
-"end": 125.04,
-"sec": "close"
-},
-{
-"type": "word",
-"text": "tubes.",
-"start": 125.055,
+"start": 125.234,
 "end": 125.695,
 "sec": "close"
 },
 {
 "type": "word",
+"text": "are",
+"start": 125.71,
+"end": 125.814,
+"sec": "close"
+},
+{
+"type": "word",
+"text": "tubes.",
+"start": 125.829,
+"end": 126.484,
+"sec": "close"
+},
+{
+"type": "word",
 "text": "Where",
-"start": 126.127,
-"end": 126.365,
+"start": 126.915,
+"end": 127.154,
 "sec": "close"
 },
 {
 "type": "word",
 "text": "would",
-"start": 126.38,
-"end": 126.499,
+"start": 127.168,
+"end": 127.287,
 "sec": "close"
 },
 {
 "type": "word",
 "text": "you",
-"start": 126.514,
-"end": 126.588,
+"start": 127.302,
+"end": 127.377,
 "sec": "close"
 },
 {
 "type": "word",
 "text": "use",
-"start": 126.603,
-"end": 126.915,
+"start": 127.392,
+"end": 127.704,
 "sec": "close"
 },
 {
 "type": "word",
 "text": "it?",
-"start": 126.93,
-"end": 127.094,
+"start": 127.719,
+"end": 127.883,
 "sec": "close"
 },
 {

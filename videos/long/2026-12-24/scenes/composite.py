@@ -182,8 +182,8 @@ def overlay(f):
     note = next((n for a, b, n in NOTES if a <= t < b), None)
     if note and not end:
         ft = fI(22); tw = d.textlength(note, font=ft); d.text((W - 56 - tw, 1040), note, font=ft, fill=(160, 166, 176))
-    if 127.6 <= t < END_T:     # takeaway title
-        a = int(255 * min(1, (t - 127.6) / 0.5, (END_T - t) / 0.4))
+    if 128.6 <= t < END_T:     # takeaway title
+        a = int(255 * min(1, (t - 128.6) / 0.5, (END_T - t) / 0.4))
         s = "SAME MASS."; ft = fB(96); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2 - 200, 300), s, font=ft, fill=WH + (a,))
         s = "4.56× TORSIONAL STIFFNESS."; ft = fB(70); tw = d.textlength(s, font=ft); d.text(((W - tw) / 2 - 200, 418), s, font=ft, fill=EM + (a,))
     if end:
@@ -251,7 +251,7 @@ def audio():
     ev += [(91.2, "whoosh", {"dur": 2.0}, 0.26), (93.4, "thud", {"mass": 0.5}, 0.3), (S.T_STRESS + 0.8, "glass_ping", {"size": 0.15}, 0.12), (S.T_ST_TUBE - 0.6, "glass_ping", {"size": 0.15}, 0.12)]
     # limits + close + end card
     ev += [(S.T_LIM - 0.3, "whoosh", {"dur": 1.6}, 0.24), (S.T_THIN - 0.6, "whoosh", {"dur": 1.2}, 0.18), (S.T_CLOSE - 0.4, "whoosh", {"dur": 2.2}, 0.2),
-           (127.6, "metal_hit", {"size": 0.6, "hardness": 1.1}, 0.45), (127.62, "thud", {"mass": 1.2}, 0.35), (END_T, "whoosh", {"dur": 1.2}, 0.2), (END_T + 0.8, "metal_hit", {"size": 0.5}, 0.22)]
+           (128.6, "metal_hit", {"size": 0.6, "hardness": 1.1}, 0.45), (128.62, "thud", {"mass": 1.2}, 0.35), (END_T, "whoosh", {"dur": 1.2}, 0.2), (END_T + 0.8, "metal_hit", {"size": 0.5}, 0.22)]
     beds.append((S.T_CLOSE, END_T, "roll", {"speed": 0.1}, 0.035))
     sfx.track(150.0, ev, f"{WORK}/sfx.wav", beds=beds)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{ROOT}/voice/voice.mp3", "-i", f"{WORK}/sfx.wav", "-filter_complex",
