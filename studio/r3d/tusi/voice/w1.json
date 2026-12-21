@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.267416
+  },
+  {
+   "type": "word",
+   "text": "small",
+   "start": 0.278583,
+   "end": 0.5799160000000001
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 0.591083,
+   "end": 0.6915410000000001
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 0.702666,
+   "end": 0.825416
+  },
+  {
+   "type": "word",
+   "text": "exactly",
+   "start": 0.836625,
+   "end": 1.316541
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 1.327666,
+   "end": 1.562041
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.573208,
+   "end": 1.651333
+  },
+  {
+   "type": "word",
+   "text": "teeth",
+   "start": 1.6625,
+   "end": 1.8857080000000002
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.896875,
+   "end": 1.952666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.963833,
+   "end": 2.041958
+  },
+  {
+   "type": "word",
+   "text": "ring.",
+   "start": 2.053125,
+   "end": 2.321
+  }
+ ]
+}

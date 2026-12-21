@@ -17,7 +17,7 @@ Rules: a creation run claims ONE row and pushes before rendering; never take a r
 | 2026-12-22 09:00 → 10:12 | YouTube | Coin rotation paradox: 12-tooth gear round a locked 36-tooth gear turns 4×, not 3 (owner: keep at 10:12) | N = R/r + 1 | titanium + emerald, violet rim | SCHEDULED 478038110 |
 | 2026-12-22 17:00 | Instagram | "A drill that cuts a SQUARE hole?" Reuleaux triangle rotating in a square | covers ≈ 98.77 % of the square; corners slightly rounded; centre moves on 4 elliptic arcs | chrome + cyan | IDEA |
 | 2026-12-22 17:00 | YouTube | "Why don't car wheels skid in a turn?" open differential, cutaway | outer/inner wheel speed ratio = (R + t/2)/(R − t/2); ring = average of the two | steel + violet | IDEA |
-| 2026-12-23 09:00 | Instagram | Tusi couple: circles that make a straight line | R = 2r; x = 2r cos θ, y = 0 (Gemini 20 Dec 21:06) | chrome ring + emerald disk | IN_PROGRESS (09:33 reserve run, 21 Dec; rendering since 09:44) |
+| 2026-12-23 09:00 | Instagram | Tusi couple: circles that make a straight line | R = 2r; x = 2r cos θ, y = 0 (Gemini 20 Dec 21:06) | chrome ring + emerald disk | VALIDATED (09:33 reserve run, 21 Dec; QA 93) |
 | 2026-12-23 09:00 | YouTube | "Why ball bearings?" sliding vs rolling friction, cutaway of a bearing | μ sliding steel ≈ 0.4–0.8 vs rolling ≈ 0.001–0.002 | brushed steel + cyan | IDEA |
 | 2026-12-23 17:00 | Instagram | Magnus effect: a spinning cylinder curves sideways | F ≈ ρ·v·Γ per metre (Kutta–Joukowski); spin direction decides the side | glass + violet streamlines | IDEA |
 | 2026-12-23 17:00 | YouTube | Euler buckling: halve a column's length → 4× the load | P_cr = π²EI/(K L)² | titanium + emerald | IDEA |

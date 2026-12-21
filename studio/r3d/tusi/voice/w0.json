@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Only",
+   "start": 0.1,
+   "end": 0.390166
+  },
+  {
+   "type": "word",
+   "text": "circles",
+   "start": 0.401333,
+   "end": 0.814291
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 0.825458,
+   "end": 1.059833
+  },
+  {
+   "type": "word",
+   "text": "here.",
+   "start": 1.071,
+   "end": 1.3277079999999999
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 1.646,
+   "end": 1.880375
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 1.8915,
+   "end": 2.025416
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.036625,
+   "end": 2.14825
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 2.159375,
+   "end": 2.293291
+  },
+  {
+   "type": "word",
+   "text": "pin",
+   "start": 2.304458,
+   "end": 2.572333
+  },
+  {
+   "type": "word",
+   "text": "run",
+   "start": 2.5835,
+   "end": 2.73975
+  },
+  {
+   "type": "word",
+   "text": "perfectly",
+   "start": 2.750875,
+   "end": 3.1750000000000003
+  },
+  {
+   "type": "word",
+   "text": "straight?",
+   "start": 3.186166,
+   "end": 3.554457
+  }
+ ]
+}

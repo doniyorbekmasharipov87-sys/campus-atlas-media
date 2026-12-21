@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Add",
+   "start": 0.1,
+   "end": 0.28975
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.300875,
+   "end": 0.34550000000000003
+  },
+  {
+   "type": "word",
+   "text": "piston,",
+   "start": 0.356708,
+   "end": 0.747333
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.026333,
+   "end": 1.093291
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 1.104458,
+   "end": 1.4392909999999999
+  },
+  {
+   "type": "word",
+   "text": "strokes",
+   "start": 1.450458,
+   "end": 1.774124
+  },
+  {
+   "type": "word",
+   "text": "become",
+   "start": 1.78525,
+   "end": 2.075416
+  },
+  {
+   "type": "word",
+   "text": "rotation.",
+   "start": 2.086625,
+   "end": 2.5777080000000003
+  }
+ ]
+}

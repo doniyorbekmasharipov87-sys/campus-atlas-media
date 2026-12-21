@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.278583
+  },
+  {
+   "type": "word",
+   "text": "arm",
+   "start": 0.28975,
+   "end": 0.490625
+  },
+  {
+   "type": "word",
+   "text": "swings",
+   "start": 0.501791,
+   "end": 0.791957
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.803125,
+   "end": 0.992875
+  },
+  {
+   "type": "word",
+   "text": "way,",
+   "start": 1.004,
+   "end": 1.260708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.461625,
+   "end": 1.528583
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.53975,
+   "end": 1.7295
+  },
+  {
+   "type": "word",
+   "text": "spins",
+   "start": 1.740625,
+   "end": 2.0085
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.019625,
+   "end": 2.13125
+  },
+  {
+   "type": "word",
+   "text": "other.",
+   "start": 2.142416,
+   "end": 2.466082
+  },
+  {
+   "type": "word",
+   "text": "Sideways",
+   "start": 2.784375,
+   "end": 3.33125
+  },
+  {
+   "type": "word",
+   "text": "cancels",
+   "start": 3.342416,
+   "end": 3.733041
+  },
+  {
+   "type": "word",
+   "text": "out!",
+   "start": 3.744208,
+   "end": 3.956249
+  }
+ ]
+}
