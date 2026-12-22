@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Speeding",
+   "start": 0.1,
+   "end": 0.5645830000000001
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 0.575666,
+   "end": 0.6973320000000001
+  },
+  {
+   "type": "word",
+   "text": "needs",
+   "start": 0.708416,
+   "end": 0.885416
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.896458,
+   "end": 0.951749
+  },
+  {
+   "type": "word",
+   "text": "push",
+   "start": 0.962833,
+   "end": 1.1729990000000001
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 1.184083,
+   "end": 1.316833
+  },
+  {
+   "type": "word",
+   "text": "behind,",
+   "start": 1.327875,
+   "end": 1.8145829999999998
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 2.168583,
+   "end": 2.245999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.257083,
+   "end": 2.323458
+  },
+  {
+   "type": "word",
+   "text": "pressure",
+   "start": 2.3345,
+   "end": 2.666375
+  },
+  {
+   "type": "word",
+   "text": "here",
+   "start": 2.677416,
+   "end": 2.810166
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.82125,
+   "end": 2.9318750000000002
+  },
+  {
+   "type": "word",
+   "text": "lower.",
+   "start": 2.942916,
+   "end": 3.274791
+  }
+ ]
+}
