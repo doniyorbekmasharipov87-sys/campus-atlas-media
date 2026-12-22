@@ -713,3 +713,6 @@ Ready reserve at 11:05: Instagram ≈ 30 h (first empty 23 Dec 17:00, Magnus, ID
 
 ## Long-video builder 22 Dec 06:13 run — 27.12 RESONANCE part 3c
 Rendered frames 3600–4319 (60–72 s) native 1080p, 6 spp + OIDN: 720 frames, 06:19→11:54 (≈ 27.9 s/frame, slow 2-core server); 3 pieces committed, joins seamless, stills checked. Progress 27.12: frames 0–4319 of 8640 done (50 %). Part 4 free for the 12:13 run. No Google Doc (economy mode banner). Cost €0.
+
+## LONG 2026-12-22 12:13 run (Helsinki) — CAE-L-20261227-RESONANCE (YT 27 Dec 11:00)
+Part 4a DONE: frames 4320–5039 (72–84 s) native 1920×1080, 6 spp + OIDN, light tree off; 12:20→17:59 wall, ≈ 28.3 s/frame (2-core server); 3 pieces CRF 14 in videos/long/2026-12-27/parts/, joins seamless. Next: 4b (5040–5759), 5, 6 + audio/QA/schedule. Not scheduled yet. No Google Doc (economy-mode banner). Spend €0.
