@@ -18,3 +18,7 @@
 - Frame-difference scan 2160–3479 (part 2b + 3a): joins 2879/2880 (0.75), 3119/3120 (0.92), 3359/3360 (0.42) vs median 0.93 → seamless; jumps only at the planned cuts 39.3 s and 55.2 s; 0 frozen frames.
 - Stills checked (48.1, 49.5, 51.0, 52.0, 53.5, 55.0, 55.5, 56.0, 56.8, 57.98 s): camera push-in continuous to 51.5 s; 2 Hz readout grows 0.5 → 1.7 → 3.0 mm; panel 1 Hz 0.118 mm / 3 Hz 0.071 mm / 2 Hz 1/(2ζ) = 100×; ×100 label on; macro slow motion 1/8: F and v arrows point the same way and pass zero together (in phase at resonance), energy counter rises 0.3 → 1.8 J.
 - Minor (not fixed, cosmetic): the "2 Hz: x mm" tag sits on the peak of the response curve 49–52 s.
+
+## Part 3b (frames 3480–3599) — DONE 22 Dec 06:15 (00:13 run)
+- Native 1080p, 6 spp + OIDN, 120 frames, 05:21→06:12 (≈ 28 s/frame). ffprobe: h264 · 1920×1080 · yuv420p · 60 fps · 120 frames · CRF 14. Join 3479/3480: diff 0.83 vs median 3.11 → seamless; 0 frozen frames.
+- Stills 58.5 / 59.98 s: F and v arrows both down while the caption says "already moving down" (in phase); energy counter 1.9 → 3.2 J; slow motion 1/8 and ×100 labels on.
