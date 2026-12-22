@@ -22,3 +22,9 @@
 ## Part 3b (frames 3480–3599) — DONE 22 Dec 06:15 (00:13 run)
 - Native 1080p, 6 spp + OIDN, 120 frames, 05:21→06:12 (≈ 28 s/frame). ffprobe: h264 · 1920×1080 · yuv420p · 60 fps · 120 frames · CRF 14. Join 3479/3480: diff 0.83 vs median 3.11 → seamless; 0 frozen frames.
 - Stills 58.5 / 59.98 s: F and v arrows both down while the caption says "already moving down" (in phase); energy counter 1.9 → 3.2 J; slow motion 1/8 and ×100 labels on.
+
+## Part 3c (frames 3600–4319) — DONE 22 Dec 11:57 (06:13 run)
+- Native 1920×1080 Cycles, 6 spp + OIDN, light tree off (not upscaled). 720 frames, 06:19→11:54 wall (5 h 35 min, ≈ 27.9 s/frame on a slow 2-core server). €0.
+- Files: parts/part3_3600_3839.mp4, part3_3840_4079.mp4, part3_4080_4319.mp4. ffprobe each: h264 · 1920×1080 · yuv420p · 60 fps · 240 frames. Note: this sandbox's ffmpeg wrapper encoded at CRF 11 veryfast instead of CRF 14 medium (higher quality, files 7–15 MB).
+- Frame-difference scan 3480–4319: joins 3599/3600 (0.78), 3839/3840 (0.68), 4079/4080 (0.98) vs median 2.72 → seamless; one jump only at the planned cut to the growth shot (frame 4008 = 66.8 s). Frames 4009–4020 move very little (swing starts from rest, camera eases in) but never freeze; motion grows after.
+- Stills checked (60.0, 62.0, 64.0, 64.5, 66.0, 67.5, 70.0, 71.5 s): macro slow motion 1/8 with F and v arrows pointing the same way (P = Fv ≥ 0), energy counter 3.2 → 7.6 J, W = πF₀A per step; cut to SIDE VIEW growth: readouts 2 s 1.02 mm / 5 s 2.46 mm / 9 s 3.97 mm (time-integrated response; closed-form envelope 1.05 / 2.39 / 3.83 mm, within 4 %), gain/loss bars match πF₀A and 2πζkA² for the shown A (0.9/0.1 J, 2.2/0.6 J, 3.5/1.6 J); ×100 and "growth time compressed · damping value assumed" labels on.
