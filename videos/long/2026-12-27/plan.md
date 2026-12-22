@@ -58,7 +58,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 | 1b | 912–1439 | 15.2–23.983 | **DONE** 19:55 (07:40 run) | 450 frames re-rendered, 73 min, 9.3 s/frame (first pass froze 17.0–20.3 s; camera now drifts) | parts/part1_912_1439.mp4 |
 | 2a | 1440–2159 | 24–35.983 | **DONE** 22 Dec 00:00 (21 Dec 18:13 run) | 720 fr native 1080p · 18:20→00:00 = 5 h 40 min wall · ≈ 27 s/frame (slow server, 2 cores; same scene ≈ 10 s on other servers) · joins checked at 1439/1440 and 2159/2160 (seamless) | parts/part2_1440_1679.mp4 + part2_1680_1919.mp4 + part2_1920_2159.mp4 (pieces, CRF 14; `final()` picks them up) |
 | 2b | 2160–2879 | 36–47.983 | **DONE** 23:25 (21 Dec, 07:40 run) | 720 fr native 1080p · 2 h 09 min (10.7 s/frame) + 360 frames again after the camera fix, 71 min | parts/part2_2160_2879.mp4 |
-| 3a | 2880–3479 | 48–57.983 | **IN_PROGRESS** since 22 Dec 00:15 Helsinki (00:13 run; slow server ≈ 29 s/frame, ETA ≈ 05:15; 240-frame pieces committed as they finish) | | parts/part3_2880_3119.mp4 + part3_3120_3359.mp4 + part3_3360_3479.mp4 |
+| 3a | 2880–3479 | 48–57.983 | **IN_PROGRESS** since 22 Dec 00:15 Helsinki (00:13 run; slow server ≈ 29 s/frame, ETA ≈ 05:15; 240-frame pieces committed as they finish) — piece 2880–3119 DONE 02:23 | | parts/part3_2880_3119.mp4 + part3_3120_3359.mp4 + part3_3360_3479.mp4 |
 | 3b | 3480–4319 | 58–71.983 | TODO — free for the next run (time 4 frames first; on a slow server take only a sub-range) | | parts/part3_3480_4319.mp4 or pieces |
 | 4 | 4320–5759 | 72–95.983 | TODO | | parts/part4.mp4 |
 | 5 | 5760–7199 | 96–119.983 | TODO | | parts/part5.mp4 |
