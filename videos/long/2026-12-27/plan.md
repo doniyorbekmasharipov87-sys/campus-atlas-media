@@ -61,7 +61,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 | 3a | 2880–3479 | 48–57.983 | **DONE** 22 Dec 05:15 (00:13 run) | native 1080p · 600 fr · 00:32→05:14 wall (≈ 4 h 40 min incl. one server restart, resumed from saved frames) · ≈ 27 s/frame (slow 2-core server) · joins 2879/2880, 3119/3120, 3359/3360 seamless | parts/part3_2880_3119.mp4 + part3_3120_3359.mp4 + part3_3360_3479.mp4 |
 | 3b | 3480–3599 | 58–59.983 | **DONE** 22 Dec 06:15 (00:13 run) | native 1080p · 120 fr · 05:21→06:12 · ≈ 28 s/frame · join 3479/3480 seamless | parts/part3_3480_3599.mp4 |
 | 3c | 3600–4319 | 60–71.983 | **DONE** 22 Dec 11:57 (06:13 run) | native 1080p · 720 fr · 06:19→11:54 wall (5 h 35 min) · ≈ 27.9 s/frame (slow 2-core server, 22–29 s) · joins 3599/3600, 3839/3840, 4079/4080 seamless | parts/part3_3600_3839.mp4 + part3_3840_4079.mp4 + part3_4080_4319.mp4 |
-| 4a | 4320–5039 | 72–83.983 | **IN_PROGRESS** since 22 Dec 12:20 Helsinki (12:13 run) | | parts/part4_4320_*.mp4 pieces |
+| 4a | 4320–5039 | 72–83.983 | **IN_PROGRESS** since 22 Dec 12:20 Helsinki (12:13 run) · 4320–4559 DONE 14:13 (≈ 30 s/frame, 2-core server; join 4319/4320 seamless) · rendering 4560–5039 | | parts/part4_4320_*.mp4 pieces |
 | 4b | 5040–5759 | 84–95.983 | TODO — free | | parts/part4_5040_*.mp4 pieces |
 | 5 | 5760–7199 | 96–119.983 | TODO | | parts/part5.mp4 |
 | 6 | 7200–8639 | 120–143.983 | TODO + audio mix, end card, concat, QA, schedule | | parts/part6.mp4 |
