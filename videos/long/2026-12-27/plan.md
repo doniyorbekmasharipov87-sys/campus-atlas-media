@@ -60,7 +60,7 @@ Run a part: `pip download bpy==5.3.1 --no-deps` + install → `cd scenes` → `p
 | 2b | 2160–2879 | 36–47.983 | **DONE** 23:25 (21 Dec, 07:40 run) | 720 fr native 1080p · 2 h 09 min (10.7 s/frame) + 360 frames again after the camera fix, 71 min | parts/part2_2160_2879.mp4 |
 | 3a | 2880–3479 | 48–57.983 | **DONE** 22 Dec 05:15 (00:13 run) | native 1080p · 600 fr · 00:32→05:14 wall (≈ 4 h 40 min incl. one server restart, resumed from saved frames) · ≈ 27 s/frame (slow 2-core server) · joins 2879/2880, 3119/3120, 3359/3360 seamless | parts/part3_2880_3119.mp4 + part3_3120_3359.mp4 + part3_3360_3479.mp4 |
 | 3b | 3480–3599 | 58–59.983 | **DONE** 22 Dec 06:15 (00:13 run) | native 1080p · 120 fr · 05:21→06:12 · ≈ 28 s/frame · join 3479/3480 seamless | parts/part3_3480_3599.mp4 |
-| 3c | 3600–4319 | 60–71.983 | TODO — free for the 06:13 run (time 4 frames first; on a slow server take only a sub-range) | | parts/part3_3600_4319.mp4 or pieces |
+| 3c | 3600–4319 | 60–71.983 | **IN_PROGRESS** 22 Dec 06:16 (06:13 run) — rendering in 240-frame pieces 3600-3839, 3840-4079, 4080-4319; if not DONE by 12:20 take the unfinished pieces | | parts/part3_3600_3839.mp4 … pieces |
 | 4 | 4320–5759 | 72–95.983 | TODO | | parts/part4.mp4 |
 | 5 | 5760–7199 | 96–119.983 | TODO | | parts/part5.mp4 |
 | 6 | 7200–8639 | 120–143.983 | TODO + audio mix, end card, concat, QA, schedule | | parts/part6.mp4 |
