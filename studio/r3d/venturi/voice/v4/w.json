@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Eighteen",
+   "start": 0.1,
+   "end": 0.5645830000000001
+  },
+  {
+   "type": "word",
+   "text": "seventy-five",
+   "start": 0.575666,
+   "end": 1.1951239999999999
+  },
+  {
+   "type": "word",
+   "text": "pascals.",
+   "start": 1.206208,
+   "end": 1.880999
+  },
+  {
+   "type": "word",
+   "text": "And",
+   "start": 2.196,
+   "end": 2.3840410000000003
+  },
+  {
+   "type": "word",
+   "text": "after",
+   "start": 2.395125,
+   "end": 2.627416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.6385,
+   "end": 2.715916
+  },
+  {
+   "type": "word",
+   "text": "throat,",
+   "start": 2.727,
+   "end": 3.092041
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.357541,
+   "end": 3.401791
+  },
+  {
+   "type": "word",
+   "text": "comes",
+   "start": 3.412833,
+   "end": 3.656208
+  },
+  {
+   "type": "word",
+   "text": "back.",
+   "start": 3.66725,
+   "end": 3.988041
+  }
+ ]
+}

@@ -95,7 +95,7 @@ def build(res, spp):
     for o in sc.collection.objects:
         if o.type == "MESH" and o is not fl and o is not bd: lc.objects.link(o)
     for o in LR: o.light_linking.receiver_collection = lc
-    KEY = rk.area_light(sc, (0, 0, 0), 1000, 8, (0, 0, 0)); KEY.data.color = (1, 1, 1); KEY.visible_camera = False; KEY.rotation_mode = "QUATERNION"
+    KEY = rk.area_light(sc, (0, 0, 0), 1000, 8, (0, 0, 0)); KEY.data.color = (1, 1, 1); KEY.visible_camera = False; KEY.rotation_mode = "QUATERNION"; KEY.light_linking.receiver_collection = lc
     cam = rk.camera(sc, (0, -1000, 0), (0, 0, 0), lens=40); cam.data.sensor_fit = "AUTO"; cam.data.sensor_width = 36; cam.data.dof.use_dof = True; cam.data.clip_start = 1; cam.data.clip_end = 30000; cam.rotation_mode = "QUATERNION"
     def polar(az, el, d, c): a, e_ = math.radians(az), math.radians(el); return V(c) + V((d * math.sin(a) * math.cos(e_), -d * math.cos(a) * math.cos(e_), d * math.sin(e_)))
     def camera(t):                                        # location, target, focus point, real f-number

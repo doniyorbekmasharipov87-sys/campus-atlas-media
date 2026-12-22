@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Thanks",
+   "start": 0.1,
+   "end": 0.387625
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 0.398666,
+   "end": 0.509291
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 0.520333,
+   "end": 0.863249
+  },
+  {
+   "type": "word",
+   "text": "Follow",
+   "start": 1.178333,
+   "end": 1.5544580000000001
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 1.5655,
+   "end": 1.720375
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.731416,
+   "end": 1.7645819
+  },
+  {
+   "type": "word",
+   "text": "new",
+   "start": 1.775666,
+   "end": 2.0079569999999998
+  },
+  {
+   "type": "word",
+   "text": "engineering",
+   "start": 2.019041,
+   "end": 2.439374
+  },
+  {
+   "type": "word",
+   "text": "question",
+   "start": 2.450458,
+   "end": 2.793374
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 2.804416,
+   "end": 2.981416
+  },
+  {
+   "type": "word",
+   "text": "day.",
+   "start": 2.992458,
+   "end": 3.224749
+  }
+ ]
+}

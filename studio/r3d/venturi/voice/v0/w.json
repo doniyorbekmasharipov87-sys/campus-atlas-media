@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Squeeze",
+   "start": 0.1,
+   "end": 0.46504100000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.476125,
+   "end": 0.5535410000000001
+  },
+  {
+   "type": "word",
+   "text": "pipe.",
+   "start": 0.564583,
+   "end": 0.8853739999999999
+  },
+  {
+   "type": "word",
+   "text": "More",
+   "start": 1.200458,
+   "end": 1.421708
+  },
+  {
+   "type": "word",
+   "text": "pressure",
+   "start": 1.43275,
+   "end": 1.69825
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 1.709291,
+   "end": 1.775666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.786708,
+   "end": 1.841999
+  },
+  {
+   "type": "word",
+   "text": "narrow",
+   "start": 1.853083,
+   "end": 2.118583
+  },
+  {
+   "type": "word",
+   "text": "part,",
+   "start": 2.129666,
+   "end": 2.3730409999999997
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 2.6385,
+   "end": 2.704875
+  },
+  {
+   "type": "word",
+   "text": "less?",
+   "start": 2.715916,
+   "end": 3.125207
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Same",
+   "start": 0.1,
+   "end": 0.39866599999999996
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 0.40975,
+   "end": 0.664166
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 0.675208,
+   "end": 0.841124
+  },
+  {
+   "type": "word",
+   "text": "second,",
+   "start": 0.852208,
+   "end": 1.261499
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.48275,
+   "end": 1.527
+  },
+  {
+   "type": "word",
+   "text": "quarter",
+   "start": 1.538041,
+   "end": 1.880957
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.892041,
+   "end": 1.9584160000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.969458,
+   "end": 2.046874
+  },
+  {
+   "type": "word",
+   "text": "area:",
+   "start": 2.057958,
+   "end": 2.4229990000000003
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 2.721666,
+   "end": 2.821207
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 2.832291,
+   "end": 3.086707
+  },
+  {
+   "type": "word",
+   "text": "faster.",
+   "start": 3.097791,
+   "end": 3.551332
+  }
+ ]
+}

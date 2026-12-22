@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Watch",
+   "start": 0.1,
+   "end": 0.35441599999999995
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.3655,
+   "end": 0.45399999999999996
+  },
+  {
+   "type": "word",
+   "text": "columns:",
+   "start": 0.465041,
+   "end": 0.951749
+  },
+  {
+   "type": "word",
+   "text": "over",
+   "start": 1.184083,
+   "end": 1.349999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.361041,
+   "end": 1.4384569999999999
+  },
+  {
+   "type": "word",
+   "text": "throat,",
+   "start": 1.449541,
+   "end": 1.770332
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.046916,
+   "end": 2.113291
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 2.124333,
+   "end": 2.367708
+  },
+  {
+   "type": "word",
+   "text": "drops",
+   "start": 2.37875,
+   "end": 2.677416
+  },
+  {
+   "type": "word",
+   "text": "nineteen",
+   "start": 2.6885,
+   "end": 3.2084159999999997
+  },
+  {
+   "type": "word",
+   "text": "centimetres.",
+   "start": 3.219458,
+   "end": 3.872124
+  }
+ ]
+}
