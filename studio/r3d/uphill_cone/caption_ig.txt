@@ -1,0 +1,20 @@
+This cone rolls UPHILL. Or does it? 🤔
+
+Answer: no. The rails climb, but its centre goes DOWN.
+
+Why? The two rails rise and also spread apart. The cone is fattest in the middle and thin at its tips, so as the rails open up, the cone sinks between them. It sinks faster than the rails climb, so gravity still wins.
+
+The numbers (our 3D model):
+• cone: radius 5 cm, 12 cm from middle to each tip (half angle ψ = 22.6°)
+• rails: rise θ = 4°, each turns φ = 15° outwards
+• over a 26 cm run: rails +26 × tan 4° = +1.82 cm
+• cone thinner under the rails: −26 × tan 15° × tan 22.6° = −2.90 cm
+• centre of mass: −1.09 cm (exact contact with round rails)
+• it works whenever tan θ < tan φ · tan ψ (0.070 < 0.112)
+• real speed: the run takes 1.6 s from rest
+
+Assumptions: ideal rolling without slip, rigid parts, no rolling resistance; slow-motion shots are labelled. Real Blender 3D render, upscaled to 1080×1920. AI narration.
+
+Did you guess it right? Tell us below! If you enjoyed this, a like and a follow help our small team make a new puzzle for you every day. Thank you! ❤️
+
+#physics #engineering #centerofmass #gravity #science #stem #maths #illusion #3danimation #blender #physicsfun #didyouknow #sciencefacts #campusatlaseurope

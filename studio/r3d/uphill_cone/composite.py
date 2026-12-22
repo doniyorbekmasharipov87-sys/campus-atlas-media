@@ -30,8 +30,10 @@ def tex(k):
     rows = {0: [(r"rails: ", CY), (r"$+L\,\tan\theta = +1.82\,\mathrm{cm}$", WH)],
             1: [(r"cone: ", VI), (r"$-L\,\tan\varphi\,\tan\psi = -2.90\,\mathrm{cm}$", WH)],
             2: [(r"$\Delta h = -1.09\,\mathrm{cm}$", EM)], 3: [(r"$\tan\theta < \tan\varphi\,\tan\psi$", WH), (r"$\;\;0.070 < 0.112$", EM)]}[k]
-    gk.tex_row(im, rows, 55, size=44 if k < 2 else 54); return im
+    gk.tex_row(im, rows, 55, size=54 if k == 2 else 42); return im
 def paste(o, im, y, a):
+    bb = im.getbbox()
+    if bb: ImageDraw.Draw(o).rounded_rectangle([bb[0] - 22, y + bb[1] - 10, bb[2] + 22, y + bb[3] + 10], radius=20, fill=(5, 5, 8, int(200 * a)))
     im = np.array(im); im[..., 3] = (im[..., 3] * a).astype(np.uint8); o.alpha_composite(Image.fromarray(im), (0, y))
 def heart(d, cx, cy, s, col):
     d.polygon([(cx + s * math.sin(u) ** 3, cy - s * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 16) for u in np.linspace(0, 2 * math.pi, 80)], fill=col)
@@ -44,8 +46,8 @@ def overlay(t):
         f = fI(24); h = "@campusatlaseurope"; d.text((W_ - 60 - d.textlength(h, font=f), 260), h, font=f, fill=(150, 154, 162))
     if i == 0: a = fade(t, 0, CUTS[0]); ctext(d, 318, [("IT ROLLS", WH)], fB(78), a); ctext(d, 404, [("UPHILL?", EM)], fB(118), a)
     elif i == 1:
-        a = fade(t, CUTS[0] + .2, CUTS[1]); rail = (cq - (contact(Y0)[1][1])) * math.tan(TH) if s > 0 else 0.0
-        ctext(d, 330, [("rails under the cone", GR)], fI(38), a); ctext(d, 380, [(f"{max(0.0, rail):+.2f} cm", CY), ("  higher", WH)], fB(76), a)
+        a = fade(t, CUTS[0] + .2, CUTS[1]); rail = (y - Y0) * math.tan(TH)
+        ctext(d, 330, [("rail height change under the cone", GR)], fI(38), a); ctext(d, 380, [(f"{max(0.0, rail):+.2f} cm", CY)], fB(76), a)
     elif i == 2:
         a = fade(t, CUTS[1] + .2, CUTS[2])
         for xx, n, v, c in ((280, "rail gap", 2 * cx, CY), (800, "cone radius at rail", rr, VI)):
@@ -55,12 +57,12 @@ def overlay(t):
             a = fade(t, t0, CUTS[4]); 
             if a > 0: paste(o, tex(k), 312 + 104 * k, a)
         if t > 16.2: paste(o, tex(3), 640, fade(t, 16.2, CUTS[4]))
-        a = fade(t, 12.15, CUTS[4]); ctext(d, 760, [("L = 26 cm run · θ = 4° · φ = 15° · ψ = 22.6°", GR)], fI(32), a)
+        a = fade(t, 12.15, CUTS[4]); d.rounded_rectangle([170, 1228, 910, 1278], radius=20, fill=(5, 5, 8, int(190 * a))); ctext(d, 1234, [("L = 26 cm run · θ = 4° · φ = 15° · ψ = 22.6°", GR)], fI(32), a)
     else:
-        a = fade(t, CUTS[4] + .1, CTA - .05); ctext(d, 330, [("centre of mass", GR)], fI(40), a); ctext(d, 380, [(f"{z - Z0:+.2f} cm", EM), ("  lower", WH)], fB(76), a)
+        a = fade(t, CUTS[4] + .1, CTA - .05); ctext(d, 330, [("centre height change", GR)], fI(40), a); ctext(d, 380, [(f"{z - Z0:+.2f} cm", EM)], fB(76), a)
     if i == 4 or i == 1:                                         # live centre readout next to the white start-height line
         a = fade(t, CUTS[3] + .3, CUTS[4]) if i == 4 else 0
-        if a > 0: ctext(d, 1300, [("axis vs start line: ", GR), (f"{z - Z0:+.2f} cm", EM)], fB(40), a)
+        if a > 0: d.rounded_rectangle([250, 1292, 830, 1348], radius=22, fill=(5, 5, 8, int(190 * a))); ctext(d, 1296, [("axis vs start line: ", GR), (f"{z - Z0:+.2f} cm", EM)], fB(40), a)
     if t >= CTA:
         a = fade(t, CTA, 21.95, 0.3); pulse = 1 + 0.08 * math.sin((t - CTA) * 6)
         d.rounded_rectangle((150, 250, 930, 500), 40, fill=(8, 8, 10, int(215 * a)), outline=CY + (int(220 * a),), width=3)
