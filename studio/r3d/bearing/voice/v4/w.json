@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Two",
+   "start": 0.1,
+   "end": 0.288041
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 0.299125,
+   "end": 0.58675
+  },
+  {
+   "type": "word",
+   "text": "eighty",
+   "start": 0.608833,
+   "end": 0.796874
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 0.807958,
+   "end": 1.1398329999999999
+  },
+  {
+   "type": "word",
+   "text": "less",
+   "start": 1.150875,
+   "end": 1.294666
+  },
+  {
+   "type": "word",
+   "text": "friction:",
+   "start": 1.30575,
+   "end": 1.715041
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 1.936291,
+   "end": 2.135416
+  },
+  {
+   "type": "word",
+   "text": "fifteen",
+   "start": 2.146458,
+   "end": 2.588916
+  },
+  {
+   "type": "word",
+   "text": "minutes",
+   "start": 2.6,
+   "end": 2.832291
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.843375,
+   "end": 2.920791
+  },
+  {
+   "type": "word",
+   "text": "spin.",
+   "start": 2.931875,
+   "end": 3.2526659999999996
+  }
+ ]
+}

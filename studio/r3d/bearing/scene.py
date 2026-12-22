@@ -79,14 +79,14 @@ def build(res, spp):
     lc = bpy.data.collections.new("nofloor")
     for o in sc.collection.objects:
         if o.type == "MESH" and o is not fl: lc.objects.link(o)
-    for o in LR + LH[:4] + LH[6:]: o.light_linking.receiver_collection = lc
+    for o in LR + LH: o.light_linking.receiver_collection = lc
     KEY = rk.area_light(sc, (0, 0, 0), 1000, 8, (0, 0, 0)); KEY.data.color = (1, 1, 1); KEY.visible_camera = False; KEY.rotation_mode = "QUATERNION"
     cam = rk.camera(sc, (0, -1000, 0), (0, 0, 0), lens=40); cam.data.sensor_fit = "AUTO"; cam.data.sensor_width = 36; cam.data.dof.use_dof = True; cam.data.clip_start = 1; cam.data.clip_end = 30000; cam.rotation_mode = "QUATERNION"
     def polar(az, el, d, c): a, e_ = math.radians(az), math.radians(el); return V(c) + V((d * math.sin(a) * math.cos(e_), -d * math.cos(a) * math.cos(e_), d * math.sin(e_)))
     L0 = (36, 12, 990, V((0, 10, 150)))
     def camera(t):                                        # location, target, focus point, real f-number
         if t < A_: k = seg(t, 0, A_ + .4); c = lerp(L0[3], V((0, 10, 146)), k); return polar(lerp(L0[0], 28, k), lerp(L0[1], 16, k), lerp(L0[2], 930, k), c), c, V((XR, 0, ZS)), 16
-        if t < B_: k = seg(t, A_, B_); c = H + V((-4, -14, 3)); return polar(lerp(40, 26, k), lerp(24, 17, k), lerp(205, 178, k), c), c, H + V((0, -14, 0)), 11
+        if t < B_: k = seg(t, A_, B_); c = H + V((-4, -14, 3)); return polar(lerp(40, 26, k), lerp(24, 17, k), lerp(168, 150, k), c), c, H + V((0, -14, 0)), 11
         if t < C_: k = seg(t, B_, C_); c = H + V((0, 0, lerp(12, 15, k))); return polar(lerp(16, -14, k), lerp(42, 31, k), lerp(118, 100, k), c), c, H + V((0, -3, 16)), 11
         if t < D_:
             k = seg(t, 12.75, 13.55); c = V((lerp(XL, XR, k), 0, ZS - 12)); return polar(lerp(10, 6, seg(t, C_, D_)) * (1 - 2 * k), 19, lerp(330, 300, seg(t, C_, D_)), c), c, c + V((0, -14, 0)), 16

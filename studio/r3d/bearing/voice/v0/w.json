@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Same",
+   "start": 0.1,
+   "end": 0.40975000000000006
+  },
+  {
+   "type": "word",
+   "text": "push.",
+   "start": 0.420791,
+   "end": 0.7858320000000001
+  },
+  {
+   "type": "word",
+   "text": "Which",
+   "start": 1.100875,
+   "end": 1.3110410000000001
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.322125,
+   "end": 1.454875
+  },
+  {
+   "type": "word",
+   "text": "spins",
+   "start": 1.465916,
+   "end": 1.720332
+  },
+  {
+   "type": "word",
+   "text": "longer?",
+   "start": 1.731416,
+   "end": 2.085416
+  }
+ ]
+}
