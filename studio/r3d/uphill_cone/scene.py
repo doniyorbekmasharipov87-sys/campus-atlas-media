@@ -100,7 +100,7 @@ def build(res, spp):
     def camera(t, y, z):
         i = shot(t); t0 = [0] + CUTS; t1 = CUTS + [DUR]; k = (t - t0[i]) / (t1[i] - t0[i]); ks = smooth(k)
         if i == 0: c = V((0, y + 1.0, z - 0.8)); return polar(lerp(62, 40, ks), lerp(9, 15, k), lerp(52, 46, ks), c), c, 40, c, 5
-        if i == 1: c = V((0, 12.6, 1.2)); return polar(lerp(52, 58, k), 6, 84, c), c, 50, V((4, 13, 1.5)), 14
+        if i == 1: c = V((0, 14.5, 0.6)); return polar(lerp(54, 60, k), 7, 92, c), c, 40, V((4, 14, 1.5)), 14
         if i == 2: c = V((0, 12.5, -0.5)); return polar(lerp(-12, 10, ks), lerp(40, 33, k), lerp(74, 66, ks), c), c, 40, V((0, y, z)), 10
         if i == 3:
             _, (cx, cq, cz), _ = contact(y); c = V((cx, cq, cz + 0.3)); return polar(lerp(150, 132, ks), lerp(26, 20, k), lerp(30, 26, ks), c), c, 50, c, 3.5
