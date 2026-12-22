@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Inside",
+   "start": 0.1,
+   "end": 0.520333
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.531416,
+   "end": 0.630957
+  },
+  {
+   "type": "word",
+   "text": "other:",
+   "start": 0.642041,
+   "end": 0.940707
+  },
+  {
+   "type": "word",
+   "text": "eight",
+   "start": 1.283625,
+   "end": 1.372125
+  },
+  {
+   "type": "word",
+   "text": "steel",
+   "start": 1.383166,
+   "end": 1.681832
+  },
+  {
+   "type": "word",
+   "text": "balls",
+   "start": 1.692916,
+   "end": 1.969457
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 1.980541,
+   "end": 2.035832
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.046916,
+   "end": 2.091166
+  },
+  {
+   "type": "word",
+   "text": "cage.",
+   "start": 2.102208,
+   "end": 2.511499
+  }
+ ]
+}

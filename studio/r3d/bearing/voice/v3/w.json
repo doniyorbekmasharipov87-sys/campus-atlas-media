@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Sliding",
+   "start": 0.1,
+   "end": 0.5535410000000001
+  },
+  {
+   "type": "word",
+   "text": "steel:",
+   "start": 0.564583,
+   "end": 0.8853739999999999
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 1.206208,
+   "end": 1.460624
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 1.471666,
+   "end": 1.737166
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 1.74825,
+   "end": 1.9695
+  },
+  {
+   "type": "word",
+   "text": "two.",
+   "start": 1.980541,
+   "end": 2.279207
+  },
+  {
+   "type": "word",
+   "text": "Rolling:",
+   "start": 2.59425,
+   "end": 3.069916
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 3.412833,
+   "end": 3.7004580000000002
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 3.7115,
+   "end": 4.010166
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 4.02125,
+   "end": 4.319916
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 4.330958,
+   "end": 4.607499
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 4.618583,
+   "end": 4.784499
+  },
+  {
+   "type": "word",
+   "text": "five.",
+   "start": 4.795583,
+   "end": 5.171708
+  }
+ ]
+}

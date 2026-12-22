@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Thanks",
+   "start": 0.1,
+   "end": 0.387625
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 0.398666,
+   "end": 0.509291
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 0.520333,
+   "end": 0.863249
+  },
+  {
+   "type": "word",
+   "text": "Like",
+   "start": 1.178333,
+   "end": 1.4769990000000002
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.488041,
+   "end": 1.554416
+  },
+  {
+   "type": "word",
+   "text": "subscribe",
+   "start": 1.5655,
+   "end": 2.030083
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 2.041166,
+   "end": 2.140707
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 2.15175,
+   "end": 2.32875
+  },
+  {
+   "type": "word",
+   "text": "engineering.",
+   "start": 2.339833,
+   "end": 2.8044160000000002
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "They",
+   "start": 0.1,
+   "end": 0.254875
+  },
+  {
+   "type": "word",
+   "text": "roll,",
+   "start": 0.265916,
+   "end": 0.531416
+  },
+  {
+   "type": "word",
+   "text": "not",
+   "start": 0.785833,
+   "end": 0.918583
+  },
+  {
+   "type": "word",
+   "text": "rub.",
+   "start": 0.929666,
+   "end": 1.161957
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.477,
+   "end": 1.620791
+  },
+  {
+   "type": "word",
+   "text": "cage",
+   "start": 1.631875,
+   "end": 1.908416
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 1.919458,
+   "end": 2.2292080000000003
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.24025,
+   "end": 2.306625
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 2.317708,
+   "end": 2.527874
+  },
+  {
+   "type": "word",
+   "text": "thirty-eight",
+   "start": 2.538958,
+   "end": 2.903999
+  },
+  {
+   "type": "word",
+   "text": "percent",
+   "start": 2.915041,
+   "end": 3.257957
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 3.269041,
+   "end": 3.324332
+  },
+  {
+   "type": "word",
+   "text": "shaft",
+   "start": 3.335416,
+   "end": 3.6562069999999998
+  },
+  {
+   "type": "word",
+   "text": "speed.",
+   "start": 3.66725,
+   "end": 4.010166
+  }
+ ]
+}
