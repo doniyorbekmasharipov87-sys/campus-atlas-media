@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Real",
+   "start": 0.1,
+   "end": 0.379
+  },
+  {
+   "type": "word",
+   "text": "speed.",
+   "start": 0.390166,
+   "end": 0.7584569999999999
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.076791,
+   "end": 1.233041
+  },
+  {
+   "type": "word",
+   "text": "rails",
+   "start": 1.244208,
+   "end": 1.556708
+  },
+  {
+   "type": "word",
+   "text": "climb",
+   "start": 1.567875,
+   "end": 1.9027079999999998
+  },
+  {
+   "type": "word",
+   "text": "almost",
+   "start": 1.925,
+   "end": 2.293291
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 2.304458,
+   "end": 2.4718739999999997
+  },
+  {
+   "type": "word",
+   "text": "centimetres.",
+   "start": 2.483041,
+   "end": 3.108041
+  }
+ ]
+}

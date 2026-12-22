@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Rails",
+   "start": 0.1,
+   "end": 0.457125
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 0.468291,
+   "end": 0.591041
+  },
+  {
+   "type": "word",
+   "text": "1.8",
+   "start": 0.60225,
+   "end": 1.2160829999999998
+  },
+  {
+   "type": "word",
+   "text": "centimetres,",
+   "start": 1.22725,
+   "end": 1.863416
+  },
+  {
+   "type": "word",
+   "text": "cone",
+   "start": 1.997333,
+   "end": 2.2317080000000002
+  },
+  {
+   "type": "word",
+   "text": "down",
+   "start": 2.242875,
+   "end": 2.47725
+  },
+  {
+   "type": "word",
+   "text": "2.9.",
+   "start": 2.488375,
+   "end": 3.202708
+  },
+  {
+   "type": "word",
+   "text": "Its",
+   "start": 3.521,
+   "end": 3.733041
+  },
+  {
+   "type": "word",
+   "text": "centre",
+   "start": 3.744208,
+   "end": 4.023208
+  },
+  {
+   "type": "word",
+   "text": "actually",
+   "start": 4.034375,
+   "end": 4.380375
+  },
+  {
+   "type": "word",
+   "text": "falls.",
+   "start": 4.3915,
+   "end": 4.82675
+  }
+ ]
+}
