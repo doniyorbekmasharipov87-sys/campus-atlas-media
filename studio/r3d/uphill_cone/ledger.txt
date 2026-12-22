@@ -1,0 +1,17 @@
+psi = 22.620 deg, tan psi = 0.4167; tan theta = 0.0699; tan phi = 0.2679
+condition tan th < tan ph * tan psi : 0.0699 < 0.1116 -> True
+y=  0.0  rail axis z= 0.000  rail gap 2w=  4.00  centre z= 4.6582  contact x= 1.948 r_roll=4.188
+y=  1.0  rail axis z= 0.070  rail gap 2w=  4.54  centre z= 4.6164  contact x= 2.217 r_roll=4.076
+y= 10.0  rail axis z= 0.699  rail gap 2w=  9.36  centre z= 4.2401  contact x= 4.639 r_roll=3.067
+y= 20.0  rail axis z= 1.399  rail gap 2w= 14.72  centre z= 3.8219  contact x= 7.332 r_roll=1.945
+y= 27.0  rail axis z= 1.888  rail gap 2w= 18.47  centre z= 3.5292  contact x= 9.216 r_roll=1.160
+y= 30.0  rail axis z= 2.098  rail gap 2w= 20.08  centre z= 3.4037  contact x=10.024 r_roll=0.823
+run 26.0 cm: rails rise 1.818 cm, centre drops 1.087 cm (simple formula 1.085 cm)
+slope dz/dy min/max -0.04182 -0.04181 (simple -0.04172 )
+time from rest Y0->Y1: 1.607 s, end speed 18.00 cm/s
+ t=0.00 y=  1.00 v=  0.00 energy/m=   0.000
+ t=0.32 y=  2.45 v=  8.91 energy/m=   0.000
+ t=0.64 y=  6.62 v= 16.80 energy/m=  -0.000
+ t=0.96 y= 12.97 v= 22.12 energy/m=  -0.002
+ t=1.29 y= 20.34 v= 22.74 energy/m=  -0.013
+ t=1.61 y= 27.00 v= 18.00 energy/m=  -0.147

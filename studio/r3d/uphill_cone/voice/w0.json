@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.323208
+  },
+  {
+   "type": "word",
+   "text": "cone",
+   "start": 0.334375,
+   "end": 0.60225
+  },
+  {
+   "type": "word",
+   "text": "rolls",
+   "start": 0.613375,
+   "end": 0.8700829999999999
+  },
+  {
+   "type": "word",
+   "text": "uphill.",
+   "start": 0.88125,
+   "end": 1.238375
+  },
+  {
+   "type": "word",
+   "text": "Or",
+   "start": 1.556708,
+   "end": 1.690624
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 1.701791,
+   "end": 1.8915410000000001
+  },
+  {
+   "type": "word",
+   "text": "it?",
+   "start": 1.902666,
+   "end": 2.025416
+  }
+ ]
+}
