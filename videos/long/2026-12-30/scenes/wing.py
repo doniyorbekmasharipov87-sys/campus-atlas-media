@@ -362,7 +362,7 @@ def camera_at(t):
     if t < 5.8:
         u = (t - 2.6) / 3.2; L_ = orb((0.6, 0), lerp(13.5, 12.2, u), lerp(-138, -118, u), lerp(5.6, 5.0, u)); return L_, lshift(L_, (0.8, 0, 3.0), 2.6), 34, 11
     if t < 7.9:
-        u = (t - 5.8) / 2.1; L_ = (lerp(-7.6, -6.9, u), lerp(-9.6, -8.8, u), lerp(2.7, 2.95, u)); return L_, lshift(L_, (0.9, -3.3, 3.65), 1.8), 40, 10
+        u = (t - 5.8) / 2.1; L_ = (lerp(-10.2, -9.4, u), lerp(-8.6, -8.0, u), lerp(2.35, 2.55, u)); return L_, lshift(L_, (0.6, -1.4, 3.7), 1.2), 42, 10
     if t < T_SETUP:
         u = (t - 7.9) / (T_SETUP - 7.9); return orb((0.6, 0), lerp(12.0, 13.0, u), lerp(-112, -112 + 120, smooth(u) * 0.6 + u * 0.4), lerp(3.2, 4.6, u)), (0.8, 0, 3.1), 32, 12   # title shot: subject centred, panel hidden
     if t < T_EACH - 0.3:
