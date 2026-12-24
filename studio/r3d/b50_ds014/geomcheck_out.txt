@@ -1,0 +1,8 @@
+layers: 30 thin parts, min gap between neighbouring layers = 0.10 mm; base plate top y = -0.5, first layer y = 0.00; washers 5.27..5.62 vs second curtain from 6.00
+shaft_lever: 0.30 mm
+shaft_blade: 1.21 mm
+pin_in_blade: 1.15 mm
+blade_overlap: 3.46 mm
+blade x span (always beyond the 36 mm aperture by > 2 mm): checked 601 angles x 5 blades
+slit width while both edges cross the aperture: 6.00 .. 6.00 mm (model 6.0)
+FAILS: none
