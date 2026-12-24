@@ -480,7 +480,7 @@ def camera_at(t):
     if t < T_SAME:
         u = seg(t, T_STACK, T_SAME); L_ = orb((0.8, ST2), lerp(9.5, 5.8, smooth(u)), lerp(-118, -74, smooth(u)), PZ + lerp(2.0, 1.1, u)); return L_, lshift(L_, (lerp(1.4, 0.6, smooth(u)), ST2, PZ + lerp(1.0, 0.5, u)), lerp(1.6, 0.9, u)), 30, 12
     if t < T_AGAIN - 0.1:
-        u = seg(t, T_SAME, T_AGAIN - 0.1); L_ = (lerp(1.25, 1.0, u), ST2 - lerp(4.4, 4.0, u), PZ + lerp(0.45, 0.35, u)); return L_, lshift(L_, (lerp(1.0, 0.85, u), ST2, PZ + 0.15), 0.7), 34, 11
+        u = seg(t, T_SAME, T_AGAIN - 0.1); L_ = (lerp(1.25, 1.0, u), ST2 - lerp(6.0, 5.5, u), PZ + lerp(1.0, 0.9, u)); return L_, lshift(L_, (lerp(1.0, 0.85, u), ST2, PZ + 0.45), 0.9), 34, 11   # 24 Dec 21:2x: pulled back, momentum bar stays in frame
     if t < T_NOT2 - 0.1:
         u = seg(t, T_AGAIN - 0.1, T_NOT2 - 0.1); L_ = (lerp(0.30, 0.50, u), ST2 - lerp(4.1, 3.7, u), PZ + lerp(0.8, 0.9, u)); return L_, lshift(L_, (lerp(0.35, 0.45, u), ST2, PZ + 0.65), 0.6), 34, 10
     if t < T_ONEF - 0.1:
