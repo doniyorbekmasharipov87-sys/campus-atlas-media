@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Then",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.304333,
+   "end": 0.376458
+  },
+  {
+   "type": "word",
+   "text": "rows",
+   "start": 0.388458,
+   "end": 0.628833
+  },
+  {
+   "type": "word",
+   "text": "straighten.",
+   "start": 0.640875,
+   "end": 1.0375
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.384125,
+   "end": 1.540375
+  },
+  {
+   "type": "word",
+   "text": "gaps",
+   "start": 1.552416,
+   "end": 1.840874
+  },
+  {
+   "type": "word",
+   "text": "close,",
+   "start": 1.852875,
+   "end": 2.297583
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.513958,
+   "end": 2.598083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.610083,
+   "end": 2.6942079999999997
+  },
+  {
+   "type": "word",
+   "text": "bump",
+   "start": 2.70625,
+   "end": 2.958666
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.982708,
+   "end": 3.0788740000000003
+  },
+  {
+   "type": "word",
+   "text": "trapped.",
+   "start": 3.090875,
+   "end": 3.535583
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 3.884125,
+   "end": 4.1245
+  },
+  {
+   "type": "word",
+   "text": "lock",
+   "start": 4.136541,
+   "end": 4.364916
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 4.425,
+   "end": 4.653375
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 4.665375,
+   "end": 4.9658750000000005
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.062,
+   "end": 5.194208000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 5.20625,
+   "end": 5.218249999999999
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 5.230291,
+   "end": 5.494707
+  },
+  {
+   "type": "word",
+   "text": "millimetres.",
+   "start": 5.50675,
+   "end": 6.155791000000001
+  }
+ ]
+}

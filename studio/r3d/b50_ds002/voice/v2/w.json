@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Inside",
+   "start": 0.1,
+   "end": 0.544708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.55675,
+   "end": 0.616833
+  },
+  {
+   "type": "word",
+   "text": "slider,",
+   "start": 0.628833,
+   "end": 1.061541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.338,
+   "end": 1.362041
+  },
+  {
+   "type": "word",
+   "text": "Y-shaped",
+   "start": 1.374041,
+   "end": 1.9028740000000002
+  },
+  {
+   "type": "word",
+   "text": "channel",
+   "start": 1.914916,
+   "end": 2.335582
+  },
+  {
+   "type": "word",
+   "text": "brings",
+   "start": 2.347583,
+   "end": 2.624041
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.636041,
+   "end": 2.7322070000000003
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 2.74425,
+   "end": 3.020708
+  },
+  {
+   "type": "word",
+   "text": "rows",
+   "start": 3.032708,
+   "end": 3.2851239999999997
+  },
+  {
+   "type": "word",
+   "text": "together",
+   "start": 3.297125,
+   "end": 3.717791
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 3.729791,
+   "end": 3.8019160000000003
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 3.813958,
+   "end": 3.886083
+  },
+  {
+   "type": "word",
+   "text": "angle.",
+   "start": 3.898083,
+   "end": 4.306749
+  }
+ ]
+}

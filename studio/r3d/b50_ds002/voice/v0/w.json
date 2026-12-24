@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Why",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "don't",
+   "start": 0.304333,
+   "end": 0.532708
+  },
+  {
+   "type": "word",
+   "text": "zipper",
+   "start": 0.544708,
+   "end": 0.7971239999999999
+  },
+  {
+   "type": "word",
+   "text": "teeth",
+   "start": 0.809125,
+   "end": 1.025458
+  },
+  {
+   "type": "word",
+   "text": "fall",
+   "start": 1.0375,
+   "end": 1.20575
+  },
+  {
+   "type": "word",
+   "text": "apart?",
+   "start": 1.217791,
+   "end": 1.5783740000000002
+  }
+ ]
+}

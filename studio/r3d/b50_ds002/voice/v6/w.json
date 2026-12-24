@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "No",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "glue.",
+   "start": 0.352416,
+   "end": 0.6649160000000001
+  },
+  {
+   "type": "word",
+   "text": "No",
+   "start": 1.011541,
+   "end": 1.239916
+  },
+  {
+   "type": "word",
+   "text": "magnet.",
+   "start": 1.251916,
+   "end": 1.684624
+  },
+  {
+   "type": "word",
+   "text": "Just",
+   "start": 2.033166,
+   "end": 2.309624
+  },
+  {
+   "type": "word",
+   "text": "geometry.",
+   "start": 2.321625,
+   "end": 2.910583
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Pull",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.364416,
+   "end": 0.424499
+  },
+  {
+   "type": "word",
+   "text": "slider",
+   "start": 0.436541,
+   "end": 0.809124
+  },
+  {
+   "type": "word",
+   "text": "back,",
+   "start": 0.821166,
+   "end": 1.1216659999999998
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.374041,
+   "end": 1.4341240000000002
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 1.446166,
+   "end": 1.5663740000000002
+  },
+  {
+   "type": "word",
+   "text": "centre",
+   "start": 1.578375,
+   "end": 1.878875
+  },
+  {
+   "type": "word",
+   "text": "wedge",
+   "start": 1.890875,
+   "end": 2.167333
+  },
+  {
+   "type": "word",
+   "text": "tilts",
+   "start": 2.179333,
+   "end": 2.479833
+  },
+  {
+   "type": "word",
+   "text": "each",
+   "start": 2.515875,
+   "end": 2.74425
+  },
+  {
+   "type": "word",
+   "text": "tooth",
+   "start": 2.75625,
+   "end": 3.044708
+  },
+  {
+   "type": "word",
+   "text": "off",
+   "start": 3.05675,
+   "end": 3.1649160000000003
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 3.176916,
+   "end": 3.2971239999999997
+  },
+  {
+   "type": "word",
+   "text": "neighbour.",
+   "start": 3.309125,
+   "end": 3.681708
+  }
+ ]
+}
