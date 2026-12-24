@@ -27,11 +27,11 @@ def ctext(d, y, parts, f, a=1.0, cx=480):
     for s, c in parts: d.text((x, y), s, font=f, fill=c[:3] + (int(255 * a),)); x += d.textlength(s, font=f)
 def panel(d, box, a, out=None):
     if a > 0: d.rounded_rectangle(box, 28, fill=INK + (int(218 * a),), outline=(out + (int(200 * a),)) if out else None, width=3)
-def tag(d, i, key, txt, col, dx, dy, a):
+def tag(d, i, key, txt, col, dx, dy, a, ymin=640):
     if not LB: return
     x, y, z = LB[str(min(NF - 1, i))][key]
-    if z <= 0 or not (-200 < x < 1280 and -200 < y < 2120): return
-    f = fB(34); tw = d.textlength(txt, font=f); bx = max(76, min(904 - tw, x + dx - tw / 2)); by = max(640, min(1290, y + dy)); al = int(240 * a)
+    if z <= 0 or not (-200 < x < 1280 and -200 < y < 2120) or (ymin > 640 and y < ymin): return
+    f = fB(34); tw = d.textlength(txt, font=f); bx = max(76, min(904 - tw, x + dx - tw / 2)); by = max(ymin, min(1290, y + dy)); al = int(240 * a)
     ex = min(max(x, bx), bx + tw); d.line((x, y, ex, by + (48 if by < y else -6)), fill=INK + (al,), width=4)
     d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=col + (al,), outline=WH + (al,), width=3)
     d.rounded_rectangle((bx - 16, by - 6, bx + tw + 16, by + 48), 14, fill=INK + (int(218 * a),), outline=col + (al,), width=2); d.text((bx, by), txt, font=f, fill=WH + (al,))
@@ -45,7 +45,7 @@ NOTES = [(0.0, B[1], "model · slow motion ×20 · wobble drawn ×5"),
          (B[4], B[5], "cutaway · liquid tinted for visibility · model, not measurement"),
          (B[5], B[7], "model run 2: 0.6 L salt water · water shown true size · wobble drawn ×5"),
          (B[7], CTA, "model: 15 kg drum + laundry · suspension 2.5 Hz, ζ = 0.2 · not a measurement")]
-def counter(d, t, y=1240):
+def counter(d, t, y=590):
     n = rpm(t); line(d, y, [("speed  ", GR), (f"{n:3.0f} RPM", WH)], fB(44), 1.0)
 def overlay(t):
     o = Image.new("RGBA", (W_, H_), (0, 0, 0, 0)); d = ImageDraw.Draw(o); i = int(round(t * FPS))
@@ -74,9 +74,9 @@ def overlay(t):
         ctext(d, 436, [("= 0.5 kg · 0.20 m · (62.8 rad/s)²", GR)], fB(40), fade(t, 12.2, B[4]))
         ctext(d, 484, [("≈ 395 N", RO)], fB(64), fade(t, 13.0, B[4]))
         ctext(d, 562, [("≈ the weight of 40 kg", WH)], fB(36), fade(t, 14.8, B[4]))
-        line(d, 1240, [("ring empty → wobble ", GR), ("6.8 mm", WH), (" (model)", GR)], fB(38), fade(t, 13.6, B[4]))
+        line(d, 650, [("ring empty → wobble ", GR), ("6.8 mm", WH), (" (model)", GR)], fB(38), fade(t, 13.6, B[4]))
         a = arrows(t)
-        if a > 0.3: tag(d, i, "arT1", "towel's pull, turns with the drum", RO, -60, 230, a)
+        if a > 0.3: tag(d, i, "arT1", "towel's pull, turns with the drum", RO, -60, 170, a, ymin=740)
     elif t < B[5]:
         a = fade(t, B[4] + 0.1, B[5]); panel(d, (60, 316, 900, 520), a, TL); ctext(d, 330, [("BALANCE RING", WH)], fB(70), a)
         ctext(d, 424, [("sealed · on the basket rim", GR)], fB(44), fade(t, 17.6, B[5]))
@@ -90,20 +90,20 @@ def overlay(t):
         panel(d, (60, 316, 900, 540), a, TL)
         if n < 1 or res:
             ctext(d, 330, [("SPIN-UP", WH)], fB(70), a)
-            if res: ctext(d, 424, [("below resonance: water does not yet oppose it", GR)], fB(36), 1.0)
+            if res: ctext(d, 424, [("below resonance (150 RPM): water not yet opposite", GR)], fB(34), 1.0)
         else:
             ctext(d, 330, [("ABOVE RESONANCE", WH)], fB(64), a); ctext(d, 420, [("spins about the combined", GR)], fB(40), a); ctext(d, 470, [("centre of mass", TL)], fB(44), a)
         counter(d, t)
         a = fade(t, 22.6, B[6])
         if a > 0: tag(d, i, "axis", "spin axis", SK, 220, -200, a)
         a = fade(t, 24.8, B[6])
-        if a > 0: tag(d, i, "hub", "drum centre: shifted away from the towel", WH, 60, 230, a)
+        if a > 0: tag(d, i, "hub", "drum centre: shifted away from the towel", WH, 60, 230, a, ymin=700)
     elif t < B[7]:
         a = fade(t, B[6] + 0.1, B[7]); panel(d, (60, 316, 900, 560), a, TL)
         ctext(d, 330, [("water collects", WH)], fB(64), a); ctext(d, 414, [("opposite the towel", TL)], fB(64), a)
         ctext(d, 500, [("layer ≈ 11 mm here · ≈ 4 mm at the towel", GR)], fB(34), fade(t, 27.8, B[7]))
         a = arrows2(t)
-        if a > 0.3: tag(d, i, "arT2", "towel: m·r = 0.100 kg·m", RO, 80, -180, a); tag(d, i, "arW2", "water: 0.044 kg·m, opposite", TL, 60, 190, a)
+        if a > 0.3: tag(d, i, "arT2", "towel: m·r = 0.100 kg·m", RO, 80, -180, a, ymin=700); tag(d, i, "arW2", "water: 0.044 kg·m, opposite", TL, 60, 190, a, ymin=700)
         elif fade(t, 27.6, 28.4) > 0: tag(d, i, "far", "thick water layer", TL, 80, -220, fade(t, 27.6, 28.4))
     elif t < CTA:
         a = fade(t, B[7] + 0.1, CTA); panel(d, (60, 316, 900, 580), a, TL)
@@ -112,12 +112,12 @@ def overlay(t):
         ctext(d, 500, [("≈ half", WH)], fB(52), fade(t, 33.3, CTA))
         line(d, 1240, [("low speed: water can add to the wobble", GR)], fB(36), fade(t, 34.4, CTA))
         a = fade(t, 36.3, CTA)
-        if a > 0: tag(d, i, "spring", "suspension springs + dampers", SK, 160, -260, a)
+        if a > 0: tag(d, i, "spring", "suspension springs + dampers", SK, 160, -470, a)
     if t >= CTA:
-        a = fade(t, CTA, DUR - .05, 0.3)
+        a = fade(t, CTA, DUR + 1, 0.3)
         d.rounded_rectangle((90, 300, 900, 600), 40, fill=INK + (int(228 * a),), outline=TL + (int(220 * a),), width=3)
         ctext(d, 320, [("Add a second towel.", WH)], fB(58), a); ctext(d, 396, [("Where would the", WH)], fB(58), a); ctext(d, 470, [("water go?", TL)], fB(64), a)
-        a2 = fade(t, 40.7, DUR - .05, 0.3); pulse = 1 + 0.08 * math.sin((t - 40.7) * 6)
+        a2 = fade(t, 40.7, DUR + 1, 0.3); pulse = 1 + 0.08 * math.sin((t - 40.7) * 6)
         if a2 > 0:
             d.rounded_rectangle((80, 640, 880, 860), 40, fill=INK + (int(225 * a2),), outline=RO + (int(200 * a2),), width=3)
             ctext(d, 656, [("Thank you!", WH)], fB(66), a2); heart(d, 790, 700, 28 * pulse, (196, 92, 120, int(255 * a2)))
