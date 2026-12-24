@@ -9,3 +9,10 @@
 - Labels on screen: every camera shot (MACRO, 3/4, FRONT 3/4 LOW, 360° ORBIT, TOP, EXPLODED, MACRO ONE SQUARE METRE, SIDE PRESSURE COLUMNS); slow motion factor; "computed 2D ideal flow (no friction, no wing tips)"; "averages over the wing"; "AI narration". No deformation shown, so no exaggeration label is needed in part 1.
 - Look (owner 23.12): satin aluminium / titanium-grey roughness 0.45–0.50, matte graphite floor 0.55, soft white lights, low-emission accents; no orange/amber.
 - Notes for the full-film score (done by the last-part run): small denoiser softness on the tiny tracer spheres in wide shots (upscaled); the 360° orbit is a 240° arc in 3.7 s (label says 360° ORBIT — the next run may rename it "ORBIT VIEW" in composite.py LABELS; SHOTS text lives in wing.py and only feeds the overlay, frames are unaffected).
+
+## Part 2 — frames 1360–2719 (22.67–45.32 s) — 24 Dec 2026, same 06:13 run
+- Same master scene and settings (960×540, 6 spp + OIDN, upscaled to 1920×1080, native 60 fps). Wall clock 09:29 → 11:48 = 2 h 19 min, 1360 frames, 6.1 s/frame (2-core server).
+- Files: parts/part2_1360_2039.mp4 + parts/part2_2040_2719.mp4 — each h264 1920×1080 yuv420p 60/1, 680 frames, CRF 14, video only. They tile part 2 without gap (composite.pieces()).
+- Content: columns (101 325 vs 674 Pa, ×150), reassembly of the panel, section cut (exploded: panels 0–2 slide out), section views with the aircraft body hidden (labelled), computed tracer sheet ×1/40, probes 76.8 / 68.4 m/s, Bernoulli along a streamline, start of the pressure arrows (0.3 m per 1000 Pa, labelled).
+- Science re-checked: ½·1.225·(60² − 76.8²) = −1404 Pa (flow.py lowest −1404.0); v_max top 76.76 m/s at x/c 0.124; bottom 68.36 m/s; mean −704.0 / −29.6 Pa → 674.4 Pa = W/S.
+- Stills checked (raw + overlay): 23.5, 24.5, 26.0, 27.8, 28.6, 29.3, 30.0, 30.5, 32.5, 33.5, 35.2, 37.0, 38.5, 40.0, 43.0, 45.0 s. Note for the final score: the rest of the wing behind the cut shows as a grey wedge under the section in the macro views (real geometry, reads as depth).
