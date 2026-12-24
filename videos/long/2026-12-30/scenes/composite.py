@@ -26,6 +26,7 @@ END_T = 124.4
 LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
 EXT = [(0, S.T_SETUP, "SLOW MOTION ×1/40 · computed 2D ideal flow"), (S.T_69 + 1.1, S.T_NORMAL - 0.3, "SCALE READOUT · instrument model"),
        (S.T_NORMAL - 0.3, S.T_FLOW, "TRUE PROPORTION · 101 325 : 674"), (S.T_SIXTY - 0.3, S.T_PRESS, "SLOW MOTION ×1/40 · aircraft body hidden"),
+       (S.RACE_T0 - 0.4, S.T_NEWTON, "SLOW MOTION ×1/100 · aircraft body hidden"),
        (S.T_PRESS, S.T_MYTH, "ARROWS 0.3 m per 1000 Pa · violet: below free-air pressure · green: above")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
@@ -47,9 +48,14 @@ add(S.T_LOWER + 1.6, S.T_AVG - 0.2, [(r"$\tfrac{1}{2}\rho\,(60^2 - 76.8^2) = $",
 add(S.T_TOP700, S.T_MYTH, [(r"$\bar p_{top} = $", w), (r"$-704\ \mathrm{Pa}$", v)], "average over the chord, relative to free air", 42)
 add(S.T_BOT30, S.T_MYTH, [(r"$\bar p_{bottom} = $", w), (r"$-30\ \mathrm{Pa}$", v)], None, 42)
 add(S.T_DIFF, S.T_MYTH, [(r"$704 - 30 = $", w), (r"$674\ \mathrm{Pa} = W/S$", e)], None, 42)
+add(S.T_BACK - 0.6, S.T_FIRST, [(r"$t_{top} = t_{bottom}\ ?$", w)], "the 'equal transit time' idea", 46)
+add(S.T_NOT, S.T_FIRST, [(r"$\mathrm{equal\ time:\ FALSE}$", v)], "NASA Glenn: 'Incorrect Theory #1'", 42)
+add(S.T_FIRST, S.T_NEWTON, [(r"$t_{top} = $", w), (r"$52.3\ \mathrm{ms}$", c), (r"$\ \ t_{bottom} = $", w), (r"$55.3\ \mathrm{ms}$", v)], "from 1.6 m ahead to the trailing edge", 36)
+add(S.T_3MS, S.T_NEWTON, [(r"$\Delta t = $", w), (r"$3.0\ \mathrm{ms}$", e), (r"$\ \times 60\ \mathrm{m/s} \approx 18\ \mathrm{cm}$", w)], "the top air is already 18 cm past the edge", 36)
 
 NOTES = [(0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
          (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing"),
+         (S.T_MYTH, S.T_NEWTON, "Two tracers start 1 cm above / below the dividing streamline · computed 2D ideal flow, no friction"),
          (S.T_FLOW, S.T_MYTH, "2D ideal flow around the Joukowski section (11.3 % thick, α = 0.47°) · no friction, no wing tips")]
 
 
@@ -141,6 +147,10 @@ def overlay(f):
     if S.T_LOWER + .8 <= t < S.T_AVG - .3: tg("stag", "+2205 Pa", EM, 24, 20)
     if S.T_TOP700 + .3 <= t < S.T_MYTH: tg("avgT", "top: −704 Pa", VI, 28, -50)
     if S.T_BOT30 + .3 <= t < S.T_MYTH: tg("avgB", "bottom: −30 Pa", VI, 28, 20)
+    if S.RACE_T0 <= t < S.T_NEWTON:
+        tau = (t - S.RACE_T0) * S.RACE_SLOW
+        for k, nm, col, dy, lab in ((0, "r0", CY, -50, "top"), (1, "r1", VI, 20, "bottom")):
+            ms = min(tau, S.T_ARR[k]) * 1000; tg(nm, f"{lab} {ms:4.1f} ms" + (" ✓ edge" if tau >= S.T_ARR[k] else ""), col, 24, dy)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not (S.T_WHAT - .35 <= t < S.T_SETUP - .25):
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
