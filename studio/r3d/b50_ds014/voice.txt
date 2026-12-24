@@ -1,0 +1,8 @@
+One click, one photo. But did the whole picture happen at the same instant?
+Many cameras use a focal-plane shutter: two thin curtains just in front of the sensor.
+At a slow setting, the first curtain drops and uncovers the whole frame. Later, the second curtain closes it.
+Each curtain crosses twenty-four millimeters in about four milliseconds.
+At one thousandth of a second, the second curtain starts one millisecond behind, leaving a moving slit just six millimeters wide.
+Every row of the sensor gets one millisecond of light, but the slit needs five milliseconds to cross the whole frame.
+A fan turning twenty times a second rotates thirty-six degrees in that time, so its blades come out bent.
+Would a faster shutter speed straighten them? Thanks for watching! Like and follow for more.

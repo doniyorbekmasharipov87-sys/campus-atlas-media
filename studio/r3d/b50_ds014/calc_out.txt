@@ -1,0 +1,11 @@
+curtain speed v = 24 mm / 4 ms = 6.0 m/s  (Nikon FM2 1982: 3.6 ms, 6.7 m/s; Copal Square 1965: 7 ms -- Wikipedia 'Focal-plane shutter')
+1/1000 s: slit width w = v*t = 6.0 m/s * 1.00 ms = 6.0 mm
+   each row lit for 1.00 ms; first row opens at 0, last row closes at travel + exposure = 5.00 ms
+1/125 s: slit width w = v*t = 6.0 m/s * 8.00 ms = 48.0 mm  >= 24 mm -> whole frame open
+   each row lit for 8.00 ms; first row opens at 0, last row closes at travel + exposure = 12.00 ms
+   whole frame fully open for exposure - travel = 4.0 ms
+fastest speed with the whole frame open at once (sync limit, this model) = travel time 4 ms = 1/250 s
+fan 20 rev/s (1200 rpm, example): rotation during the 1/1000 s sweep = 360 deg * 20.0 * 5 ms = 36 deg; blur within one row = 7.2 deg
+fan drawn slowed x40 -> 0.5 rev/s on screen; shutter drawn slowed x500 (1/125 s) and x1000 (1/1000 s)
+tip speed of a 140 mm blade at 20 rev/s = 17.6 m/s
+linkage: theta spread = 59.94 deg; blade spacing spread = 4.54 mm < blade height 8.0 mm -> overlap 3.46 mm
