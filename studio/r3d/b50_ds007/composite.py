@@ -33,6 +33,9 @@ def tag(d, i, key, txt, col, dx, dy, a):
     x = max(40, min(1040, x)); f = fB(34); tw = d.textlength(txt, font=f); bx = max(76, min(904 - tw, x + dx - tw / 2)); by = max(640, min(1290, y + dy)); al = int(240 * a)
     ex = min(max(x, bx), bx + tw); d.line((x, y, ex, by + (48 if by < y else -6)), fill=INK + (al,), width=4); d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=col + (al,), outline=INK + (al,), width=3)
     d.rounded_rectangle((bx - 16, by - 6, bx + tw + 16, by + 48), 14, fill=INK + (int(215 * a),), outline=col + (al,), width=2); d.text((bx, by), txt, font=f, fill=WH + (al,))
+def line(d, y, parts, f, a):
+    if a <= 0.004: return
+    tw = sum(d.textlength(s, font=f) for s, _ in parts); d.rounded_rectangle([540 - tw / 2 - 22, y - 8, 540 + tw / 2 + 22, y + f.size + 18], radius=20, fill=INK + (int(205 * a),)); ctext(d, y, parts, f, a)
 def heart(d, cx, cy, s, col):
     d.polygon([(cx + s * math.sin(u) ** 3, cy - s * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 16) for u in np.linspace(0, 2 * math.pi, 80)], fill=col)
 NOTES = [(0.0, B[2], "illustrative 3D model · 60 sheets per book · real time"),
@@ -53,11 +56,11 @@ def overlay(t):
         else:
             a = fade(t, 2.3, B[1]); panel(d, (60, 316, 900, 520), a); ctext(d, 330, [("pull harder →", WH)], fB(66), a, 480); ctext(d, 424, [("nothing moves", GN)], fB(70), a, 480)
         a = fade(t, 0.9, B[1])
-        if a > 0: tag(d, i, "springA", "spring gauge stretches", BL, 160, -170, a)
+        if a > 0: tag(d, i, "springB", "spring gauge stretches", BL, -260, 150, a)
     elif t < B[2]:
         a = fade(t, B[1] + 0.1, B[2]); panel(d, (60, 316, 900, 540), a); ctext(d, 330, [("ONE PAIR OF PAGES", WH)], fB(62), a, 480)
         ctext(d, 420, [("f ≤ μN", BL)], fB(84), fade(t, 5.4, B[2]), 480)
-        ctext(d, 1240, [("N = just the paper's weight → tiny", GR)], fB(40), fade(t, 6.0, B[2]))
+        line(d, 1240, [("N = just the paper's weight → ", GR), ("tiny", WH)], fB(40), fade(t, 6.0, B[2]))
         a = fade(t, 4.8, B[2])
         if a > 0: tag(d, i, "pageA", "page of book A", BL, -60, 160, a)
         if a > 0: tag(d, i, "pageB", "page of book B", GN, 40, -170, a)
@@ -74,9 +77,9 @@ def overlay(t):
         a = fade(t, B[3] + 0.1, B[4]); panel(d, (60, 316, 900, 560), a, BL)
         ctext(d, 330, [("pull T along the page", WH)], fB(52), a, 480)
         ctext(d, 410, [("N", GN), ("ₙ", GN), (" ≈ T", WH), ("ₙ", WH), (" sin θ", WH), ("ₙ", WH)], fB(84), fade(t, 14.2, B[4]), 480)
-        ctext(d, 1240, [("ε = 0.1 mm paper · d = 30 mm  →  outer page θ ≈ 5.7°", GR)], fB(36), fade(t, 12.6, B[4]))
+        line(d, 1240, [("ε = 0.1 mm · d = 30 mm  →  outer page θ ≈ 5.7°", GR)], fB(36), fade(t, 12.6, B[4]))
         a = fade(t, 12.6, B[4])
-        if a > 0: tag(d, i, "Ttip", "T: pull toward the spine", BL, -40, 200, a)
+        if a > 0: tag(d, i, "Ttip", "T: pull toward the spine", BL, -60, -250, a)
         a = fade(t, 14.6, B[4])
         if a > 0: tag(d, i, "Nbase", "N: presses on the pages below", GN, 60, -230, a)
     elif t < B[5]:
@@ -129,7 +132,7 @@ def audio():
            (23.05, "metal_hit", {"size": 0.25, "hardness": 0.3}, 0.05), (33.2, "thud", {"mass": 0.4}, 0.10)]
     sfx.track(DUR, ev, f"{D}/sfx_ev.wav")
     from scipy.io import wavfile
-    sr, base = wavfile.read(f"{D}/sfx_ev.wav"); buf = base.astype(np.float64) / 32767
+    sr, base = wavfile.read(f"{D}/sfx_ev.wav"); buf = base.astype(np.float64) / 32767 * 0.22     # event track comes normalised to 0.8 peak: bring it under the rustle beds
     def add(t0, t1, g, seed, speedf=None):
         s = rustle(t1 - t0, seed); k = int(t0 * sr)
         if speedf: s = s * np.array([speedf(t0 + q / sr) for q in range(len(s))])
