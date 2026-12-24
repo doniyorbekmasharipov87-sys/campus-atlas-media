@@ -49,7 +49,7 @@ add(S.T_TOP700, S.T_MYTH, [(r"$\bar p_{top} = $", w), (r"$-704\ \mathrm{Pa}$", v
 add(S.T_BOT30, S.T_MYTH, [(r"$\bar p_{bottom} = $", w), (r"$-30\ \mathrm{Pa}$", v)], None, 42)
 add(S.T_DIFF, S.T_MYTH, [(r"$704 - 30 = $", w), (r"$674\ \mathrm{Pa} = W/S$", e)], None, 42)
 add(S.T_BACK - 0.6, S.T_FIRST, [(r"$t_{top} = t_{bottom}\ ?$", w)], "the 'equal transit time' idea", 46)
-add(S.T_NOT, S.T_FIRST, [(r"$\mathrm{equal\ time:\ FALSE}$", v)], "NASA Glenn: 'Incorrect Theory #1'", 42)
+add(S.T_NOT, S.T_FIRST, [(r"$\mathrm{equal\ time:\ FALSE}$", v)], "NASA Glenn Beginner's Guide: equal transit is incorrect", 42)
 add(S.T_FIRST, S.T_NEWTON, [(r"$t_{top} = $", w), (r"$52.3\ \mathrm{ms}$", c), (r"$\ \ t_{bottom} = $", w), (r"$55.3\ \mathrm{ms}$", v)], "from 1.6 m ahead to the trailing edge", 36)
 add(S.T_3MS, S.T_NEWTON, [(r"$\Delta t = $", w), (r"$3.0\ \mathrm{ms}$", e), (r"$\ \times 60\ \mathrm{m/s} \approx 18\ \mathrm{cm}$", w)], "the top air is already 18 cm past the edge", 36)
 
@@ -128,8 +128,9 @@ def overlay(f):
         if p: tag(d, (p[0], p[1] + dy), s, col, size)
     # --- hook
     if t < 2.6: tg("le", "air: 60 m/s", CY, 28, -70)
-    if S.T_TONNE + .4 <= t < S.T_SETUP - .3: tg("aW", "weight 10.8 kN", VI, 26, 10)
-    if S.T_HOLDS + .4 <= t < S.T_SETUP - .3: tg("aL", "lift 10.8 kN", EM, 26, -50)
+    ttl = S.T_WHAT - .35 <= t < S.T_SETUP - .25
+    if S.T_TONNE + .4 <= t < S.T_SETUP - .3 and not ttl: tg("aW", "weight 10.8 kN", VI, 26, 10)
+    if S.T_HOLDS + .4 <= t < S.T_SETUP - .3 and not ttl: tg("aL", "lift 10.8 kN", EM, 26, -50)
     big_title(im, t, S.T_WHAT - .35, S.T_SETUP - .25, [("WHAT DOES A WING", 84, WH), ("REALLY DO?", 96, CY)], 150)
     d = ImageDraw.Draw(im)
     # --- setup
