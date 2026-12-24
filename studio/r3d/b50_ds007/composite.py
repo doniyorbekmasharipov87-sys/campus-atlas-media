@@ -41,7 +41,7 @@ def heart(d, cx, cy, s, col):
 NOTES = [(0.0, B[2], "illustrative 3D model · 60 sheets per book · real time"),
          (B[2], B[4], "model, not measurement · sheets drawn ×3 thicker, angles exaggerated ×3"),
          (B[4], B[5], "tension map = model T(z) = T*·e^(α(1−z²)), not a measurement"),
-         (B[5], B[6], "model numbers: μ = 0.7 · ε = 0.1 mm · d = 30 mm · T* = 0.01 N"),
+         (B[5], B[6], "model: 2M sheets per book · μ = 0.7 · ε = 0.1 mm · d = 30 mm · T* = 0.01 N"),
          (B[6], CTA, "exploded view: book B moved out to show the layers, not a real pull")]
 def overlay(t):
     o = Image.new("RGBA", (W_, H_), (0, 0, 0, 0)); d = ImageDraw.Draw(o); i = int(round(t * FPS))
@@ -62,7 +62,7 @@ def overlay(t):
         ctext(d, 420, [("f ≤ μN", BL)], fB(84), fade(t, 5.4, B[2]), 480)
         line(d, 1240, [("N = just the paper's weight → ", GR), ("tiny", WH)], fB(40), fade(t, 6.0, B[2]))
         a = fade(t, 4.8, B[2])
-        if a > 0: tag(d, i, "pageA", "page of book A", BL, -60, 160, a)
+        if a > 0: tag(d, i, "pageA", "page of book A", BL, 60, -190, a)
         if a > 0: tag(d, i, "pageB", "page of book B", GN, 40, -170, a)
     elif t < B[3]:
         a = fade(t, B[2] + 0.1, B[3]); panel(d, (60, 316, 900, 540), a); ctext(d, 330, [("each page bends", WH)], fB(62), a, 480)
@@ -79,7 +79,7 @@ def overlay(t):
         ctext(d, 410, [("N", GN), ("ₙ", GN), (" ≈ T", WH), ("ₙ", WH), (" sin θ", WH), ("ₙ", WH)], fB(84), fade(t, 14.2, B[4]), 480)
         line(d, 1240, [("ε = 0.1 mm · d = 30 mm  →  outer page θ ≈ 5.7°", GR)], fB(36), fade(t, 12.6, B[4]))
         a = fade(t, 12.6, B[4])
-        if a > 0: tag(d, i, "Ttip", "T: pull toward the spine", BL, -60, -250, a)
+        if a > 0: tag(d, i, "Ttip", "T: pull toward the spine", BL, -90, 120, a)
         a = fade(t, 14.6, B[4])
         if a > 0: tag(d, i, "Nbase", "N: presses on the pages below", GN, 60, -230, a)
     elif t < B[5]:
@@ -129,7 +129,7 @@ def rustle(dur, seed=3):
 def audio():
     ev = [(c - 0.12, "whoosh", {"dur": 0.4}, 0.06) for c in CUTS]
     ev += [(0.25, "metal_hit", {"size": 0.2, "hardness": 0.3}, 0.06), (4.95, "gear_tick", {"size": 0.5}, 0.10), (7.45, "gear_tick", {"size": 0.5}, 0.08),
-           (23.05, "metal_hit", {"size": 0.25, "hardness": 0.3}, 0.05), (33.2, "thud", {"mass": 0.4}, 0.10)]
+           (23.05, "metal_hit", {"size": 0.25, "hardness": 0.3}, 0.05)]
     sfx.track(DUR, ev, f"{D}/sfx_ev.wav")
     from scipy.io import wavfile
     sr, base = wavfile.read(f"{D}/sfx_ev.wav"); buf = base.astype(np.float64) / 32767 * 0.22     # event track comes normalised to 0.8 peak: bring it under the rustle beds
