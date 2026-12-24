@@ -67,6 +67,13 @@ T_FOR, T_1079 = WT("newton", "for"), WT("newton", "one")
 T_SAME = 87.62
 T_PADD, T_AGAIN, T_NOT2, T_ONEF = WT("same", "pressure"), WT("same", "one", 1), WT("same", "not"), WT("same", "one", 2)
 T_LIMITS = 99.99
+# limits section (25 Dec 00:13 run): ideal air (no friction), no wing tips, stall (schematic)
+T_IDEAL, T_NOFR, T_TIPS = WT("limits", "ideal"), WT("limits", "no", 1), WT("limits", "no", 2)
+T_REAL, T_TILTS, T_BREAKS, T_LDROP, T_STALL = WT("limits", "real"), WT("limits", "tilts"), WT("limits", "breaks"), WT("limits", "lift"), WT("limits", "stall")
+T_CLOSE = 115.12
+T_SKIN = 101.60                              # cut to the side view at the wing tip
+YS = -5.45                                   # flow drawn just outside the near wing tip (2D flow, labelled)
+A_STALL = 15.0                               # shown angle of attack at the stall (typical value, schematic)
 T_STACK = 84.30                              # momentum bars fly to the wing (narration pause 84.2-87.7)
 W_SCALE = 0.30                               # field arrows: 0.30 m per 1 m/s of vertical air speed
 B_SCALE = 1.0 / 1000.0                       # force bars: 1 m per 1000 N/m
@@ -250,6 +257,70 @@ def tracer_state(tau):
     return out
 
 
+# ---------------------------------------------------------------- limits section: computed ideal-flow lines for alpha 0.47 .. 15 deg
+LIM_ALPHAS = [ALPHA, 3.0, 6.0, 9.0, 12.0, A_STALL]
+LIM_HS = np.array([-0.80, -0.52, -0.32, -0.19, -0.105, 0.06, 0.17, 0.31, 0.50, 0.74])
+LIM_EVERY, LIM_DT, LIM_N = 6, 1e-4, 1500
+
+
+def lim_lines(a):
+    """World (wind-axis) polylines, relative to the leading edge, for angle of attack a: start 2.4 m ahead at heights LIM_HS."""
+    f = F if abs(a - ALPHA) < 1e-9 else Flow(alpha=a); r = np.exp(1j * np.radians(a))
+    q = (-2.4 + 1j * LIM_HS) * r; P = [q.copy()]
+    for _ in range(LIM_N):
+        k1 = f.vel(q); k2 = f.vel(q + LIM_DT * k1 / 2); q = q + LIM_DT * k2; P.append(q.copy())
+    P = np.array(P)[::LIM_EVERY] * np.conj(r)                 # chord frame -> wind axes (world, pitched wing)
+    return P                                                  # [sample, line]
+
+
+LIM = np.array([lim_lines(a) for a in LIM_ALPHAS])            # [alpha, sample, line]
+
+
+def lim_alpha(t):
+    """Shown angle of attack (deg): level flight, tilts to 15 deg on 'tilts' (schematic), back to level at the close."""
+    if t < T_LIMITS: return ALPHA
+    return ALPHA + (A_STALL - ALPHA) * (seg(t, T_TILTS - 0.3, T_TILTS + 1.4) - seg(t, T_CLOSE, T_CLOSE + 1.6))
+
+
+def upper_surface(a, x):
+    """World z (relative to the leading edge) of the upper skin at world x for angle a (deg)."""
+    zs = profile(400); w = zs * np.exp(-1j * np.radians(a)); up = w.imag >= (w.real * -np.tan(np.radians(a)))
+    i = np.argsort(w.real[up]); return float(np.interp(x, w.real[up][i], w.imag[up][i]))
+
+
+def lim_state(t):
+    """Displayed lines [sample, line] (complex world offsets from the leading edge) at film time t: computed ideal flow for the
+    current angle, then from 'breaks' the upper lines leave the skin (schematic separation, not calculated)."""
+    a = lim_alpha(t); k = np.interp(a, LIM_ALPHAS, np.arange(len(LIM_ALPHAS))); i = min(int(k), len(LIM_ALPHAS) - 2); u = k - i
+    P = LIM[i] * (1 - u) + LIM[i + 1] * u
+    b = seg(t, T_BREAKS - 0.1, T_BREAKS + 1.2) * (1 - seg(t, T_CLOSE, T_CLOSE + 1.2))
+    if b > 0:
+        xs = 0.10 * CHORD * math.cos(math.radians(a)); P = P.copy()
+        for j in range(P.shape[1]):
+            if LIM_HS[j] < 0: continue                            # lower lines stay attached
+            x, z = P[:, j].real, P[:, j].imag; zh = float(np.interp(xs, x, z)); gap = zh - upper_surface(a, xs)
+            wk = math.exp(-max(0.0, gap - 0.02) / 0.45)             # lines close to the skin leave it most
+            zz = zh - 0.045 * np.clip(x - xs, 0, None)              # leaves along a nearly straight path (schematic)
+            P[:, j] = x + 1j * (z + wk * b * np.clip(zz - z, 0, None) * (x > xs))
+        up = [j for j in np.argsort(LIM_HS) if LIM_HS[j] > 0]
+        for j0, j1 in zip(up, up[1:]):                            # keep the order of the lines (no crossing)
+            g0 = float(np.interp(xs, LIM[0][:, j1].real, LIM[0][:, j1].imag) - np.interp(xs, LIM[0][:, j0].real, LIM[0][:, j0].imag))
+            m = P[:, j1].real > xs; P[m, j1] = P[m, j1].real + 1j * np.maximum(P[m, j1].imag, P[m, j0].imag + 0.6 * g0)
+    return np.where(P.real < X_END, P, X_END + 1j * P.imag)
+
+
+def edge_profile(a, d):
+    """Velocity-profile arrows above the skin at 50 % chord: heights d (m, along the normal) -> (base points, unit tangent, ideal speeds)."""
+    zs = profile(400); up = zs[zs.imag > 0.0]; i = np.argmin(abs(up.real - 0.8)); p0 = up[i]
+    j0, j1 = max(i - 3, 0), min(i + 3, len(up) - 1); tg = up[j1] - up[j0]; tg = tg / abs(tg); tg = tg if tg.real > 0 else -tg; nr = 1j * tg
+    pts = p0 + nr * np.asarray(d); v = np.abs(F.vel(pts)); return pts * np.conj(ROT), tg * np.conj(ROT), v
+
+
+EP_D = np.array([0.003, 0.02, 0.04, 0.065, 0.095, 0.13, 0.17])
+EP_SCALE = 0.010                             # m per m/s
+EP_DELTA = 0.12                              # drawn boundary-layer thickness (real one ~1.5 cm at 0.8 m: drawn x8, schematic)
+
+
 # ---------------------------------------------------------------- build
 def build(spp, res=RES):
     sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; M = mats()
@@ -385,6 +456,18 @@ def build(spp, res=RES):
     S["mbar"] = [bx(0.20, 0.20, 1.0, (0, 0, 0), M["emP"], 0.0) for _ in range(2)]       # 539.5 N/m each (1 m per 1000 N/m)
     S["pbar"] = bx(0.20, 0.20, 1.0, (0, 0, 0), M["emP"], 0.0)                              # pressure sum 1079.1 N/m
     S["aDn"] = arrow(0.65, 0.028, M["violetE"], "aDn"); S["aUp"] = arrow(0.65, 0.028, M["emE"], "aUp")
+    # --- limits section: flow lines at the tip, tracers, velocity-profile arrows, tip vortices, eddies, lift arrow
+    S["lines4"] = [poly_curve(f"lim{j}", LIM.shape[1], 0.0045, M["line"]) for j in range(LIM.shape[2])]
+    base4 = ball(0.026, M["tracer2"], 2); bm4 = base4.data; bpy.data.objects.remove(base4); S["tr4"] = []
+    for j in range(LIM.shape[2]):
+        for k in range(4): S["tr4"].append((link(bpy.data.objects.new("tr4", bm4)), j, k))
+    S["ep"] = [arrow(1.0, 0.009, M["cyanE"], "ep") for _ in EP_D]
+    S["vort"] = [poly_curve("vort0", 260, 0.011, M["cyanE"]), poly_curve("vort1", 260, 0.011, M["cyanE"])]
+    S["eddy"] = []
+    for k in range(5):
+        e = poly_curve(f"eddy{k}", 90, 0.009, M["violetE"]); a_ = np.linspace(0, 4 * math.pi, 90); r_ = np.linspace(0.025, 1.0, 90)
+        set_curve(e, np.stack([r_ * np.cos(a_), np.zeros(90), r_ * np.sin(a_)], 1)); S["eddy"].append(e)
+    S["aL2"] = arrow(1.0, 0.03, M["emE"], "aL2")
     # lights: soft medium studio light (no coloured rims, no glare)
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -414,7 +497,8 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_NEWTON, "WIDE SIDE VIEW · VERTICAL AIR SPEED"), (T_AHEAD - 0.3, "FRONT 3/4 VIEW · AHEAD OF THE WING"), (T_BEHIND - 0.3, "REAR 3/4 VIEW · BEHIND THE WING"),
     (T_PUSH1 - 0.45, "MACRO VIEW · ACTION AND REACTION"), (T_FOR - 0.3, "WIDE VIEW · TWO MOMENTUM PLANES"), (T_STACK, "3/4 ORBIT · ADDING UP"),
     (T_SAME, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AGAIN - 0.1, "SIDE VIEW · TWO COUNTS"), (T_NOT2 - 0.1, "3/4 VIEW · NOT STACKED"), (T_ONEF - 0.1, "3/4 ORBIT · ONE FORCE"),
-    (T_LIMITS, "")]
+    (T_LIMITS, "3/4 VIEW · REASSEMBLY"), (T_SKIN, "SIDE VIEW · AT THE SKIN (WING TIP)"), (T_TIPS - 0.05, "REAR 3/4 VIEW · WING TIPS"),
+    (T_REAL - 0.5, "SIDE VIEW · STALL (SCHEMATIC)"), (T_STALL - 0.5, "3/4 ORBIT · STALL (SCHEMATIC)"), (T_CLOSE, "")]
 
 
 def camera_at(t):
@@ -487,7 +571,17 @@ def camera_at(t):
         u = seg(t, T_NOT2 - 0.1, T_ONEF - 0.1); L_ = orb((0.45, ST2), lerp(5.0, 4.7, u), lerp(-128, -116, u), PZ + lerp(1.5, 1.7, u)); return L_, lshift(L_, (0.45, ST2, PZ + 1.15), 0.7), 34, 12
     if t < T_LIMITS:
         u = seg(t, T_ONEF - 0.1, T_LIMITS); L_ = orb((0.55, ST2), lerp(5.0, 5.6, u), lerp(-116, -64, smooth(u)), PZ + lerp(1.4, 1.0, u)); return L_, lshift(L_, (0.55, ST2, PZ + 0.55), 0.8), 34, 12
-    return orb((0.6, 0), 13, -120, 5), (0.8, 0, 3.0), 34, 12          # placeholder for later sections (not rendered yet)
+    # ---- limits (99.99-115.12): 25 Dec 00:13 run
+    if t < T_SKIN:
+        u = seg(t, T_LIMITS, T_SKIN); L_ = orb((0.6, 0), lerp(11.0, 10.0, u), lerp(-134, -114, u), lerp(5.0, 4.6, u)); return L_, lshift(L_, (0.8, -1.6, 3.2), 0.2), 32, 14
+    if t < T_TIPS - 0.05:
+        u = seg(t, T_SKIN, T_TIPS - 0.05); L_ = (PX + lerp(0.55, 0.95, u), YS - lerp(2.9, 2.5, u), PZ + lerp(0.30, 0.20, u)); return L_, lshift(L_, (PX + lerp(0.75, 1.0, u), YS, PZ + 0.06), 0.45), 40, 11
+    if t < T_REAL - 0.5:
+        u = seg(t, T_TIPS - 0.05, T_REAL - 0.5); L_ = orb((3.2, -5.0), lerp(7.2, 6.4, u), lerp(-22, -40, u), PZ + lerp(2.6, 2.1, u)); return L_, lshift(L_, (lerp(3.4, 3.0, u), -4.6, PZ - 0.1), 1.8), 30, 12
+    if t < T_STALL - 0.5:
+        u = seg(t, T_REAL - 0.5, T_STALL - 0.5); L_ = (PX + lerp(0.7, 1.0, u), YS - lerp(4.6, 4.0, u), PZ + lerp(0.40, 0.28, u)); return L_, lshift(L_, (PX + lerp(0.9, 1.1, u), YS, PZ - 0.12), 0.75), 36, 12
+    u = (t - T_STALL + 0.5) / (T_CLOSE - T_STALL + 0.5); L_ = orb((PX + 1.0, YS), lerp(4.0, 5.0, u), lerp(-90, -126, smooth(min(1, u))), PZ + lerp(0.28, 1.20, u))
+    return L_, lshift(L_, (PX + lerp(1.1, 1.0, u), YS, PZ - 0.12), lerp(0.75, 0.95, u)), 36, 12   # part 6 run: close section from T_CLOSE
 
 
 # ---------------------------------------------------------------- per-frame update
@@ -538,7 +632,7 @@ def section(t):
     if t < T_CUT: return 0.0
     if t < T_NEWTON: return seg(t, T_CUT, T_CUT + 1.6)
     if t < T_LIMITS: return 1.0                                   # newton + same: wing stays cut (section views)
-    return 0.0                                                   # later sections decide again (myth section: wing stays cut)
+    return 1.0 - seg(t, T_LIMITS + 0.1, T_LIMITS + 1.5)           # limits: panels slide back in (reassembly)
 
 
 def make_update(sc, cam, S):
@@ -593,7 +687,7 @@ def make_update(sc, cam, S):
             fill.scale = (1, 1, hh); fill.location.z = 0.06 + hh / 2
         set_vis(S["ticks"], vis and cg > 0.5)
         cut = section(t); cv = cut > 0.98
-        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_LIMITS))
+        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_LIMITS or T_SKIN <= t < T_TIPS - 0.05 or T_REAL - 0.5 <= t < T_CLOSE))   # limits side views: body hidden (labelled)
         set_vis(S["scale"], t < T_NEWTON)                     # setup props (scale) not part of the newton / same shots           # section views: aircraft body hidden, only the cut wing (labelled SECTION VIEW)
         if not (T_SIXTY - 0.3 <= t < T_LIMITS): S["prop"].hide_render = True; [setattr(c_, "hide_render", True) for c_ in S["prop"].children]
         set_vis([S["cutface"], S["spar"]] + S["ribs"], cut > 0.02)
@@ -672,6 +766,46 @@ def make_update(sc, cam, S):
         pr = T_ABOVE - 0.2 <= t < T_PRESS
         for o, (pz, tt) in zip(S["probe"], ((0.19852 + 0.12j, T_77 - 0.6), (0.14547 - 0.10j, T_BELOW))):
             set_vis([o], pr and t >= tt); w_ = complex(pz) * ROT; o.location = (PX + w_.real, ST2 - 0.01, PZ + w_.imag)
+        # ---- limits section (25 Dec 00:13 run)
+        S["root"].rotation_euler = (0, math.radians(lim_alpha(t)), 0)
+        lv = (T_SKIN <= t < T_TIPS - 0.05) or (T_REAL - 0.5 <= t < T_CLOSE + 0.6)
+        for o in S["lines4"]: o.hide_render = not lv
+        if lv:
+            P = lim_state(t)
+            for j, o in enumerate(S["lines4"]): set_curve(o, np.stack([PX + P[:, j].real, np.full(P.shape[0], YS), PZ + P[:, j].imag], 1))
+            dts = LIM_EVERY * LIM_DT; nS = P.shape[0]
+            for o, j, k in S["tr4"]:
+                ph = ((t - T_SKIN) * SLOW / dts + k * nS / 4.0) % (nS - 1); i = int(ph); u = ph - i; q = P[i, j] * (1 - u) + P[i + 1, j] * u
+                if q.real > X_END - 0.05: o.hide_render = True; continue
+                o.hide_render = False; o.location = (PX + q.real, YS - 0.01, PZ + q.imag)
+                i2 = min(i + 1, nS - 1); i1 = max(i2 - 1, 0); o.color = speed_col2(abs(P[i2, j] - P[i1, j]) / dts)
+        else:
+            for o, *_ in S["tr4"]: o.hide_render = True
+        ge = seg(t, T_IDEAL - 0.1, T_IDEAL + 0.6) * (1 - seg(t, T_TIPS - 0.3, T_TIPS - 0.05)); rl = seg(t, T_NOFR + 0.1, T_NOFR + 0.6)
+        pts, tgv, vv = edge_profile(ALPHA, EP_D)
+        for o, p_, v_, d_ in zip(S["ep"], pts, vv, EP_D):
+            eta = min(1.0, d_ / EP_DELTA); fac = lerp(1.0, 2 * eta - eta * eta, rl); Lh = v_ * EP_SCALE * fac * ge   # schematic smooth layer profile: speed 0 at the skin
+            set_vis([o], ge > 0.01 and Lh > 0.004)
+            o.location = (PX + p_.real, YS - 0.012, PZ + p_.imag); o.rotation_euler = (0, math.atan2(tgv.real, tgv.imag), 0); o.scale = (1, 1, max(Lh, 1e-3))
+        gv = seg(t, T_TIPS - 0.1, T_TIPS + 1.1); vvis = T_TIPS - 0.05 <= t < T_REAL - 0.5
+        set_vis(S["vort"], vvis)
+        if vvis:
+            te = complex(CHORD, -0.01) * np.conj(ROT); sv = np.linspace(0, 6.4 * gv + 1e-3, 260); rr = 0.03 + 0.19 * np.clip(sv / 2.5, 0, 1)
+            for o, sg in zip(S["vort"], (-1, 1)):
+                ph = -2 * math.pi * 0.7 * t - 2 * math.pi * sv / 0.75 + math.pi   # phase falls: out below, up round the tip, inward on top (both tips)
+                set_curve(o, np.stack([PX + te.real + sv, sg * (SPAN / 2 + 0.05) - sg * rr * np.cos(ph), PZ + te.imag + rr * np.sin(ph)], 1))
+        gy = seg(t, T_BREAKS + 0.2, T_BREAKS + 1.3) * (1 - seg(t, T_CLOSE, T_CLOSE + 0.6)); yv = gy > 0.01
+        set_vis(S["eddy"], yv)
+        if yv:
+            a = lim_alpha(t)
+            for k, o in enumerate(S["eddy"]):
+                x = 0.35 + 0.32 * k; zsurf = upper_surface(a, x); z = zsurf + 0.10 + 0.035 * k
+                R_ = (0.085 + 0.02 * k) * gy; a_ = np.linspace(0, 4 * math.pi, 90) - 2 * math.pi * (0.9 + 0.15 * k) * t; r_ = np.linspace(0.12, 1.0, 90) * R_   # clockwise seen from the camera side
+                o.location = (PX + x, YS - 0.005, PZ + z + 0.03 * k); set_curve(o, np.stack([r_ * np.cos(a_), np.zeros(90), -r_ * np.sin(a_)], 1))
+        gl = seg(t, T_REAL - 0.3, T_REAL + 0.4) * (1 - seg(t, T_CLOSE, T_CLOSE + 0.6))
+        Ll = 0.45 + 0.25 * seg(t, T_TILTS - 0.3, T_TILTS + 1.4) - 0.38 * seg(t, T_LDROP - 0.1, T_LDROP + 0.9)
+        a = lim_alpha(t); qc = complex(0.25 * CHORD, 0.0) * np.exp(-1j * math.radians(a))
+        S["aL2"].location = (PX + qc.real, YS - 0.03, PZ + qc.imag + 0.12); S["aL2"].scale = (1, 1, max(Ll * gl, 1e-3)); set_vis([S["aL2"]], gl > 0.01)
         loc, tgt, lens, fs = camera_at(t); cam.location = loc; rk.look_at(cam, tgt); cam.data.lens = lens; cam.data.dof.aperture_fstop = fs; cam.data.dof.focus_distance = (Vector(loc) - Vector(tgt)).length
     return update
 
@@ -709,6 +843,9 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "aDn": lambda S, t: wpt(PX + 2.05, ST2, PZ - 0.75), "aUp": lambda S, t: wpt(PX + 0.40, ST2, PZ + 0.85),
     "plF": lambda S, t: wpt(PX + PLANES[0], ST2, PZ + 2.45), "plR": lambda S, t: wpt(PX + PLANES[1], ST2, PZ + 2.45),
     "mb": lambda S, t: S["mbar"][1].matrix_world.translation + Vector((0, 0, 0.75)), "pb": lambda S, t: S["pbar"].matrix_world.translation + Vector((0, 0, 0.62)),
+    "ep": lambda S, t: wpt(PX + 1.25, YS, PZ + 0.30), "epw": lambda S, t: wpt(PX + 0.80, YS, PZ + 0.02),
+    "vt": lambda S, t: wpt(PX + 4.6, -5.0, PZ + 0.45), "eddy": lambda S, t: wpt(PX + 1.0, YS, PZ + 0.55),
+    "aL2": lambda S, t: S["aL2"].matrix_world.translation + Vector((0, 0, 0.62)), "tipLE": lambda S, t: wpt(PX - 0.6, YS, PZ + 0.3),
     "mb0": lambda S, t: S["mbar"][0].matrix_world.translation + Vector((-0.35, 0, 0)),
 }
 
