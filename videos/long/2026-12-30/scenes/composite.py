@@ -148,7 +148,7 @@ def overlay(f):
     if S.T_LOWER + .8 <= t < S.T_AVG - .3: tg("stag", "+2205 Pa", EM, 24, 20)
     if S.T_TOP700 + .3 <= t < S.T_MYTH: tg("avgT", "top: −704 Pa", VI, 28, -50)
     if S.T_BOT30 + .3 <= t < S.T_MYTH: tg("avgB", "bottom: −30 Pa", VI, 28, 20)
-    if S.RACE_T0 <= t < S.T_NEWTON:
+    if S.RACE_T0 <= t < min(S.T_NEWTON, S.T_PULL):            # racers leave the view / hide at the path end (2.6 m)
         tau = (t - S.RACE_T0) * S.RACE_SLOW
         for k, nm, col, dy, lab in ((0, "r0", CY, -50, "top"), (1, "r1", VI, 20, "bottom")):
             ms = min(tau, S.T_ARR[k]) * 1000; tg(nm, f"{lab} {ms:4.1f} ms" + (" ✓ edge" if tau >= S.T_ARR[k] else ""), col, 24, dy)
