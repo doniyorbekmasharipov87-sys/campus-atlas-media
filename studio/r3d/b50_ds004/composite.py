@@ -61,7 +61,7 @@ def delay_plot(d, box, a, f_hz, k_anim, title):
         d.line(pts, fill=col + (al,), width=wd, joint="curve")
 NOTES = [(0.0, B[1], "illustrative 3D model · air motion slowed ×400, exaggerated ×7800"),
          (B[1], B[4], "model, not measurement · cutaway: front half of the cup removed"),
-         (B[4], B[5], "model · c = 343 m/s (20 °C) · zone of quiet: Elliott et al. 1988"),
+         (B[4], B[5], "model · cutaway · c = 343 m/s (20 °C) · zone of quiet: Elliott et al. 1988"),
          (B[5], B[7], "model, not measurement · τ = 50 µs is an example delay"),
          (B[7], CTA, "real headphones also block high sounds with their cushions")]
 def overlay(t):
@@ -86,8 +86,8 @@ def overlay(t):
         tag(d, i, "cone", "cone moves (motion exaggerated)", PU, 120, 260, fade(t, 9.6, B[3]))
         tag(d, i, "coil", "coil + magnet drive it", WH, 60, 360, fade(t, 8.4, 9.5))
     elif t < B[4]:
-        a = fade(t, B[3] + 0.1, B[4]); panel(d, (60, 316, 900, 424), a); ctext(d, 322, [("p = p₁ + p₂ ≈ 0", SUM)], fB(72), fade(t, 14.4, B[4]))
-        ctext(d, 322, [("noise leaks in", GR)], fB(66), fade(t, 11.3, 14.62))
+        a = fade(t, B[3] + 0.1, B[4]); panel(d, (60, 316, 900, 424), a); ctext(d, 322, [("p = p₁ + p₂ ≈ 0", SUM)], fB(72), fade(t, 14.42, B[4]))
+        ctext(d, 322, [("noise leaks in", GR)], fB(66), fade(t, 11.3, 14.4))
         scope(d, (60, 440, 900, 760), t, a)
         tag(d, i, "air", "air at the ear", TE if anc(t) < 0.5 else SUM, -40, 330, fade(t, 11.6, B[4]))
         line(d, 1250, [("ANC ON", PU)] if anc(t) > 0.5 else [("ANC OFF", GR)], fB(44), a)
@@ -100,7 +100,7 @@ def overlay(t):
             if c and tp and c[2] > 0 and al > 0:
                 r = math.hypot(tp[0] - c[0], tp[1] - c[1])
                 for k in range(48):
-                    if k % 2 == 0: u0, u1 = 2 * math.pi * k / 48, 2 * math.pi * (k + 1) / 48; d.arc((c[0] - r, c[1] - r, c[0] + r, c[1] + r), math.degrees(u0), math.degrees(u1), fill=PU + (int(240 * al),), width=6)
+                    if k % 2 == 0: u0, u1 = 2 * math.pi * k / 48, 2 * math.pi * (k + 1) / 48; d.arc((c[0] - r, c[1] - r, c[0] + r, c[1] + r), math.degrees(u0), math.degrees(u1), fill=INK + (int(230 * al),), width=12); d.arc((c[0] - r + 3, c[1] - r + 3, c[0] + r - 3, c[1] + r - 3), math.degrees(u0) + 0.6, math.degrees(u1) - 0.6, fill=PU + (int(255 * al),), width=6)
             l0, l1 = P(i, "l0"), P(i, "l1"); al = fade(t, 18.0, B[5])
             if l0 and l1 and al > 0:
                 y = 1180; xa = max(70, l0[0]); d.line((xa, y, 1010, y), fill=TE + (int(240 * al),), width=6); d.line((xa, y - 18, xa, y + 18), fill=TE + (int(240 * al),), width=6)
