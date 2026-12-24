@@ -1,0 +1,14 @@
+omega(600 rpm) = 2*pi*600/60 = 62.832 rad/s ; 10 rev/s
+F = m r w^2 = 0.5 kg * 0.2 m * 62.832^2 = 394.8 N  (= weight of 40.2 kg)
+F at 300 rpm = 98.7 N (x1/4)
+salt water: 0.60 L -> 0.720 kg ; still depth 11.5 mm ; full-speed layer 7.4 mm
+small-offset liquid stiffness rho*Hc*pi*R^2 = 12.58 kg (moment per mm of offset)
+  60 rpm: no liquid |Z| =   1.21 mm at   -10.8 deg | liquid |Z| =   1.24 mm at   -11.6 deg ; liquid moment 0.0080 kg m at   -11.6 deg ; ratio 1.03
+ 120 rpm: no liquid |Z| =   8.57 mm at   -41.6 deg | liquid |Z| =  12.33 mm at   -91.6 deg ; liquid moment 0.1153 kg m at   -91.6 deg ; ratio 1.44
+ 150 rpm: no liquid |Z| =  16.13 mm at   -90.0 deg | liquid |Z| =   7.54 mm at  -150.7 deg ; liquid moment 0.0872 kg m at  -150.7 deg ; ratio 0.47
+ 200 rpm: no liquid |Z| =  12.16 mm at  -145.6 deg | liquid |Z| =   5.02 mm at  -165.9 deg ; liquid moment 0.0613 kg m at  -165.9 deg ; ratio 0.41
+ 300 rpm: no liquid |Z| =   8.31 mm at  -165.1 deg | liquid |Z| =   4.07 mm at  -172.4 deg ; liquid moment 0.0497 kg m at  -172.4 deg ; ratio 0.49
+ 450 rpm: no liquid |Z| =   7.18 mm at  -171.5 deg | liquid |Z| =   3.74 mm at  -175.4 deg ; liquid moment 0.0458 kg m at  -175.4 deg ; ratio 0.52
+ 600 rpm: no liquid |Z| =   6.84 mm at  -173.9 deg | liquid |Z| =   3.64 mm at  -176.6 deg ; liquid moment 0.0444 kg m at  -176.6 deg ; ratio 0.53
+600 rpm: wobble 6.84 mm -> 3.64 mm (x0.53)
+layer thickness (half-height) towel side 4.0 mm, opposite side 10.8 mm

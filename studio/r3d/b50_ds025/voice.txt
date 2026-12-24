@@ -1,0 +1,9 @@
+Why doesn't a spinning washing machine shake itself apart?
+Inside: a wet towel, half a kilo, twenty centimetres off centre.
+At 600 RPM, that's ten turns a second.
+Its pull is m r omega squared: about 395 newtons, the weight of 40 kilograms.
+So, the top of the basket hides a sealed ring, partly filled with salt water.
+Above the suspension's resonance, the drum spins about the combined centre of mass, and its own centre shifts away from the towel.
+So the water collects on the far side, opposite the towel, and pulls back.
+In this model, the wobble drops by about half. At low speed it can do the opposite, so sensors and springs help too.
+Add a second towel. Where would the water go? Thanks for watching, and follow for more!
