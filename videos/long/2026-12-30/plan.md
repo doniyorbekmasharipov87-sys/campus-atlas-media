@@ -52,7 +52,7 @@ Sources: NASA Glenn Beginner's Guide "Bernoulli and Newton" https://www.nasa.gov
 |---|---|---|---|---|---|
 | 1 | 0–1359 | 0–22.65 | **DONE** 24 Dec 09:24 (06:13 run): scene build + part 1, stills + overlay checked, qa_ledger.md | 1360 fr (+126 re-rendered) · 2 h 45 min · 6.6 s/frame (960×540 → upscaled) | parts/part1.mp4 |
 | 2 | 1360–2719 | 22.67–45.32 | IN_PROGRESS since 24 Dec 09:25 (06:13 run, same session): fixing part-2 known issues, then render in two pieces 1360–2039 / 2040–2719 | | parts/part2.mp4 |
-| 3 | 2720–4079 | 45.33–67.98 | TODO | | parts/part3.mp4 |
+| 3 | 2720–4079 | 45.33–67.98 | TODO — **free for the 12:13 run** (pressure + myth sections are built; first run `wing.py anchors … 2720 4079` and check overlay stills at 46, 48.5, 51.5, 54, 57.5, 59, 61, 63.4, 64, 66.5 s; part 2 lands ≈ 12:00 from the 06:13 run) | | parts/part3.mp4 |
 | 4 | 4080–5439 | 68–90.65 | TODO | | parts/part4.mp4 |
 | 5 | 5440–6799 | 90.67–113.32 | TODO | | parts/part5.mp4 |
 | 6 | 6800–8159 | 113.33–135.98 | TODO + audio, end card, concat, QA, schedule | | parts/part6.mp4 |
