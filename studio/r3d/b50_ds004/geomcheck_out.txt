@@ -1,0 +1,6 @@
+head surface max x under the cushion ring (r 27..51): 75.000 mm  < cushion face 75.3 -> gap 0.300 mm
+headband pad inner surface to head: min gap 8.87 mm
+outer beads: x >= 146 - 3.00 - 2.2 = 140.80 mm (cup back 133.6, yoke/slider <= 123)
+inner beads: x in [76.02, 94.98] (head <= 74.99, inner mic face 98.65); radius <= 19.98 (cushion inner 27)
+cone travel +-1.40: mouth x 104.5 -> [103.10, 105.90] inside baffle hole r 21.5 > 19; dust cap/neck max x 111.90 < pole 112.0 / top plate 112.5; coil x max 117.40 < back plate 119; coil r 6.7..7.3 between pole 5.6 and plate 8.2
+PCB corners to shell inner wall: min clearance 4.91 mm

@@ -1,0 +1,9 @@
+wavelength 200 Hz: lambda = c/f = 343.0/200.0 = 1.7150 m
+wavelength 2 kHz: 0.1715 m
+zone of quiet (>=10 dB) ~ lambda/10 (Elliott, Joseph & Nelson 1988): 200 Hz -> 17.2 cm, 2 kHz -> 1.72 cm
+air displacement amplitude for 0.2 Pa @200 Hz: xi = p/(rho c omega) = 0.385 um
+drawn: bead amplitude 3.0 mm -> exaggerated x7,784; drawn frequency 0.5 Hz -> slowed x400
+sound pressure level of 0.2 Pa amplitude: rms 0.1414 Pa -> 77.0 dB SPL
+delay tau=50 us, f=200 Hz: phase error 2*pi*f*tau = 3.60 deg; residual |1-e^(-i phi)| = 2 sin(pi f tau) = 0.0628 -> -24.0 dB
+delay tau=50 us, f=2000 Hz: phase error 2*pi*f*tau = 36.00 deg; residual |1-e^(-i phi)| = 2 sin(pi f tau) = 0.6180 -> -4.2 dB
+no reduction at all (residual >= 1) above f = 1/(6 tau) = 3333 Hz (this model)
