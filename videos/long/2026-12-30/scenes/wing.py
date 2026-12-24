@@ -56,6 +56,10 @@ T_CUT, T_SIXTY, T_ABOVE, T_77, T_BELOW = WT("flow", "cut"), WT("flow", "sixty"),
 T_PRESS = 41.85
 T_LOWER, T_AVG, T_TOP700, T_BOT30, T_DIFF = WT("pressure", "lower"), WT("pressure", "average"), WT("pressure", "seven"), WT("pressure", "thirty"), WT("pressure", "difference")
 T_MYTH = 57.12
+T_BACK, T_NOT, T_FIRST, T_3MS = WT("myth", "back"), WT("myth", "not"), WT("myth", "first"), WT("myth", "three")
+T_NEWTON = 69.57
+RACE_SLOW = 1 / 100.0                        # race shown x1/100
+RACE_T0 = T_FIRST + 0.04 - 0.05233 / RACE_SLOW   # top tracer reaches the trailing edge exactly on "first"
 CUT_Y = -3.125                               # section plane = outer face of panel 3 (panels 0-2 slide away)
 ST2 = -3.17                                  # tracer sheet just in front of the cut face
 P_SCALE = 0.30 / 1000.0                      # pressure arrows: 0.30 m per 1000 Pa
@@ -170,6 +174,15 @@ def bx(sx, sy, sz, loc, m, bevel=0.02, parent=None):
     if bevel: b = o.modifiers.new("b", "BEVEL"); b.width = bevel; b.segments = 3
     if parent: o.parent = parent
     return o
+
+
+def poly_curve(name, n, r, m):
+    cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = r; cu.bevel_resolution = 2; cu.use_fill_caps = True
+    sp = cu.splines.new("POLY"); sp.points.add(n - 1); o = link(bpy.data.objects.new(name, cu)); cu.materials.append(m); return o
+
+
+def set_curve(o, P):
+    p = np.ones((len(o.data.splines[0].points), 4)); p[:, :3] = P; o.data.splines[0].points.foreach_set("co", p.ravel().astype(np.float32)); o.data.update_tag()
 
 
 # ---------------------------------------------------------------- streamlines (computed once, chord frame)
@@ -310,6 +323,9 @@ def build(spp, res=RES):
         z0 = zs[i]; dz = zs[min(i + 3, len(zs) - 1)] - zs[max(i - 3, 0)]; nrm = -1j * dz / abs(dz)          # outward normal (surface runs counter-clockwise: TE -> top -> LE -> bottom)
         o = arrow(1.0, 0.012, M["violetE"] if ps[i] < 0 else M["emE"], "parr"); S["parr"].append((o, z0, nrm, float(ps[i])))
     S["avg"] = [arrow(1.0, 0.03, M["violetE"], "avgTop"), arrow(1.0, 0.03, M["violetE"], "avgBot")]
+    S["racer"] = [ball(0.035, M["cyanE"], 3), ball(0.035, M["violetE"], 3)]
+    S["trail"] = [poly_curve("trail0", 300, 0.008, M["cyanE"]), poly_curve("trail1", 300, 0.008, M["violetE"])]
+    S["telines"] = [bx(0.012, 0.004, 0.5, (0, 0, 0), M["whiteE"], 0.0) for _ in range(2)]    # start line + finish line (trailing edge)
     S["probe"] = [cyl(0.03, 0.004, (0, 0, 0), M["whiteE"], v=24, rot=(math.pi / 2, 0, 0)) for _ in range(2)]
     # lights: soft medium studio light (no coloured rims, no glare)
     def L(loc, e, size, tgt, col=(1, 1, 1)):
@@ -336,7 +352,7 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"),
     (T_FLOW, "3/4 VIEW · REASSEMBLY"), (T_CUT - 0.1, "SECTION CUT · EXPLODED VIEW"), (T_SIXTY - 0.3, "SIDE VIEW · WING SECTION"), (T_ABOVE - 0.2, "MACRO VIEW · UPPER SURFACE"),
     (T_BELOW - 0.3, "MACRO VIEW · LOWER SURFACE"), (T_PRESS, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AVG - 0.3, "MACRO VIEW · UPPER SKIN"), (T_BOT30 - 1.0, "LOW VIEW · LOWER SKIN"),
-    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_MYTH, "")]
+    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_NEWTON, "")]
 
 
 def camera_at(t):
@@ -376,6 +392,12 @@ def camera_at(t):
         u = (t - T_BOT30 + 1.0) / (T_DIFF - 0.3 - T_BOT30 + 1.0); L_ = (lerp(0.2, 0.6, u), ST2 - 3.8, PZ - 0.95); return L_, lshift(L_, (lerp(0.5, 0.8, u), ST2, PZ - 0.1), 0.55), 40, 8
     if t < T_MYTH:
         u = (t - T_DIFF + 0.3) / (T_MYTH - T_DIFF + 0.3); return (lerp(1.6, 1.4, u), ST2 - 9.5, PZ + lerp(0.1, 0.25, u)), (lerp(1.6, 1.4, u), ST2, PZ + 0.05), 44, 16
+    if t < RACE_T0 - 0.4:
+        u = (t - T_MYTH) / (RACE_T0 - 0.4 - T_MYTH); L_ = (lerp(0.2, 0.4, u), ST2 - 8.2, PZ + 0.35); return L_, (lerp(0.75, 0.85, u), ST2, PZ), 40, 16
+    if t < T_FIRST + 0.9:
+        xr = min(1.15, max(-0.9, PX + race_pos(0, (t - RACE_T0) * RACE_SLOW).real)); L_ = (xr - 0.25, ST2 - 4.4, PZ + 0.22); return L_, (xr, ST2, PZ), 46, 12   # tracks the top tracer
+    if t < T_NEWTON:
+        u = (t - T_FIRST - 0.9) / (T_NEWTON - T_FIRST - 0.9); L_ = (lerp(1.35, 1.25, u), ST2 - 2.6, PZ + 0.10); return L_, lshift(L_, (lerp(1.45, 1.40, u), ST2, PZ), 0.25), 55, 8
     return orb((0.6, 0), 13, -120, 5), (0.8, 0, 3.0), 34, 12          # placeholder for later sections (not rendered yet)
 
 
@@ -396,10 +418,29 @@ def panel_path(t):
     return Vector((0, 0, 0.9 * a)).lerp(Vector((dst.x, dst.y, dst.z + 0.9)), b) + Vector((0, 0, -0.9 * c)) + Vector((0, 0, lift if c > 0.99 else 0))
 
 
+def race_paths():
+    """Two tracers released 1.6 m ahead of the leading edge, 1 cm above / below the dividing streamline (flow.py), RK2 dt = 10 us."""
+    out = []
+    for y0 in (-0.0684128 + 0.01, -0.0684128 - 0.01):
+        q = complex(-1.6, y0); dt = 1e-5; P = [q]
+        while q.real < 2.6 and len(P) < 12000:
+            k1 = complex(F.vel(q)); k2 = complex(F.vel(q + dt * k1 / 2)); q += dt * k2; P.append(q)
+        out.append(np.array(P))
+    return out                                   # sample i at model time i * 10 us
+
+
+RACE = race_paths()
+T_ARR = [float(np.interp(CHORD, P.real, np.arange(len(P)) * 1e-5)) for P in RACE]   # 52.3 ms / 55.3 ms (check with flow.py)
+
+
+def race_pos(k, tau):
+    P = RACE[k]; i = min(int(max(tau, 0) / 1e-5), len(P) - 2); u = max(tau, 0) / 1e-5 - i; return P[i] * (1 - u) + P[i + 1] * u
+
+
 def section(t):
     """0..1: panels 0-2 slide away (section cut open) from 'cut'; stays open through the pressure section."""
     if t < T_CUT: return 0.0
-    if t < T_MYTH: return seg(t, T_CUT, T_CUT + 1.6)
+    if t < T_NEWTON: return seg(t, T_CUT, T_CUT + 1.6)
     return 0.0                                                   # later sections decide again (myth section: wing stays cut)
 
 
@@ -455,12 +496,12 @@ def make_update(sc, cam, S):
             fill.scale = (1, 1, hh); fill.location.z = 0.06 + hh / 2
         set_vis(S["ticks"], vis and cg > 0.5)
         cut = section(t); cv = cut > 0.98
-        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_MYTH))           # section views: aircraft body hidden, only the cut wing (labelled SECTION VIEW)
-        if not (T_SIXTY - 0.3 <= t < T_MYTH): S["prop"].hide_render = True; [setattr(c_, "hide_render", True) for c_ in S["prop"].children]
+        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_NEWTON))           # section views: aircraft body hidden, only the cut wing (labelled SECTION VIEW)
+        if not (T_SIXTY - 0.3 <= t < T_NEWTON): S["prop"].hide_render = True; [setattr(c_, "hide_render", True) for c_ in S["prop"].children]
         set_vis([S["cutface"], S["spar"]] + S["ribs"], cut > 0.02)
         fl2 = T_SIXTY - 0.6 <= t < T_MYTH
-        for o in S["lines2"]: o.hide_render = not fl2
-        if fl2:
+        for o in S["lines2"]: o.hide_render = not (T_SIXTY - 0.6 <= t < T_NEWTON)
+        if fl2 and not (t >= RACE_T0 - 0.4):
             st2 = tracer_state((t - T_SIXTY + 0.6) * SLOW + 0.0)
             for o, k, j in S["tr2"]:
                 q, a = st2[k][0][j], st2[k][1]
@@ -479,6 +520,15 @@ def make_update(sc, cam, S):
         top_, bot_ = S["avg"]; set_vis([top_], ga > 0.01); set_vis([bot_], gb > 0.01)
         top_.location = (PX + 0.8, ST2 - 0.25, PZ + 0.12); top_.scale = (1, 1, max(704 * P_SCALE * 2 * ga, 1e-3))
         bot_.location = (PX + 0.8, ST2 - 0.25, PZ - 0.08); bot_.rotation_euler = (math.pi, 0, 0); bot_.scale = (1, 1, max(29.6 * P_SCALE * 2 * gb, 1e-3))
+        rc = RACE_T0 - 0.4 <= t < T_NEWTON; tau = (t - RACE_T0) * RACE_SLOW
+        set_vis(S["racer"] + S["trail"] + S["telines"], rc)
+        if rc:
+            for k in range(2):
+                q = race_pos(k, tau); x, z = w2(q); S["racer"][k].location = (float(x), ST2 - 0.02, float(z))
+                hist = np.array([race_pos(k, tau * a) for a in np.linspace(0, 1, 300)]); hx, hz = w2(hist)
+                set_curve(S["trail"][k], np.stack([hx, np.full(300, ST2 - 0.02), hz], 1))
+            for o, xx in zip(S["telines"], (-1.6, CHORD)):
+                w_ = complex(xx, -0.07) * ROT; o.location = (PX + w_.real, ST2 - 0.03, PZ + w_.imag)
         pr = T_ABOVE - 0.2 <= t < T_PRESS
         for o, (pz, tt) in zip(S["probe"], ((0.19852 + 0.12j, T_77 - 0.6), (0.14547 - 0.10j, T_BELOW))):
             set_vis([o], pr and t >= tt); w_ = complex(pz) * ROT; o.location = (PX + w_.real, ST2 - 0.01, PZ + w_.imag)
@@ -512,6 +562,8 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "pup": lambda S, t: wpt(PX + 0.199, ST2, PZ + 0.20), "plo": lambda S, t: wpt(PX + 0.145, ST2, PZ - 0.17),
     "up_air": lambda S, t: wpt(PX + 0.8, ST2, PZ + 0.45), "free": lambda S, t: wpt(PX - 1.6, ST2, PZ + 0.35),
     "avgT": lambda S, t: wpt(PX + 0.8, ST2 - 0.25, PZ + 0.12 + 704 * P_SCALE * 2 + 0.1), "avgB": lambda S, t: wpt(PX + 0.8, ST2 - 0.25, PZ - 0.25),
+    "r0": lambda S, t: S["racer"][0].matrix_world.translation + Vector((0, 0, 0.12)), "r1": lambda S, t: S["racer"][1].matrix_world.translation + Vector((0, 0, -0.12)),
+    "te": lambda S, t: wpt(PX + CHORD + 0.05, ST2, PZ - 0.02),
     "stag": lambda S, t: wpt(PX - 0.05, ST2, PZ - 0.02),
 }
 
