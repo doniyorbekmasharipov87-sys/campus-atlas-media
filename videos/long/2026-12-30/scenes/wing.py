@@ -58,6 +58,7 @@ T_LOWER, T_AVG, T_TOP700, T_BOT30, T_DIFF = WT("pressure", "lower"), WT("pressur
 T_MYTH = 57.12
 T_BACK, T_NOT, T_FIRST, T_3MS = WT("myth", "back"), WT("myth", "not"), WT("myth", "first"), WT("myth", "three")
 T_NEWTON = 69.57
+T_PULL = 65.80                               # pull back after 'earlier' (tracers downstream)
 T_ORB = 54.70                                # 3/4 orbit of the cut wing (silent pause after 'lifts the wing')
 RACE_SLOW = 1 / 100.0                        # race shown x1/100
 RACE_T0 = T_FIRST + 0.04 - 0.05233 / RACE_SLOW   # top tracer reaches the trailing edge exactly on "first"
@@ -354,7 +355,7 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"),
     (T_FLOW, "3/4 VIEW · REASSEMBLY"), (T_CUT - 0.1, "SECTION CUT · EXPLODED VIEW"), (T_SIXTY - 0.3, "SIDE VIEW · WING SECTION"), (T_ABOVE - 0.2, "MACRO VIEW · UPPER SURFACE"),
     (T_BELOW - 0.3, "MACRO VIEW · LOWER SURFACE"), (T_PRESS, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AVG - 0.3, "MACRO VIEW · UPPER SKIN"), (T_BOT30 - 1.0, "LOW VIEW · LOWER SKIN"),
-    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_ORB, "3/4 ORBIT · CUT WING"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_NEWTON, "")]
+    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_ORB, "3/4 ORBIT · CUT WING"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_PULL + 0.9, "3/4 PULL-BACK · BOTH COMPUTED PATHS"), (T_NEWTON, "")]
 
 
 def camera_at(t):
@@ -401,7 +402,11 @@ def camera_at(t):
     if t < T_FIRST + 0.9:
         xr = min(1.15, max(-0.9, PX + race_pos(0, (t - RACE_T0) * RACE_SLOW).real)); L_ = (xr - 0.25, ST2 - 4.4, PZ + 0.22); return L_, (xr, ST2, PZ), 46, 12   # tracks the top tracer
     if t < T_NEWTON:
-        u = (t - T_FIRST - 0.9) / (T_NEWTON - T_FIRST - 0.9); L_ = (lerp(1.35, 1.25, u), ST2 - 2.6, PZ + 0.10); return L_, lshift(L_, (lerp(1.45, 1.40, u), ST2, PZ), 0.25), 55, 8
+        u = (t - T_FIRST - 0.9) / (T_NEWTON - T_FIRST - 0.9); L_ = (lerp(1.35, 1.25, u), ST2 - 2.6, PZ + 0.10); T_ = lshift(L_, (lerp(1.45, 1.40, u), ST2, PZ), 0.25)
+        if t < T_PULL: return L_, T_, 55, 8
+        # 24 Dec 12:13 run: after 'earlier' the picture stood still -> slow pull-back orbit: the whole section with both computed paths
+        b = seg(t, T_PULL, T_NEWTON); L2 = orb((0.9, ST2, PZ), lerp(2.6, 3.9, b), lerp(-90, -116, b), PZ + lerp(0.10, 0.85, b)); T2 = lshift(L2, (lerp(1.40, 0.95, b), ST2, PZ + lerp(0.0, 0.1, b)), lerp(0.25, 0.55, b))
+        c = seg(t, T_PULL, T_PULL + 1.2); return vlerp(L_, L2, c), vlerp(T_, T2, c), lerp(55, 38, b), lerp(8, 10, b)   # starts exactly on the macro pose
     return orb((0.6, 0), 13, -120, 5), (0.8, 0, 3.0), 34, 12          # placeholder for later sections (not rendered yet)
 
 
@@ -535,7 +540,7 @@ def make_update(sc, cam, S):
         set_vis(S["racer"] + S["trail"] + S["telines"], rc)
         if rc:
             for k in range(2):
-                q = race_pos(k, tau); x, z = w2(q); S["racer"][k].location = (float(x), ST2 - 0.02, float(z))
+                q = race_pos(k, tau); x, z = w2(q); S["racer"][k].location = (float(x), ST2 - 0.02, float(z)); S["racer"][k].hide_render = bool(q.real > 2.55)   # path ends at 2.6 m: no frozen tracer
                 hist = np.array([race_pos(k, tau * a) for a in np.linspace(0, 1, 300)]); hx, hz = w2(hist)
                 set_curve(S["trail"][k], np.stack([hx, np.full(300, ST2 - 0.02), hz], 1))
             for o, xx in zip(S["telines"], (-1.6, CHORD)):
