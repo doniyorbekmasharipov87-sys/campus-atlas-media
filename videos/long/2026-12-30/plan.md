@@ -52,7 +52,7 @@ Sources: NASA Glenn Beginner's Guide "Bernoulli and Newton" https://www.nasa.gov
 |---|---|---|---|---|---|
 | 1 | 0–1359 | 0–22.65 | **DONE** 24 Dec 09:24 (06:13 run): scene build + part 1, stills + overlay checked, qa_ledger.md | 1360 fr (+126 re-rendered) · 2 h 45 min · 6.6 s/frame (960×540 → upscaled) | parts/part1.mp4 |
 | 2 | 1360–2719 | 22.67–45.32 | **DONE** 24 Dec 11:50 (06:13 run): known issues fixed first (closer section cameras, stronger section colour scale on its own material, subject left of the formula panel, ×150 tag), overlay stills checked; two pieces | 1360 fr · 2 h 20 min (09:29 → 11:48) · 6.1 s/frame (960×540 → upscaled) | parts/part2_1360_2039.mp4 + parts/part2_2040_2719.mp4 |
-| 3 | 2720–4079 | 45.33–67.98 | TODO — **free for the 12:13 run** (pressure + myth sections are built; first run `wing.py anchors … 2720 4079` and check overlay stills at 46, 48.5, 51.5, 54, 57.5, 59, 61, 63.4, 64, 66.5 s; part 2 lands ≈ 12:00 from the 06:13 run) | | parts/part3.mp4 |
+| 3 | 2720–4079 | 45.33–67.98 | **IN_PROGRESS** since 24 Dec 12:20 Helsinki (12:13 run) | | parts/part3.mp4 |
 | 4 | 4080–5439 | 68–90.65 | TODO | | parts/part4.mp4 |
 | 5 | 5440–6799 | 90.67–113.32 | TODO | | parts/part5.mp4 |
 | 6 | 6800–8159 | 113.33–135.98 | TODO + audio, end card, concat, QA, schedule | | parts/part6.mp4 |
