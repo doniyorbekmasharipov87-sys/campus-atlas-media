@@ -30,7 +30,10 @@ EXT = [(0, S.T_SETUP, "SLOW MOTION ×1/40 · computed 2D ideal flow"), (S.T_69 +
        (S.T_PRESS, S.T_MYTH, "ARROWS 0.3 m per 1000 Pa · violet: below free-air pressure · green: above"),
        (S.T_NEWTON, S.T_FOR - 0.3, "ARROWS: vertical air speed, 0.3 m per 1 m/s · tracers SLOW MOTION ×1/40"),
        (S.T_FOR - 0.3, S.T_SAME, "BARS 1 m per 1000 N/m · arrows: vertical air speed"),
-       (S.T_SAME, S.T_LIMITS, "ARROWS 0.3 m per 1000 Pa · BARS 1 m per 1000 N/m")]
+       (S.T_SAME, S.T_LIMITS, "ARROWS 0.3 m per 1000 Pa · BARS 1 m per 1000 N/m"),
+       (S.T_SKIN, S.T_TIPS - 0.05, "2D FLOW DRAWN AT THE TIP · body hidden · SLOW MOTION ×1/40"),
+       (S.T_TIPS - 0.05, S.T_REAL - 0.5, "TIP VORTICES: SCHEMATIC, NOT CALCULATED"),
+       (S.T_REAL - 0.5, S.T_CLOSE, "STALL: SCHEMATIC, NOT CALCULATED · body hidden")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -64,8 +67,14 @@ add(S.T_1079 - 0.3, S.T_SAME, [(r"$539.5 + 539.5 = $", w), (r"$1079\ \mathrm{N/m
 add(S.T_PADD, S.T_LIMITS, [(r"$L' = -\sum p\,n_z\,\Delta s = $", w), (r"$1079\ \mathrm{N/m}$", e)], "pressure summed around the skin", 40)
 add(S.T_NOT2, S.T_ONEF, [(r"$1079 + 1079 = 2158$", w), (r"$\ \ \times$", v)], "not two forces: never add them", 40)
 add(S.T_ONEF, S.T_LIMITS, [(r"$1079\ \mathrm{N/m} \times 10\ \mathrm{m} = $", w), (r"$10\,791\ \mathrm{N} = W$", e)], "one force, counted in two ways", 38)
+add(S.T_IDEAL, S.T_TIPS - 0.05, [(r"$\mu = 0\ \Rightarrow\ D' = 0$", w)], "ideal flow: no friction, no drag (d'Alembert)", 44)
+add(S.T_NOFR + 0.2, S.T_TIPS - 0.05, [(r"$Re = \frac{\rho U c}{\mu} = $", w), (r"$6.5 \times 10^6$", c)], "real air, μ = 1.81·10⁻⁵ Pa·s: skin layer ≈ 1.5 cm here", 40)
+add(S.T_TIPS, S.T_REAL - 0.5, [(r"$\mathrm{2D\ model:\ span} \to \infty$", w)], "real wing: tip vortices and induced drag", 42)
+add(S.T_TILTS, S.T_CLOSE, [(r"$\alpha:\ 0.47^\circ \to $", w), (r"$15^\circ$", c)], "angle shown; a typical stall angle, not calculated", 44)
+add(S.T_LDROP, S.T_CLOSE, [(r"$\mathrm{flow\ separates:}\ C_L\ $", w), (r"$\downarrow$", v)], "stall: lift falls (schematic)", 44)
 
-NOTES = [(0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
+NOTES = [(S.T_LIMITS, S.T_CLOSE, "Honest limits: the numbers come from 2D ideal flow · tip vortices and stall are schematics, not calculated"),
+         (0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
          (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing"),
          (S.T_MYTH, S.T_NEWTON, "Two tracers start 1 cm above / below the dividing streamline · computed 2D ideal flow, no friction"),
          (S.T_NEWTON, S.T_FOR - 0.3, "Vertical air speed from the computed 2D ideal flow · arrows near the wing left out (|w| > 1.7 m/s)"),
@@ -177,6 +186,15 @@ def overlay(f):
     if S.T_AGAIN + .5 <= t < S.T_NOT2 - .1: tg("pb", "pressure: 1079 N/m", EM, 26, -40)
     if S.T_NOT2 + .8 <= t < S.T_ONEF - .3: tg("mb", "2158?  No: not two forces", VI, 28, -40)
     if S.T_ONEF + 1.3 <= t < S.T_LIMITS: tg("mb", "one lift: 1079 N/m", EM, 28, -40)
+    # --- limits
+    if S.T_IDEAL + .4 <= t < S.T_NOFR + .15: tg("ep", "ideal flow: full speed at the skin", CY, 26, -70)
+    if S.T_NOFR + .45 <= t < S.T_TIPS - .05: tg("ep", "real air: speed → 0 at the skin (schematic, layer ×8)", CY, 24, -70)
+    if S.T_TIPS + .6 <= t < S.T_REAL - .5: tg("vt", "real wing: tip vortex (schematic)", CY, 26, -50)
+    if S.T_REAL + .3 <= t < S.T_LDROP + .4: tg("aL2", "lift (schematic)", EM, 26, -40)
+    if S.T_LDROP + .5 <= t < S.T_CLOSE: tg("aL2", "lift drops", EM, 28, -40)
+    if S.T_TILTS + 1.0 <= t < S.T_BREAKS + .3: tg("tipLE", "angle of attack 15° (shown)", WH, 26, -60)
+    if S.T_BREAKS + .5 <= t < S.T_STALL - .1: tg("eddy", "flow breaks away", VI, 28, -50)
+    if S.T_STALL - .1 <= t < S.T_CLOSE: tg("eddy", "STALL", VI, 44, -70)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not (S.T_WHAT - .35 <= t < S.T_SETUP - .25):
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
