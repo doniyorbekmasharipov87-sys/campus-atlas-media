@@ -2,7 +2,7 @@
 
 **Slot:** YouTube @campusatlaseurope, **2026-12-30 11:00 Europe/Helsinki**, regular video, public, madeForKids false, AI content yes.
 **Format:** 136.0 s · 1920×1080 · native 60 fps (8160 frames) · voice en-US-AndrewNeural (free Edge TTS, −13 %) · 0 % music · natural SFX · −14 LUFS.
-**Status:** PLANNED — numbers, narration, voice and word timings done (21 Dec 16:35, 12:13 long run). Scene NOT built. Build it after all 27.12 parts are claimed.
+**Status:** 24 Dec 06:35: scene build started (27.12 RESONANCE paused by owner order 24 Dec 05:40, so 30.12 is the earliest free long slot). Style follows the owner's 23.12 rules (matte/semi-matte natural materials, roughness 0.45–0.70, soft medium light, no strong neon/glare) — these replace the glossy-obsidian/chrome look below. Earlier: PLANNED — numbers, narration, voice and word timings done (21 Dec 16:35, 12:13 long run). Scene NOT built. Build it after all 27.12 parts are claimed.
 **Brief:** CHATGPT_ALOQA 30.12 (BERNOULLI 82→93) with the corrections at the top of PLANNED.md. Changed by Claude: the 2 → 4 m/s water pipe and the 50 → 60 m/s example are left out (they do not explain a wing); one computed aerofoil flow carries the whole film. Not in POSTED.md: no lift/aerofoil video before (Magnus Reel is only planned, IG 23.12).
 
 ## Model and verified numbers — `python3 scenes/flow.py` prints all of them (21 Dec 16:28)
@@ -41,7 +41,7 @@ Sources: NASA Glenn Beginner's Guide "Bernoulli and Newton" https://www.nasa.gov
 ## 6-part breakdown (1360 frames each)
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
-| 1 | 0–1359 | 0–22.65 | TODO | | parts/part1.mp4 |
+| 1 | 0–1359 | 0–22.65 | IN_PROGRESS since 24 Dec 06:35 Helsinki (long builder 06:13 run, started by hand 06:22): scene build + part 1 | | parts/part1.mp4 |
 | 2 | 1360–2719 | 22.67–45.32 | TODO | | parts/part2.mp4 |
 | 3 | 2720–4079 | 45.33–67.98 | TODO | | parts/part3.mp4 |
 | 4 | 4080–5439 | 68–90.65 | TODO | | parts/part4.mp4 |
