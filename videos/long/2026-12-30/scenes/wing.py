@@ -314,7 +314,8 @@ def build(spp, res=RES):
         spl = cu.splines.new("POLY"); spl.points.add(len(x) - 1)
         for i in range(len(x)): spl.points[i].co = (x[i], ST2, z[i], 1)
         o = link(bpy.data.objects.new("sl2", cu)); cu.materials.append(M["line"]); S["lines2"].append(o)
-    base2 = ball(0.017, M["tracer"], 2); bm2 = base2.data; bpy.data.objects.remove(base2); S["tr2"] = []
+    M["tracer2"] = obj_color_mat("tracer2", 0.0, 0.5, emis=1.4)                       # own material: part-1 tracers stay unchanged
+    base2 = ball(0.021, M["tracer2"], 2); bm2 = base2.data; bpy.data.objects.remove(base2); S["tr2"] = []
     for k in range(NREL):
         for j in range(PS.shape[1]):
             o = link(bpy.data.objects.new("tr2", bm2)); S["tr2"].append((o, k, j))
@@ -379,19 +380,19 @@ def camera_at(t):
     if t < T_SIXTY - 0.3:
         u = (t - T_CUT + 0.1) / (T_SIXTY - 0.3 - T_CUT + 0.1); L_ = orb((0.75, -3.2), lerp(9.0, 7.5, u), lerp(-140, -112, smooth(u)), lerp(4.6, 4.0, u)); return L_, lshift(L_, (0.75, -3.4, 3.6), 1.3), 34, 10
     if t < T_ABOVE - 0.2:
-        u = (t - T_SIXTY + 0.3) / (T_ABOVE - 0.2 - T_SIXTY + 0.3); return (lerp(1.55, 1.35, u), ST2 - 11.0, PZ + 0.05), (lerp(1.55, 1.35, u), ST2, PZ + 0.02), 50, 16
+        u = (t - T_SIXTY + 0.3) / (T_ABOVE - 0.2 - T_SIXTY + 0.3); return (lerp(1.75, 1.45, u), ST2 - 6.6, PZ + 0.10), (lerp(1.75, 1.45, u), ST2, PZ + 0.02), 40, 14
     if t < T_BELOW - 0.3:
-        u = (t - T_ABOVE + 0.2) / (T_BELOW - 0.3 - T_ABOVE + 0.2); return (lerp(0.55, 0.85, u), ST2 - 5.2, PZ + 0.32), (lerp(0.55, 0.85, u), ST2, PZ + 0.08), 60, 11
+        u = (t - T_ABOVE + 0.2) / (T_BELOW - 0.3 - T_ABOVE + 0.2); return (lerp(1.0, 1.3, u), ST2 - 5.2, PZ + 0.32), (lerp(1.0, 1.3, u), ST2, PZ + 0.08), 60, 11
     if t < T_PRESS:
-        u = (t - T_BELOW + 0.3) / (T_PRESS - T_BELOW + 0.3); return (lerp(0.85, 0.6, u), ST2 - 5.2, PZ - 0.42), (lerp(0.85, 0.6, u), ST2, PZ - 0.10), 60, 11
+        u = (t - T_BELOW + 0.3) / (T_PRESS - T_BELOW + 0.3); return (lerp(1.3, 1.05, u), ST2 - 5.2, PZ - 0.42), (lerp(1.3, 1.05, u), ST2, PZ - 0.10), 60, 11
     if t < T_AVG - 0.3:
-        u = (t - T_PRESS) / (T_AVG - 0.3 - T_PRESS); return (lerp(1.45, 1.30, u), ST2 - 9.0, PZ + 0.15), (lerp(1.45, 1.30, u), ST2, PZ + 0.05), 46, 16
+        u = (t - T_PRESS) / (T_AVG - 0.3 - T_PRESS); return (lerp(1.55, 1.40, u), ST2 - 4.6, PZ + 0.18), (lerp(1.55, 1.40, u), ST2, PZ + 0.05), 40, 12
     if t < T_BOT30 - 1.0:
         u = (t - T_AVG + 0.3) / (T_BOT30 - 1.0 - T_AVG + 0.3); L_ = (lerp(-0.2, 0.3, u), ST2 - 3.6, PZ + 1.05); return L_, lshift(L_, (lerp(0.35, 0.6, u), ST2, PZ + 0.2), 0.55), 40, 8
     if t < T_DIFF - 0.3:
         u = (t - T_BOT30 + 1.0) / (T_DIFF - 0.3 - T_BOT30 + 1.0); L_ = (lerp(0.2, 0.6, u), ST2 - 3.8, PZ - 0.95); return L_, lshift(L_, (lerp(0.5, 0.8, u), ST2, PZ - 0.1), 0.55), 40, 8
     if t < T_MYTH:
-        u = (t - T_DIFF + 0.3) / (T_MYTH - T_DIFF + 0.3); return (lerp(1.6, 1.4, u), ST2 - 9.5, PZ + lerp(0.1, 0.25, u)), (lerp(1.6, 1.4, u), ST2, PZ + 0.05), 44, 16
+        u = (t - T_DIFF + 0.3) / (T_MYTH - T_DIFF + 0.3); return (lerp(1.65, 1.45, u), ST2 - 5.0, PZ + lerp(0.1, 0.25, u)), (lerp(1.65, 1.45, u), ST2, PZ + 0.05), 40, 12
     if t < RACE_T0 - 0.4:
         u = (t - T_MYTH) / (RACE_T0 - 0.4 - T_MYTH); L_ = (lerp(0.2, 0.4, u), ST2 - 8.2, PZ + 0.35); return L_, (lerp(0.75, 0.85, u), ST2, PZ), 40, 16
     if t < T_FIRST + 0.9:
@@ -407,6 +408,13 @@ def speed_col(v):
     r = (v / F.U - 1.0)
     if r >= 0: u = min(1, r / 0.28); return (lerp(0.55, CYAN[0], u), lerp(0.58, CYAN[1], u), lerp(0.62, CYAN[2], u), 1)
     u = min(1, -r / 0.12); return (lerp(0.55, 0.42, u), lerp(0.58, 0.16, u), lerp(0.62, 0.85, u), 1)
+
+
+def speed_col2(v):
+    """Section-view colour scale (stronger than the hook's): |v|/U 0.90 violet, 1.00 pale grey, 1.18+ cyan."""
+    r = (v / F.U - 1.0)
+    if r >= 0: u = min(1, r / 0.18); return (lerp(0.62, CYAN[0], u), lerp(0.64, CYAN[1], u), lerp(0.68, CYAN[2], u), 1)
+    u = min(1, -r / 0.10); return (lerp(0.62, 0.42, u), lerp(0.64, 0.16, u), lerp(0.68, 0.85, u), 1)
 
 
 def panel_path(t):
@@ -506,7 +514,7 @@ def make_update(sc, cam, S):
             for o, k, j in S["tr2"]:
                 q, a = st2[k][0][j], st2[k][1]
                 if q.real > X_END or a < 2e-4: o.hide_render = True; continue
-                o.hide_render = False; x, z = w2(q); o.location = (float(x), ST2, float(z)); o.color = speed_col(abs(complex(F.vel(q))))
+                o.hide_render = False; x, z = w2(q); o.location = (float(x), ST2, float(z)); o.color = speed_col2(abs(complex(F.vel(q))))
                 fade = min(1.0, a / 0.004, (X_END - q.real) / 0.6); o.scale = (max(0.05, fade),) * 3
         else:
             for o, *_ in S["tr2"]: o.hide_render = True
@@ -558,7 +566,7 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "screen": lambda S, t: S["screen"].matrix_world.translation + Vector((0, 0, 0.30)),
     "pa": lambda S, t: wpt(SCALE_C.x + 0.2, SCALE_C.y - 0.9, 0.35),
     "colhi": lambda S, t: wpt(COL_C.x - 0.2, COL_C.y - 0.4, min(2.6, COL_H * seg(t, T_NORMAL - 0.2, T_NORMAL + 1.6)) + 0.3), "collo": lambda S, t: wpt(COL_C.x + 1.3, COL_C.y, 0.55),
-    "colmid": lambda S, t: wpt(COL_C.x, COL_C.y, COL_H * 0.5),
+    "colmid": lambda S, t: wpt(COL_C.x + 0.65, COL_C.y, 1.6),
     "pup": lambda S, t: wpt(PX + 0.199, ST2, PZ + 0.20), "plo": lambda S, t: wpt(PX + 0.145, ST2, PZ - 0.17),
     "up_air": lambda S, t: wpt(PX + 0.8, ST2, PZ + 0.45), "free": lambda S, t: wpt(PX - 1.6, ST2, PZ + 0.35),
     "avgT": lambda S, t: wpt(PX + 0.8, ST2 - 0.25, PZ + 0.12 + 704 * P_SCALE * 2 + 0.1), "avgB": lambda S, t: wpt(PX + 0.8, ST2 - 0.25, PZ - 0.25),
