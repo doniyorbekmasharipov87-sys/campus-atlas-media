@@ -1,4 +1,10 @@
-> **⛔ STOP — OWNER ORDER 22 Dec 2026 14:43: ALL scheduled tasks are switched OFF (Claude plan limit reached).** Any run that still starts: do nothing, no Metricool changes, no renders, no docs; end with "Egasi buyrug'i: barcha vazifalar to'xtatilgan." Last job done: duplicates moved to empty days (1 IG + 1 YT/day): 25.12 09:00 IG Reuleaux + YT Differential, 26.12 09:00 IG Venturi + YT Euler. Queue ends 26.12. Restart only on the owner's new order.
+> **🟩 NEWEST — OWNER ORDER 24 Dec 2026 ~05:40 (owner, live Claude chat) — RESUMED, replaces the 22 Dec 14:43 STOP:**
+> - **Every day exactly 1 Instagram Reel + 1 YouTube Short at 09:00 Helsinki** (separate original videos per page), first new slot **27.12**. Tasks ON: "09:00 YouTube Short" (06:47) and "09:00 Instagram Reel" (07:17). Everything else stays OFF (17:00 tasks, reserve builder, long-video builder, monitors, team run). No Google Docs from tasks.
+> - **Voice: free Edge TTS en-US-AndrewNeural stays** (owner chose AI voice over the 23.12 "real human voice" request in CHATGPT_ALOQA); AI label on, "AI narration" in captions.
+> - **24.12 11:00 SHAFT long video stays scheduled** (owner: "Chiqaversin"). 27.12 RESONANCE long video is paused at part 4a (84 s of 144 s); not scheduled; resume only on the owner's order.
+> - From the owner's 23.12 orders (relayed in CHATGPT_ALOQA): Shorts **30–45 s**; **matte / semi-matte natural materials** (roughness ≈ 0.45–0.70), soft medium light, no strong neon, no glare or clipping (glass keeps its physics); TikTok stays stopped; each QA category ≥ 95 % of its maximum with 0 critical errors, scored from the real MP4.
+> - Budget €0 new spend.
+> - ⬜ The 22 Dec 14:43 STOP banner is superseded by this one.
 
 > **🟥 NEWEST — OWNER ORDER 22 Dec 2026 ~10:10 (owner chat): "3 soatlik kuzatuv to'xtatilsin!!!"** The 3-hourly team run (:40, trig_015DTmfiS4NAoRuMyWWxFG4C) is **switched OFF** (last run 22 Dec 09:40). From now on nobody writes CLAUDE_<date> docs, adds IDEA rows from ChatGPT/Gemini or checks Metricool every 3 h. PLANNED.md has ≈ 47 checked IDEA rows up to 8 Jan, so the creation tasks have enough topics. Other tasks keep their own steps (claim a slot, render, QA, schedule, write PLANNED/POSTED). Do not switch the team run back on unless the owner says so in a Claude chat.
 
