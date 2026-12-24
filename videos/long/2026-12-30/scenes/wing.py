@@ -52,6 +52,13 @@ T_SETUP = 11.62
 T_16, T_EACH, T_69 = WT("setup", "sixteen"), WT("setup", "metre") - 0.69, WT("setup", "sixty-nine")
 T_674, T_NORMAL, T_150 = WT("setup", "six"), WT("setup", "normal"), WT("setup", "fifty")
 T_FLOW = 27.4
+T_CUT, T_SIXTY, T_ABOVE, T_77, T_BELOW = WT("flow", "cut"), WT("flow", "sixty"), WT("flow", "above"), WT("flow", "seventy-seven"), WT("flow", "below")
+T_PRESS = 41.85
+T_LOWER, T_AVG, T_TOP700, T_BOT30, T_DIFF = WT("pressure", "lower"), WT("pressure", "average"), WT("pressure", "seven"), WT("pressure", "thirty"), WT("pressure", "difference")
+T_MYTH = 57.12
+CUT_Y = -3.125                               # section plane = outer face of panel 3 (panels 0-2 slide away)
+ST2 = -3.17                                  # tracer sheet just in front of the cut face
+P_SCALE = 0.30 / 1000.0                      # pressure arrows: 0.30 m per 1000 Pa
 
 # ---------------------------------------------------------------- plane placement
 PX, PZ = 0.0, 3.6                           # world position of the wing leading edge (chord line) at mid-span
@@ -280,6 +287,30 @@ def build(spp, res=RES):
         S["cols"].append((tube, base_, fill, h))
     for i in range(11):                                                   # scale ticks every 0.6 m (= 10 132.5 Pa)
         S.setdefault("ticks", []).append(bx(0.16 if i % 5 else 0.28, 0.012, 0.012, (COL_C.x - 0.46, COL_C.y - 0.0, 0.06 + i * COL_H / 10), M["whiteE"], 0))
+    S["body"] = [o for o in root.children if not o.name.startswith("pan")]          # fuselage, tail, gear, struts, prop, tips
+    # --- section cut (flow / pressure sections): cut face, spar, second tracer sheet, pressure arrows, probes
+    M["cut"] = rk.material("cutm", (0.70, 0.74, 0.76), metal=0.0, rough=0.62)
+    S["cutface"] = extrude_profile("cutface", prof * 0.9985 + 0.0012, CUT_Y - 0.006, CUT_Y - 0.002, M["cut"], root)
+    sp_x = 0.25 * CHORD
+    S["spar"] = bx(0.05, 0.004, 0.16, (sp_x, CUT_Y - 0.0075, 0.005), M["graph"], 0.0, root)
+    S["ribs"] = [bx(0.012, 0.004, 0.05, (x, CUT_Y - 0.0075, 0.0), M["titan"], 0.0, root) for x in (0.55, 0.85, 1.15)]
+    S["lines2"] = []
+    for j in range(PS.shape[1]):
+        q = PS[:, j]; q = q[q.real < X_END][::4]; x, z = w2(q)
+        cu = bpy.data.curves.new("sl2", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = 0.003; cu.bevel_resolution = 1
+        spl = cu.splines.new("POLY"); spl.points.add(len(x) - 1)
+        for i in range(len(x)): spl.points[i].co = (x[i], ST2, z[i], 1)
+        o = link(bpy.data.objects.new("sl2", cu)); cu.materials.append(M["line"]); S["lines2"].append(o)
+    base2 = ball(0.017, M["tracer"], 2); bm2 = base2.data; bpy.data.objects.remove(base2); S["tr2"] = []
+    for k in range(NREL):
+        for j in range(PS.shape[1]):
+            o = link(bpy.data.objects.new("tr2", bm2)); S["tr2"].append((o, k, j))
+    zs, ps, vs, th = F.surface(6000); idx = np.linspace(0, len(zs) - 1, 73).astype(int)[1:-1]; S["parr"] = []
+    for i in idx:
+        z0 = zs[i]; dz = zs[min(i + 3, len(zs) - 1)] - zs[max(i - 3, 0)]; nrm = -1j * dz / abs(dz)          # outward normal (surface runs counter-clockwise: TE -> top -> LE -> bottom)
+        o = arrow(1.0, 0.012, M["violetE"] if ps[i] < 0 else M["emE"], "parr"); S["parr"].append((o, z0, nrm, float(ps[i])))
+    S["avg"] = [arrow(1.0, 0.03, M["violetE"], "avgTop"), arrow(1.0, 0.03, M["violetE"], "avgBot")]
+    S["probe"] = [cyl(0.03, 0.004, (0, 0, 0), M["whiteE"], v=24, rot=(math.pi / 2, 0, 0)) for _ in range(2)]
     # lights: soft medium studio light (no coloured rims, no glare)
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -302,7 +333,10 @@ def lshift(loc, tgt, k):
 
 SHOTS = [  # (t0, label) — the composite reads this list
     (0.0, "MACRO VIEW · LEADING EDGE"), (2.6, "3/4 VIEW"), (5.8, "FRONT 3/4 VIEW · LOW"), (7.9, "360° ORBIT"),
-    (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"), (T_FLOW, "")]
+    (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"),
+    (T_FLOW, "3/4 VIEW · REASSEMBLY"), (T_CUT - 0.1, "SECTION CUT · EXPLODED VIEW"), (T_SIXTY - 0.3, "SIDE VIEW · WING SECTION"), (T_ABOVE - 0.2, "MACRO VIEW · UPPER SURFACE"),
+    (T_BELOW - 0.3, "MACRO VIEW · LOWER SURFACE"), (T_PRESS, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AVG - 0.3, "MACRO VIEW · UPPER SKIN"), (T_BOT30 - 1.0, "LOW VIEW · LOWER SKIN"),
+    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_MYTH, "")]
 
 
 def camera_at(t):
@@ -323,6 +357,25 @@ def camera_at(t):
         u = (t - T_674 + 0.4) / (T_NORMAL - 0.3 - T_674 + 0.4); c = SCALE_C; L_ = orb((c.x, c.y), lerp(4.8, 4.3, u), lerp(-128, -104, u), lerp(1.7, 1.25, u)); return L_, lshift(L_, (c.x, c.y, 0.55), 1.1), 36, 6
     if t < T_FLOW:
         u = seg(t, T_NORMAL - 0.3, T_FLOW); c = COL_C; return (c.x + lerp(-1.4, -2.2, u), c.y - lerp(10.0, 13.5, u), lerp(1.0, 3.4, u)), (c.x + lerp(2.2, 2.8, u), c.y, lerp(0.7, 3.1, u)), 34, 14
+    sec = (PX + 0.75, ST2, PZ)                                   # middle of the cut section
+    if t < T_CUT - 0.1:
+        u = (t - T_FLOW) / (T_CUT - 0.1 - T_FLOW); L_ = orb((0.6, -2.5), lerp(11.5, 10.5, u), lerp(-150, -140, u), lerp(5.2, 5.0, u)); return L_, lshift(L_, (0.6, -2.5, 3.3), 1.8), 34, 12
+    if t < T_SIXTY - 0.3:
+        u = (t - T_CUT + 0.1) / (T_SIXTY - 0.3 - T_CUT + 0.1); L_ = orb((0.75, -3.2), lerp(9.0, 7.5, u), lerp(-140, -112, smooth(u)), lerp(4.6, 4.0, u)); return L_, lshift(L_, (0.75, -3.4, 3.6), 1.3), 34, 10
+    if t < T_ABOVE - 0.2:
+        u = (t - T_SIXTY + 0.3) / (T_ABOVE - 0.2 - T_SIXTY + 0.3); return (lerp(1.55, 1.35, u), ST2 - 11.0, PZ + 0.05), (lerp(1.55, 1.35, u), ST2, PZ + 0.02), 50, 16
+    if t < T_BELOW - 0.3:
+        u = (t - T_ABOVE + 0.2) / (T_BELOW - 0.3 - T_ABOVE + 0.2); return (lerp(0.55, 0.85, u), ST2 - 5.2, PZ + 0.32), (lerp(0.55, 0.85, u), ST2, PZ + 0.08), 60, 11
+    if t < T_PRESS:
+        u = (t - T_BELOW + 0.3) / (T_PRESS - T_BELOW + 0.3); return (lerp(0.85, 0.6, u), ST2 - 5.2, PZ - 0.42), (lerp(0.85, 0.6, u), ST2, PZ - 0.10), 60, 11
+    if t < T_AVG - 0.3:
+        u = (t - T_PRESS) / (T_AVG - 0.3 - T_PRESS); return (lerp(1.45, 1.30, u), ST2 - 9.0, PZ + 0.15), (lerp(1.45, 1.30, u), ST2, PZ + 0.05), 46, 16
+    if t < T_BOT30 - 1.0:
+        u = (t - T_AVG + 0.3) / (T_BOT30 - 1.0 - T_AVG + 0.3); L_ = (lerp(-0.2, 0.3, u), ST2 - 3.6, PZ + 1.05); return L_, lshift(L_, (lerp(0.35, 0.6, u), ST2, PZ + 0.2), 0.55), 40, 8
+    if t < T_DIFF - 0.3:
+        u = (t - T_BOT30 + 1.0) / (T_DIFF - 0.3 - T_BOT30 + 1.0); L_ = (lerp(0.2, 0.6, u), ST2 - 3.8, PZ - 0.95); return L_, lshift(L_, (lerp(0.5, 0.8, u), ST2, PZ - 0.1), 0.55), 40, 8
+    if t < T_MYTH:
+        u = (t - T_DIFF + 0.3) / (T_MYTH - T_DIFF + 0.3); return (lerp(1.6, 1.4, u), ST2 - 9.5, PZ + lerp(0.1, 0.25, u)), (lerp(1.6, 1.4, u), ST2, PZ + 0.05), 44, 16
     return orb((0.6, 0), 13, -120, 5), (0.8, 0, 3.0), 34, 12          # placeholder for later sections (not rendered yet)
 
 
@@ -341,6 +394,13 @@ def panel_path(t):
     dst = Vector((SCALE_C.x - 0.8 - PX, SCALE_C.y - y_mid, 0.155 + 0.11 - PZ))      # panel bottom on the platform (profile bottom ~ -0.11 m)
     lift = seg(t, T_674 + 0.6, T_674 + 2.0) * 0.55                                    # held by the 674 Pa pressure arrows
     return Vector((0, 0, 0.9 * a)).lerp(Vector((dst.x, dst.y, dst.z + 0.9)), b) + Vector((0, 0, -0.9 * c)) + Vector((0, 0, lift if c > 0.99 else 0))
+
+
+def section(t):
+    """0..1: panels 0-2 slide away (section cut open) from 'cut'; stays open through the pressure section."""
+    if t < T_CUT: return 0.0
+    if t < T_MYTH: return seg(t, T_CUT, T_CUT + 1.6)
+    return 0.0                                                   # later sections decide again (myth section: wing stays cut)
 
 
 def make_update(sc, cam, S):
@@ -375,6 +435,14 @@ def make_update(sc, cam, S):
             if i == PICK and T_EACH - 0.4 <= t < T_FLOW: h = 1.0
             o.color = (lerp(col[0], hc[0], h), lerp(col[1], hc[1], h), lerp(col[2], hc[2], h), 1)
             e.location = panel_path(t) if (i == PICK and T_EACH - 0.2 <= t < T_FLOW) else Vector((0, 0, 0))
+            if i == PICK and T_FLOW <= t < T_FLOW + 1.6:                         # reassembly: back into the wing along an arc
+                r = seg(t, T_FLOW, T_FLOW + 1.5); p0 = panel_path(T_FLOW - 1e-3); e.location = p0.lerp(Vector((0, 0, 0)), r) + Vector((0, 0, 1.2 * math.sin(math.pi * r)))
+                o.color = (lerp(0.0, 0.42, r), lerp(0.55, 0.43, r), lerp(0.70, 0.45, r), 1)
+            cut = section(t)
+            if i < 3 and cut > 0:                                               # panels 0-2 slide out along the span: section cut
+                e.location = Vector((0, -6.0 * cut, 0.25 * math.sin(math.pi * min(1, cut))))
+                o.hide_render = cut >= 0.999
+            elif i < 3: o.hide_render = False
         # pressure arrows under the panel on the scale
         pv = seg(t, T_674 + 0.5, T_674 + 1.7) * (1 - seg(t, T_NORMAL + 0.2, T_NORMAL + 0.9))
         for o, dx, dy in S["pa"]:
@@ -386,6 +454,34 @@ def make_update(sc, cam, S):
             set_vis([tube, base_], vis); g = cg if k == 0 else 1.0; hh = max(1e-3, h * g); set_vis([fill], vis and hh > 2e-3)
             fill.scale = (1, 1, hh); fill.location.z = 0.06 + hh / 2
         set_vis(S["ticks"], vis and cg > 0.5)
+        cut = section(t); cv = cut > 0.98
+        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_MYTH))           # section views: aircraft body hidden, only the cut wing (labelled SECTION VIEW)
+        if not (T_SIXTY - 0.3 <= t < T_MYTH): S["prop"].hide_render = True; [setattr(c_, "hide_render", True) for c_ in S["prop"].children]
+        set_vis([S["cutface"], S["spar"]] + S["ribs"], cut > 0.02)
+        fl2 = T_SIXTY - 0.6 <= t < T_MYTH
+        for o in S["lines2"]: o.hide_render = not fl2
+        if fl2:
+            st2 = tracer_state((t - T_SIXTY + 0.6) * SLOW + 0.0)
+            for o, k, j in S["tr2"]:
+                q, a = st2[k][0][j], st2[k][1]
+                if q.real > X_END or a < 2e-4: o.hide_render = True; continue
+                o.hide_render = False; x, z = w2(q); o.location = (float(x), ST2, float(z)); o.color = speed_col(abs(complex(F.vel(q))))
+                fade = min(1.0, a / 0.004, (X_END - q.real) / 0.6); o.scale = (max(0.05, fade),) * 3
+        else:
+            for o, *_ in S["tr2"]: o.hide_render = True
+        g = seg(t, T_LOWER, T_LOWER + 1.2) * (1 - seg(t, T_MYTH - 0.6, T_MYTH)) if t >= T_PRESS else 0.0
+        for o, z0, nrm, pp in S["parr"]:
+            Lh = abs(pp) * P_SCALE * g; vis_ = g > 0.01 and Lh > 0.004; set_vis([o], vis_)
+            if not vis_: continue
+            q0 = z0 * ROT; nr = nrm * ROT; base = q0 if pp < 0 else q0 + nr * Lh; dirc = nr if pp < 0 else -nr
+            o.location = (PX + base.real, ST2 + 0.005, PZ + base.imag); o.rotation_euler = (0, math.atan2(dirc.real, dirc.imag), 0); o.scale = (1, 1, max(Lh, 1e-3))
+        ga = seg(t, T_TOP700 - 0.3, T_TOP700 + 0.6) * (1 - seg(t, T_MYTH - 0.6, T_MYTH)); gb = seg(t, T_BOT30 - 0.3, T_BOT30 + 0.6) * (1 - seg(t, T_MYTH - 0.6, T_MYTH))
+        top_, bot_ = S["avg"]; set_vis([top_], ga > 0.01); set_vis([bot_], gb > 0.01)
+        top_.location = (PX + 0.8, ST2 - 0.25, PZ + 0.12); top_.scale = (1, 1, max(704 * P_SCALE * 2 * ga, 1e-3))
+        bot_.location = (PX + 0.8, ST2 - 0.25, PZ - 0.08); bot_.rotation_euler = (math.pi, 0, 0); bot_.scale = (1, 1, max(29.6 * P_SCALE * 2 * gb, 1e-3))
+        pr = T_ABOVE - 0.2 <= t < T_PRESS
+        for o, (pz, tt) in zip(S["probe"], ((0.19852 + 0.12j, T_77 - 0.6), (0.14547 - 0.10j, T_BELOW))):
+            set_vis([o], pr and t >= tt); w_ = complex(pz) * ROT; o.location = (PX + w_.real, ST2 - 0.01, PZ + w_.imag)
         loc, tgt, lens, fs = camera_at(t); cam.location = loc; rk.look_at(cam, tgt); cam.data.lens = lens; cam.data.dof.aperture_fstop = fs; cam.data.dof.focus_distance = (Vector(loc) - Vector(tgt)).length
     return update
 
@@ -413,6 +509,10 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "pa": lambda S, t: wpt(SCALE_C.x + 0.2, SCALE_C.y - 0.9, 0.35),
     "colhi": lambda S, t: wpt(COL_C.x - 0.2, COL_C.y - 0.4, min(2.6, COL_H * seg(t, T_NORMAL - 0.2, T_NORMAL + 1.6)) + 0.3), "collo": lambda S, t: wpt(COL_C.x + 1.3, COL_C.y, 0.55),
     "colmid": lambda S, t: wpt(COL_C.x, COL_C.y, COL_H * 0.5),
+    "pup": lambda S, t: wpt(PX + 0.199, ST2, PZ + 0.20), "plo": lambda S, t: wpt(PX + 0.145, ST2, PZ - 0.17),
+    "up_air": lambda S, t: wpt(PX + 0.8, ST2, PZ + 0.45), "free": lambda S, t: wpt(PX - 1.6, ST2, PZ + 0.35),
+    "avgT": lambda S, t: wpt(PX + 0.8, ST2 - 0.25, PZ + 0.12 + 704 * P_SCALE * 2 + 0.1), "avgB": lambda S, t: wpt(PX + 0.8, ST2 - 0.25, PZ - 0.25),
+    "stag": lambda S, t: wpt(PX - 0.05, ST2, PZ - 0.02),
 }
 
 
