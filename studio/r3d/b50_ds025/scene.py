@@ -226,13 +226,13 @@ def build(res, spp):
         """location, target, focus point, f-number, lens, up"""
         up = V((0, 0, 1))
         if t < B[1]:
-            k = seg(t, -0.3, B[1] + 0.3); c = V((0, 40, lerp(330, 300, k))); return polar(lerp(-24, -16, k), lerp(62, 64, k), lerp(1650, 1480, k), c), c, c + V((0, 0, -100)), 16, 40, up
+            k = seg(t, -0.3, B[1] + 0.3); c = V((0, 40, lerp(330, 300, k))); return polar(lerp(-22, -14, k), lerp(71, 73, k), lerp(1600, 1450, k), c), c, c + V((0, 0, -100)), 16, 40, up
         if t < B[2]:
             k = seg(t, B[1], B[2]); c = V((0, 0, 300)); return c + V((0, lerp(-120, -80, k), lerp(1250, 1150, k))), c, c, 16, 40, V((0, 1, 0))
         if t < B[3]:
             k = seg(t, B[2], B[3]); c = V((0, 0, 300)); return polar(lerp(0, 18, k), lerp(80, 74, k), lerp(1150, 1120, k), c), c, c, 16, 40, up
         if t < B[4]:
-            k = seg(t, B[3], B[4]); c = V((O.x * 0.5, O.y * 0.5, 170)); return polar(lerp(-30, -18, k), lerp(72, 66, k), lerp(1050, 900, k), c), c, c + V((0, 0, 60)), 16, 40, up
+            k = seg(t, B[3], B[4]); c = V((O.x * 0.5, O.y * 0.5, 170)); return polar(lerp(-16, -8, k), lerp(84, 78, k), lerp(1150, 1000, k), c), c, c + V((0, 0, 60)), 16, 40, up
         if t < B[5]:
             k = seg(t, B[4], B[5]); c = V((245 * math.cos(CUT[1]), 245 * math.sin(CUT[1]), ZB + 20)); return polar(lerp(-48, -58, k), lerp(26, 20, k), lerp(420, 360, k), c), c, c, 11, 50, up
         if t < B[6]:
@@ -243,8 +243,8 @@ def build(res, spp):
             back = V((math.cos(a), math.sin(a), 0)); loc = c - back * lerp(60, 120, q) + V((0, 0, lerp(330, 1250, q)))
             return loc, c, c, lerp(9, 16, k), 50, -back
         if t < B[8]:
-            k = seg(t, B[7], B[8]); c = V((0, 0, lerp(300, 330, k))); return polar(lerp(-34, -22, k), lerp(14, 20, k), lerp(1850, 1700, k), c), c, c, 18, 40, up
-        k = seg(t, B[8], DUR); c = V((0, 40, 320)); return polar(lerp(-20, -14, k), lerp(60, 62, k), lerp(1600, 1500, k), c), c, c + V((0, 0, -100)), 16, 40, up
+            k = seg(t, B[7], B[8]); c = V((0, 0, lerp(320, 340, k))); return polar(lerp(-30, -20, k), lerp(14, 20, k), lerp(2250, 2080, k), c), c, c, 18, 40, up
+        k = seg(t, B[8], DUR); c = V((0, 40, 320)); return polar(lerp(-18, -12, k), lerp(70, 72, k), lerp(1550, 1450, k), c), c, c + V((0, 0, -100)), 16, 40, up
 
     cache = {}
     def update(t):
@@ -295,7 +295,7 @@ def build(res, spp):
             for o in ART_: o.hide_render = True
         if not (a2_ > 0.02):
             for o in ARW_: o.hide_render = True
-        if AX.hide_render != (not (b[5] <= t < b[7])): AX.hide_render = not (b[5] <= t < b[7])
+        if AX.hide_render != (not (b[5] <= t < b[6])): AX.hide_render = not (b[5] <= t < b[6])
         loc, tgt, foc, Nf, lens, upv = camera(t, ph, O); cam.location = loc; cam.data.lens = lens
         d = tgt - loc; zc = -d.normalized(); xc = upv.cross(zc)
         if xc.length < 1e-6: xc = V((1, 0, 0)).cross(zc)
