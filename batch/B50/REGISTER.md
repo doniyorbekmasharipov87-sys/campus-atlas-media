@@ -12,7 +12,7 @@ Rules for the producer runs (also in the task prompt):
 
 | # | ID | Platform | Format | Prio | Title | Status | Run / time | Output / Metricool id |
 |---|---|---|---|---|---|---|---|---|
-| 01 | DS002 | YouTube Shorts | 40s · 2400 frames | A | Zipper: Why don't the teeth fall apart? | TODO | | |
+| 01 | DS002 | YouTube Shorts | 40s · 2400 frames | A | Zipper: Why don't the teeth fall apart? | CLAIMED | owner live chat session, 24 Dec 06:21 | |
 | 02 | DS018 | Instagram Reels | 40s · 2400 frames | A | Bicycle freehub: Why can your pedals stop while the wheel turns? | TODO | | |
 | 03 | DS007 | YouTube Shorts | 40s · 2400 frames | A | Two books that refuse to separate | TODO | | |
 | 04 | DS025 | Instagram Reels | 40s · 2400 frames | A | Why your washing machine doesn't shake itself apart | TODO | | |
