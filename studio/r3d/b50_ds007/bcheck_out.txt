@@ -1,0 +1,8 @@
+min vertical clearance between neighbouring layers in the fan-out: 0.06 mm at ('A', 25, -85.0)
+min clearance in the interleaved zone: 0.06 mm
+stack bottom above table: 0.05 mm; spine bottom: 9.35
+max fan-out slope: 0.581 -> max tilt 30.2 deg (drawn, x3)
+M=15 (2M=30 sheets/book): alpha=1.0500 gain=2.107 total=0.632 N (flat sheets 0.30 N)
+M=30 (2M=60 sheets/book): alpha=4.2000 gain=28.729 total=17.238 N (flat sheets 0.60 N)
+ratio 60 vs 30 sheets: 27.26
+real tilt of outer sheet: sin(theta) ~ M eps / d = 0.1 -> 5.74 deg
