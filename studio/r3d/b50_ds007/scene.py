@@ -144,7 +144,7 @@ def build(res, spp):
         if t < b[3]:                                           # side view of the fan-out, dolly along it
             k = seg(t, b[2], b[3]); c = V((lerp(-78, -48, k), -G.WY, G.ZC - 2)); return polar(lerp(-8, 6, k), lerp(10, 14, k), lerp(185, 150, k), c), c, c, 11, 50
         if t < b[4]:                                           # side macro + force arrows
-            k = seg(t, b[3], b[4]); c = V((lerp(FX - 3, FX + 3, k), -G.WY, G.ZC + 2)); return polar(lerp(5, -5, k), lerp(6, 4, k), lerp(112, 100, k), c), c, c, 9, 50
+            k = seg(t, b[3], b[4]); c = V((lerp(FX - 3, FX + 3, k), -G.WY, G.ZC + 10)); return polar(lerp(5, -5, k), lerp(6, 4, k), lerp(118, 106, k), c), c, c, 9, 50
         if t < b[5]:                                           # tension map: side cutaway, pull back over the whole stack
             k = seg(t, b[4], b[5]); c = V((lerp(-40, -5, k), -G.WY, G.ZC + lerp(8, 30, k))); return polar(lerp(-10, -38, k), lerp(10, 18, k), lerp(200, 360, k), c), c, c, 12, 50
         if t < b[6]:                                           # model numbers: slow orbit, high 3/4
@@ -189,10 +189,10 @@ def build(res, spp):
             f = w * reveal; o.color = (*[PAPERC[i] + (TINT[book][i] - PAPERC[i]) * f for i in range(3)], 1); o.update_tag()
         # force arrows on an upper sheet of book A in the fan-out (model, angles drawn x3)
         a = arrows(t); j = G.NL - 9; x0 = FX + 4; z0 = G.zpath(x0, j, "A") + G.TS / 2 + 0.2; s = G.slope(x0, j, "A")
-        tx, tz = -1 / math.hypot(1, s), -s / math.hypot(1, s); L = 30 * a
+        tx, tz = -1 / math.hypot(1, s), -s / math.hypot(1, s); L = 22 * a
         if a > 0.02: put(*ARR["T"], V((x0, -G.WY - 1.5, z0)), V((x0 + tx * L, -G.WY - 1.5, z0 + tz * L)), hd=5.0)
         else: [setattr(o, "hide_render", True) for o in ARR["T"]]
-        LN = abs(tz) * 30 * arrows2(t)
+        LN = abs(tz) * 22 * arrows2(t)
         if arrows2(t) > 0.02: put(*ARR["N"], V((x0, -G.WY - 1.5, z0 + LN + 0.01)), V((x0, -G.WY - 1.5, z0 + 0.01)), hd=5.0)
         else: [setattr(o, "hide_render", True) for o in ARR["N"]]
         loc, tgt, foc, Nf, lens = camera(t); cam.location = loc; cam.data.lens = lens
