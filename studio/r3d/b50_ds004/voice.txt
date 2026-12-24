@@ -1,0 +1,8 @@
+How can headphones erase noise by adding more sound?
+An outside microphone measures the incoming pressure wave.
+The electronics flip it, and the speaker plays the opposite wave.
+At the ear, high pressure meets low pressure, and the two nearly cancel.
+A two hundred hertz hum has waves 1.7 metres long, so the quiet zone easily covers your ear.
+But electronics need a moment. Here, a fifty microsecond delay barely touches the hum, yet leaves about sixty percent of a two kilohertz tone.
+That's why a steady engine hum fades, but a sudden shout is much harder to cancel.
+Could this trick ever quiet a whole room? Thanks for watching, and subscribe for more hidden mechanisms!
