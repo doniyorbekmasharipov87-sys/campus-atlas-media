@@ -1,0 +1,6 @@
+# QA ledger — CAE-B50-DS002 zipper (24 Dec 2026, from the real MP4 videos/youtube/b50_ds002_zipper.mp4)
+- ffprobe: h264 1080×1920 yuv420p, 60/1 CFR (r = avg = 60), 2310 frames, 38.500 s; AAC 48 kHz stereo; full decode without errors. Rendered 540×960 Cycles 6 spp + OIDN, upscaled (Lanczos); every frame rendered (no interpolation).
+- Loudness (ebur128): −14.0 LUFS integrated, true peak −1.4 dBFS; 0 % music; SFX = one soft click per element crossing the throat (from motion.locked), fabric/slider friction bed following the real slider speed, cut whooshes, plate lift/reassembly clicks.
+- Stills checked at 0, 1.5, 4.6, 6.5, 9.5, 11, 14, 16.5 (full size), 20, 23.5, 27, 30.5, 32, 35.5, 38.3 s: captions synced with the words, formulas one at a time, labels inside the UI-safe area, honesty notes on every shot.
+- Kinematics: zcheck — no tooth overlap at any slider position (0.5 mm steps); exploded pair uses the same relative motion.
+Scores: science 24/25 (simplified rigid model, labelled; fan-gap formula and 2.5 mm / 12 per s checked; "tips fan open" is our model's mechanism, consistent with "enter at a specific angle"), 3D/material/light 24/25 (matte look per owner 23.12; slider body is a simplified plate design), hook/story 19/20, motion/camera 15/15, voice/English 10/10 (Edge Andrew, AI), export 5/5 → **97/100, 0 critical errors**.
