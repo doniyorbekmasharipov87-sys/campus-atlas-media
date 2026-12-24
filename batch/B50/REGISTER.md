@@ -12,7 +12,7 @@ Rules for the producer runs (also in the task prompt):
 
 | # | ID | Platform | Format | Prio | Title | Status | Run / time | Output / Metricool id |
 |---|---|---|---|---|---|---|---|---|
-| 01 | DS002 | YouTube Shorts | 40s · 2400 frames | A | Zipper: Why don't the teeth fall apart? | IN_PROGRESS | owner live chat session, claimed 24 Dec 06:21, render started 06:37 (2310 fr, ~5.5 s/frame) | studio/r3d/b50_ds002/ |
+| 01 | DS002 | YouTube Shorts | 38.5s · 2310 frames | A | Zipper: Why don't the teeth fall apart? | SCHEDULED | owner live chat session, claimed 06:21, render 06:36→10:23 (3 h 47 min, ≈ 5.9 s/frame incl. 4 restarts), QA 97/100 | videos/youtube/b50_ds002_zipper.mp4 · Metricool 483843638 · YT 24 Dec 17:00 |
 | 02 | DS018 | Instagram Reels | 40s · 2400 frames | A | Bicycle freehub: Why can your pedals stop while the wheel turns? | SCHEDULED | producer task trig_01WTFQnEDep6hG1eo67e6TjQ, rendered 06:57–09:20; owner 24 Dec 09:45: publish v1 as is, NO rework — apply the review lessons to the next videos (PLAYBOOK banner) | Metricool post uuid 8082127104810502785 · IG Reel 24 Dec 17:00 · videos/2026-12-24_b50_ds018_freehub.mp4 |
 | 03 | DS007 | YouTube Shorts | 40s · 2400 frames | A | Two books that refuse to separate | IN_PROGRESS | producer task trig_01BdCmdRVcopdbFggLxMXYLE (06:47 run), claimed 24 Dec 06:52, render started 07:16 Helsinki (2400 fr, ~4 s/frame) | studio/r3d/b50_ds007/ |
 | 04 | DS025 | Instagram Reels | 40s · 2400 frames | A | Why your washing machine doesn't shake itself apart | TODO | | |
