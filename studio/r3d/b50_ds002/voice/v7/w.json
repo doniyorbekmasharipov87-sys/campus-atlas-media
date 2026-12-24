@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Thanks",
+   "start": 0.1,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 0.4245,
+   "end": 0.544708
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 0.55675,
+   "end": 0.929333
+  },
+  {
+   "type": "word",
+   "text": "Subscribe",
+   "start": 1.275958,
+   "end": 1.828833
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 1.840875,
+   "end": 2.009125
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.021166,
+   "end": 2.0572069
+  },
+  {
+   "type": "word",
+   "text": "new",
+   "start": 2.06925,
+   "end": 2.297625
+  },
+  {
+   "type": "word",
+   "text": "hidden",
+   "start": 2.309625,
+   "end": 2.5740410000000002
+  },
+  {
+   "type": "word",
+   "text": "mechanism",
+   "start": 2.586041,
+   "end": 3.102874
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 3.163,
+   "end": 3.379333
+  },
+  {
+   "type": "word",
+   "text": "day.",
+   "start": 3.391333,
+   "end": 3.655749
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.316333
+  },
+  {
+   "type": "word",
+   "text": "closer.",
+   "start": 0.328375,
+   "end": 0.821166
+  },
+  {
+   "type": "word",
+   "text": "Every",
+   "start": 1.167791,
+   "end": 1.480291
+  },
+  {
+   "type": "word",
+   "text": "tooth",
+   "start": 1.492291,
+   "end": 1.804791
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 1.816833,
+   "end": 1.937041
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.949041,
+   "end": 2.009124
+  },
+  {
+   "type": "word",
+   "text": "bump",
+   "start": 2.033166,
+   "end": 2.2975820000000002
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 2.309625,
+   "end": 2.441833
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.453833,
+   "end": 2.634124
+  },
+  {
+   "type": "word",
+   "text": "face",
+   "start": 2.646166,
+   "end": 3.114916
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.138958,
+   "end": 3.283208
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.295208,
+   "end": 3.3312489000000003
+  },
+  {
+   "type": "word",
+   "text": "hollow",
+   "start": 3.34325,
+   "end": 3.7398749999999996
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 3.751916,
+   "end": 3.8240410000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.836041,
+   "end": 3.932207
+  },
+  {
+   "type": "word",
+   "text": "other.",
+   "start": 3.94425,
+   "end": 4.280791
+  }
+ ]
+}
