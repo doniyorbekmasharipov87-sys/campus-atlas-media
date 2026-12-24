@@ -25,7 +25,8 @@ END_T = 124.4
 
 LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
 EXT = [(0, S.T_SETUP, "SLOW MOTION ×1/40 · computed 2D ideal flow"), (S.T_69 + 1.1, S.T_NORMAL - 0.3, "SCALE READOUT · instrument model"),
-       (S.T_NORMAL - 0.3, S.T_FLOW, "TRUE PROPORTION · 101 325 : 674")]
+       (S.T_NORMAL - 0.3, S.T_FLOW, "TRUE PROPORTION · 101 325 : 674"), (S.T_SIXTY - 0.3, S.T_PRESS, "SLOW MOTION ×1/40 · aircraft body hidden"),
+       (S.T_PRESS, S.T_MYTH, "ARROWS 0.3 m per 1000 Pa · violet: below free-air pressure · green: above")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -38,8 +39,18 @@ add(S.T_674, 27.4, [(r"$p = \frac{W}{S} = \frac{10\,791\ \mathrm{N}}{16\ \mathrm
 add(S.T_NORMAL, 27.4, [(r"$p_{atm} = 101\,325\ \mathrm{Pa}$", v)], "sea-level standard atmosphere", 40)
 add(S.T_150, 27.4, [(r"$\frac{101\,325}{674} = $", w), (r"$150$", e)], None, 44)
 
+add(S.T_SIXTY, S.T_PRESS, [(r"$U = 60\ \mathrm{m/s}$", w)], "free air, sea level: ρ = 1.225 kg/m³", 44)
+add(S.T_77 - 0.4, S.T_PRESS, [(r"$v_{max,\,top} = $", w), (r"$76.8\ \mathrm{m/s}$", c)], "at 12 % of the chord", 42)
+add(S.T_BELOW, S.T_PRESS, [(r"$v_{max,\,bottom} = $", w), (r"$68.4\ \mathrm{m/s}$", v)], None, 42)
+add(S.T_LOWER, S.T_MYTH, [(r"$p + \tfrac{1}{2}\rho v^2 = \mathrm{const}$", w)], "along one streamline, ideal flow", 44)
+add(S.T_LOWER + 1.6, S.T_AVG - 0.2, [(r"$\tfrac{1}{2}\rho\,(60^2 - 76.8^2) = $", w), (r"$-1404\ \mathrm{Pa}$", v)], "lowest pressure on the top skin", 36)
+add(S.T_TOP700, S.T_MYTH, [(r"$\bar p_{top} = $", w), (r"$-704\ \mathrm{Pa}$", v)], "average over the chord, relative to free air", 42)
+add(S.T_BOT30, S.T_MYTH, [(r"$\bar p_{bottom} = $", w), (r"$-30\ \mathrm{Pa}$", v)], None, 42)
+add(S.T_DIFF, S.T_MYTH, [(r"$704 - 30 = $", w), (r"$674\ \mathrm{Pa} = W/S$", e)], None, 42)
+
 NOTES = [(0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
-         (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing")]
+         (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing"),
+         (S.T_FLOW, S.T_MYTH, "2D ideal flow around the Joukowski section (11.3 % thick, α = 0.47°) · no friction, no wing tips")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -123,6 +134,13 @@ def overlay(f):
     if S.T_NORMAL + .6 <= t < S.T_FLOW: tg("colhi", "air pressure 101 325 Pa", VI, 28, -40)
     if S.T_674 + .3 <= t < S.T_FLOW and t >= S.T_NORMAL + .9: tg("collo", "lift needs 674 Pa", EM, 28, 10)
     if S.T_150 <= t < S.T_FLOW: tg("colmid", "× 150", WH, 44, 0)
+    # --- flow + pressure sections
+    if S.T_SIXTY <= t < S.T_ABOVE - .2: tg("free", "60 m/s", WH, 28, -40)
+    if S.T_77 - .4 <= t < S.T_PRESS: tg("pup", "76.8 m/s", CY, 28, -60)
+    if S.T_BELOW <= t < S.T_PRESS: tg("plo", "68.4 m/s", VI, 28, 30)
+    if S.T_LOWER + .8 <= t < S.T_AVG - .3: tg("stag", "+2205 Pa", EM, 24, 20)
+    if S.T_TOP700 + .3 <= t < S.T_MYTH: tg("avgT", "top: −704 Pa", VI, 28, -50)
+    if S.T_BOT30 + .3 <= t < S.T_MYTH: tg("avgB", "bottom: −30 Pa", VI, 28, 20)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not (S.T_WHAT - .35 <= t < S.T_SETUP - .25):
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
