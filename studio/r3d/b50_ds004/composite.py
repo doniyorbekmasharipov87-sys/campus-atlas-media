@@ -81,13 +81,13 @@ def overlay(t):
         tag(d, i, "cone", "speaker", PU, 160, 200, fade(t, 5.2, B[2]))
         tag(d, i, "inmic", "inside mic", WH, -60, 220, fade(t, 6.0, B[2]))
     elif t < B[3]:
-        a = fade(t, B[2] + 0.1, B[3]); ctext(d, 330, [("p₂ = −p₁", PU)], fB(80), a);
+        a = fade(t, B[2] + 0.1, B[3]); panel(d, (60, 316, 900, 424), fade(t, 8.0, B[3])); ctext(d, 322, [("p₂ = −p₁", PU)], fB(76), fade(t, 8.1, B[3]))
         scope(d, (60, 440, 900, 760), t, fade(t, 7.6, B[3]))
         tag(d, i, "cone", "cone moves (motion exaggerated)", PU, 120, 260, fade(t, 9.6, B[3]))
         tag(d, i, "coil", "coil + magnet drive it", WH, 60, 360, fade(t, 8.4, 9.5))
     elif t < B[4]:
-        a = fade(t, B[3] + 0.1, B[4]); ctext(d, 330, [("p = p₁ + p₂ ≈ 0", SUM)], fB(76), fade(t, 14.6, B[4]))
-        ctext(d, 330, [("ANC OFF", GR)], fB(70), fade(t, 11.5, 14.5))
+        a = fade(t, B[3] + 0.1, B[4]); panel(d, (60, 316, 900, 424), a); ctext(d, 322, [("p = p₁ + p₂ ≈ 0", SUM)], fB(72), fade(t, 14.4, B[4]))
+        ctext(d, 322, [("noise leaks in", GR)], fB(66), fade(t, 11.3, 14.62))
         scope(d, (60, 440, 900, 760), t, a)
         tag(d, i, "air", "air at the ear", TE if anc(t) < 0.5 else SUM, -40, 330, fade(t, 11.6, B[4]))
         line(d, 1250, [("ANC ON", PU)] if anc(t) > 0.5 else [("ANC OFF", GR)], fB(44), a)
@@ -111,7 +111,7 @@ def overlay(t):
         ctext(d, 330, [("τ = 50 µs delay", WH)], fB(66), a); ctext(d, 424, [("Δφ = 2π f τ", PU)], fB(70), fade(t, 25.4, B[6]))
         tag(d, i, "chip", "electronics: measure → flip → play", WH, -60, -230, fade(t, 22.8, B[6]))
     elif t < B[7]:
-        a = fade(t, B[6] + 0.1, B[7]); ctext(d, 316, [("left over = 2 sin(π f τ)", WH)], fB(52), a)
+        a = fade(t, B[6] + 0.1, B[7]); panel(d, (60, 300, 900, 384), a); ctext(d, 310, [("left over = 2 sin(π f τ)", WH)], fB(52), a)
         k = (t - B[6]) * 2.0
         delay_plot(d, (60, 400, 900, 640), fade(t, 26.7, B[7]), 200, k, "200 Hz hum: Δφ = 3.6° → 6 % left (−24 dB)")
         delay_plot(d, (60, 660, 900, 900), fade(t, 28.4, B[7]), 2000, k, "2 kHz tone: Δφ = 36° → 62 % left (−4 dB)")
