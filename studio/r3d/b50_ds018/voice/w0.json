@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Stop",
+   "start": 0.1,
+   "end": 0.44854099999999997
+  },
+  {
+   "type": "word",
+   "text": "pedaling,",
+   "start": 0.460583,
+   "end": 0.8932910000000001
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.157708,
+   "end": 1.217791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.229791,
+   "end": 1.313916
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 1.325958,
+   "end": 1.590374
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.602416,
+   "end": 1.698582
+  },
+  {
+   "type": "word",
+   "text": "keeps",
+   "start": 1.710583,
+   "end": 1.962999
+  },
+  {
+   "type": "word",
+   "text": "spinning.",
+   "start": 1.975,
+   "end": 2.347583
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.69425,
+   "end": 2.9466659999999996
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.958666,
+   "end": 3.126916
+  },
+  {
+   "type": "word",
+   "text": "doesn't",
+   "start": 3.138958,
+   "end": 3.4033740000000003
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.415375,
+   "end": 3.4875
+  },
+  {
+   "type": "word",
+   "text": "drag",
+   "start": 3.4995,
+   "end": 3.8
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.812,
+   "end": 3.884125
+  },
+  {
+   "type": "word",
+   "text": "pedals",
+   "start": 3.896166,
+   "end": 4.184624
+  },
+  {
+   "type": "word",
+   "text": "along?",
+   "start": 4.196625,
+   "end": 4.617291
+  }
+ ]
+}

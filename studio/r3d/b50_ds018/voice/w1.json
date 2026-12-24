@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Inside",
+   "start": 0.1,
+   "end": 0.532708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.544708,
+   "end": 0.604791
+  },
+  {
+   "type": "word",
+   "text": "hub:",
+   "start": 0.616833,
+   "end": 0.977416
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.35,
+   "end": 1.3980830000000002
+  },
+  {
+   "type": "word",
+   "text": "toothed",
+   "start": 1.410083,
+   "end": 1.758624
+  },
+  {
+   "type": "word",
+   "text": "ring",
+   "start": 1.770666,
+   "end": 1.962957
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 1.975,
+   "end": 2.107208
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 2.11925,
+   "end": 2.44375
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 2.45575,
+   "end": 2.575958
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.588,
+   "end": 2.6721250000000003
+  },
+  {
+   "type": "word",
+   "text": "wheel,",
+   "start": 2.684125,
+   "end": 3.008625
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.333166,
+   "end": 3.393249
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.405291,
+   "end": 3.453374
+  },
+  {
+   "type": "word",
+   "text": "freehub",
+   "start": 3.465375,
+   "end": 3.862
+  },
+  {
+   "type": "word",
+   "text": "body",
+   "start": 3.874041,
+   "end": 4.2105820000000005
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 4.222583,
+   "end": 4.366833
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 4.378833,
+   "end": 4.727374
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 4.739416,
+   "end": 4.8355820000000005
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.847583,
+   "end": 4.919708
+  },
+  {
+   "type": "word",
+   "text": "cassette.",
+   "start": 4.93175,
+   "end": 5.424541
+  }
+ ]
+}

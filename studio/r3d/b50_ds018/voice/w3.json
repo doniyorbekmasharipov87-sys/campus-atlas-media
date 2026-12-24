@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Pedal",
+   "start": 0.1,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "again,",
+   "start": 0.4245,
+   "end": 0.725
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.0375,
+   "end": 1.121625
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.133666,
+   "end": 1.205791
+  },
+  {
+   "type": "word",
+   "text": "pawl",
+   "start": 1.217791,
+   "end": 1.518291
+  },
+  {
+   "type": "word",
+   "text": "catches",
+   "start": 1.530291,
+   "end": 1.8908740000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.902875,
+   "end": 1.999041
+  },
+  {
+   "type": "word",
+   "text": "steep",
+   "start": 2.011041,
+   "end": 2.299499
+  },
+  {
+   "type": "word",
+   "text": "face",
+   "start": 2.311541,
+   "end": 2.5519160000000003
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.563958,
+   "end": 2.624041
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.636041,
+   "end": 2.7081660000000003
+  },
+  {
+   "type": "word",
+   "text": "tooth.",
+   "start": 2.720208,
+   "end": 3.1288739999999997
+  },
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 3.4755,
+   "end": 3.691833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.703833,
+   "end": 3.7879579999999997
+  },
+  {
+   "type": "word",
+   "text": "torque",
+   "start": 3.8,
+   "end": 4.076458
+  },
+  {
+   "type": "word",
+   "text": "flows",
+   "start": 4.088458,
+   "end": 4.400958
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 4.413,
+   "end": 4.55725
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.56925,
+   "end": 4.6533750000000005
+  },
+  {
+   "type": "word",
+   "text": "wheel.",
+   "start": 4.665375,
+   "end": 4.977875
+  }
+ ]
+}

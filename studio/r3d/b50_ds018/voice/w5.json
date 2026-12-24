@@ -1,0 +1,28 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Coast:",
+   "start": 0.1,
+   "end": 0.544708
+  },
+  {
+   "type": "word",
+   "text": "click.",
+   "start": 0.700958,
+   "end": 1.073541
+  },
+  {
+   "type": "word",
+   "text": "Pedal:",
+   "start": 1.420208,
+   "end": 1.804833
+  },
+  {
+   "type": "word",
+   "text": "drive.",
+   "start": 2.105291,
+   "end": 2.5019159999999996
+  }
+ ]
+}
