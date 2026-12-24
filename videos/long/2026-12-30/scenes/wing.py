@@ -58,6 +58,7 @@ T_LOWER, T_AVG, T_TOP700, T_BOT30, T_DIFF = WT("pressure", "lower"), WT("pressur
 T_MYTH = 57.12
 T_BACK, T_NOT, T_FIRST, T_3MS = WT("myth", "back"), WT("myth", "not"), WT("myth", "first"), WT("myth", "three")
 T_NEWTON = 69.57
+T_ORB = 54.70                                # 3/4 orbit of the cut wing (silent pause after 'lifts the wing')
 RACE_SLOW = 1 / 100.0                        # race shown x1/100
 RACE_T0 = T_FIRST + 0.04 - 0.05233 / RACE_SLOW   # top tracer reaches the trailing edge exactly on "first"
 CUT_Y = -3.125                               # section plane = outer face of panel 3 (panels 0-2 slide away)
@@ -353,7 +354,7 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"),
     (T_FLOW, "3/4 VIEW · REASSEMBLY"), (T_CUT - 0.1, "SECTION CUT · EXPLODED VIEW"), (T_SIXTY - 0.3, "SIDE VIEW · WING SECTION"), (T_ABOVE - 0.2, "MACRO VIEW · UPPER SURFACE"),
     (T_BELOW - 0.3, "MACRO VIEW · LOWER SURFACE"), (T_PRESS, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AVG - 0.3, "MACRO VIEW · UPPER SKIN"), (T_BOT30 - 1.0, "LOW VIEW · LOWER SKIN"),
-    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_NEWTON, "")]
+    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_ORB, "3/4 ORBIT · CUT WING"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_NEWTON, "")]
 
 
 def camera_at(t):
@@ -391,8 +392,10 @@ def camera_at(t):
         u = (t - T_AVG + 0.3) / (T_BOT30 - 1.0 - T_AVG + 0.3); L_ = (lerp(-0.2, 0.3, u), ST2 - 3.6, PZ + 1.05); return L_, lshift(L_, (lerp(0.35, 0.6, u), ST2, PZ + 0.2), 0.55), 40, 8
     if t < T_DIFF - 0.3:
         u = (t - T_BOT30 + 1.0) / (T_DIFF - 0.3 - T_BOT30 + 1.0); L_ = (lerp(0.2, 0.6, u), ST2 - 3.8, PZ - 0.95); return L_, lshift(L_, (lerp(0.5, 0.8, u), ST2, PZ - 0.1), 0.55), 40, 8
-    if t < T_MYTH:
-        u = (t - T_DIFF + 0.3) / (T_MYTH - T_DIFF + 0.3); return (lerp(1.65, 1.45, u), ST2 - 5.0, PZ + lerp(0.1, 0.25, u)), (lerp(1.65, 1.45, u), ST2, PZ + 0.05), 40, 12
+    if t < T_ORB:
+        u = (t - T_DIFF + 0.3) / (T_ORB - T_DIFF + 0.3); return (lerp(1.65, 1.45, u), ST2 - 5.0, PZ + lerp(0.1, 0.25, u)), (lerp(1.65, 1.45, u), ST2, PZ + 0.05), 40, 12
+    if t < T_MYTH:   # 24 Dec 12:13 run: the 52-57 s shot was almost frozen -> slow 3/4 orbit around the cut section
+        u = (t - T_ORB) / (T_MYTH - T_ORB); L_ = orb((0.8, ST2, PZ), lerp(3.7, 3.3, u), lerp(-128, -100, smooth(u)), PZ + lerp(0.75, 0.45, u)); return L_, lshift(L_, (0.8, ST2 + 0.1, PZ + 0.25), 0.35), 34, 9
     if t < RACE_T0 - 0.4:
         u = (t - T_MYTH) / (RACE_T0 - 0.4 - T_MYTH); L_ = (lerp(0.2, 0.4, u), ST2 - 8.2, PZ + 0.35); return L_, (lerp(0.75, 0.85, u), ST2, PZ), 40, 16
     if t < T_FIRST + 0.9:
