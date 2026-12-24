@@ -13,7 +13,7 @@ Rules for the producer runs (also in the task prompt):
 | # | ID | Platform | Format | Prio | Title | Status | Run / time | Output / Metricool id |
 |---|---|---|---|---|---|---|---|---|
 | 01 | DS002 | YouTube Shorts | 40s · 2400 frames | A | Zipper: Why don't the teeth fall apart? | IN_PROGRESS | owner live chat session, claimed 24 Dec 06:21, render started 06:37 (2310 fr, ~5.5 s/frame) | studio/r3d/b50_ds002/ |
-| 02 | DS018 | Instagram Reels | 40s · 2400 frames | A | Bicycle freehub: Why can your pedals stop while the wheel turns? | IN_PROGRESS | producer task trig_01WTFQnEDep6hG1eo67e6TjQ (manual fire), claimed 24 Dec 06:24, render started 06:57 Helsinki | studio/r3d/b50_ds018 (2496 frames) |
+| 02 | DS018 | Instagram Reels | 40s · 2400 frames | A | Bicycle freehub: Why can your pedals stop while the wheel turns? | SCHEDULED | producer task trig_01WTFQnEDep6hG1eo67e6TjQ (manual fire), claimed 24 Dec 06:24, rendered 06:57–09:20, QA 97/100 | Metricool 483793605 · IG Reel 24 Dec 17:00 · videos/2026-12-24_b50_ds018_freehub.mp4 |
 | 03 | DS007 | YouTube Shorts | 40s · 2400 frames | A | Two books that refuse to separate | IN_PROGRESS | producer task trig_01BdCmdRVcopdbFggLxMXYLE (06:47 run), claimed 24 Dec 06:52, render started 07:16 Helsinki (2400 fr, ~4 s/frame) | studio/r3d/b50_ds007/ |
 | 04 | DS025 | Instagram Reels | 40s · 2400 frames | A | Why your washing machine doesn't shake itself apart | TODO | | |
 | 05 | DS004 | YouTube Shorts | 40s · 2400 frames | A | How noise-cancelling headphones make sound disappear | TODO | | |
