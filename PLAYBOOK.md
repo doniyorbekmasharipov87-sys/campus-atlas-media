@@ -3,6 +3,7 @@
 > - **Voice: free Edge TTS en-US-AndrewNeural stays** (owner chose AI voice over the 23.12 "real human voice" request in CHATGPT_ALOQA); AI label on, "AI narration" in captions.
 > - **24.12 11:00 SHAFT long video stays scheduled** (owner: "Chiqaversin"). 27.12 RESONANCE long video is paused at part 4a (84 s of 144 s); not scheduled; resume only on the owner's order.
 > - From the owner's 23.12 orders (relayed in CHATGPT_ALOQA): Shorts **30–45 s**; **matte / semi-matte natural materials** (roughness ≈ 0.45–0.70), soft medium light, no strong neon, no glare or clipping (glass keeps its physics); TikTok stays stopped; each QA category ≥ 95 % of its maximum with 0 critical errors, scored from the real MP4.
+> - **Design lessons from the first B50 review (24 Dec 09:40, owner/ChatGPT) — apply to EVERY B50 video:** realistic, detailed models (no toy-like simplification of familiar objects); the subject fills the 9:16 frame, little empty background; high-quality metal, spring and tooth detail in close-ups; every label/arrow clearly contrasted against its background; end on an intriguing question (pinned-comment style) plus a short thank-you, not a plain 'Like + Follow' card. Score QA strictly: a gate below 95 % means fix and re-render.
 > - Budget €0 new spend.
 > - ⬜ The 22 Dec 14:43 STOP banner is superseded by this one.
 
