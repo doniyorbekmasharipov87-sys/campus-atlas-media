@@ -52,8 +52,8 @@ Sources: NASA Glenn Beginner's Guide "Bernoulli and Newton" https://www.nasa.gov
 |---|---|---|---|---|---|
 | 1 | 0–1359 | 0–22.65 | **DONE** 24 Dec 09:24 (06:13 run): scene build + part 1, stills + overlay checked, qa_ledger.md | 1360 fr (+126 re-rendered) · 2 h 45 min · 6.6 s/frame (960×540 → upscaled) | parts/part1.mp4 |
 | 2 | 1360–2719 | 22.67–45.32 | **DONE** 24 Dec 11:50 (06:13 run): known issues fixed first (closer section cameras, stronger section colour scale on its own material, subject left of the formula panel, ×150 tag), overlay stills checked; two pieces | 1360 fr · 2 h 20 min (09:29 → 11:48) · 6.1 s/frame (960×540 → upscaled) | parts/part2_1360_2039.mp4 + parts/part2_2040_2719.mp4 |
-| 3 | 2720–4079 | 45.33–67.98 | **IN_PROGRESS** since 24 Dec 12:20 Helsinki (12:13 run); piece 2720–3399 DONE (committed), 3400–4079 rendering | | parts/part3_2720_3399.mp4 + parts/part3_3400_4079.mp4 |
-| 4 | 4080–5439 | 68–90.65 | TODO | | parts/part4.mp4 |
+| 3 | 2720–4079 | 45.33–67.98 | **DONE** 24 Dec ~15:20 (12:13 run): two shots re-timed before render (54.7–57.1 s new 3/4 ORBIT of the cut wing; 65.8–69.57 s slow 3/4 PULL-BACK, racers hide at their path end 2.6 m), overlay stills checked; two pieces | 1360 fr + 180 re-rendered (3900–4079) · ≈ 2 h 50 min wall (12:21 → ~15:10, incl. anchors/stills) · 5.5–7.8 s/frame, ≈ 6.3 avg (960×540 → upscaled) | parts/part3_2720_3399.mp4 + parts/part3_3400_4079.mp4 |
+| 4 | 4080–5439 | 68–90.65 | TODO — **free for the next run.** Frames 4080–4173 (68–69.57 s) are the end of the myth pull-back (camera_at T_PULL branch, already built); the newton section (69.57–87.6) and same-force section (from 87.6) must be BUILT first inside wing.py (hidden before T_NEWTON) + composite overlays. Run anchors for 4080–5439 after building. | | parts/part4.mp4 |
 | 5 | 5440–6799 | 90.67–113.32 | TODO | | parts/part5.mp4 |
 | 6 | 6800–8159 | 113.33–135.98 | TODO + audio, end card, concat, QA, schedule | | parts/part6.mp4 |
 
