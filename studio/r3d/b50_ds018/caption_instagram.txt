@@ -1,0 +1,19 @@
+Stop pedalling and the back wheel keeps spinning. So why doesn't it drag the pedals along? 🚲
+
+Answer: a one-way ratchet inside the hub, called a freehub.
+• A toothed ring turns with the wheel. The freehub body turns with the cassette (and so with your pedals).
+• Small spring-loaded pawls sit on the freehub. When the wheel runs faster, each sloped tooth presses them down and they snap back up: that snap is the clicking you hear when you coast.
+• Pedal again and a pawl catches the steep face of a tooth, so the torque (τ = F · r) flows into the wheel.
+
+The numbers (our model):
+• 36 teeth → engagement angle θ = 360° / 36 = 10°: the cassette turns at most 10° before a pawl catches (in the clip: 9.8°).
+• At 20 km/h a 2.10 m tyre turns 2.65 times a second = 952°/s, so a 36-tooth ring clicks about 95 times a second. Shown in slow motion ×1/4 and ×1/40.
+
+Assumptions: simplified hub with one 36-tooth ring and 3 pawls; real hubs vary (2–6 pawls, offset pawls, star ratchets; 54 teeth gives 6.7°). Model, not measurement; rigid parts.
+Sources: DT Swiss "Engagement angle"; BikeRadar "Freehubs explained".
+
+Original 3D animation (Blender). AI narration.
+
+If you enjoyed it, a like and a follow help us a lot: a new hidden mechanism every day. Thank you! 💚
+
+#BicycleFreehub #Ratchet #CampusAtlasEurope #Cycling #Engineering #Physics #Mechanism #Bike #ScienceExplained #HowItWorks

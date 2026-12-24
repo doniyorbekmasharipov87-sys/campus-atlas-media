@@ -37,8 +37,11 @@ def bar(d, y, parts, ft, a, pad=26, h=None):
     d.rounded_rectangle((cx - tw / 2 - pad, y - 10, cx + tw / 2 + pad, y - 10 + hh), 24, fill=WHT + (int(225 * a),)); ctext(d, y, parts, ft, a)
 def tag(d, f, key, txt, col, dx, dy, a):
     if a <= 0: return
-    x, y = LB[str(min(NF - 1, f))][key]; x = max(30, min(900, x)); y = max(240, min(1500, y)); ft = fB(36); tw = d.textlength(txt, font=ft)
-    bx = max(48, min(890 - tw, x + dx - tw / 2)); by = max(236, min(1440, y + dy)); al = int(240 * a)
+    L_ = LB[str(min(NF - 1, f))]
+    if key == "fhbody": c, cr = L_["c"], L_["cr"]; R = math.hypot(cr[0] - c[0], cr[1] - c[1]) * 11.2 / 19.0; x, y = c[0] + R * math.cos(math.radians(282)), c[1] - R * math.sin(math.radians(282))
+    else: x, y = L_[key]
+    x = max(30, min(900, x)); y = max(240, min(1500, y)); ft = fB(36); tw = d.textlength(txt, font=ft)
+    bx = max(48, min(890 - tw, x + dx - tw / 2)); by = max(300, min(1270, y + dy)); al = int(240 * a)
     ex = min(max(x, bx), bx + tw); d.line((x, y, ex, by + (50 if dy < 0 else -8)), fill=col + (al,), width=4); d.ellipse((x - 8, y - 8, x + 8, y + 8), fill=col + (al,), outline=WHT + (al,), width=2)
     d.rounded_rectangle((bx - 18, by - 8, bx + tw + 18, by + 52), 16, fill=WHT + (int(232 * a),), outline=col + (al,), width=3); d.text((bx, by), txt, font=ft, fill=INK + (al,))
 def heart(d, cx, cy, s, col):
@@ -60,9 +63,9 @@ def overlay(t):
         card(d, (48, 300, 880, 520), a0, alpha=215); ctext(d, 312, [("PEDALS STOP.", INK)], fB(88), a0); ctext(d, 418, [("Why does the wheel ", GR), ("keep spinning?", GRN)], fB(44), a0)
         tag(d, f, "pedal", "pedals stopped", BLU, -120, -170, fade(t, 1.4, A_ - 0.1))
     elif t < XC:
-        tag(d, f, "cassette", "cassette slides off", BLU, 140, -230, fade(t, 5.6, 7.1)); tag(d, f, "ringx", "toothed ring · turns with the wheel", BLU, 40, -260, fade(t, 7.35, XC))
+        tag(d, f, "cassette", "cassette slides off", BLU, 140, -230, fade(t, 5.6, 6.75)); tag(d, f, "ringx", "toothed ring · turns with the wheel", BLU, 40, -260, fade(t, 7.35, XC))
     elif t < B_:
-        tag(d, f, "ring", "ring → turns with the WHEEL", BLU, 60, -330, fade(t, XC + 0.05, B_)); tag(d, f, "fhbody", "freehub → turns with the CASSETTE", GRN, 40, 300, fade(t, 9.1, B_))
+        tag(d, f, "ring", "ring → turns with the WHEEL", BLU, 60, -330, fade(t, XC + 0.05, B_)); tag(d, f, "fhbody", "freehub → turns with the CASSETTE", GRN, 80, 170, fade(t, 9.1, B_))
     elif t < C_:
         bar(d, 312, [("COASTING: ", INK), ("wheel turns faster", BLU)], fB(44), fade(t, B_, C_))
         tag(d, f, "pawl", "pawl", GRN, -150, -200, fade(t, 11.6, 15.6)); tag(d, f, "spring", "spring pushes it out", GRN, -60, 210, fade(t, 13.3, 16.2))
