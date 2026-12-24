@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Thanks",
+   "start": 0.1,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 0.4245,
+   "end": 0.544708
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 0.55675,
+   "end": 0.929333
+  },
+  {
+   "type": "word",
+   "text": "If",
+   "start": 1.275958,
+   "end": 1.444208
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 1.45625,
+   "end": 1.540375
+  },
+  {
+   "type": "word",
+   "text": "liked",
+   "start": 1.552416,
+   "end": 1.780791
+  },
+  {
+   "type": "word",
+   "text": "it,",
+   "start": 1.792791,
+   "end": 1.900957
+  },
+  {
+   "type": "word",
+   "text": "please",
+   "start": 2.045208,
+   "end": 2.333666
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 2.345666,
+   "end": 2.670166
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 2.682208,
+   "end": 2.814416
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 2.826458,
+   "end": 3.018749
+  },
+  {
+   "type": "word",
+   "text": "hidden",
+   "start": 3.03075,
+   "end": 3.295166
+  },
+  {
+   "type": "word",
+   "text": "mechanisms.",
+   "start": 3.307208,
+   "end": 4.028374
+  }
+ ]
+}

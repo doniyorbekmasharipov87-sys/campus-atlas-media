@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.36441599999999996
+  },
+  {
+   "type": "word",
+   "text": "ring",
+   "start": 0.376458,
+   "end": 0.556749
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 0.56875,
+   "end": 0.761041
+  },
+  {
+   "type": "word",
+   "text": "thirty-six",
+   "start": 0.773083,
+   "end": 1.313958
+  },
+  {
+   "type": "word",
+   "text": "teeth,",
+   "start": 1.325958,
+   "end": 1.686541
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 1.926916,
+   "end": 2.011041
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.023083,
+   "end": 2.1192490000000004
+  },
+  {
+   "type": "word",
+   "text": "cassette",
+   "start": 2.13125,
+   "end": 2.527875
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 2.539916,
+   "end": 2.864416
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.876458,
+   "end": 2.948583
+  },
+  {
+   "type": "word",
+   "text": "most",
+   "start": 2.960583,
+   "end": 3.273083
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 3.285083,
+   "end": 3.5014160000000003
+  },
+  {
+   "type": "word",
+   "text": "degrees",
+   "start": 3.513458,
+   "end": 3.970208
+  },
+  {
+   "type": "word",
+   "text": "before",
+   "start": 3.982208,
+   "end": 4.306708
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.31875,
+   "end": 4.366833
+  },
+  {
+   "type": "word",
+   "text": "pawl",
+   "start": 4.378833,
+   "end": 4.655291
+  },
+  {
+   "type": "word",
+   "text": "catches.",
+   "start": 4.667291,
+   "end": 5.184124
+  }
+ ]
+}
