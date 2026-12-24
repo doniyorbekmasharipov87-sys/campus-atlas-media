@@ -27,7 +27,10 @@ LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, 
 EXT = [(0, S.T_SETUP, "SLOW MOTION ×1/40 · computed 2D ideal flow"), (S.T_69 + 1.1, S.T_NORMAL - 0.3, "SCALE READOUT · instrument model"),
        (S.T_NORMAL - 0.3, S.T_FLOW, "TRUE PROPORTION · 101 325 : 674"), (S.T_SIXTY - 0.3, S.T_PRESS, "SLOW MOTION ×1/40 · aircraft body hidden"),
        (S.RACE_T0 - 0.4, S.T_NEWTON, "SLOW MOTION ×1/100 · aircraft body hidden"),
-       (S.T_PRESS, S.T_MYTH, "ARROWS 0.3 m per 1000 Pa · violet: below free-air pressure · green: above")]
+       (S.T_PRESS, S.T_MYTH, "ARROWS 0.3 m per 1000 Pa · violet: below free-air pressure · green: above"),
+       (S.T_NEWTON, S.T_FOR - 0.3, "ARROWS: vertical air speed, 0.3 m per 1 m/s · tracers SLOW MOTION ×1/40"),
+       (S.T_FOR - 0.3, S.T_SAME, "BARS 1 m per 1000 N/m · arrows: vertical air speed"),
+       (S.T_SAME, S.T_LIMITS, "ARROWS 0.3 m per 1000 Pa · BARS 1 m per 1000 N/m")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -53,9 +56,21 @@ add(S.T_NOT, S.T_FIRST, [(r"$\mathrm{equal\ time:\ FALSE}$", v)], "NASA Glenn Be
 add(S.T_FIRST, S.T_NEWTON, [(r"$t_{top} = $", w), (r"$52.3\ \mathrm{ms}$", c), (r"$\ \ t_{bottom} = $", w), (r"$55.3\ \mathrm{ms}$", v)], "from 1.6 m ahead to the trailing edge", 36)
 add(S.T_3MS, S.T_NEWTON, [(r"$\Delta t = $", w), (r"$3.0\ \mathrm{ms}$", e), (r"$\ \times 60\ \mathrm{m/s} \approx 18\ \mathrm{cm}$", w)], "the top air is already 18 cm past the edge", 36)
 
+add(S.T_AHEAD, S.T_FOR - 0.3, [(r"$w_{ahead} = $", w), (r"$+0.64\ \mathrm{m/s}$", c)], "3 m ahead, at wing height (air speed 60 m/s)", 42)
+add(S.T_BEHIND, S.T_FOR - 0.3, [(r"$w_{behind} = $", w), (r"$-0.55\ \mathrm{m/s}$", v)], "5 m behind the leading edge", 42)
+add(S.T_PUSH1, S.T_FOR - 0.3, [(r"$F_{wing\to air} = -F_{air\to wing}$", w)], "Newton's third law", 40)
+add(S.T_FOR, S.T_SAME, [(r"$L' = \rho\int u\,w\,dz\,|_{ahead} - \rho\int u\,w\,dz\,|_{behind}$", w)], "vertical momentum through two tall planes", 34)
+add(S.T_1079 - 0.3, S.T_SAME, [(r"$539.5 + 539.5 = $", w), (r"$1079\ \mathrm{N/m}$", e)], "per metre of span · computed over the whole height", 40)
+add(S.T_PADD, S.T_LIMITS, [(r"$L' = -\sum p\,n_z\,\Delta s = $", w), (r"$1079\ \mathrm{N/m}$", e)], "pressure summed around the skin", 40)
+add(S.T_NOT2, S.T_ONEF, [(r"$1079 + 1079 = 2158$", w), (r"$\ \ \times$", v)], "not two forces: never add them", 40)
+add(S.T_ONEF, S.T_LIMITS, [(r"$1079\ \mathrm{N/m} \times 10\ \mathrm{m} = $", w), (r"$10\,791\ \mathrm{N} = W$", e)], "one force, counted in two ways", 38)
+
 NOTES = [(0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
          (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing"),
          (S.T_MYTH, S.T_NEWTON, "Two tracers start 1 cm above / below the dividing streamline · computed 2D ideal flow, no friction"),
+         (S.T_NEWTON, S.T_FOR - 0.3, "Vertical air speed from the computed 2D ideal flow · arrows near the wing left out (|w| > 1.7 m/s)"),
+         (S.T_FOR - 0.3, S.T_SAME, "Planes reach far above and below: only 141 of the 540 N/m crosses the part drawn (computed)"),
+         (S.T_SAME, S.T_LIMITS, "Both counts from the same computed 2D ideal flow · per metre of span"),
          (S.T_FLOW, S.T_MYTH, "2D ideal flow around the Joukowski section (11.3 % thick, α = 0.47°) · no friction, no wing tips")]
 
 
@@ -152,6 +167,16 @@ def overlay(f):
         tau = (t - S.RACE_T0) * S.RACE_SLOW
         for k, nm, col, dy, lab in ((0, "r0", CY, -50, "top"), (1, "r1", VI, 20, "bottom")):
             ms = min(tau, S.T_ARR[k]) * 1000; tg(nm, f"{lab} {ms:4.1f} ms" + (" ✓ edge" if tau >= S.T_ARR[k] else ""), col, 24, dy)
+    # --- newton + same
+    if S.T_AHEAD + .3 <= t < S.T_PUSH1 - .45: tg("ahead", "ahead: air rises", CY, 28, -40)
+    if S.T_BEHIND + .3 <= t < S.T_PUSH1 - .45: tg("behind", "behind: air moves down", VI, 28, 20)
+    if S.T_PUSH1 + .3 <= t < S.T_FOR - .3: tg("aDn", "wing pushes air down", VI, 26, 20)
+    if S.T_PUSH2 + .3 <= t < S.T_FOR - .3: tg("aUp", "air pushes wing up", EM, 26, -40)
+    if S.T_FOR + .9 <= t < S.T_STACK: tg("plF", "up-momentum in: 540 N/m", CY, 24, -50); tg("plR", "down-momentum out: 540 N/m", VI, 24, -50)
+    if S.T_STACK + 1.8 <= t < S.T_NOT2 - .1: tg("mb", "momentum: 1079 N/m", EM, 26, -40)
+    if S.T_AGAIN + .5 <= t < S.T_NOT2 - .1: tg("pb", "pressure: 1079 N/m", EM, 26, -40)
+    if S.T_NOT2 + .8 <= t < S.T_ONEF - .3: tg("mb", "2158?  No: not two forces", VI, 28, -40)
+    if S.T_ONEF + 1.3 <= t < S.T_LIMITS: tg("mb", "one lift: 1079 N/m", EM, 28, -40)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not (S.T_WHAT - .35 <= t < S.T_SETUP - .25):
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
