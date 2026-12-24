@@ -60,6 +60,18 @@ T_BACK, T_NOT, T_FIRST, T_3MS = WT("myth", "back"), WT("myth", "not"), WT("myth"
 T_NEWTON = 69.57
 T_PULL = 65.80                               # pull back after 'earlier' (tracers downstream)
 T_ORB = 54.70                                # 3/4 orbit of the cut wing (silent pause after 'lifts the wing')
+# newton + same sections (24 Dec 18:13 run).  All new geometry uses the CORRECT chord->world map w2c (world = chord * conj(ROT),
+# as flow.py's momentum check and the Blender root rotation); the older w2 (chord * ROT) tilts the flow 2 alpha = 0.95 deg (known issue, parts 1-3).
+T_AHEAD, T_BEHIND, T_PUSH1, T_PUSH2 = WT("newton", "ahead"), WT("newton", "behind"), WT("newton", "pushes", 1), WT("newton", "pushes", 2)
+T_FOR, T_1079 = WT("newton", "for"), WT("newton", "one")
+T_SAME = 87.62
+T_PADD, T_AGAIN, T_NOT2, T_ONEF = WT("same", "pressure"), WT("same", "one", 1), WT("same", "not"), WT("same", "one", 2)
+T_LIMITS = 99.99
+T_STACK = 84.30                              # momentum bars fly to the wing (narration pause 84.2-87.7)
+W_SCALE = 0.30                               # field arrows: 0.30 m per 1 m/s of vertical air speed
+B_SCALE = 1.0 / 1000.0                       # force bars: 1 m per 1000 N/m
+PLANES = (-3.0, 5.0)                         # momentum planes (wind axes, m from the leading edge) = flow.py
+FLUX = 539.5                                 # N/m through each plane, whole height (flow.py: 539.547 / 539.547)
 RACE_SLOW = 1 / 100.0                        # race shown x1/100
 RACE_T0 = T_FIRST + 0.04 - 0.05233 / RACE_SLOW   # top tracer reaches the trailing edge exactly on "first"
 CUT_Y = -3.125                               # section plane = outer face of panel 3 (panels 0-2 slide away)
@@ -79,6 +91,28 @@ COL_LO = COL_H * P_NEED / PATM
 def w2(q):
     """chord-frame complex point(s) -> world (x, z) arrays."""
     p = np.asarray(q) * ROT; return PX + p.real, PZ + p.imag
+
+
+def w2c(q):
+    """chord-frame complex point(s) -> world (x, z) arrays, correct orientation (matches the pitched mesh)."""
+    p = np.asarray(q) * np.conj(ROT); return PX + p.real, PZ + p.imag
+
+
+def wind_vel(P):
+    """world/wind-axis point(s) relative to the leading edge (complex x + i z) -> wind-axis velocity (u + i w), m/s."""
+    return F.vel(np.asarray(P, complex) * ROT) * np.conj(ROT)
+
+
+def field_points():
+    """Grid for the vertical-air-speed arrows: every 0.5 m, clear of the wing (>= 0.35 m) and |w| <= 1.7 m/s."""
+    out = []
+    for x in np.arange(-3.5, 6.01, 0.5):
+        for z in np.arange(-1.5, 1.51, 0.5):
+            if -0.35 <= x <= 1.95 and abs(z) < 0.40: continue
+            w = float(wind_vel(complex(x, z)).imag)
+            if abs(w) > 1.7: continue
+            out.append((float(x), float(z), w))
+    return out
 
 
 def profile(n=180):
@@ -330,6 +364,27 @@ def build(spp, res=RES):
     S["trail"] = [poly_curve("trail0", 300, 0.008, M["cyanE"]), poly_curve("trail1", 300, 0.008, M["violetE"])]
     S["telines"] = [bx(0.012, 0.004, 0.5, (0, 0, 0), M["whiteE"], 0.0) for _ in range(2)]    # start line + finish line (trailing edge)
     S["probe"] = [cyl(0.03, 0.004, (0, 0, 0), M["whiteE"], v=24, rot=(math.pi / 2, 0, 0)) for _ in range(2)]
+    # --- newton section: vertical-air-speed arrow field, correct guide lines, momentum planes, force bars, action/reaction arrows
+    S["lines3"] = []
+    for j in range(PS.shape[1]):
+        q = PS[:, j]; q = q[q.real < X_END][::4]; x, z = w2c(q)
+        cu = bpy.data.curves.new("sl3", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = 0.003; cu.bevel_resolution = 1
+        spl = cu.splines.new("POLY"); spl.points.add(len(x) - 1)
+        for i in range(len(x)): spl.points[i].co = (x[i], ST2, z[i], 1)
+        o = link(bpy.data.objects.new("sl3", cu)); cu.materials.append(M["line"]); S["lines3"].append(o)
+    S["warr"] = []
+    for x, z, w in field_points():
+        o = arrow(1.0, 0.010, M["cyanE"] if w > 0 else M["violetE"], "warr"); S["warr"].append((o, x, z, w))
+    M["pane"] = rk.material("pane", (0.75, 0.82, 0.88), metal=0.0, rough=0.08, trans=1.0, ior=1.45)
+    S["planes"] = []
+    for X, mat in zip(PLANES, (M["cyanE"], M["violetE"])):
+        e = link(bpy.data.objects.new("plane_mom", None)); e.location = (PX + X, ST2, PZ)
+        g = bx(0.012, 0.9, 3.4, (0, 0, 0), M["pane"], 0.0, e)
+        fr = [bx(0.03, 0.03, 3.4, (0, sy * 0.45, 0), mat, 0.0, e) for sy in (-1, 1)] + [bx(0.03, 0.93, 0.03, (0, 0, sz * 1.7), mat, 0.0, e) for sz in (-1, 1)]
+        S["planes"].append((e, [g] + fr))
+    S["mbar"] = [bx(0.20, 0.20, 1.0, (0, 0, 0), M["emP"], 0.0) for _ in range(2)]       # 539.5 N/m each (1 m per 1000 N/m)
+    S["pbar"] = bx(0.20, 0.20, 1.0, (0, 0, 0), M["emP"], 0.0)                              # pressure sum 1079.1 N/m
+    S["aDn"] = arrow(0.65, 0.028, M["violetE"], "aDn"); S["aUp"] = arrow(0.65, 0.028, M["emE"], "aUp")
     # lights: soft medium studio light (no coloured rims, no glare)
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -355,7 +410,11 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"),
     (T_FLOW, "3/4 VIEW · REASSEMBLY"), (T_CUT - 0.1, "SECTION CUT · EXPLODED VIEW"), (T_SIXTY - 0.3, "SIDE VIEW · WING SECTION"), (T_ABOVE - 0.2, "MACRO VIEW · UPPER SURFACE"),
     (T_BELOW - 0.3, "MACRO VIEW · LOWER SURFACE"), (T_PRESS, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AVG - 0.3, "MACRO VIEW · UPPER SKIN"), (T_BOT30 - 1.0, "LOW VIEW · LOWER SKIN"),
-    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_ORB, "3/4 ORBIT · CUT WING"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_PULL + 0.9, "3/4 PULL-BACK · BOTH COMPUTED PATHS"), (T_NEWTON, "")]
+    (T_DIFF - 0.3, "SIDE VIEW · AVERAGES"), (T_ORB, "3/4 ORBIT · CUT WING"), (T_MYTH, "SIDE VIEW · THE 'EQUAL TIME' IDEA"), (RACE_T0 - 0.4, "SIDE VIEW · SLOW MOTION RACE"), (T_FIRST + 0.9, "MACRO VIEW · TRAILING EDGE"), (T_PULL + 0.9, "3/4 PULL-BACK · BOTH COMPUTED PATHS"),
+    (T_NEWTON, "WIDE SIDE VIEW · VERTICAL AIR SPEED"), (T_AHEAD - 0.3, "FRONT 3/4 VIEW · AHEAD OF THE WING"), (T_BEHIND - 0.3, "REAR 3/4 VIEW · BEHIND THE WING"),
+    (T_PUSH1 - 0.45, "MACRO VIEW · ACTION AND REACTION"), (T_FOR - 0.3, "WIDE VIEW · TWO MOMENTUM PLANES"), (T_STACK, "3/4 ORBIT · ADDING UP"),
+    (T_SAME, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AGAIN - 0.1, "SIDE VIEW · TWO COUNTS"), (T_NOT2 - 0.1, "3/4 VIEW · NOT STACKED"), (T_ONEF - 0.1, "3/4 ORBIT · ONE FORCE"),
+    (T_LIMITS, "")]
 
 
 def camera_at(t):
@@ -407,6 +466,27 @@ def camera_at(t):
         # 24 Dec 12:13 run: after 'earlier' the picture stood still -> slow pull-back orbit: the whole section with both computed paths
         b = seg(t, T_PULL, T_NEWTON); L2 = orb((0.9, ST2, PZ), lerp(2.6, 3.9, b), lerp(-90, -116, b), PZ + lerp(0.10, 0.85, b)); T2 = lshift(L2, (lerp(1.40, 0.95, b), ST2, PZ + lerp(0.0, 0.1, b)), lerp(0.25, 0.55, b))
         c = seg(t, T_PULL, T_PULL + 1.2); return vlerp(L_, L2, c), vlerp(T_, T2, c), lerp(55, 38, b), lerp(8, 10, b)   # starts exactly on the macro pose
+    # ---- newton (69.57-87.62) and same (87.62-99.99): 24 Dec 18:13 run
+    if t < T_AHEAD - 0.3:
+        u = seg(t, T_NEWTON, T_AHEAD - 0.3); L_ = (lerp(1.2, 1.0, u), ST2 - lerp(9.8, 11.2, u), PZ + lerp(0.25, 0.55, u)); return L_, lshift(L_, (lerp(1.2, 1.1, u), ST2, PZ - 0.05), 2.0), 34, 16
+    if t < T_BEHIND - 0.3:
+        u = seg(t, T_AHEAD - 0.3, T_BEHIND - 0.3); L_ = orb((-1.6, ST2), lerp(6.4, 5.8, u), lerp(-150, -128, u), PZ + lerp(0.2, 0.6, u)); return L_, lshift(L_, (-1.4, ST2, PZ + 0.1), 1.0), 30, 12
+    if t < T_PUSH1 - 0.45:
+        u = seg(t, T_BEHIND - 0.3, T_PUSH1 - 0.45); L_ = orb((3.6, ST2), lerp(6.6, 6.0, u), lerp(-38, -62, u), PZ + lerp(1.1, 0.7, u)); return L_, lshift(L_, (3.3, ST2, PZ - 0.05), 1.0), 30, 12
+    if t < T_FOR - 0.3:
+        u = seg(t, T_PUSH1 - 0.45, T_FOR - 0.3); L_ = (lerp(0.9, 1.3, u), ST2 - lerp(4.4, 4.0, u), PZ + lerp(0.15, 0.30, u)); return L_, lshift(L_, (lerp(1.05, 1.25, u), ST2, PZ), 0.75), 34, 10
+    if t < T_STACK:
+        u = seg(t, T_FOR - 0.3, T_STACK); L_ = orb((1.0, ST2), lerp(14.0, 13.0, u), lerp(-132, -122, u), PZ + lerp(2.4, 2.0, u)); return L_, lshift(L_, (1.0, ST2, PZ + 0.75), 2.2), 30, 16
+    if t < T_SAME:
+        u = seg(t, T_STACK, T_SAME); L_ = orb((0.8, ST2), lerp(9.5, 5.8, smooth(u)), lerp(-118, -74, smooth(u)), PZ + lerp(2.0, 1.1, u)); return L_, lshift(L_, (lerp(1.4, 0.6, smooth(u)), ST2, PZ + lerp(1.0, 0.5, u)), lerp(1.6, 0.9, u)), 30, 12
+    if t < T_AGAIN - 0.1:
+        u = seg(t, T_SAME, T_AGAIN - 0.1); L_ = (lerp(1.25, 1.0, u), ST2 - lerp(4.4, 4.0, u), PZ + lerp(0.45, 0.35, u)); return L_, lshift(L_, (lerp(1.0, 0.85, u), ST2, PZ + 0.15), 0.7), 34, 11
+    if t < T_NOT2 - 0.1:
+        u = seg(t, T_AGAIN - 0.1, T_NOT2 - 0.1); L_ = (lerp(0.30, 0.50, u), ST2 - lerp(4.1, 3.7, u), PZ + lerp(0.8, 0.9, u)); return L_, lshift(L_, (lerp(0.35, 0.45, u), ST2, PZ + 0.65), 0.6), 34, 10
+    if t < T_ONEF - 0.1:
+        u = seg(t, T_NOT2 - 0.1, T_ONEF - 0.1); L_ = orb((0.45, ST2), lerp(5.0, 4.7, u), lerp(-128, -116, u), PZ + lerp(1.5, 1.7, u)); return L_, lshift(L_, (0.45, ST2, PZ + 1.15), 0.7), 34, 12
+    if t < T_LIMITS:
+        u = seg(t, T_ONEF - 0.1, T_LIMITS); L_ = orb((0.55, ST2), lerp(5.0, 5.6, u), lerp(-116, -64, smooth(u)), PZ + lerp(1.4, 1.0, u)); return L_, lshift(L_, (0.55, ST2, PZ + 0.55), 0.8), 34, 12
     return orb((0.6, 0), 13, -120, 5), (0.8, 0, 3.0), 34, 12          # placeholder for later sections (not rendered yet)
 
 
@@ -457,6 +537,7 @@ def section(t):
     """0..1: panels 0-2 slide away (section cut open) from 'cut'; stays open through the pressure section."""
     if t < T_CUT: return 0.0
     if t < T_NEWTON: return seg(t, T_CUT, T_CUT + 1.6)
+    if t < T_LIMITS: return 1.0                                   # newton + same: wing stays cut (section views)
     return 0.0                                                   # later sections decide again (myth section: wing stays cut)
 
 
@@ -512,8 +593,9 @@ def make_update(sc, cam, S):
             fill.scale = (1, 1, hh); fill.location.z = 0.06 + hh / 2
         set_vis(S["ticks"], vis and cg > 0.5)
         cut = section(t); cv = cut > 0.98
-        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_NEWTON))           # section views: aircraft body hidden, only the cut wing (labelled SECTION VIEW)
-        if not (T_SIXTY - 0.3 <= t < T_NEWTON): S["prop"].hide_render = True; [setattr(c_, "hide_render", True) for c_ in S["prop"].children]
+        set_vis(S["body"], not (T_SIXTY - 0.3 <= t < T_LIMITS))
+        set_vis(S["scale"], t < T_NEWTON)                     # setup props (scale) not part of the newton / same shots           # section views: aircraft body hidden, only the cut wing (labelled SECTION VIEW)
+        if not (T_SIXTY - 0.3 <= t < T_LIMITS): S["prop"].hide_render = True; [setattr(c_, "hide_render", True) for c_ in S["prop"].children]
         set_vis([S["cutface"], S["spar"]] + S["ribs"], cut > 0.02)
         fl2 = T_SIXTY - 0.6 <= t < T_MYTH
         for o in S["lines2"]: o.hide_render = not (T_SIXTY - 0.6 <= t < T_NEWTON)
@@ -524,13 +606,55 @@ def make_update(sc, cam, S):
                 if q.real > X_END or a < 2e-4: o.hide_render = True; continue
                 o.hide_render = False; x, z = w2(q); o.location = (float(x), ST2, float(z)); o.color = speed_col2(abs(complex(F.vel(q))))
                 fade = min(1.0, a / 0.004, (X_END - q.real) / 0.6); o.scale = (max(0.05, fade),) * 3
+        elif T_NEWTON <= t < T_FOR - 0.3:                                   # newton: same computed tracers, correct orientation
+            st3 = tracer_state((t - T_NEWTON) * SLOW + 0.37 * NREL * REL_DT)
+            for o, k, j in S["tr2"]:
+                q, a = st3[k][0][j], st3[k][1]
+                if q.real > X_END or a < 2e-4: o.hide_render = True; continue
+                o.hide_render = False; x, z = w2c(q); o.location = (float(x), ST2, float(z)); o.color = speed_col2(abs(complex(F.vel(q))))
+                fade = min(1.0, a / 0.004, (X_END - q.real) / 0.6); o.scale = (max(0.05, fade),) * 3
         else:
             for o, *_ in S["tr2"]: o.hide_render = True
+        for o in S["lines3"]: o.hide_render = not (T_NEWTON <= t < T_LIMITS)
+        # vertical-air-speed field: ahead group on 'ahead', behind group on 'behind'; fades for the bar shots
+        for o, x, z, w in S["warr"]:
+            g_ = seg(t, T_AHEAD - 0.1, T_AHEAD + 0.7) if x < 0.8 else seg(t, T_BEHIND - 0.1, T_BEHIND + 0.7)
+            g_ *= 1 - seg(t, T_STACK + 1.5, T_SAME)
+            Lw = abs(w) * W_SCALE * g_; vis_ = T_NEWTON <= t < T_SAME and Lw > 0.004; set_vis([o], vis_)
+            if not vis_: continue
+            if w > 0: o.location = (PX + x, ST2 - 0.01, PZ + z - Lw / 2); o.rotation_euler = (0, 0, 0)
+            else: o.location = (PX + x, ST2 - 0.01, PZ + z + Lw / 2); o.rotation_euler = (math.pi, 0, 0)
+            o.scale = (1, 1, max(Lw, 1e-3))
+        # momentum planes (rise on 'for'), flux bars on top, then the bars fly to the wing and stack: 539.5 + 539.5 = 1079 N/m
+        gp = seg(t, T_FOR - 0.2, T_FOR + 0.8) * (1 - seg(t, T_SAME + 0.2, T_SAME + 1.0))
+        for e, objs in S["planes"]:
+            set_vis(objs, T_FOR - 0.2 <= t < T_SAME + 1.0 and gp > 0.01); e.scale = (1, 1, max(gp, 1e-3))
+        hb = FLUX * B_SCALE; gb = seg(t, T_FOR + 0.7, T_FOR + 1.7)
+        stack = [(PX + 0.40, ST2 - 0.12, PZ + 0.14), (PX + 0.40, ST2 - 0.12, PZ + 0.14 + hb + 0.004)]
+        for k, (o, X) in enumerate(zip(S["mbar"], PLANES)):
+            p0 = Vector((PX + X, ST2, PZ + 1.72)); p1 = Vector(stack[k]); r = seg(t, T_STACK + 0.15 * k, T_STACK + 1.5 + 0.15 * k)
+            p = p0.lerp(p1, smooth(r)) + Vector((0, 0, 0.35 * math.sin(math.pi * r)))
+            if t >= T_SAME:                                              # same section: momentum stack moves left of the pressure bar ...
+                p = p1 + Vector((lerp(0, -0.25, seg(t, T_SAME + 0.4, T_SAME + 1.4)), 0, 0))
+                up = seg(t, T_NOT2 + 0.05, T_NOT2 + 0.75) - seg(t, T_ONEF - 0.55, T_ONEF + 0.05)            # ... tries to stack on it ('not two forces') ...
+                p = p + Vector((0.5 * up, 0, hb * 2 * up + 0.004 * up))
+                p = p + Vector((0.25 * seg(t, T_ONEF + 0.3, T_ONEF + 1.2), 0, 0))                          # ... and both meet in one bar ('one force')
+            o.location = (p.x, p.y, p.z + hb * gb / 2) if t < T_STACK else (p.x, p.y, p.z + hb / 2); o.scale = (1, 1, max(hb * (gb if t < T_STACK else 1), 1e-3))
+            set_vis([o], T_FOR + 0.7 <= t < T_LIMITS)
+        gpb = seg(t, T_AGAIN - 0.2, T_AGAIN + 0.8); hp = 1079.1 * B_SCALE * gpb; xpb = PX + 0.65 - 0.25 * seg(t, T_ONEF + 0.3, T_ONEF + 1.2)
+        S["pbar"].location = (xpb, ST2 - 0.12, PZ + 0.14 + hp / 2); S["pbar"].scale = (1, 1, max(hp, 1e-3))
+        set_vis([S["pbar"]], T_AGAIN - 0.2 <= t < T_LIMITS and gpb > 0.01 and t < T_ONEF + 1.25)
+        # action / reaction: the wing pushes air down (violet, behind the trailing edge), the air pushes the wing up (emerald)
+        g1 = seg(t, T_PUSH1, T_PUSH1 + 0.5) * (1 - seg(t, T_FOR - 0.4, T_FOR - 0.1)); g2 = seg(t, T_PUSH2, T_PUSH2 + 0.5) * (1 - seg(t, T_FOR - 0.4, T_FOR - 0.1))
+        S["aDn"].location = (PX + 2.05, ST2 - 0.02, PZ - 0.06); S["aDn"].rotation_euler = (math.pi, 0, 0); S["aDn"].scale = (1, 1, max(g1, 1e-3)); set_vis([S["aDn"]], g1 > 0.01)
+        S["aUp"].location = (PX + 0.40, ST2 - 0.02, PZ + 0.13); S["aUp"].scale = (1, 1, max(g2, 1e-3)); set_vis([S["aUp"]], g2 > 0.01)
         g = seg(t, T_LOWER, T_LOWER + 1.2) * (1 - seg(t, T_MYTH - 0.6, T_MYTH)) if t >= T_PRESS else 0.0
+        same = T_SAME <= t < T_LIMITS
+        if same: g = seg(t, T_SAME + 0.3, T_PADD + 0.6) * (1 - seg(t, T_NOT2 - 0.6, T_NOT2))
         for o, z0, nrm, pp in S["parr"]:
             Lh = abs(pp) * P_SCALE * g; vis_ = g > 0.01 and Lh > 0.004; set_vis([o], vis_)
             if not vis_: continue
-            q0 = z0 * ROT; nr = nrm * ROT; base = q0 if pp < 0 else q0 + nr * Lh; dirc = nr if pp < 0 else -nr
+            q0 = z0 * (np.conj(ROT) if same else ROT); nr = nrm * (np.conj(ROT) if same else ROT); base = q0 if pp < 0 else q0 + nr * Lh; dirc = nr if pp < 0 else -nr
             o.location = (PX + base.real, ST2 + 0.005, PZ + base.imag); o.rotation_euler = (0, math.atan2(dirc.real, dirc.imag), 0); o.scale = (1, 1, max(Lh, 1e-3))
         ga = seg(t, T_TOP700 - 0.3, T_TOP700 + 0.6) * (1 - seg(t, T_MYTH - 0.6, T_MYTH)); gb = seg(t, T_BOT30 - 0.3, T_BOT30 + 0.6) * (1 - seg(t, T_MYTH - 0.6, T_MYTH))
         top_, bot_ = S["avg"]; set_vis([top_], ga > 0.01); set_vis([bot_], gb > 0.01)
@@ -581,6 +705,11 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "r0": lambda S, t: S["racer"][0].matrix_world.translation + Vector((0, 0, 0.12)), "r1": lambda S, t: S["racer"][1].matrix_world.translation + Vector((0, 0, -0.12)),
     "te": lambda S, t: wpt(PX + CHORD + 0.05, ST2, PZ - 0.02),
     "stag": lambda S, t: wpt(PX - 0.05, ST2, PZ - 0.02),
+    "ahead": lambda S, t: wpt(PX - 2.0, ST2, PZ + 1.0), "behind": lambda S, t: wpt(PX + 3.5, ST2, PZ - 0.9),
+    "aDn": lambda S, t: wpt(PX + 2.05, ST2, PZ - 0.75), "aUp": lambda S, t: wpt(PX + 0.40, ST2, PZ + 0.85),
+    "plF": lambda S, t: wpt(PX + PLANES[0], ST2, PZ + 2.45), "plR": lambda S, t: wpt(PX + PLANES[1], ST2, PZ + 2.45),
+    "mb": lambda S, t: S["mbar"][1].matrix_world.translation + Vector((0, 0, 0.75)), "pb": lambda S, t: S["pbar"].matrix_world.translation + Vector((0, 0, 0.62)),
+    "mb0": lambda S, t: S["mbar"][0].matrix_world.translation + Vector((-0.35, 0, 0)),
 }
 
 
