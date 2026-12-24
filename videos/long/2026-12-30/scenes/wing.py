@@ -1,0 +1,448 @@
+"""WHAT DOES A WING REALLY DO? — CAE-L-20261230-WING — one master Blender Cycles scene (136 s, 8160 frames @ 60 fps).
+Usage:  python3 wing.py render <f0> <f1> <outdir> [spp]     (global frames, skips existing -> resumable)
+        python3 wing.py still <t1,t2,...> <outdir> [spp] [scale%]
+        python3 wing.py anchors <out.json> [f0 f1]
+Units: 1 BU = 1 m.  Generic own-design high-wing light aircraft, 1100 kg, wing 10 m x 1.6 m = 16 m^2 (rectangular, own design).
+Wing section = the Joukowski aerofoil of flow.py (11.3 % thick), so every streamline and tracer is the computed 2D ideal flow
+(Kutta condition, U = 60 m/s, alpha = 0.474 deg -> L' = 1079.1 N/m).  Tracers move in labelled slow motion (x1/40).
+Style (owner 23.12): matte / semi-matte natural materials (roughness 0.45-0.70), soft medium light, no neon, no glare.
+Render setting (REFERENCES.md, SHAFT): 960x540 internal, 6 spp + OpenImageDenoise, lanczos upscale to 1920x1080 in composite.py.
+Sections built so far: hook (0-11.6 s) and setup (11.6-27.4 s).  Later runs add the flow / pressure / myth / newton / same /
+limits / close sections INSIDE this file; objects of later sections must stay hidden before their start (part 1 frames stay valid)."""
+import sys, os, math, json, time
+import numpy as np
+import bpy, bmesh
+from mathutils import Vector
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.path.insert(0, "/home/claude/campus-atlas-media/studio/r3d")
+sys.path.insert(0, "/home/claude/campus-atlas-media/videos/long/2026-12-24/scenes")
+import realkit as rk
+from shaft import smooth, lerp, vlerp, seg, link, mesh_obj, cyl, arrow, set_vis, emissive, CYAN, VIOLET, EMERALD
+from flow import Flow, RHO, PATM, G
+
+FPS, NF = 60, 8160
+RES = (960, 540)
+W = json.load(open(os.path.join(HERE, "..", "voice", "w.json")))
+
+
+def WT(sec, tok, n=1):
+    k = 0
+    for w in W["words"]:
+        if w["sec"] == sec and w["text"].lower().strip(".,;:?!") == tok.lower():
+            k += 1
+            if k == n: return w["start"]
+    raise KeyError((sec, tok))
+
+
+# ---------------------------------------------------------------- physics (verified by flow.py, 21 Dec + 24 Dec)
+MASS, SPAN, CHORD = 1100.0, 10.0, 1.6
+AREA = SPAN * CHORD                         # 16 m^2
+WEIGHT = MASS * G                           # 10 791 N
+P_NEED = WEIGHT / AREA                      # 674.4 Pa
+ALPHA = 0.4736160767968901                  # deg, lift = weight (brentq in flow.py)
+F = Flow(alpha=ALPHA)
+SLOW = 1 / 40.0                             # model seconds per film second = 1/40
+ROT = np.exp(1j * np.radians(ALPHA))        # chord frame -> world (nose-up pitch alpha, wind horizontal)
+
+# ---------------------------------------------------------------- key times (from the Edge word timings)
+T_TONNE, T_HOLDS, T_PCT, T_WHAT = WT("hook", "one"), WT("hook", "holds"), WT("hook", "less"), WT("hook", "what")
+T_SETUP = 11.62
+T_16, T_EACH, T_69 = WT("setup", "sixteen"), WT("setup", "metre") - 0.69, WT("setup", "sixty-nine")
+T_674, T_NORMAL, T_150 = WT("setup", "six"), WT("setup", "normal"), WT("setup", "fifty")
+T_FLOW = 27.4
+
+# ---------------------------------------------------------------- plane placement
+PX, PZ = 0.0, 3.6                           # world position of the wing leading edge (chord line) at mid-span
+NPAN = 16; PW = SPAN / NPAN                 # 16 panels of 0.625 m x 1.6 m = 1.000 m^2 each
+PICK = 4                                    # panel that is lifted out (y from -2.5 to -1.875 m, camera side)
+SCALE_C = Vector((1.0, -8.6, 0.0))          # platform scale on the floor
+COL_C = Vector((6.4, -8.6, 0.0))            # pressure columns
+COL_H = 6.0                                 # 101 325 Pa column height (m); 674 Pa -> 6.0 * 674.4 / 101325 = 0.0399 m
+COL_LO = COL_H * P_NEED / PATM
+
+
+def w2(q):
+    """chord-frame complex point(s) -> world (x, z) arrays."""
+    p = np.asarray(q) * ROT; return PX + p.real, PZ + p.imag
+
+
+def profile(n=180):
+    z, p, v, th = F.surface(6000); i = np.linspace(0, len(z) - 1, n).astype(int); return z[i]
+
+
+# ---------------------------------------------------------------- materials
+def obj_color_mat(name, metal, rough, emis=0.0):
+    """Principled BSDF whose base colour (and optional emission) comes from Object Info > Color (per-object tint)."""
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    oi = nt.nodes.new("ShaderNodeObjectInfo"); nt.links.new(oi.outputs["Color"], b.inputs["Base Color"])
+    b.inputs["Metallic"].default_value = metal; b.inputs["Roughness"].default_value = rough
+    if emis:
+        nt.links.new(oi.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = emis
+    return m
+
+
+def mats():
+    M = {}
+    M["alu"] = rk.material("alu", (0.78, 0.79, 0.80), metal=1.0, rough=0.45)            # brushed / satin aluminium fuselage
+    M["titan"] = rk.material("titan", (0.42, 0.43, 0.45), metal=1.0, rough=0.50)         # titanium-grey parts
+    M["panel"] = obj_color_mat("panel", 0.85, 0.48)                                      # wing panels (tint per object)
+    M["graph"] = rk.material("graph", (0.045, 0.047, 0.052), metal=0.0, rough=0.62)      # graphite paint / tyres
+    M["glass"] = rk.material("glass", (0.80, 0.90, 0.95), metal=0.0, rough=0.05, trans=1.0, ior=1.5)   # physical glass (exception)
+    M["tint"] = rk.material("tint", (0.10, 0.13, 0.16), metal=0.0, rough=0.12, trans=0.6, ior=1.5)    # cabin windows
+    M["floor"] = rk.material("floor", (0.032, 0.034, 0.038), metal=0.0, rough=0.55)       # matte graphite studio floor
+    M["steel"] = rk.material("steel", (0.62, 0.63, 0.65), metal=1.0, rough=0.48)
+    M["cyanP"] = rk.material("cyanP", CYAN, metal=0.0, rough=0.55); M["violetP"] = rk.material("violetP", VIOLET, metal=0.0, rough=0.55)
+    M["emP"] = rk.material("emP", EMERALD, metal=0.0, rough=0.55)
+    M["cyanE"] = emissive("cyE", CYAN, 0.9); M["violetE"] = emissive("viE", (0.55, 0.25, 1.0), 0.9); M["emE"] = emissive("emE", EMERALD, 0.9)
+    M["whiteE"] = emissive("whE", (0.85, 0.88, 0.92), 0.7)
+    M["tracer"] = obj_color_mat("tracer", 0.0, 0.5, emis=0.9)
+    M["line"] = emissive("lineE", (0.55, 0.62, 0.70), 0.25)
+    M["disc"] = rk.material("disc", (0.25, 0.27, 0.30), metal=0.0, rough=0.4, trans=0.0)
+    d = M["disc"]; b = d.node_tree.nodes["Principled BSDF"]; b.inputs["Alpha"].default_value = 0.16
+    M["fillV"] = rk.material("fillV", (0.42, 0.20, 0.85), metal=0.0, rough=0.5, trans=0.35, ior=1.33)
+    M["fillE"] = rk.material("fillE", (0.0, 0.85, 0.45), metal=0.0, rough=0.5, trans=0.35, ior=1.33)
+    return M
+
+
+# ---------------------------------------------------------------- geometry helpers
+def stick(o, a, b):
+    a, b = Vector(a), Vector(b); d = b - a; o.location = (a + b) / 2; o.rotation_mode = "QUATERNION"; o.rotation_quaternion = d.to_track_quat("Z", "Y"); o.scale = (1, 1, max(1e-3, d.length))
+
+
+def rod(r, m, v=16):
+    o = cyl(r, 1.0, (0, 0, 0), m, v=v); return o
+
+
+def extrude_profile(name, pts, y0, y1, mat, parent=None, smooth_=True):
+    """Closed 2D profile (complex x + i z, chord frame) extruded along y from y0 to y1, capped."""
+    bm = bmesh.new(); A = [bm.verts.new((p.real, y0, p.imag)) for p in pts]; B = [bm.verts.new((p.real, y1, p.imag)) for p in pts]; n = len(pts)
+    for i in range(n):
+        j = (i + 1) % n; bm.faces.new((A[i], A[j], B[j], B[i]))
+    bm.faces.new(A[::-1]); bm.faces.new(B); bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    o = mesh_obj(name, bm, mat, smooth_)
+    for p in o.data.polygons: p.use_smooth = abs(p.normal.y) < 0.5
+    if parent: o.parent = parent
+    return o
+
+
+def naca_sym(t, n=60):
+    x = (1 - np.cos(np.linspace(0, math.pi, n))) / 2
+    yt = 5 * t * (0.2969 * np.sqrt(x) - 0.1260 * x - 0.3516 * x ** 2 + 0.2843 * x ** 3 - 0.1015 * x ** 4)
+    return x, yt
+
+
+def loft(name, stations, mat, n=48, ex=2.6, parent=None):
+    """Fuselage: superellipse sections (x, half-width, z_bottom, z_top), closed ends."""
+    bm = bmesh.new(); R = []
+    for x, hw, zb, zt in stations:
+        zc, hh = (zb + zt) / 2, (zt - zb) / 2; ring = []
+        for i in range(n):
+            a = 2 * math.pi * i / n; c, s = math.cos(a), math.sin(a)
+            ring.append(bm.verts.new((x, hw * math.copysign(abs(c) ** (2 / ex), c), zc + hh * math.copysign(abs(s) ** (2 / ex), s))))
+        R.append(ring)
+    for k in range(len(R) - 1):
+        for i in range(n): bm.faces.new((R[k][i], R[k][(i + 1) % n], R[k + 1][(i + 1) % n], R[k + 1][i]))
+    bm.faces.new(R[0][::-1]); bm.faces.new(R[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    o = mesh_obj(name, bm, mat, True)
+    if parent: o.parent = parent
+    return o
+
+
+def ball(r, m, sub=2):
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r); o = bpy.context.active_object; o.data.materials.append(m)
+    for p in o.data.polygons: p.use_smooth = True
+    return o
+
+
+def bx(sx, sy, sz, loc, m, bevel=0.02, parent=None):
+    """Box with its origin at its own centre (sx, sy, sz = full sizes)."""
+    bpy.ops.mesh.primitive_cube_add(location=loc); o = bpy.context.active_object; o.scale = (sx / 2, sy / 2, sz / 2)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); o.data.materials.append(m)
+    if bevel: b = o.modifiers.new("b", "BEVEL"); b.width = bevel; b.segments = 3
+    if parent: o.parent = parent
+    return o
+
+
+# ---------------------------------------------------------------- streamlines (computed once, chord frame)
+def streamlines():
+    """Integrate tracer paths through the computed flow (RK2, dt = 0.1 ms). Returns list of (times, complex positions)."""
+    hs = np.array([-0.80, -0.52, -0.32, -0.19, -0.105, -0.03, 0.06, 0.17, 0.31, 0.50, 0.74])
+    q = (-2.4 + 1j * hs).astype(complex); dt = 1e-4; P = [q.copy()]
+    for _ in range(1500):
+        k1 = F.vel(q); k2 = F.vel(q + dt * k1 / 2); q = q + dt * k2; P.append(q.copy())
+    P = np.array(P); t = np.arange(len(P)) * dt
+    return t, P                                  # P[step, line]
+
+
+TS, PS = streamlines()
+X_END = 5.2
+STATIONS = (-3.3,)                              # one span position carries the computed 2D flow (clear of fuselage, tail and struts)
+REL_DT = 0.0055                                 # a new timeline of tracers every 5.5 ms of model time (33 cm at 60 m/s)
+NREL = 24
+
+
+def tracer_state(tau):
+    """tau = model time (s).  For each release k (released at tau_k = k*REL_DT - offset, periodic) and line j -> position, speed."""
+    per = NREL * REL_DT; out = []
+    for k in range(NREL):
+        a = (tau - k * REL_DT) % per                          # age of this timeline
+        i = min(int(a / 1e-4), len(TS) - 2); u = a / 1e-4 - i
+        q = PS[i] * (1 - u) + PS[i + 1] * u
+        out.append((q, a))
+    return out
+
+
+# ---------------------------------------------------------------- build
+def build(spp, res=RES):
+    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; M = mats()
+    sc.world.node_tree.nodes["Background"].inputs[0].default_value = (0.010, 0.011, 0.013, 1)
+    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+    bpy.ops.mesh.primitive_plane_add(size=400); fl = bpy.context.active_object; fl.data.materials.append(M["floor"])
+    S = {"M": M, "floor": fl}
+    # --- aircraft (own generic design, no brand); root empty carries position + pitch
+    root = link(bpy.data.objects.new("plane", None)); root.location = (PX, 0, PZ); root.rotation_euler = (0, math.radians(ALPHA), 0); S["root"] = root
+    prof = profile(); S["prof"] = prof
+    S["panels"] = []
+    for i in range(NPAN):
+        y0, y1 = -SPAN / 2 + i * PW + 0.004, -SPAN / 2 + (i + 1) * PW - 0.004
+        e = link(bpy.data.objects.new(f"pan{i}", None)); e.parent = root
+        o = extrude_profile(f"panel{i}", prof, y0, y1, M["panel"], e); o.color = (0.42, 0.43, 0.45, 1)
+        S["panels"].append((e, o, (y0 + y1) / 2))
+    for sg in (-1, 1):                                                   # wing-tip caps (graphite)
+        extrude_profile("tip", prof * 1.0, sg * (SPAN / 2) - 0.004 * (sg < 0) + 0.0, sg * (SPAN / 2) + sg * 0.05, M["graph"], root)
+    fus = [(-1.90, 0.30, -1.12, -0.66), (-1.75, 0.42, -1.25, -0.52), (-1.40, 0.52, -1.34, -0.34), (-0.80, 0.57, -1.38, -0.08), (0.20, 0.58, -1.38, -0.05),
+           (1.30, 0.56, -1.32, -0.06), (2.20, 0.47, -1.12, -0.14), (3.40, 0.33, -0.86, -0.22), (4.80, 0.20, -0.62, -0.28), (6.05, 0.11, -0.48, -0.31), (6.40, 0.05, -0.43, -0.35)]
+    S["fus"] = loft("fuselage", fus, M["alu"], parent=root)
+    stripe = loft("stripe", [(x, hw + 0.006, zb + 0.38 * (zt - zb), zb + 0.44 * (zt - zb)) for x, hw, zb, zt in fus[2:-1]], M["cyanP"], parent=root)
+    # windshield + side windows (glass)
+    ws = bx(0.05, 0.98, 0.42, (-0.95, 0, -0.30), M["tint"], 0.01, root); ws.rotation_euler = (0, math.radians(-52), 0)
+    for sg in (-1, 1):
+        for x0, x1 in ((-0.62, 0.35), (0.45, 1.25)):
+            bx(x1 - x0, 0.03, 0.34, ((x0 + x1) / 2, sg * 0.575, -0.36), M["tint"], 0.01, root)
+    # tail: horizontal stabiliser (NACA 0010, chord 0.85, span 3.4) + fin
+    xs, yt = naca_sym(0.10); hp = np.concatenate([xs + 1j * yt, (xs + 1j * -yt)[::-1][1:-1]]) * 0.85 + (5.45 - 0.38j)
+    extrude_profile("htail", hp, -1.7, 1.7, M["titan"], root)
+    bm = bmesh.new(); rings = []
+    for k, (z, x0, c) in enumerate(((-0.33, 5.05, 1.25), (0.35, 5.55, 0.95), (1.05, 5.95, 0.62))):
+        rings.append([bm.verts.new((x0 + c * xx, sg * c * tt, z)) for sg in (1, -1) for xx, tt in (zip(xs, yt) if sg > 0 else zip(xs[::-1], yt[::-1]))])
+    for a, b in zip(rings, rings[1:]):
+        n = len(a)
+        for i in range(n): bm.faces.new((a[i], a[(i + 1) % n], b[(i + 1) % n], b[i]))
+    bm.faces.new(rings[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); fin = mesh_obj("fin", bm, M["titan"]); fin.parent = root
+    # struts, gear, propeller
+    for sg in (-1, 1):
+        s_ = rod(0.035, M["steel"]); s_.parent = root; stick(s_, (0.65, sg * 0.56, -1.12), (0.55, sg * 2.7, -0.06))
+        l_ = rod(0.04, M["steel"]); l_.parent = root; stick(l_, (0.75, sg * 0.5, -1.30), (0.95, sg * 1.15, -1.78))
+        wh = cyl(0.21, 0.13, (0.95, sg * 1.18, -1.83), M["graph"], v=40, rot=(math.pi / 2, 0, 0)); wh.parent = root
+        hb = cyl(0.09, 0.15, (0.95, sg * 1.18, -1.83), M["steel"], v=24, rot=(math.pi / 2, 0, 0)); hb.parent = root
+    l_ = rod(0.04, M["steel"]); l_.parent = root; stick(l_, (-1.45, 0, -1.25), (-1.50, 0, -1.78))
+    nw = cyl(0.17, 0.11, (-1.50, 0, -1.84), M["graph"], v=40, rot=(math.pi / 2, 0, 0)); nw.parent = root
+    bpy.ops.mesh.primitive_cone_add(vertices=48, radius1=0.24, depth=0.42, location=(-2.08, 0, -0.89), rotation=(0, -math.pi / 2, 0))
+    sp_ = bpy.context.active_object; sp_.data.materials.append(M["alu"]); sp_.parent = root
+    for p in sp_.data.polygons: p.use_smooth = True
+    S["prop"] = link(bpy.data.objects.new("prop", None)); S["prop"].parent = root; S["prop"].location = (-1.98, 0, -0.89)
+    for k in range(2):
+        bl = bx(0.035, 0.12, 0.92, (0, 0, 0.52), M["graph"], 0.012); bl.parent = S["prop"]; bl.rotation_euler = (0, 0, 0)
+        bl.location = (0, 0, 0.52) if k == 0 else (0, 0, -0.52); bl.rotation_euler = (math.radians(14) * (1 if k == 0 else -1), 0, 0)
+    disc = cyl(0.97, 0.005, (-2.0, 0, -0.89), M["disc"], v=64, rot=(0, math.pi / 2, 0)); disc.parent = root; S["disc"] = disc
+    # --- streamline guide lines (faint) + tracers (computed flow, timelines)
+    S["lines"] = []
+    for ys in STATIONS:
+        for j in range(PS.shape[1]):
+            q = PS[:, j]; q = q[q.real < X_END][::6]; x, z = w2(q)
+            cu = bpy.data.curves.new("sl", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = 0.0035; cu.bevel_resolution = 1
+            spl = cu.splines.new("POLY"); spl.points.add(len(x) - 1)
+            for i in range(len(x)): spl.points[i].co = (x[i], ys, z[i], 1)
+            o = link(bpy.data.objects.new("sl", cu)); cu.materials.append(M["line"]); S["lines"].append(o)
+    base = ball(0.024, M["tracer"], 2); bm_ = base.data; bpy.data.objects.remove(base); S["tr"] = []
+    for ys in STATIONS:
+        for k in range(NREL):
+            for j in range(PS.shape[1]):
+                o = link(bpy.data.objects.new("tr", bm_)); S["tr"].append((o, ys, k, j))
+    # --- weight and lift arrows (same length: 10.8 kN each, level flight)
+    S["aW"] = arrow(2.4, 0.05, M["violetE"], "aW"); S["aL"] = arrow(2.4, 0.05, M["emE"], "aL")
+    # --- platform scale + pressure arrows
+    c = SCALE_C; S["scale"] = [bx(2.1, 1.15, 0.10, (c.x, c.y, 0.05), M["graph"], 0.02), bx(1.98, 1.03, 0.05, (c.x, c.y, 0.125), M["steel"], 0.01),
+                               bx(0.12, 0.12, 1.0, (c.x + 1.2, c.y, 0.55), M["titan"], 0.02), bx(0.10, 0.62, 0.36, (c.x + 1.2, c.y, 1.18), M["graph"], 0.03)]
+    S["screen"] = bx(0.02, 0.50, 0.24, (c.x + 1.14, c.y, 1.18), M["cyanE"], 0.0); S["scale"].append(S["screen"])
+    S["pa"] = []
+    for a in range(4):
+        for b in range(4):
+            o = arrow(0.42, 0.018, M["emE"], "pa"); S["pa"].append((o, -0.6 + 0.4 * a, -0.234 + 0.156 * b))
+    # --- pressure columns (true proportion 101 325 : 674.4)
+    S["cols"] = []
+    for dx, h, fm in ((0.0, COL_H, M["fillV"]), (1.3, COL_LO, M["fillE"])):
+        tube = cyl(0.36, COL_H + 0.1, (COL_C.x + dx, COL_C.y, (COL_H + 0.1) / 2 + 0.06), M["glass"], v=64)
+        base_ = cyl(0.48, 0.06, (COL_C.x + dx, COL_C.y, 0.03), M["titan"], v=64)
+        fill = cyl(0.335, 1.0, (COL_C.x + dx, COL_C.y, 0.5), fm, v=64)
+        S["cols"].append((tube, base_, fill, h))
+    for i in range(11):                                                   # scale ticks every 0.6 m (= 10 132.5 Pa)
+        S.setdefault("ticks", []).append(bx(0.16 if i % 5 else 0.28, 0.012, 0.012, (COL_C.x - 0.46, COL_C.y - 0.0, 0.06 + i * COL_H / 10), M["whiteE"], 0))
+    # lights: soft medium studio light (no coloured rims, no glare)
+    def L(loc, e, size, tgt, col=(1, 1, 1)):
+        o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
+    L((-14, -18, 16), 9000, 14, (0.5, 0, 3))
+    L((16, -12, 10), 4200, 16, (0.5, 0, 3), (0.95, 0.97, 1.0))
+    L((4, 22, 14), 5200, 18, (0.5, 0, 3.5), (0.92, 0.95, 1.0))
+    L((2, -24, 9), 3500, 14, (2.5, -8.6, 2.0))
+    cam = rk.camera(sc, (0, -14, 6), (0.5, 0, 3.4), 40); cam.data.dof.use_dof = True; cam.data.clip_end = 600; cam.data.dof.aperture_fstop = 8
+    return sc, cam, S
+
+
+# ---------------------------------------------------------------- camera (each shot labelled in composite.py)
+def orb(c, r, az, z): a = math.radians(az); return (c[0] + r * math.cos(a), c[1] + r * math.sin(a), z)
+
+
+def lshift(loc, tgt, k):
+    """Move the target k metres to the camera's right, so the subject sits left of the formula panel (x < 1270 px)."""
+    f = Vector(tgt) - Vector(loc); r = Vector((f.y, -f.x, 0)).normalized(); return tuple(Vector(tgt) + r * k)
+
+
+SHOTS = [  # (t0, label) — the composite reads this list
+    (0.0, "MACRO VIEW · LEADING EDGE"), (2.6, "3/4 VIEW"), (5.8, "FRONT 3/4 VIEW · LOW"), (7.9, "360° ORBIT"),
+    (T_SETUP, "TOP VIEW"), (T_EACH - 0.3, "EXPLODED VIEW"), (T_674 - 0.4, "MACRO VIEW · ONE SQUARE METRE"), (T_NORMAL - 0.3, "SIDE VIEW · PRESSURE COLUMNS"), (T_FLOW, "")]
+
+
+def camera_at(t):
+    """-> location, target, lens, f-stop.  Cuts at SHOTS times, continuous moves inside every shot (no frozen picture)."""
+    if t < 2.6:
+        u = seg(t, -0.4, 2.9); return vlerp((-1.9, -5.9, 4.15), (-1.2, -5.5, 4.35), u), vlerp((0.2, -3.3, 3.62), (0.6, -3.3, 3.6), u), 40, 5.0
+    if t < 5.8:
+        u = (t - 2.6) / 3.2; L_ = orb((0.6, 0), lerp(13.5, 12.2, u), lerp(-138, -118, u), lerp(5.6, 5.0, u)); return L_, lshift(L_, (0.8, 0, 3.0), 2.6), 34, 11
+    if t < 7.9:
+        u = (t - 5.8) / 2.1; L_ = (lerp(-7.6, -6.9, u), lerp(-9.6, -8.8, u), lerp(2.7, 2.95, u)); return L_, lshift(L_, (0.9, -3.3, 3.65), 1.8), 40, 10
+    if t < T_SETUP:
+        u = (t - 7.9) / (T_SETUP - 7.9); return orb((0.6, 0), lerp(12.0, 13.0, u), lerp(-112, -112 + 120, smooth(u) * 0.6 + u * 0.4), lerp(3.2, 4.6, u)), (0.8, 0, 3.1), 32, 12   # title shot: subject centred, panel hidden
+    if t < T_EACH - 0.3:
+        u = (t - T_SETUP) / (T_EACH - 0.3 - T_SETUP); return (lerp(0.2, 0.8, u), lerp(-1.5, -0.8, u), 19.5), (lerp(0.8, 0.8, u), lerp(-0.3, 0.0, u), PZ), 30, 16
+    if t < T_674 - 0.4:
+        u = (t - T_EACH + 0.3) / (T_674 - 0.4 - T_EACH + 0.3); return vlerp((-6.5, -11.5, 6.8), (-4.6, -13.4, 4.0), smooth(u)), vlerp((0.9, -4.2, 3.0), (1.0, -7.4, 1.0), smooth(u)), 30, 12
+    if t < T_NORMAL - 0.3:
+        u = (t - T_674 + 0.4) / (T_NORMAL - 0.3 - T_674 + 0.4); c = SCALE_C; L_ = orb((c.x, c.y), lerp(4.8, 4.3, u), lerp(-128, -104, u), lerp(1.7, 1.25, u)); return L_, lshift(L_, (c.x, c.y, 0.55), 1.1), 36, 6
+    if t < T_FLOW:
+        u = seg(t, T_NORMAL - 0.3, T_FLOW); c = COL_C; return (c.x + lerp(-1.4, -2.2, u), c.y - lerp(10.0, 13.5, u), lerp(1.0, 3.4, u)), (c.x + lerp(2.2, 2.8, u), c.y, lerp(0.7, 3.1, u)), 34, 14
+    return orb((0.6, 0), 13, -120, 5), (0.8, 0, 3.0), 34, 12          # placeholder for later sections (not rendered yet)
+
+
+# ---------------------------------------------------------------- per-frame update
+def speed_col(v):
+    """|v|/U -> linear RGB: 0.88 violet, 1.00 pale grey, 1.28 cyan."""
+    r = (v / F.U - 1.0)
+    if r >= 0: u = min(1, r / 0.28); return (lerp(0.55, CYAN[0], u), lerp(0.58, CYAN[1], u), lerp(0.62, CYAN[2], u), 1)
+    u = min(1, -r / 0.12); return (lerp(0.55, 0.42, u), lerp(0.58, 0.16, u), lerp(0.62, 0.85, u), 1)
+
+
+def panel_path(t):
+    """Lifted panel: offset (world) from its place in the wing, as a function of film time."""
+    a = seg(t, T_EACH - 0.2, T_EACH + 0.9); b = seg(t, T_EACH + 0.7, T_69 + 0.2); c = seg(t, T_69 + 0.1, T_69 + 1.2)
+    y_mid = -SPAN / 2 + (PICK + 0.5) * PW
+    dst = Vector((SCALE_C.x - 0.8 - PX, SCALE_C.y - y_mid, 0.155 + 0.11 - PZ))      # panel bottom on the platform (profile bottom ~ -0.11 m)
+    lift = seg(t, T_674 + 0.6, T_674 + 2.0) * 0.55                                    # held by the 674 Pa pressure arrows
+    return Vector((0, 0, 0.9 * a)).lerp(Vector((dst.x, dst.y, dst.z + 0.9)), b) + Vector((0, 0, -0.9 * c)) + Vector((0, 0, lift if c > 0.99 else 0))
+
+
+def make_update(sc, cam, S):
+    M = S["M"]
+    def update(t):
+        hook = t < T_SETUP
+        # propeller (shown as the blurred disc a camera sees at ~2400 rpm) — blades hidden while flying
+        S["prop"].hide_render = True
+        for c_ in S["prop"].children: c_.hide_render = True
+        # tracers + guide lines only in the hook (later sections add their own flow shots)
+        tau = t * SLOW; st = tracer_state(tau) if hook else None
+        for o in S["lines"]: o.hide_render = not hook
+        if hook:
+            for o, ys, k, j in S["tr"]:
+                q, a = st[k][0][j], st[k][1]
+                if q.real > X_END or a < 2e-4: o.hide_render = True; continue
+                o.hide_render = False; x, z = w2(q); o.location = (float(x), ys, float(z)); o.color = speed_col(abs(complex(F.vel(q))))
+                fade = min(1.0, a / 0.004, (X_END - q.real) / 0.6); o.scale = (max(0.05, fade),) * 3
+        else:
+            for o, *_ in S["tr"]: o.hide_render = True
+        # weight / lift arrows
+        gw, gl = seg(t, T_TONNE, T_TONNE + 0.6), seg(t, T_HOLDS, T_HOLDS + 0.6); on = t < T_SETUP - 0.2
+        set_vis([S["aW"]], on and gw > 0.01); set_vis([S["aL"]], on and gl > 0.01)
+        S["aW"].location = (PX + 0.45, 0, PZ - 1.42); S["aW"].rotation_euler = (math.pi, 0, 0); S["aW"].scale = (1, 1, max(gw, 1e-3))
+        S["aL"].location = (PX + 0.40, 0, PZ + 0.16); S["aL"].rotation_euler = (0, 0, 0); S["aL"].scale = (1, 1, max(gl, 1e-3))
+        # panels: count-up highlight (TOP VIEW), then panel PICK lifts out to the scale
+        for i, (e, o, ym) in enumerate(S["panels"]):
+            h = 0.0
+            if T_SETUP <= t < T_FLOW:
+                t0 = T_16 - 0.25 + i * 0.075; h = seg(t, t0, t0 + 0.25) * (1 - seg(t, T_EACH - 0.4, T_EACH + 0.2))
+            col = (0.42, 0.43, 0.45); hc = (0.0, 0.55, 0.70)
+            if i == PICK and T_EACH - 0.4 <= t < T_FLOW: h = 1.0
+            o.color = (lerp(col[0], hc[0], h), lerp(col[1], hc[1], h), lerp(col[2], hc[2], h), 1)
+            e.location = panel_path(t) if (i == PICK and T_EACH - 0.2 <= t < T_FLOW) else Vector((0, 0, 0))
+        # pressure arrows under the panel on the scale
+        pv = seg(t, T_674 + 0.5, T_674 + 1.7) * (1 - seg(t, T_NORMAL + 0.2, T_NORMAL + 0.9))
+        for o, dx, dy in S["pa"]:
+            set_vis([o], pv > 0.01); o.location = (SCALE_C.x + dx, SCALE_C.y + dy, 0.16); o.scale = (1, 1, max(pv, 1e-3))
+        # columns
+        cg = seg(t, T_NORMAL - 0.2, T_NORMAL + 1.6); cl = seg(t, T_674 + 0.3, T_674 + 1.0)
+        vis = T_NORMAL - 0.4 <= t < T_FLOW
+        for k, (tube, base_, fill, h) in enumerate(S["cols"]):
+            set_vis([tube, base_], vis); g = cg if k == 0 else 1.0; hh = max(1e-3, h * g); set_vis([fill], vis and hh > 2e-3)
+            fill.scale = (1, 1, hh); fill.location.z = 0.06 + hh / 2
+        set_vis(S["ticks"], vis and cg > 0.5)
+        loc, tgt, lens, fs = camera_at(t); cam.location = loc; rk.look_at(cam, tgt); cam.data.lens = lens; cam.data.dof.aperture_fstop = fs; cam.data.dof.focus_distance = (Vector(loc) - Vector(tgt)).length
+    return update
+
+
+def scale_reading(t):
+    """Scale display (kg): platform scale as a damped spring, f = 3 Hz, zeta = 0.35 (model of the instrument); 0 when the air holds the panel."""
+    t_on = T_69 + 1.2
+    if t < t_on: return 0.0
+    tt = t - t_on; wn = 2 * math.pi * 3.0; z = 0.35; wd = wn * math.sqrt(1 - z * z)
+    r = 1 - math.exp(-z * wn * tt) * (math.cos(wd * tt) + z / math.sqrt(1 - z * z) * math.sin(wd * tt))
+    off = seg(t, T_674 + 0.6, T_674 + 2.0)
+    return MASS / AREA * r * (1 - off)
+
+
+def wpt(x, y, z): return Vector((x, y, z))
+
+
+ANCHORS = {   # name -> function(S, t): world points for overlay labels
+    "le": lambda S, t: wpt(PX + 0.1, -2.9, PZ + 0.25),
+    "aW": lambda S, t: wpt(PX + 0.45, 0, PZ - 3.1), "aL": lambda S, t: wpt(PX + 0.40, 0, PZ + 2.7),
+    "plane": lambda S, t: wpt(PX + 0.6, 0, PZ + 1.0),
+    "wingtop": lambda S, t: wpt(PX + 0.8, -4.0, PZ + 0.4), "wingbot": lambda S, t: wpt(PX + 0.8, -4.0, PZ - 0.35),
+    "panel": lambda S, t: S["panels"][PICK][0].matrix_world.translation + Vector((0.8, -SPAN / 2 + (PICK + 0.5) * PW, 0.25)),
+    "screen": lambda S, t: S["screen"].matrix_world.translation + Vector((0, 0, 0.30)),
+    "pa": lambda S, t: wpt(SCALE_C.x + 0.2, SCALE_C.y - 0.9, 0.35),
+    "colhi": lambda S, t: wpt(COL_C.x - 0.2, COL_C.y - 0.4, min(2.6, COL_H * seg(t, T_NORMAL - 0.2, T_NORMAL + 1.6)) + 0.3), "collo": lambda S, t: wpt(COL_C.x + 1.3, COL_C.y, 0.55),
+    "colmid": lambda S, t: wpt(COL_C.x, COL_C.y, COL_H * 0.5),
+}
+
+
+if __name__ == "__main__":
+    mode = sys.argv[1]
+    if mode == "anchors":
+        from bpy_extras.object_utils import world_to_camera_view
+        sc, cam, S = build(1); update = make_update(sc, cam, S); out = {}
+        f0 = int(sys.argv[3]) if len(sys.argv) > 3 else 0; f1 = int(sys.argv[4]) if len(sys.argv) > 4 else NF - 1
+        old = json.load(open(sys.argv[2])) if os.path.exists(sys.argv[2]) else {}
+        for o, *_ in S["tr"]: bpy.data.objects.remove(o)
+        S["tr"] = []
+        for f in range(f0, f1 + 1):
+            t = f / FPS; update(t); bpy.context.view_layer.update(); row = {}
+            for k, fn in ANCHORS.items():
+                p = world_to_camera_view(sc, cam, fn(S, t)); row[k] = (round(p.x, 4), round(1 - p.y, 4), round(p.z, 2))
+            old[str(f)] = row
+        json.dump(old, open(sys.argv[2], "w")); print("anchors", f0, f1); sys.exit()
+    ia = 3 if mode == "still" else 4
+    spp = int(sys.argv[ia + 1]) if len(sys.argv) > ia + 1 else 6
+    sc, cam, S = build(spp); update = make_update(sc, cam, S)
+    outd = sys.argv[ia]; os.makedirs(outd, exist_ok=True)
+    if mode == "still":
+        if len(sys.argv) > ia + 2: sc.render.resolution_percentage = int(sys.argv[ia + 2])
+        for tt in sys.argv[2].split(","):
+            t0 = time.time(); f = round(float(tt) * FPS); update(f / FPS); sc.render.filepath = f"{outd}/f_{f:04d}.jpg"; bpy.ops.render.render(write_still=True)
+            print("still", tt, round(time.time() - t0, 1), "s", flush=True)
+    else:
+        for f in range(int(sys.argv[2]), int(sys.argv[3]) + 1):
+            p = f"{outd}/f_{f:04d}.jpg"
+            if os.path.exists(p): continue
+            t0 = time.time(); update(f / FPS); sc.render.filepath = p; bpy.ops.render.render(write_still=True)
+            print("frame", f, round(time.time() - t0, 2), flush=True)

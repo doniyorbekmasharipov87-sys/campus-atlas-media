@@ -1,0 +1,177 @@
+"""WHAT DOES A WING REALLY DO? — composite for CAE-L-20261230-WING (native Cycles frames at 960x540, lanczos upscale to 1920x1080, no interpolation).
+  python3 composite.py part <n> [f0 f1]  -> ../parts/part<n>[_f0_f1].mp4  (video only, CRF 14; frames from $FR, default /home/claude/work/fr30)
+  python3 composite.py still <t1,t2,..>  -> overlay previews in /home/claude/work/ov30
+  python3 composite.py audio             -> /home/claude/work/mix30.wav (voice + natural SFX, 0 % music, -14 LUFS)   [last-part run]
+  python3 composite.py final             -> /home/claude/work/WHAT_DOES_A_WING_REALLY_DO.mp4                        [last-part run]
+Anchors first: python3 wing.py anchors /home/claude/work/anchors30.json <f0> <f1>
+Overlay text is written for the sections that exist in wing.py (hook + setup); later runs add their sections to F / LABELS / NOTES / overlay()."""
+import sys, os, json, subprocess, functools, io, math
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, ".."))
+sys.path.insert(0, HERE); sys.path.insert(0, "/home/claude/campus-atlas-media/studio")
+import wing as S
+import glowkit as gk
+
+WORK = "/home/claude/work"; FR = os.environ.get("FR", f"{WORK}/fr30")
+FPS, W, H, NF, DUR = 60, 1920, 1080, 8160, 136.0
+PARTS = {n: ((n - 1) * 1360, n * 1360 - 1) for n in range(1, 7)}
+CY, VI, EM, WH, GR = (0, 229, 255), (190, 140, 255), (0, 245, 160), (240, 244, 248), (150, 158, 170)
+fB = lambda s: gk.font(gk.INTER_B, s); fI = lambda s: gk.font(gk.INTER_IT, s)
+WD = S.W["words"]; T = S.WT
+AN = json.load(open(f"{WORK}/anchors30.json")) if os.path.exists(f"{WORK}/anchors30.json") else {}
+END_T = 124.4
+
+LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
+EXT = [(0, S.T_SETUP, "SLOW MOTION ×1/40 · computed 2D ideal flow"), (S.T_69 + 1.1, S.T_NORMAL - 0.3, "SCALE READOUT · instrument model"),
+       (S.T_NORMAL - 0.3, S.T_FLOW, "TRUE PROPORTION · 101 325 : 674")]
+F = []
+def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
+c, v, e, w = CY, VI, EM, WH
+add(S.T_TONNE, S.T_SETUP, [(r"$m = 1100\ \mathrm{kg}$", w)], "generic light aircraft (own design)", 44)
+add(S.WT("hook", "tonnes"), S.T_SETUP, [(r"$W = mg = $", w), (r"$10\,791\ \mathrm{N}$", v)], "level flight: lift L = W", 42)
+add(S.T_PCT, S.T_SETUP, [(r"$\frac{\Delta p}{p_{atm}} = \frac{674}{101\,325} = $", w), (r"$0.67\,\%$", e)], "average pressure difference, bottom minus top", 34)
+add(S.T_16, 27.4, [(r"$S = 10\ \mathrm{m} \times 1.6\ \mathrm{m} = $", w), (r"$16\ \mathrm{m}^2$", c)], "rectangular wing, 16 panels of 1 m²", 40)
+add(S.T_69, 27.4, [(r"$\frac{1100\ \mathrm{kg}}{16\ \mathrm{m}^2} = $", w), (r"$68.75\ \mathrm{kg/m^2}$", c)], "average over the wing", 40)
+add(S.T_674, 27.4, [(r"$p = \frac{W}{S} = \frac{10\,791\ \mathrm{N}}{16\ \mathrm{m}^2} = $", w), (r"$674\ \mathrm{Pa}$", e)], "1 Pa = 1 N per m²", 36)
+add(S.T_NORMAL, 27.4, [(r"$p_{atm} = 101\,325\ \mathrm{Pa}$", v)], "sea-level standard atmosphere", 40)
+add(S.T_150, 27.4, [(r"$\frac{101\,325}{674} = $", w), (r"$150$", e)], None, 44)
+
+NOTES = [(0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
+         (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing")]
+
+
+# ------------------------------------------------------------------ helpers
+@functools.lru_cache(None)
+def tex_img(s, size, rgb): return Image.open(io.BytesIO(gk._tex_png(s, size, rgb))).convert("RGBA")
+
+
+@functools.lru_cache(maxsize=64)
+def formula_img(idx):
+    t0, t1, pieces, note, size = F[idx]; ims = [tex_img(p, int(size * 0.82), col) for p, col in pieces]
+    pw = 600; im = Image.new("RGBA", (pw, 118), (0, 0, 0, 0)); total = sum(i.width for i in ims) + 10 * (len(ims) - 1); sc = min(1.0, (pw - 30) / total); x = (pw - total * sc) / 2
+    for i in ims:
+        j = i.resize((max(1, int(i.width * sc)), max(1, int(i.height * sc))), Image.LANCZOS) if sc < 1 else i
+        im.alpha_composite(j, (int(x), max(0, int((44 if note else 56) - j.height / 2)))); x += j.width + 10 * sc
+    if note:
+        d = ImageDraw.Draw(im); f = fI(20); tw = d.textlength(note, font=f); d.text(((pw - tw) / 2, 90), note, font=f, fill=(172, 180, 192))
+    return im
+
+
+CHUNKS = []; _cur = []
+for wd in WD:
+    _cur.append(wd)
+    if len(_cur) >= 7 or wd["text"][-1] in ".,;:?!" or wd is WD[-1]: CHUNKS.append(_cur); _cur = []
+
+
+def caption(im, t):
+    for i, ch in enumerate(CHUNKS):
+        nx = CHUNKS[i + 1][0]["start"] - 0.05 if i + 1 < len(CHUNKS) else 1e9
+        if ch[0]["start"] - 0.05 <= t < min(ch[-1]["end"] + 0.3, nx):
+            d = ImageDraw.Draw(im); f = fB(44); txt = " ".join(x["text"] for x in ch); tw = d.textlength(txt, font=f); x = (W - tw) / 2; y = 960
+            d.rounded_rectangle([x - 26, y - 12, x + tw + 26, y + 60], radius=26, fill=(6, 8, 12, 190))
+            for wd in ch:
+                d.text((x, y), wd["text"], font=f, fill=CY if wd["start"] <= t <= wd["end"] + 0.1 else WH); x += d.textlength(wd["text"] + " ", font=f)
+            return
+
+
+def anchor(f, name):
+    r = AN.get(str(f), {}).get(name)
+    if not r or r[2] <= 0 or not (0.02 < r[0] < 0.98 and 0.04 < r[1] < 0.96): return None
+    return r[0] * W, r[1] * H
+
+
+def tag(d, xy, text, col, size=26):
+    x, y = xy; f = fB(size); tw = d.textlength(text, font=f); x = min(max(x, tw / 2 + 40), 1240 - tw / 2); y = min(max(y, 170), 880)
+    d.rounded_rectangle([x - tw / 2 - 16, y - 6, x + tw / 2 + 16, y + size + 12], radius=18, fill=(0, 0, 0, 165), outline=col + (200,), width=2); d.text((x - tw / 2, y), text, font=f, fill=col)
+
+
+def pill(d, xy, s, col, size, fillA=190):
+    ft = fB(size); tw = d.textlength(s, font=ft); x, y = xy; h = size + 18; d.rounded_rectangle([x, y, x + tw + 32, y + h], radius=h // 2, fill=(0, 0, 0, fillA), outline=col + (200,), width=2); d.text((x + 16, y + 6), s, font=ft, fill=col)
+
+
+def big_title(im, t, t0, t1, lines, y0):
+    a = int(255 * max(0, min(1, (t - t0) / .4, (t1 - t) / .4)))
+    if a <= 0: return
+    hgt = 110 * len(lines) + 120; bd = np.zeros((hgt, W, 4), np.uint8); prof = np.sin(np.linspace(0, np.pi, hgt)) ** .6; bd[..., 3] = (prof[:, None] * 185 * a / 255).astype(np.uint8)
+    im.alpha_composite(Image.fromarray(bd), (0, y0 - 60)); d = ImageDraw.Draw(im); y = y0
+    for s, sz, col in lines:
+        ft = fB(sz); d.text(((W - d.textlength(s, font=ft)) / 2, y), s, font=ft, fill=col + (a,)); y += sz + 22
+
+
+def overlay(f):
+    t = f / FPS; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); end = t >= END_T
+    if not end:
+        lab = next((l for a, b, l in LABELS if a <= t < b), None); ex = next((l for a, b, l in EXT if a <= t < b), None)
+        if lab: pill(d, (56, 48), lab, CY, 24)
+        if ex: pill(d, (56, 104), ex, EM, 21)
+    def tg(nm, s, col, size=26, dy=0):
+        p = anchor(f, nm)
+        if p: tag(d, (p[0], p[1] + dy), s, col, size)
+    # --- hook
+    if t < 2.6: tg("le", "air: 60 m/s", CY, 28, -70)
+    if S.T_TONNE + .4 <= t < S.T_SETUP - .3: tg("aW", "weight 10.8 kN", VI, 26, 10)
+    if S.T_HOLDS + .4 <= t < S.T_SETUP - .3: tg("aL", "lift 10.8 kN", EM, 26, -50)
+    big_title(im, t, S.T_WHAT - .35, S.T_SETUP - .25, [("WHAT DOES A WING", 84, WH), ("REALLY DO?", 96, CY)], 150)
+    d = ImageDraw.Draw(im)
+    # --- setup
+    if S.T_16 <= t < S.T_EACH - .3:
+        n = min(16, max(0, int((t - (S.T_16 - .25)) / 0.075) + 1)); tag(d, (960, 820), f"{n} × 1 m²  =  {n} m²", CY, 34)
+    if S.T_69 + 1.1 <= t < S.T_NORMAL - .3: tg("screen", f"{S.scale_reading(t):6.2f} kg", CY, 30, -60)
+    if S.T_674 + .8 <= t < S.T_NORMAL - .3: tg("pa", "air pushes up: 674 N on 1 m²", EM, 26, 30)
+    if S.T_NORMAL + .6 <= t < S.T_FLOW: tg("colhi", "air pressure 101 325 Pa", VI, 28, -40)
+    if S.T_674 + .3 <= t < S.T_FLOW and t >= S.T_NORMAL + .9: tg("collo", "lift needs 674 Pa", EM, 28, 10)
+    if S.T_150 <= t < S.T_FLOW: tg("colmid", "× 150", WH, 44, 0)
+    vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
+    if vis and not end and not (S.T_WHAT - .35 <= t < S.T_SETUP - .25):
+        rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
+        for j, i in enumerate(vis):
+            fi = formula_img(i); fd = min(1.0, (t - F[i][0]) / 0.3)
+            if fd < 1: a = np.array(fi); a[..., 3] = (a[..., 3] * fd).astype(np.uint8); fi = Image.fromarray(a)
+            im.alpha_composite(fi, (1280, top + 124 * j))
+    note = next((n for a, b, n in NOTES if a <= t < b), None)
+    if note and not end:
+        ft = fI(20); tw = d.textlength(note, font=ft); d.rounded_rectangle([W - 70 - tw, 1036, W - 42, 1072], radius=14, fill=(0, 0, 0, 165)); d.text((W - 56 - tw, 1042), note, font=ft, fill=(172, 180, 192))
+    caption(im, t)
+    if not end: ft = fI(22); s = "@campusatlaseurope · AI narration"; d.text((W - 56 - d.textlength(s, font=ft), 58), s, font=ft, fill=(110, 116, 126))
+    return im
+
+
+def compose(f):
+    img = cv2.imread(f"{FR}/f_{f:04d}.jpg")
+    if img is None: img = np.zeros((H, W, 3), np.uint8)               # preview only; part() checks that every frame exists
+    if img.shape[1] != W: img = cv2.resize(img, (W, H), interpolation=cv2.INTER_LANCZOS4)
+    a = np.asarray(overlay(f)); al = a[..., 3:4].astype(np.uint16); rgb = a[..., 2::-1].astype(np.uint16); return ((img.astype(np.uint16) * (255 - al) + rgb * al) // 255).astype(np.uint8)
+
+
+def part(n, f0=None, f1=None):
+    """Whole part, or a sub-range f0..f1 -> part<n>_<f0>_<f1>.mp4 (when a run cannot finish the part)."""
+    a, b = PARTS[n]; sub = f0 is not None; f0, f1 = (f0, f1) if sub else (a, b); out = f"{ROOT}/parts/part{n}{f'_{f0}_{f1}' if sub else ''}.mp4"; os.makedirs(os.path.dirname(out), exist_ok=True)
+    miss = [f for f in range(f0, f1 + 1) if not os.path.exists(f"{FR}/f_{f:04d}.jpg")]
+    if miss: raise SystemExit(f"missing {len(miss)} frames, first {miss[0]}")
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), out], stdin=subprocess.PIPE)
+    for f in range(f0, f1 + 1): p.stdin.write(compose(f).tobytes())
+    p.stdin.close(); p.wait(); print(out)
+
+
+def pieces(n):
+    """Files that make up part n: part<n>.mp4, or the committed sub-ranges part<n>_<f0>_<f1>.mp4 (must tile the part without gap or overlap)."""
+    import glob
+    full = f"{ROOT}/parts/part{n}.mp4"
+    if os.path.exists(full): return [full]
+    r = sorted((int(q[:-4].split("_")[-2]), int(q[:-4].split("_")[-1]), q) for q in glob.glob(f"{ROOT}/parts/part{n}_*_*.mp4")); out, f = [], PARTS[n][0]
+    while f <= PARTS[n][1]:
+        c_ = [x for x in r if x[0] == f]
+        if not c_: raise SystemExit(f"part {n}: no piece starts at frame {f}")
+        out.append(c_[-1][2]); f = c_[-1][1] + 1
+    return out
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "part": part(int(sys.argv[2]), *[int(x) for x in sys.argv[3:5]])
+    elif cmd == "still":
+        os.makedirs(f"{WORK}/ov30", exist_ok=True)
+        for s in sys.argv[2].split(","): f = int(round(float(s) * FPS)); cv2.imwrite(f"{WORK}/ov30/ov_{f:04d}.jpg", compose(f))
+    else: raise SystemExit("audio / final: written by the run that finishes part 6 (see the 27.12 composite.py for the pattern)")
