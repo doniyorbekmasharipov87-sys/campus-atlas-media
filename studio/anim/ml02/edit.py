@@ -4,7 +4,7 @@ import subprocess as sp, numpy as np, os
 from PIL import Image, ImageDraw
 D=os.path.dirname(os.path.abspath(__file__)); C=D+'/clips/'; W,H,FPS=1080,1920,24
 TMP=os.environ.get('TMPDIR','/tmp'); OUT=D+'/ML02_v1_1080x1920.mp4'
-N=[97,121,145,145,121,121]; T=15; TOTAL=672; PUNCH=22.45; BUTTON=30.0; SNEEZE=float(os.environ.get('SNEEZE','2.8'))
+N=[97,121,145,145,121,121]; T=15; TOTAL=672; PUNCH=22.45; BUTTON=30.0; SNEEZE=float(os.environ.get('SNEEZE','2.5'))
 START=[0]
 for k in range(5): START.append(START[-1]+N[k]-T)
 def reader(k):
@@ -65,7 +65,7 @@ def score():
     a=wav(C+'music.mp3'); b=wav(C+'music2.mp3'); a=a*(.075/rms(a[:22*SR])); b=b*(.075/rms(b[23*SR:30*SR])); m=np.zeros((TS,2)); sn=START[4]/FPS+SNEEZE
     def put(x,at,fi,fo):
         x=x.copy(); i=int(fi*SR); o=int(fo*SR); x[:i]*=np.sin(np.linspace(0,np.pi/2,i))[:,None]; x[-o:]*=np.cos(np.linspace(0,np.pi/2,o))[:,None]; q=int(at*SR); x=x[:TS-q]; m[q:q+len(x)]+=x
-    put(a[:int((sn-.1)*SR)],0,.01,.3); put(a[int(PUNCH*SR):int((PUNCH+1.9)*SR)],sn+.45,.01,.9)
+    put(a[:int((sn-.1)*SR)],0,.01,.3); put(a[int(PUNCH*SR):int((PUNCH+1.9)*SR)],sn+.8,.01,.9)
     f0=START[5]/FPS+.1; put(b[int((BUTTON-(27.35-f0))*SR):],f0,.5,.05); return m
 def audio():
     os.makedirs(D+'/stems',exist_ok=True); fx=np.zeros((TS+2*SR,2)); tr=fx.copy()
