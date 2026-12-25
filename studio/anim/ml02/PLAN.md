@@ -1,6 +1,6 @@
 # ML02 — Miko & Lili Adventures, episode 2 "The Tiger's Funny Surprise" — 28 s, 9:16
 
-Status: v1 done (ML02_v1_1080x1920.mp4), waiting for the owner's review. Nothing published.
+Status: v1 REJECTED by the owner (<50/100). Rebuild plan: PLAN_V2.md. Nothing published.
 Owner's brief (25 Dec 2026): dialogue-free, no on-screen text, original music, publish only after approval and at 95/100 or more.
 fal.ai is not connected in this environment, so keyframes were made on Runway (nano_banana_3) from ANIM/ref/miko_lili/jungle_cast.png.
 
