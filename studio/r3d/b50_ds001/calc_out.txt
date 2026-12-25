@@ -1,0 +1,14 @@
+1-alpha-beta = 0.770
+v = sqrt(g h1/(1-a-b)) = sqrt(9.81*1.0/0.77) = 3.569 m/s
+h2 (vertical legs) = alpha h1/(1-a-b) = 0.1558 m
+c = alpha v^2/g = 0.1558 m (equal to h2 vertical: True)
+arch a = 0.015 m -> apex h2 = c - a = 0.1408 m ; check vs (1 - sin th_p) formula: 0.1408 m
+take-off angle from vertical = 5.52 deg ; apex offset b = 45.5 mm ; floor landing offset w = 121.0 mm
+tensions (in units of lambda v^2): above pile T = 1-alpha = 0.88, pile push R = alpha = 0.12, at floor T = beta = 0.11
+energy bound alpha+beta < 1/2: 0.23
+3 beads (ends+middle): I = m b^2/6: R = 1/2 m a (1 - I/(m b^2/4)) = 0.1667 m a ; free link far-end speed = -0.50 x centre speed
+uniform rod: I = m b^2/12: R = 1/2 m a (1 - I/(m b^2/4)) = 0.3333 m a ; free link far-end speed = -2.00 x centre speed
+bead pitch 6.0 mm -> 595 beads/s at full speed ; per 60 fps frame 59.5 mm = 9.9 pitches
+slow x4: 14.87 mm per frame = 2.48 pitch
+slow x24: 2.48 mm per frame = 0.41 pitch
+slow x40: 1.49 mm per frame = 0.25 pitch
