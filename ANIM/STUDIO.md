@@ -9,6 +9,13 @@ This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it 
 - Quality ≥ 95/100 in every category, 0 critical errors. NATIVE 1920×1080 / 1080×1920 at 60 fps (no upscaling).
 - Build the production system step by step toward 24 episodes a day. Short results to the owner, not long reports.
 
+## Plan in force: CAE-REPLAN-BUDGET-5EUR (ChatGPT, 25.12 09:08, owner asked Claude to confirm — CONFIRMED by Claude 25.12 09:45)
+- Budget: max €5/day total (not a target); paid GPU test ≤ €2 only after the owner's explicit OK; stop at the limit; log every cent.
+- Step 1: two pilots TC-001 (Tiny Campus: Bobo/Pip) and FB-001 (Frosty Box: Fli/Mugo), 12 s = 720 frames each, native 1080×1920 60 fps; first in the free environment, measure; CPU vs GPU on the same 60–120-frame scene.
+- Step 2: pilot report (real MP4, SHA256, resolution, fps, duration, LUFS/peak, device, wall clock, cost); every QA category ≥ 95; the owner sees the video; nothing is published without his approval.
+- Step 3: scale only by measured capacity (2 pilots → 2 videos → 2–4/day test → …).
+- Bolt & Nib / Mitten & Spike below = earlier Claude proposals, kept as backup concepts.
+
 ## Universes (original characters, dialogue-free)
 - **YouTube — "Bolt & Nib"**: an old tinkerer's workshop. BOLT: a small wind-up tin robot (teal-blue painted tin, big round eyes with eyelids, antenna bulb, wind-up key on his back that slowly unwinds); eager, proud, fixes everything into a bigger problem. NIB: a field mouse (warm grey, big pink ears, long tail); calm, clever, always one step ahead. Comedy from real objects and real physics (levers, springs, gears), each episode ends with a twist + a hook for the next one.
 - **Instagram — "Mitten & Spike"**: a tiny city flat in winter. MITTEN: a lost red knitted mitten creature (button eyes, always cold, loves hugs). SPIKE: a potted cactus roommate (serious, can't hug anyone). Winter/holiday gags: snow, gifts, tree lights, hot cocoa.

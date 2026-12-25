@@ -3,6 +3,7 @@
 > - **New direction: separate, colourful, dialogue-free, funny 3D animations with natural sound effects**, one universe per platform (YouTube "Bolt & Nib", Instagram "Mitten & Spike"). Shared team document: **ANIM/STUDIO.md**; register: **ANIM/REGISTER.md**.
 > - First two PILOTS (P01 YT, P02 IG). Quality ≥ 95/100 per category, 0 critical; **native 1080p, 60 fps** (no upscaling). GPU test budget max €2 (blocked until the owner opens a RunPod account — see ANIM/STUDIO.md).
 > - Producer runs (00:47/06:47/12:47/18:47): take the next TODO unit of ANIM/REGISTER.md; if none, end the run.
+> - **UPDATE 25 Dec ~09:45: plan CAE-REPLAN-BUDGET-5EUR confirmed** (ANIM/STUDIO.md): max €5/day, pilots TC-001/FB-001 12 s native 1080p60, **no publishing of new animation without the owner's approval of the MP4**.
 
 > **🟩 NEWEST — OWNER ORDER 24 Dec 2026 ~05:40 (owner, live Claude chat) — RESUMED, replaces the 22 Dec 14:43 STOP:**
 > - **UPDATE 24 Dec ~06:10 (owner, live chat): batch CAE-B50 — 4 videos a day, 24/7, may run into January, never lower quality** ("kuniga 4 ta video ishlab yanvarga cho'zilaversin, 24/7 ishla, natija ko'rsataman deb sifatni buzma"). Register: batch/B50/REGISTER.md (50 items: 22 YT Shorts, 22 IG Reels, 6 YT long; brief copy batch/B50/MASTER_PACK.md). Four identical producer tasks at 00:47, 06:47, 12:47, 18:47 Helsinki each take one unit. Publishing: each page up to 2 shorts a day (09:00, 17:00) in the next free slots from 24 Dec 17:00, longs YouTube 11:00 ≥ 3 days apart; queued posts stay frozen. (Replaces the earlier '1 IG + 1 YT a day' line.)
