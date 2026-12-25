@@ -47,7 +47,7 @@ Section starts (s): hook 0.5 · heater 11.64 · air 24.42 · evap 39.52 · compr
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
 | 1 | 0–1349 | 0–22.48 | **IN_PROGRESS** 25 Dec 06:13 run (render started 06:28) | | parts/part1.mp4 |
-| 2 | 1350–2699 | 22.5–44.98 | TODO — **scene READY** (air + evaporator built and checked at 50 % with overlays, 25 Dec 06:13 run): run anchors 1350 2699, one full-size still, then render | | |
+| 2 | 1350–2699 | 22.5–44.98 | **IN_PROGRESS** — claimed 25 Dec 07:06 by the 06:13 run (starts right after part 1, ≈ 08:10; free again if no commit by 12:10) — **scene READY** (air + evaporator built and checked at 50 % with overlays, 25 Dec 06:13 run): run anchors 1350 2699, one full-size still, then render | | |
 | 3 | 2700–4049 | 45–67.48 | TODO — **scene READY** (evaporator + compressor built, stills + overlays checked at 50 %, 25 Dec 06:13 run) | | |
 | 4 | 4050–5399 | 67.5–89.98 | TODO — **scene READY** (compressor + condenser + valve built, checked at 50 % with overlays, 25 Dec 06:13 run) | | |
 | 5 | 5400–6749 | 90–112.48 | TODO — **scene READY** (valve, loop, limit chart built, checked at 50 % with overlays) | | |
