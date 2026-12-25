@@ -65,6 +65,9 @@ One take per second of 1080p output (no retakes): pixverse_v7 7 min $59.67 / 19 
 |---|---|---|---|---|---|---|
 | 25.12 | B50 DS014 (science) | 540×960 → upscaled | 2688 | 2-core CPU | 4.34 | 3 h 57 min |
 | 25.12 | studio/anim/p01/bench.py (workshop + 2 characters, 6 spp + OIDN) | 1080×1920 native | 3 | 2-core CPU | 44.6 (44.0 / 43.9 / 45.9) | ≈ 9 h projected for a 720-frame 12 s pilot |
+| 25.12 | CPU benchmark (workshop set + 2 characters, studio/anim/p01/bench.py) | **1080×1920 native**, 16 spp adaptive + OIDN high | 60 | 2-core CPU | **71.5** (59.8–77.1) | 09:14:39 → ~10:26 (≈ 72 min) |
+
+Extrapolation from this benchmark (same CPU): 12 s pilot (720 frames) ≈ 14.3 h; 30 s episode (1800 frames) ≈ 35.7 h → native 1080p60 is not practical on CPU; GPU test needed (blocked on account). Evidence: studio/anim/p01/bench_cpu_1080x1920_60f.mp4, bench_cpu_log.txt.
 
 ## Roadmap to 24/day (step by step, each step only after QA ≥ 95)
 1. Pilots P01 (YT) + P02 (IG) on CPU, native 1080p60; measure.
