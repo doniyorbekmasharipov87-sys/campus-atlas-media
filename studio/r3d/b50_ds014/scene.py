@@ -203,9 +203,9 @@ def build(res, spp):
         if t < B[4]:                                     # oblique on the levers while re-cocking
             k = seg(t, B[3], B[4]); c = V((lerp(-34, -30, k), SH_Y + 5, 0)); return polar(lerp(226, 216, k), lerp(26, 20, k), lerp(98, 90, k), c), c, 9, 50
         if t < B[5]:                                     # 3/4 front, 1/1000 s: slit + levers
-            k = seg(t, B[4], B[5]); c = V((lerp(-14, -6, k), SH_Y + 4, lerp(2, 0, k))); return polar(lerp(200, 190, k), lerp(6, 3, k), lerp(140, 118, k), c), c, 11, 50
+            k = seg(t, B[4], B[5]); c = V((lerp(-4, 0, k), SH_Y + 4, lerp(-3, -3, k))); return polar(lerp(200, 190, k), lerp(6, 3, k), lerp(140, 118, k), c), c, 11, 50
         if t < B[6]:                                     # tight macro on the aperture: rows through the slit
-            k = seg(t, B[5], B[6]); c = V((lerp(4, 0, k), SH_Y, lerp(2, -1, k))); return polar(lerp(176, 180, k), lerp(3, 1, k), lerp(80, 72, k), c), c, 8, 50
+            k = seg(t, B[5], B[6]); c = V((lerp(4, 0, k), SH_Y, lerp(9, 8, k))); return polar(lerp(176, 180, k), lerp(3, 1, k), lerp(112, 104, k), c), c, 8, 50
         if t < B[7]:                                     # back to the LCD: the photo, fan behind
             k = seg(t, B[6], B[7]); c = V((16, lerp(-40, 40, k), lerp(-4, 6, k))); return polar(lerp(6, 2, k), lerp(12, 14, k), lerp(175, 300, k), c), c, 12, 50
         k = seg(t, B[7], DUR); c = V((0, 300, lerp(-70, -80, k))); return polar(lerp(-20, -26, k), lerp(14, 16, k), lerp(1250, 1350, k), c), c, 16, 50

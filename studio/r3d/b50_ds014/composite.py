@@ -43,7 +43,7 @@ def chart(d, box, t, a):
     if a <= 0.004: return
     ts, ex, sl = FIRES[2]; now = (t - ts) / sl * 1000.0                      # real ms
     x0, y0, x1, y1 = box; panel(d, box, a, LI); al = int(255 * a); f = fB(28)
-    gx0, gx1, gy0, gy1 = x0 + 120, x1 - 80, y0 + 100, y1 - 74; sx = (gx1 - gx0) / 5.2
+    gx0, gx1, gy0, gy1 = x0 + 120, x1 - 80, y0 + 100, y1 - 100; sx = (gx1 - gx0) / 5.2
     d.text((x0 + 28, y0 + 14), "light on each sensor row (1/1000 s)", font=fB(32), fill=WH + (al,))
     for k in range(6):
         xx = gx0 + k * sx; d.line((xx, gy0, xx, gy1), fill=GR + (int(70 * a),), width=2); d.text((xx - 10, gy1 + 8), f"{k}", font=f, fill=GR + (al,))
@@ -61,7 +61,7 @@ def chart(d, box, t, a):
         d.line((xa, yy - 10, xb, yy - 10), fill=WH + (int(255 * a2),), width=3); d.text((xb + 10, yy - 30), "1 ms each", font=f, fill=WH + (int(255 * a2),))
     a3 = fade(t, 30.0, B[6]) * a
     if a3 > 0:
-        yy = gy1 + 46; xa, xb = gx0, gx0 + 5.0 * sx; c = LI + (int(255 * a3),)
+        yy = gy1 + 66; xa, xb = gx0, gx0 + 5.0 * sx; c = LI + (int(255 * a3),)
         d.line((xa, yy, xb, yy), fill=c, width=4); d.line((xa, yy - 10, xa, yy + 10), fill=c, width=4); d.line((xb, yy - 10, xb, yy + 10), fill=c, width=4)
         tx = "whole frame: 4 ms + 1 ms = 5 ms"; tw = d.textlength(tx, font=fB(30)); d.rounded_rectangle(((xa + xb) / 2 - tw / 2 - 12, yy - 20, (xa + xb) / 2 + tw / 2 + 12, yy + 22), 12, fill=INK + (int(240 * a3),))
         d.text(((xa + xb) / 2 - tw / 2, yy - 18), tx, font=fB(30), fill=WH + (int(255 * a3),))
@@ -84,13 +84,13 @@ def overlay(t):
         a = fade(t, B[1] + 0.1, B[2]); panel(d, (60, 316, 900, 440), a); ctext(d, 334, [("FOCAL-PLANE SHUTTER", WH)], fB(56), a)
         tag(d, i, "lens", "lens", WH, 140, 160, fade(t, 5.0, B[2]))
         tag(d, i, "shutter", "2 curtains", C1, -60, -220, fade(t, 6.85, B[2]))
-        tag(d, i, "sensor", "sensor 36 × 24 mm", LI, 40, 220, fade(t, 7.9, B[2]))
+        tag(d, i, "sensor", "sensor 36 × 24 mm", LI, 120, -200, fade(t, 7.9, B[2]))
     elif t < B[3]:
         a = fade(t, B[2] + 0.1, B[3]); panel(d, (60, 316, 900, 520), a)
         ctext(d, 330, [("SLOW: 1/125 s = 8 ms", WH)], fB(58), a)
         ctext(d, 420, [("frame fully open for 8 − 4 = 4 ms", LI)], fB(40), fade(t, 12.3, 14.25))
-        ctext(d, 420, [("4 ms after opening starts", GR)], fB(40), fade(t, 10.2, 12.25))
-        ctext(d, 420, [("then the 2nd curtain closes", C2)], fB(40), fade(t, 14.25, B[3]))
+        ctext(d, 420, [("1st curtain uncovers the frame", C1)], fB(40), fade(t, 10.2, 12.25))
+        ctext(d, 420, [("then the 2nd curtain closes", C2)], fB(40), fade(t, 14.25, 15.85))
         if t >= 15.9: ctext(d, 420, [("t = 24 mm ÷ 6 m/s = ", WH), ("4 ms", LI)], fB(44), fade(t, 15.9, B[3]))
         tag(d, i, "front", "1st curtain", C1, 220, 330, fade(t, 10.25, 12.3))
         tag(d, i, "rear", "2nd curtain", C2, 220, -300, fade(t, 14.2, 16.25))
@@ -102,12 +102,12 @@ def overlay(t):
     elif t < B[5]:
         a = fade(t, B[4] + 0.1, B[5]); panel(d, (60, 316, 900, 520), a, LI)
         ctext(d, 330, [("FAST: 1/1000 s = 1 ms", WH)], fB(58), a)
-        ctext(d, 420, [("2nd curtain starts 1 ms later", C2)], fB(40), fade(t, 21.6, 24.3))
+        ctext(d, 420, [("2nd curtain starts 1 ms later", C2)], fB(40), fade(t, 22.0, 24.3))
         ctext(d, 420, [("w = v·t = 6 m/s × 1 ms = ", WH), ("6 mm", LI)], fB(44), fade(t, 24.3, B[5]))
-        tag(d, i, "slit", "MOVING SLIT", LI, 120, 300, fade(t, 22.6, 25.3))
-        tag(d, i, "front", "1st curtain", C1, 200, 340, fade(t, 21.0, 22.6))
+        tag(d, i, "slit", "MOVING SLIT", LI, 120, 300, fade(t, 23.0, 25.7))
+        tag(d, i, "front", "1st curtain", C1, 200, 340, fade(t, 21.6, 23.0))
     elif t < B[6]:
-        chart(d, (60, 316, 900, 860), t, fade(t, B[5] + 0.1, B[6]))
+        chart(d, (60, 316, 900, 900), t, fade(t, B[5] + 0.1, B[6]))
         tag(d, i, "slit", "slit: 6 mm", LI, 140, 220, fade(t, 28.2, 31.5) if er < 11.0 and ef > -11.0 else 0.0)
     elif t < CTA:
         a = fade(t, B[6] + 0.1, CTA); panel(d, (60, 316, 900, 540), a)
