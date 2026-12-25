@@ -71,6 +71,8 @@ T_LIMITS = 99.99
 T_IDEAL, T_NOFR, T_TIPS = WT("limits", "ideal"), WT("limits", "no", 1), WT("limits", "no", 2)
 T_REAL, T_TILTS, T_BREAKS, T_LDROP, T_STALL = WT("limits", "real"), WT("limits", "tilts"), WT("limits", "breaks"), WT("limits", "lift"), WT("limits", "stall")
 T_CLOSE = 115.12
+T_DOWN, T_HOLDS2, T_SURP = WT("close", "down"), WT("close", "holds"), WT("close", "surprised")
+T_CARD = 124.40                              # end card (composite END_T)
 T_SKIN = 101.60                              # cut to the side view at the wing tip
 YS = -5.45                                   # flow drawn just outside the near wing tip (2D flow, labelled)
 A_STALL = 15.0                               # shown angle of attack at the stall (typical value, schematic)
@@ -278,7 +280,7 @@ LIM = np.array([lim_lines(a) for a in LIM_ALPHAS])            # [alpha, sample, 
 
 def lim_alpha(t):
     """Shown angle of attack (deg): level flight, tilts to 15 deg on 'tilts' (schematic), back to level at the close."""
-    if t < T_LIMITS: return ALPHA
+    if t < T_LIMITS or t >= T_CLOSE: return ALPHA                # close: level flight again (cut at T_CLOSE)
     return ALPHA + (A_STALL - ALPHA) * (seg(t, T_TILTS - 0.3, T_TILTS + 1.4) - seg(t, T_CLOSE, T_CLOSE + 1.6))
 
 
@@ -498,7 +500,7 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_PUSH1 - 0.45, "MACRO VIEW · ACTION AND REACTION"), (T_FOR - 0.3, "WIDE VIEW · TWO MOMENTUM PLANES"), (T_STACK, "3/4 ORBIT · ADDING UP"),
     (T_SAME, "SIDE VIEW · PRESSURE ON THE SKIN"), (T_AGAIN - 0.1, "SIDE VIEW · TWO COUNTS"), (T_NOT2 - 0.1, "3/4 VIEW · NOT STACKED"), (T_ONEF - 0.1, "3/4 ORBIT · ONE FORCE"),
     (T_LIMITS, "3/4 VIEW · REASSEMBLY"), (T_SKIN, "SIDE VIEW · AT THE SKIN (WING TIP)"), (T_TIPS - 0.05, "REAR 3/4 VIEW · WING TIPS"),
-    (T_REAL - 0.5, "SIDE VIEW · STALL (SCHEMATIC)"), (T_STALL - 0.5, "3/4 ORBIT · STALL (SCHEMATIC)"), (T_CLOSE, "")]
+    (T_REAL - 0.5, "SIDE VIEW · STALL (SCHEMATIC)"), (T_STALL - 0.5, "3/4 ORBIT · STALL (SCHEMATIC)"), (T_CLOSE, "360° ORBIT · LEVEL FLIGHT")]
 
 
 def camera_at(t):
@@ -580,6 +582,8 @@ def camera_at(t):
         u = seg(t, T_TIPS - 0.05, T_REAL - 0.5); L_ = orb((3.2, -5.0), lerp(7.2, 6.4, u), lerp(-22, -40, u), PZ + lerp(2.6, 2.1, u)); return L_, lshift(L_, (lerp(3.4, 3.0, u), -4.6, PZ - 0.1), 1.8), 30, 12
     if t < T_STALL - 0.5:
         u = seg(t, T_REAL - 0.5, T_STALL - 0.5); L_ = (PX + lerp(0.7, 1.0, u), YS - lerp(4.6, 4.0, u), PZ + lerp(0.40, 0.28, u)); return L_, lshift(L_, (PX + lerp(0.9, 1.1, u), YS, PZ - 0.12), 0.75), 36, 12
+    if t >= T_CLOSE:                                             # close + end card: one slow 360° orbit of the level aircraft
+        u = (t - T_CLOSE) / (136.0 - T_CLOSE); L_ = orb((0.6, 0), lerp(12.0, 14.5, smooth(u)), -150 + 360 * u, lerp(4.4, 5.6, smooth(u))); return L_, (0.7, 0, 3.85), 32, 14
     u = (t - T_STALL + 0.5) / (T_CLOSE - T_STALL + 0.5); L_ = orb((PX + 1.0, YS), lerp(4.0, 5.0, u), lerp(-90, -126, smooth(min(1, u))), PZ + lerp(0.28, 1.20, u))
     return L_, lshift(L_, (PX + lerp(1.1, 1.0, u), YS, PZ - 0.12), lerp(0.75, 0.95, u)), 36, 12   # part 6 run: close section from T_CLOSE
 
@@ -638,7 +642,7 @@ def section(t):
 def make_update(sc, cam, S):
     M = S["M"]
     def update(t):
-        hook = t < T_SETUP
+        hook = t < T_SETUP or t >= T_CLOSE                       # close (part 6): the hook's computed tracers return
         # propeller (shown as the blurred disc a camera sees at ~2400 rpm) — blades hidden while flying
         S["prop"].hide_render = True
         for c_ in S["prop"].children: c_.hide_render = True
@@ -655,6 +659,7 @@ def make_update(sc, cam, S):
             for o, *_ in S["tr"]: o.hide_render = True
         # weight / lift arrows
         gw, gl = seg(t, T_TONNE, T_TONNE + 0.6), seg(t, T_HOLDS, T_HOLDS + 0.6); on = t < T_SETUP - 0.2
+        if t >= T_CLOSE: gw, gl, on = 0.75 * seg(t, T_DOWN - 0.2, T_DOWN + 0.4), 0.75 * seg(t, T_HOLDS2 - 0.2, T_HOLDS2 + 0.4), t < T_CARD   # same length, 75 %
         set_vis([S["aW"]], on and gw > 0.01); set_vis([S["aL"]], on and gl > 0.01)
         S["aW"].location = (PX + 0.45, 0, PZ - 1.42); S["aW"].rotation_euler = (math.pi, 0, 0); S["aW"].scale = (1, 1, max(gw, 1e-3))
         S["aL"].location = (PX + 0.40, 0, PZ + 0.16); S["aL"].rotation_euler = (0, 0, 0); S["aL"].scale = (1, 1, max(gl, 1e-3))
@@ -768,7 +773,7 @@ def make_update(sc, cam, S):
             set_vis([o], pr and t >= tt); w_ = complex(pz) * ROT; o.location = (PX + w_.real, ST2 - 0.01, PZ + w_.imag)
         # ---- limits section (25 Dec 00:13 run)
         S["root"].rotation_euler = (0, math.radians(lim_alpha(t)), 0)
-        lv = (T_SKIN <= t < T_TIPS - 0.05) or (T_REAL - 0.5 <= t < T_CLOSE + 0.6)
+        lv = (T_SKIN <= t < T_TIPS - 0.05) or (T_REAL - 0.5 <= t < T_CLOSE)
         for o in S["lines4"]: o.hide_render = not lv
         if lv:
             P = lim_state(t)
@@ -794,7 +799,7 @@ def make_update(sc, cam, S):
             for o, sg in zip(S["vort"], (-1, 1)):
                 ph = -2 * math.pi * 0.7 * t - 2 * math.pi * sv / 0.75 + math.pi   # phase falls: out below, up round the tip, inward on top (both tips)
                 set_curve(o, np.stack([PX + te.real + sv, sg * (SPAN / 2 + 0.05) - sg * rr * np.cos(ph), PZ + te.imag + rr * np.sin(ph)], 1))
-        gy = seg(t, T_BREAKS + 0.2, T_BREAKS + 1.3) * (1 - seg(t, T_CLOSE, T_CLOSE + 0.6)); yv = gy > 0.01
+        gy = seg(t, T_BREAKS + 0.2, T_BREAKS + 1.3) * (1 - seg(t, T_CLOSE, T_CLOSE + 0.6)); yv = gy > 0.01 and t < T_CLOSE
         set_vis(S["eddy"], yv)
         if yv:
             a = lim_alpha(t)
@@ -805,7 +810,7 @@ def make_update(sc, cam, S):
         gl = seg(t, T_REAL - 0.3, T_REAL + 0.4) * (1 - seg(t, T_CLOSE, T_CLOSE + 0.6))
         Ll = 0.45 + 0.25 * seg(t, T_TILTS - 0.3, T_TILTS + 1.4) - 0.38 * seg(t, T_LDROP - 0.1, T_LDROP + 0.9)
         a = lim_alpha(t); qc = complex(0.25 * CHORD, 0.0) * np.exp(-1j * math.radians(a))
-        S["aL2"].location = (PX + qc.real, YS - 0.03, PZ + qc.imag + 0.12); S["aL2"].scale = (1, 1, max(Ll * gl, 1e-3)); set_vis([S["aL2"]], gl > 0.01)
+        S["aL2"].location = (PX + qc.real, YS - 0.03, PZ + qc.imag + 0.12); S["aL2"].scale = (1, 1, max(Ll * gl, 1e-3)); set_vis([S["aL2"]], gl > 0.01 and t < T_CLOSE)
         loc, tgt, lens, fs = camera_at(t); cam.location = loc; rk.look_at(cam, tgt); cam.data.lens = lens; cam.data.dof.aperture_fstop = fs; cam.data.dof.focus_distance = (Vector(loc) - Vector(tgt)).length
     return update
 
