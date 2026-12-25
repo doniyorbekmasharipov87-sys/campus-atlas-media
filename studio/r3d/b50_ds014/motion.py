@@ -8,7 +8,7 @@ VOICE = [0.20, 4.45, 9.15, 15.70, 19.70, 27.05, 33.15, 38.95]
 shot_bounds = [0.0, 4.3, 9.0, 16.4, 19.6, 27.0, 33.2, 38.8, DUR]
 CUTS = shot_bounds[1:-1]
 SHOTS = [(0.0, 4.3, "REAR VIEW · CAMERA + FAN"), (4.3, 9.0, "EXPLODED VIEW"), (9.0, 16.4, "MACRO · SLOW MOTION ×500"),
-         (16.4, 19.6, "MACRO · SHUTTER RE-COCKING"), (19.6, 27.0, "MACRO · SLOW MOTION ×1000"), (27.0, 33.2, "SIDE VIEW · SLOW MOTION ×1000"),
+         (16.4, 19.6, "MACRO · SHUTTER RE-COCKING"), (19.6, 27.0, "MACRO · SLOW MOTION ×1000"), (27.0, 33.2, "MACRO · ROW TIMING · SLOW ×1000"),
          (33.2, 38.8, "REAR VIEW · THE PHOTO"), (38.8, DUR, "")]
 smooth = lambda u: (lambda v: v * v * (3 - 2 * v))(max(0.0, min(1.0, u)))
 seg = lambda t, a, b: smooth((t - a) / (b - a))
@@ -28,7 +28,7 @@ E_TOP, E_BOT = 12.6, -12.5               # front edge spread / collapsed ; rear 
 def front_edge_theta(e): return math.asin(max(0.0, min(1.0, (e - (ZF + BH / 2)) / R[-1])))   # e = top edge of the outer blade
 def rear_edge_theta(e): return math.asin(max(0.0, min(1.0, ((ZR - BH / 2) - e) / R[-1])))  # e = bottom edge of the outer blade
 # ---------------------------------------------------------------- firing events: (start time on screen, exposure time ms, slow factor)
-FIRES = [(10.2, 8.0, 500.0), (21.0, 1.0, 1000.0), (27.9, 1.0, 1000.0)]
+FIRES = [(10.2, 8.0, 500.0), (21.6, 1.0, 1000.0), (27.9, 1.0, 1000.0)]
 COCKS = [(16.7, 18.1), (27.1, 27.75)]    # re-cocking: both curtains driven back (front spreads, rear folds)
 def edges(t):
     """(front edge z, rear edge z, index of the active firing or -1)"""
