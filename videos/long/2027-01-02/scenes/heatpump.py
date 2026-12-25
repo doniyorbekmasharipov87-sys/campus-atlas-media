@@ -51,6 +51,8 @@ T_WARM, T_SO2, T_BOILS, T_COLDER, T_FLOWSIN = WT("evap", "warm"), WT("evap", "so
 T_E2, T_E3, T_E4 = T_SO2 - 0.10, T_COLDER - 0.15, T_FLOWSIN + 0.25   # evaporator cuts: magnified tube / end view / orbit
 T_SQZ, T_FROM, T_BAR, T_HOT, T_THIS, T_SPENT = WT("compress", "squeezes"), WT("compress", "from"), WT("compress", "bar"), WT("compress", "hot"), WT("compress", "this"), WT("compress", "spent")
 T_C2, T_C3, T_C4, T_C5 = T_FROM - 0.20, T_HOT - 0.15, T_THIS - 0.15, T_SPENT + 0.45   # compressor cuts
+T_MEETS, T_CONDS, T_3OUT, T_PLUS, T_FOUR2 = WT("condense", "meets"), WT("condense", "condenses"), WT("condense", "three"), WT("condense", "plus"), WT("condense", "four")
+T_D2, T_D3, T_D4, T_D5 = T_MEETS - 0.35, T_CONDS - 0.15, T_3OUT - 0.25, T_FOUR2 + 1.20   # condenser cuts
 
 # ---------------------------------------------------------------- layout (m)
 UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
@@ -78,6 +80,8 @@ CH0, CH1 = 0.05, 0.33                        # chamber bottom / top (z)
 VANE_TH = math.radians(90.0)                 # vane direction (+y, away from the camera)
 P_S, P_D, N_POLY = 3.69, 13.69, 1.10         # bar (cycle.py), polytropic exponent (assumed) -> discharge opens at area ratio (P_D/P_S)^(1/n)
 CRPS = 0.5                                   # shown shaft speed rev/s (real ~50 rev/s -> slowed x1/100, labelled)
+# ---- condenser section (part 4, built 25 Dec 06:13 run): flow rings along the hot-gas line and the coil, warm water layer, energy balance
+RING_V = 0.35                                # shown speed of the flow rings along the pipes (m/s, schematic: marks the direction)
 
 
 # ---------------------------------------------------------------- materials
@@ -358,6 +362,22 @@ def build(spp, res=RES):
     S["cobjs"] += [S["chS"], S["chC"]]
     cm.hide_render = True
     for o in S["cobjs"]: o.hide_render = True
+    # --- condenser: flow rings (hot-gas line + coil), warm-water layer that grows from the top, heat arrows from the coil, balance cubes
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.18, major_segments=32, minor_segments=8); tb = bpy.context.active_object; tme = tb.data; bpy.data.objects.remove(tb)
+    M["ringM"] = rk.material("ringM", (1, 1, 1), metal=0.0, rough=0.4); nt = M["ringM"].node_tree; b = nt.nodes["Principled BSDF"]
+    oi = nt.nodes.new("ShaderNodeObjectInfo"); nt.links.new(oi.outputs["Color"], b.inputs["Base Color"]); nt.links.new(oi.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = 1.0
+    tme.materials.append(M["ringM"]); S["rings"] = []
+    for i in range(30): o = link(bpy.data.objects.new("ring", tme)); o.hide_render = True; S["rings"].append(o)
+    S["condQ"] = np.concatenate([S["gasQ"], S["coilQ"]])
+    M["warm"] = rk.material("warm", (0.55, 0.30, 1.0), metal=0.0, rough=0.3); b = M["warm"].node_tree.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = (0.55, 0.25, 1.0, 1); b.inputs["Emission Strength"].default_value = 0.35; b.inputs["Alpha"].default_value = 0.22
+    S["warmw"] = cyl(TANK_R - 0.012, 1.0, (TANK.x, TANK.y, 0), M["warm"], v=96); S["warmw"].hide_render = True
+    M["heatW"] = emissive("heatW", (0.85, 0.72, 1.0), 1.4); S["carr"] = []
+    for k in range(12):
+        e_ = arrow(0.11, 0.008, M["heatW"], "carr"); e_.hide_render = True; S["carr"].append((e_, k))
+    for o in S["carr"]: set_vis([o[0]], False)
+    S["bal"] = [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cC"], 0.012) for _ in range(3)] + [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cE"], 0.012)]
+    for o in S["bal"]: o.hide_render = True
     # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -385,7 +405,8 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_HEATER, "3/4 VIEW · ELECTRIC HEATER"), (T_H2, "MACRO VIEW · ONE IN, ONE OUT"), (T_H3, "WIDE 3/4 VIEW · THE MISSING THREE"), (T_H4, "REAR 3/4 VIEW · OUTDOOR COIL"),
     (T_AIR, "REAR VIEW · AIR THROUGH THE COIL"), (T_A2, "MACRO VIEW · BETWEEN THE FINS"), (T_A3, "WIDE VIEW · THE AIR THAT GIVES 3 kWh"), (T_A4, "REAR 3/4 VIEW · 3 kWh INTO THE COIL"),
     (T_EVAP, "MACRO VIEW · COIL TUBES AND BENDS"), (T_E2, "CUTAWAY · ONE TUBE, MAGNIFIED ×20"), (T_E3, "END VIEW · HEAT FLOWS IN"), (T_E4, "3/4 ORBIT · BOILING AT −8 °C"),
-    (T_COMP, "EXPLODED VIEW · SERVICE PANELS OFF"), (T_C2, "CUTAWAY · ROTARY COMPRESSOR, MAGNIFIED"), (T_C3, "MACRO VIEW · DISCHARGE PORT"), (T_C4, "3/4 VIEW · WHERE THE 1 kWh GOES"), (T_C5, "TOP 3/4 VIEW · COMPRESSOR")]
+    (T_COMP, "EXPLODED VIEW · SERVICE PANELS OFF"), (T_C2, "CUTAWAY · ROTARY COMPRESSOR, MAGNIFIED"), (T_C3, "MACRO VIEW · DISCHARGE PORT"), (T_C4, "3/4 VIEW · WHERE THE 1 kWh GOES"), (T_C5, "TOP 3/4 VIEW · COMPRESSOR"),
+    (T_COND, "WIDE 3/4 VIEW · HOT GAS TO THE TANK"), (T_D2, "SIDE VIEW · INSIDE THE TANK"), (T_D3, "MACRO VIEW · CONDENSING COIL"), (T_D4, "FRONT VIEW · ENERGY BALANCE"), (T_D5, "3/4 ORBIT · HOT WATER")]
 SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
 
 
@@ -437,13 +458,65 @@ def camera_at(t):
         a = VANE_TH - math.radians(22); u = (t - T_C3) / (T_C4 - T_C3); L_ = (k.x + lerp(1.05, 1.15, u), k.y - lerp(1.05, 0.90, u), lerp(1.35, 1.25, u)); return L_, lshift(L_, (k.x + 0.35 * math.cos(a), k.y + 0.35 * math.sin(a), 0.18), 0.25), 40, 8
     if t < T_C5:
         u = seg(t, T_C4 - 0.2, T_C5); L_ = orb((-1.0, -0.2), lerp(3.2, 2.8, u), lerp(-142, -128, u), lerp(1.55, 1.35, u)); return L_, lshift(L_, (lerp(-0.85, -1.15, u), -0.25, 0.65), 0.45), 32, 9
-    # T_C5 -> T_COND (part 4 starts the condenser at 70.18 with its own shots)
+    if t >= T_COND: return cam_cond(t)
+    # T_C5 -> T_COND
     u = (t - T_C5) / (T_COND - T_C5); c = (COMP.x, COMP.y); L_ = orb(c, lerp(1.25, 1.05, u), lerp(-70, -100, smooth(u)), lerp(2.05, 1.85, u)); return L_, lshift(L_, (COMP.x, COMP.y, 0.30), 0.18), 34, 8
 
 
 # ---------------------------------------------------------------- energy-cube choreography
 def cube_place(o, p, s=1.0, spin=0.0):
     o.location = p; o.scale = (s, s, s); o.rotation_euler = (0, 0, spin); o.hide_render = s <= 1e-3
+
+
+def cam_cond(t):
+    """Condenser shots (70.18 -> 86.12; the valve section starts at T_VALVE with its own shots in a later run)."""
+    tk = (TANK.x, TANK.y)
+    if t < T_D2:
+        u = seg(t, T_COND - 0.3, T_D2 + 0.3); L_ = orb((0.0, 0.0), lerp(4.8, 4.4, u), lerp(-118, -104, u), lerp(2.2, 2.0, u)); return L_, lshift(L_, (lerp(-0.4, 0.4, u), 0, 0.85), 0.75), 32, 11
+    if t < T_D3:
+        u = (t - T_D2) / (T_D3 - T_D2); L_ = orb(tk, lerp(3.1, 2.8, u), lerp(-112, -98, u), lerp(1.10, 1.00, u)); return L_, lshift(L_, (TANK.x, TANK.y, 0.80), 0.50), 34, 8
+    if t < T_D4:
+        u = (t - T_D3) / (T_D4 - T_D3); L_ = orb(tk, lerp(1.20, 1.05, u), lerp(-80, -66, u), lerp(0.95, 0.88, u)); return L_, lshift(L_, (TANK.x, TANK.y, 0.72), 0.16), 45, 6
+    if t < T_D5:
+        u = (t - T_D4) / (T_D5 - T_D4); L_ = (TANK.x + lerp(-0.35, -0.25, u), TANK.y - lerp(4.6, 4.3, u), lerp(1.45, 1.40, u)); return L_, lshift(L_, (TANK.x, TANK.y, lerp(1.30, 1.35, u)), 0.70), 34, 10
+    u = (t - T_D5) / (T_VALVE - T_D5); L_ = orb(tk, lerp(3.9, 3.6, u), lerp(-70, -35, smooth(u)), lerp(1.9, 1.7, u)); return L_, lshift(L_, (TANK.x, TANK.y, 1.15), 0.60), 34, 10
+
+
+def warm_h(t):
+    """Height of the warm (35 degC) water layer, growing down from the top of the tank."""
+    return (TANK_Z1 - TANK_Z0 - 0.02) * seg(t, T_MEETS, T_FOUR2 + 2.0)
+
+
+def cond_pose(S, t):
+    on = T_COND <= t < T_VALVE + 0.5
+    # flow rings: along the hot-gas line and down through the coil (direction of the flow; spacing 0.35 m, schematic speed)
+    Q = S["condQ"]; d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); Ltot = d[-1]
+    for i, o in enumerate(S["rings"]):
+        s_ = (i * Ltot / len(S["rings"]) + RING_V * (t - T_COND)) % Ltot; o.hide_render = not on
+        if not on: continue
+        j = min(len(d) - 2, max(0, int(np.searchsorted(d, s_) - 1))); p = Vector(Q[j]); tg = Vector(Q[j + 1] - Q[j]).normalized()
+        in_coil = j >= len(S["gasQ"]); r_ = 0.020 if in_coil else 0.032
+        o.location = p; o.rotation_mode = "QUATERNION"; o.rotation_quaternion = tg.to_track_quat("Z", "Y"); g = min(1.0, (t - T_COND) / 0.5); o.scale = (r_ * g, r_ * g, r_ * g)
+        k = 0.0 if not in_coil else min(1.0, (j - len(S["gasQ"])) / (len(S["coilQ"]) * 0.8))   # violet hot gas -> pale violet liquid at the coil end
+        o.color = (lerp(0.55, 0.80, k), lerp(0.22, 0.70, k), lerp(1.0, 0.95, k), 1)
+    h = warm_h(t); S["warmw"].hide_render = not (on and h > 0.01)
+    if on and h > 0.01: S["warmw"].scale = (1, 1, h); S["warmw"].location = (TANK.x, TANK.y, TANK_Z1 - 0.01 - h / 2)
+    a_on = on and T_CONDS - 0.1 <= t < T_D4 + 0.3
+    for e_, k in S["carr"]:
+        set_vis([e_], a_on)
+        if not a_on: continue
+        q = S["coilQ"][int((k % 6 + 0.5) / 6 * (len(S["coilQ"]) - 1))]; ang = math.atan2(q[1] - TANK.y, q[0] - TANK.x); dd = (t * 0.7 + k * 0.37) % 1.0
+        r0 = 0.20 + 0.07 * dd; e_.location = (TANK.x + r0 * math.cos(ang + 0.3 * (k // 6)), TANK.y + r0 * math.sin(ang + 0.3 * (k // 6)), q[2] + 0.03 * (k // 6))
+        aa = ang + 0.3 * (k // 6); dv = Vector((math.cos(aa) * 0.6, math.sin(aa) * 0.6, 0.8)); e_.rotation_mode = "QUATERNION"; e_.rotation_quaternion = dv.to_track_quat("Z", "Y")   # out of the coil and upwards (warm water rises)
+        e_.location = e_.location + Vector((0, 0, 0.10 * dd)); s2 = seg(t, T_CONDS - 0.1, T_CONDS + 0.5) * min(1.0, (1 - dd) / 0.2, dd / 0.2); e_.scale = (s2, s2, s2)
+    # balance: 3 cyan cubes slide in on "three from outside", the emerald cube on "plus one", all turn violet on "four" = the 4-stack
+    for k, o in enumerate(S["bal"]):
+        b_on = T_D4 - 0.2 <= t < T_FOUR2 + 0.6
+        if not b_on: cube_place(o, Vector((0, 0, 0)), 0.0); continue
+        t0 = (T_3OUT + 0.15 * k) if k < 3 else T_PLUS + 0.1; u = seg(t, t0, t0 + 0.7)
+        src = stack_pos(k) + (Vector((-1.2, 0, 0.25)) if k < 3 else Vector((1.0, 0, 0.25)))
+        o.material_slots[0].material = S["M"]["cV"] if t >= T_FOUR2 else (S["M"]["cC"] if k < 3 else S["M"]["cE"])
+        cube_place(o, src.lerp(stack_pos(k), u), min(1.0, u * 3.0), 0.0)
 
 
 def stack_pos(k): return Vector((TANK.x, TANK.y, TANK_Z1 + 0.10 + CUBE / 2 + k * (CUBE + 0.025)))
@@ -467,7 +540,7 @@ def make_update(sc, cam, S):
             s0 = T_FOUR + 0.05 + 0.30 * k
             if t < T_HEATER:
                 u = seg(t, s0, s0 + 0.55); p = Vector((TANK.x, TANK.y, TANK_Z1 - 0.15)).lerp(stack_pos(k), u); cube_place(o, p, min(1.0, u * 3.0))
-            else: cube_place(o, stack_pos(k), 1.0 if t >= T_H3 else 0.0)
+            else: cube_place(o, stack_pos(k), 1.0 if (t >= T_H3 and not (T_D4 - 0.2 <= t < T_FOUR2 + 0.6)) else 0.0)
         # heater: one electricity cube along the cable on "turns", one heat cube rises out of the heater on "exactly one"
         b0, b1 = T_TURNS - 0.20, T_TURNS + 1.20
         if T_HEATER <= t < T_H3 + 0.1:
@@ -540,6 +613,7 @@ def make_update(sc, cam, S):
             dst = Vector((COMP.x, COMP.y, COMP.z + 0.30)); p = Vector((PBOX.x, PBOX.y, 1.32)).lerp(q, seg(t, T_THIS + 0.0, T_THIS + 0.35)) if u <= 0 else q.lerp(dst, seg(t, T_SPENT - 0.3, T_SPENT + 0.3))
             cube_place(S["eStay"], p, 1.0 - seg(t, T_SPENT + 0.1, T_SPENT + 0.45), 0.25 * t)
         elif t >= T_COND: cube_place(S["eStay"], Vector((0, 0, 0)), 0.0)
+        cond_pose(S, t)
     return update
 
 
@@ -607,6 +681,8 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "chC": lambda S, t: STG2 + Vector((0.25 * math.cos(VANE_TH + comp_state(t)[0] / 2 + math.pi), 0.25 * math.sin(VANE_TH + comp_state(t)[0] / 2 + math.pi), CH1 + 0.05)),
     "dport": lambda S, t: STG2 + Vector((0.70 * math.cos(VANE_TH - math.radians(22)), 0.70 * math.sin(VANE_TH - math.radians(22)), CH1 + 0.10)),
     "cube": lambda S, t: S["eStay"].location + Vector((0, 0, 0.13)),
+    "gasline": lambda S, t: wpt(-0.45, 0.07, 1.25), "water": lambda S, t: wpt(TANK.x - 0.05, TANK.y - TANK_R, 1.25), "ccoil": lambda S, t: wpt(TANK.x - 0.12, TANK.y - 0.19, 0.95),
+    "bal3": lambda S, t: stack_pos(1) + Vector((-0.45, 0, 0)), "bal1": lambda S, t: stack_pos(3) + Vector((0.40, 0, 0)), "stack2": lambda S, t: stack_pos(3) + Vector((0, 0, 0.17)),
 }
 
 
