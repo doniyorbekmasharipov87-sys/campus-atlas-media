@@ -3,6 +3,7 @@
 > - **New direction: separate, colourful, dialogue-free, funny 3D animations with natural sound effects**, one universe per platform (YouTube "Bolt & Nib", Instagram "Mitten & Spike"). Shared team document: **ANIM/STUDIO.md**; register: **ANIM/REGISTER.md**.
 > - First two PILOTS (P01 YT, P02 IG). Quality ≥ 95/100 per category, 0 critical; **native 1080p, 60 fps** (no upscaling). GPU test budget max €2 (blocked until the owner opens a RunPod account — see ANIM/STUDIO.md).
 > - Producer runs (00:47/06:47/12:47/18:47): take the next TODO unit of ANIM/REGISTER.md; if none, end the run.
+> - **UPDATE 25 Dec ~10:30 (owner, live chat) — PLAN IN FORCE: hybrid Blender + GPU + Runway system for 7–19 min episodes; first-month budget €200 (log every cent in ANIM/STUDIO.md); Character Bible ANIM/CHARACTER_BIBLE.md; units A02–A07 in ANIM/REGISTER.md; music + sound may now be generated from prompts (Runway audio endpoints) for the animation series.** The 5 €/day plan below is replaced.
 > - **UPDATE 25 Dec ~09:45: plan CAE-REPLAN-BUDGET-5EUR confirmed** (ANIM/STUDIO.md): max €5/day, pilots TC-001/FB-001 12 s native 1080p60, **no publishing of new animation without the owner's approval of the MP4**.
 
 > **🟩 NEWEST — OWNER ORDER 24 Dec 2026 ~05:40 (owner, live Claude chat) — RESUMED, replaces the 22 Dec 14:43 STOP:**
