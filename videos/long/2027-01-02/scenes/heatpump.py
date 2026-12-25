@@ -286,7 +286,8 @@ def build(spp, res=RES):
     # --- air section: particles through the coil (real speed), the 1664 m^3 volume of air, solid cyan cubes
     M["airP"] = rk.material("airP", (1, 1, 1), metal=0.0, rough=0.5); nt = M["airP"].node_tree; b = nt.nodes["Principled BSDF"]
     oi = nt.nodes.new("ShaderNodeObjectInfo"); nt.links.new(oi.outputs["Color"], b.inputs["Base Color"]); nt.links.new(oi.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = 0.9
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.008); base = bpy.context.active_object; me = base.data; me.materials.append(M["airP"]); bpy.data.objects.remove(base)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=0.008); base = bpy.context.active_object; me = base.data; me.materials.append(M["airP"]); bpy.data.objects.remove(base)
+    for p in me.polygons: p.use_smooth = True
     rng = np.random.default_rng(7); S["air"] = []
     for i in range(N_AIR):
         o = link(bpy.data.objects.new("airp", me)); x0 = UX - 0.44 + 0.60 * rng.random(); z0 = 0.20 + 0.64 * rng.random(); ph = rng.random()
