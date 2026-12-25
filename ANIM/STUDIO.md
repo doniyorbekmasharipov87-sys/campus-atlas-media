@@ -33,6 +33,7 @@ Steps (each only after the previous passes QA): 1) Character Bible (ANIM/CHARACT
 | Date | Item | Provider | Cost | Result |
 |---|---|---|---|---|
 | 25.12 | CPU benchmark native 1080p | own server | €0 | 44.6 s/frame |
+| 25.12 | Runway Dev credits (owner top-up), project 9647b7e0-… "My project" | Runway | $50 (5000 credits, ≈ €46–48 + tax if any) | balance 5000 credits confirmed via Runway Dev MCP; API key created by the owner, not yet in the Claude environment |
 
 ## Owner correction 25.12 ~10:10: target format = 7–19 MINUTE professional episodes (not seconds)
 One take per second of 1080p output (no retakes): pixverse_v7 7 min $59.67 / 19 min $161.97 · kling_4 $98.70 / $267.90 · seedance2 $168 / $456. Real AI production needs ≈ 3× takes → a 7-min episode ≈ $180–500. Each clip is 10–15 s → 30–115 clips per episode that must keep the same characters. Blender on our 2-core CPU at 44.6 s/frame: 7 min × 60 fps = 25 200 frames ≈ 312 h → impossible without GPU. Instagram Reels length limit must be checked before planning long episodes there.
