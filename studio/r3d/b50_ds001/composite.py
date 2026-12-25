@@ -61,9 +61,9 @@ def overlay(t):
     if lab and t < CTA:
         f = fB(26); tw = d.textlength(lab, font=f); d.rounded_rectangle([60, 250, 60 + tw + 36, 296], radius=23, fill=INK + (200,)); d.text((78, 259), lab, font=f, fill=C1)
     if t < B[1]:                                                                   # hook
-        a = 1.0 if t < 0.02 else fade(t, 0, B[1]); panel(d, (60, 316, 900, 540), a)
-        ctext(d, 330, [("FALLING", WH), (" UP?", LI)], fB(96), a); ctext(d, 452, [("it rises before it falls", GR)], fB(44), fade(t, 1.4, B[1]))
-        tag(d, i, "apex", "above the rim!", LI, 60, -150, fade(t, 2.3, B[1]))
+        a = 1.0 if t < 0.02 else fade(t, 0, B[1]); panel(d, (60, 1030, 900, 1254), a)
+        ctext(d, 1044, [("FALLING", WH), (" UP?", LI)], fB(96), a); ctext(d, 1166, [("it rises before it falls", GR)], fB(44), fade(t, 1.4, B[1]))
+        tag(d, i, "apex", "above the rim!", LI, 230, 240, fade(t, 2.3, B[1]))
     elif t < B[2]:
         a = fade(t, B[1] + 0.1, B[2]); panel(d, (60, 316, 900, 540), a)
         ctext(d, 330, [("v = √( g·h₁ / (1 − α − β) )", WH)], fB(52), fade(t, B[1] + 0.1, B[2]))
@@ -78,14 +78,16 @@ def overlay(t):
         line(d, 470, [("free link: the far end dips", GR)], fB(40), fade(t, 15.9, 17.3))
         line(d, 470, [("on the pile it can't dip", C1)], fB(40), fade(t, 17.3, 19.0))
         line(d, 470, [("the pile pushes back: ", WH), ("R", C2)], fB(42), fade(t, 19.0, B[4]))
+        tag(d, i, "freefar", "dips", GR, -120, 140, fade(t, 16.1, 17.3))
+        tag(d, i, "pilefar", "R: pile pushes up", C2, 150, 170, fade(t, 18.3, B[4]))
         line(d, 1290, [("rod model: R = ⅙·m·a  →  α = 1/6", WH)], fB(36), fade(t, 19.6, B[4]))
     elif t < B[5]:
-        a = fade(t, B[4] + 0.1, B[5]); panel(d, (60, 316, 900, 540), a)
-        ctext(d, 330, [("R = α · λ · v²", C2)], fB(70), a)
-        ctext(d, 430, [("measured: α ≈ ", WH), ("0.12", LI)], fB(48), fade(t, 21.85, B[5]))
-        line(d, 572, [("λ = mass per metre (kg/m) · v in m/s · R in N", GR)], fB(30), fade(t, 22.4, B[5]))
-        tag(d, i, "takeoff", "pile push R", C2, 210, 210, fade(t, 21.7, 23.9))
-        tag(d, i, "apex", "extra push lifts the arch", LI, 0, -170, fade(t, 23.9, B[5]))
+        a = fade(t, B[4] + 0.1, B[5]); panel(d, (60, 450, 900, 674), a)
+        ctext(d, 464, [("R = α · λ · v²", C2)], fB(70), a)
+        ctext(d, 564, [("measured: α ≈ ", WH), ("0.12", LI)], fB(48), fade(t, 21.85, B[5]))
+        line(d, 700, [("λ = mass per metre (kg/m) · v in m/s · R in N", GR)], fB(30), fade(t, 22.4, B[5]))
+        tag(d, i, "takeoff", "pile push R", C2, -120, 230, fade(t, 21.7, 23.9))
+        tag(d, i, "apex", "extra push lifts the arch", LI, 140, -40, fade(t, 23.9, B[5]))
     elif t < CTA:
         a = fade(t, B[5] + 0.1, CTA); panel(d, (60, 316, 900, 540), a)
         ctext(d, 330, [("h₂ = α·h₁(1 − sin θ) / (1 − α − β)", WH)], fB(46), a)

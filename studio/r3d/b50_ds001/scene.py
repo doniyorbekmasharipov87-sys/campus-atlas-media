@@ -129,7 +129,7 @@ def build(res, spp):
     mlinks = Cloud("mlinks", mball, 6, CH); mrods = Cloud("mrods", rod, 2, CH)
     T_free, T_pile, R_pile, D_free = arrow(TEALM, 0.0011, 0.006), arrow(TEALM, 0.0011, 0.006), arrow(VIOM, 0.0013, 0.0045), arrow(GBM, 0.0011, 0.005)
     # arrows in the fountain shots
-    A_R, A_T, A_G1, A_G2 = arrow(VIOM, 0.0016, 0.008), arrow(TEALM, 0.0016, 0.008), arrow(GBM, 0.006, 0.03), arrow(GBM, 0.006, 0.03)
+    A_R, A_T, A_G1, A_G2 = arrow(VIOM, 0.0024, 0.012), arrow(TEALM, 0.0024, 0.012), arrow(GBM, 0.006, 0.03), arrow(GBM, 0.006, 0.03)
     # ---------------------------------------------------------------- lights
     def alight(loc, energy, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, energy, size, tgt); o.data.color = col; o.data.shape = "DISK"; return o
@@ -152,7 +152,7 @@ def build(res, spp):
         if k == 1:
             e = smooth(u); return V((lerp(0.20, 0.45, e), lerp(-1.05, -2.35, e), lerp(1.05, 0.80, e))), V((0.06, 0, lerp(0.98, 0.57, e))), 8.0, lerp(50, 42, e)
         if k == 2: return V((lerp(-0.045, 0.01, u), lerp(-0.075, -0.08, u), pt + lerp(0.17, 0.155, u))), V((0.0, 0.004, pt + 0.008)), 5.6, 42
-        if k == 3: return M4 + V((lerp(-0.03, 0.0, u), -0.58, 0.080)), M4 + V((0.0, 0, 0.056)), 11.0, 85
+        if k == 3: return M4 + V((lerp(-0.03, 0.0, u), -0.58, 0.060)), M4 + V((0.0, 0, 0.036)), 11.0, 75
         if k == 4: return V((lerp(-0.12, -0.03, u), lerp(-0.56, -0.60, u), lerp(1.38, 1.36, u))), V((0.045, 0, lerp(1.02, 1.03, u))), 4.0, 50
         if k == 5:
             e = seg(t, 28.6, 31.4); return V((lerp(0.06, 0.40, e), lerp(-0.70, -2.30, e), lerp(1.26, 0.82, e))), V((0.05, 0, lerp(1.05, 0.57, e))), lerp(4.0, 8.0, e), lerp(50, 42, e)
@@ -206,10 +206,10 @@ def build(res, spp):
             for f_ in (T_free, T_pile, R_pile, D_free): f_.hide()
         # fountain arrows: S5 pile push R (up, at the take-off) and pull T (along the chain); S6 gravity on the falling side
         if k == 4 and t > 21.6:
-            path, cum, lam = flight_path(D); tk = path[0]; j = np.searchsorted(cum, 0.03); dirc = path[j] - path[0]; dirc /= np.linalg.norm(dirc)
+            path, cum, lam = flight_path(D); tk = path[0]; j = int(np.searchsorted(cum, 0.10)); dirc = path[j + 6] - path[j - 6]; dirc /= np.linalg.norm(dirc)
             gR = seg(t, 21.6, 22.0); gT = seg(t, 22.2, 22.6)
-            A_R(V(tuple(tk + np.array([0, 0, -0.026 * gR - 0.004]))), V(tuple(tk + np.array([0, 0, -0.004])))) if gR > 0.05 else A_R.hide()
-            A_T(V(tuple(path[j] + np.array([0.0, -0.006, 0]))), V(tuple(path[j] + dirc * 0.06 * gT + np.array([0.0, -0.006, 0])))) if gT > 0.05 else A_T.hide()
+            A_R(V(tuple(tk + np.array([0.0, -0.012, 0.003]))), V(tuple(tk + np.array([0.0, -0.012, 0.003 + 0.045 * gR])))) if gR > 0.05 else A_R.hide()
+            A_T(V(tuple(path[j] + np.array([-0.010, -0.008, 0]))), V(tuple(path[j] + dirc * 0.07 * gT + np.array([-0.010, -0.008, 0])))) if gT > 0.05 else A_T.hide()
         else: A_R.hide(); A_T.hide()
         if k == 5 and t > 30.4:
             gg = seg(t, 30.4, 30.9)
