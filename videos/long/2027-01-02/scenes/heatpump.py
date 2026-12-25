@@ -1,0 +1,375 @@
+"""HOW CAN 1 kWh OF ELECTRICITY GIVE 4 kWh OF HEAT? — CAE-L-20270102-HEATPUMP — one master Blender Cycles scene (135 s, 8100 frames @ 60 fps).
+Usage:  python3 heatpump.py render <f0> <f1> <outdir> [spp]     (global frames, skips existing -> resumable)
+        python3 heatpump.py still <t1,t2,...> <outdir> [spp] [scale%]
+        python3 heatpump.py anchors <out.json> [f0 f1]
+Units: 1 BU = 1 m.  Generic own-design air-to-water heat pump (no brand): outdoor unit 0.95 x 0.36 x 0.80 m with fan, finned
+evaporator coil and compressor compartment; two insulated refrigerant lines through the house wall; indoor glass hot-water tank
+with the condenser coil inside (simplified split layout, labelled).  Numbers: cycle.py (CoolProp R290, COP 4.05).
+Energy is shown as cubes: 1 cube = 1 kWh (emerald = electricity, cyan = heat taken from outside air, violet = heat delivered).
+Style (owner 23.12): matte / semi-matte natural materials (roughness 0.45-0.70), soft medium light, no neon, no glare, no orange.
+Render setting (= 30.12 WING): 960x540 internal, 6 spp + OpenImageDenoise, AgX, light tree off; lanczos upscale in composite.py.
+Built 25 Dec 06:13 run: hook (0-11.64 s) + heater (11.64-24.42 s) = part 1.  Later runs add air / evap / compress / condense / valve /
+limit / close sections INSIDE this file; objects of later sections must stay hidden before their start (part 1 frames stay valid).
+Never change lights, world, materials of existing objects or the camera before 24.42 s."""
+import sys, os, math, json, time
+import numpy as np
+import bpy, bmesh
+from mathutils import Vector
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.path.insert(0, "/home/claude/campus-atlas-media/studio/r3d")
+sys.path.insert(0, "/home/claude/campus-atlas-media/videos/long/2026-12-24/scenes")
+import realkit as rk
+from shaft import smooth, lerp, vlerp, seg, link, mesh_obj, cyl, arrow, set_vis, emissive, CYAN, VIOLET, EMERALD
+
+FPS, NF, DUR = 60, 8100, 135.0
+RES = (960, 540)
+W = json.load(open(os.path.join(HERE, "..", "voice", "w.json")))
+
+
+def WT(sec, tok, n=1):
+    k = 0
+    for w in W["words"]:
+        if w["sec"] == sec and w["text"].lower().strip(".,;:?!") == tok.lower():
+            k += 1
+            if k == n: return w["start"]
+    raise KeyError((sec, tok))
+
+
+# ---------------------------------------------------------------- key times (Edge word timings, voice/w.json)
+ST = W["starts"]
+T_ONE, T_IN, T_FOUR, T_IS = WT("hook", "one"), WT("hook", "in"), WT("hook", "four"), WT("hook", "is")
+T_HEATER = ST["heater"]                      # 11.64
+T_TURNS, T_EXACT, T_ENERGY, T_SO, T_THREE = WT("heater", "turns"), WT("heater", "exactly"), WT("heater", "energy"), WT("heater", "so"), WT("heater", "three")
+T_AIR = ST["air"]                            # 24.42 (part 2 builds from here)
+T_EVAP, T_COMP, T_COND, T_VALVE, T_LIMIT, T_CLOSE, T_CTA = ST["evap"], ST["compress"], ST["condense"], ST["valve"], ST["limit"], ST["close"], ST["cta"]
+T_CARD = T_CTA - 0.2                         # end card (composite END_T)
+
+# ---------------------------------------------------------------- layout (m)
+UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
+UWX, UWY, UWZ = 0.95, 0.36, 0.80             # casing size
+FAN = Vector((UX - 0.14, -UWY / 2, UZ0 + 0.40)); FAN_R = 0.245
+FAN_RPS = 2.0                                # shown fan speed (real ~10 rev/s -> shown slowed x1/5, labelled)
+COMP = Vector((UX + 0.335, 0.03, UZ0 + 0.05))  # compressor shell base (right compartment)
+TANK = Vector((1.22, 0.0, 0.0)); TANK_R, TANK_Z0, TANK_Z1 = 0.30, 0.10, 1.40
+PBOX = Vector((-0.70, -0.55, 0.0))           # power isolator on a post (electricity in)
+HEAT = Vector((2.85, -0.35, 0.0))            # electric panel heater (heater section)
+CUBE = 0.16                                  # 1 kWh energy cube edge
+
+
+# ---------------------------------------------------------------- materials
+def mats():
+    M = {}
+    M["case"] = rk.material("case", (0.60, 0.61, 0.60), metal=0.0, rough=0.50)            # painted steel casing (light warm grey)
+    M["alu"] = rk.material("alu", (0.80, 0.81, 0.82), metal=1.0, rough=0.45)              # aluminium fins
+    M["titan"] = rk.material("titan", (0.42, 0.43, 0.45), metal=1.0, rough=0.50)          # titanium-grey tubes / compressor
+    M["steel"] = rk.material("steel", (0.62, 0.63, 0.65), metal=1.0, rough=0.48)
+    M["graph"] = rk.material("graph", (0.045, 0.047, 0.052), metal=0.0, rough=0.62)        # graphite plastic / insulation
+    M["grille"] = rk.material("grille", (0.10, 0.105, 0.11), metal=0.6, rough=0.55)
+    M["floor"] = rk.material("floor", (0.032, 0.034, 0.038), metal=0.0, rough=0.55)        # matte graphite studio floor
+    M["plaster"] = rk.material("plaster", (0.20, 0.20, 0.195), metal=0.0, rough=0.70)      # house wall (cut)
+    M["paint"] = rk.material("paint", (0.74, 0.75, 0.74), metal=0.0, rough=0.48)           # heater enamel
+    M["water"] = rk.material("water", (0.86, 0.92, 0.97), metal=0.0, rough=0.04, trans=1.0, ior=1.33)   # glass tank + water (physics exception)
+    M["disp"] = emissive("dispE", (0.0, 0.55, 0.30), 0.5)
+    M["cyanE"] = emissive("cyE", CYAN, 0.9); M["violetE"] = emissive("viE", (0.55, 0.25, 1.0), 0.9); M["emE"] = emissive("emE", EMERALD, 0.9)
+    # energy cubes: satin coloured glass-like solid with a soft inner glow (low emission)
+    for k, col in (("cE", EMERALD), ("cV", (0.50, 0.22, 0.95)), ("cC", CYAN)):
+        m = rk.material(k, col, metal=0.0, rough=0.35); b = m.node_tree.nodes["Principled BSDF"]
+        b.inputs["Emission Color"].default_value = (*col, 1); b.inputs["Emission Strength"].default_value = 0.8; M[k] = m
+    m = rk.material("cGhost", CYAN, metal=0.0, rough=0.35); b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = (*CYAN, 1); b.inputs["Emission Strength"].default_value = 0.6; b.inputs["Alpha"].default_value = 0.28; M["cGhost"] = m
+    return M
+
+
+# ---------------------------------------------------------------- geometry helpers
+def bx(sx, sy, sz, loc, m, bevel=0.006, parent=None):
+    bpy.ops.mesh.primitive_cube_add(location=loc); o = bpy.context.active_object; o.scale = (sx / 2, sy / 2, sz / 2)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); o.data.materials.append(m)
+    if bevel: b = o.modifiers.new("b", "BEVEL"); b.width = bevel; b.segments = 2
+    if parent: o.parent = parent
+    return o
+
+
+def boxes(name, items, m):
+    """Many boxes in ONE mesh (fins etc.): items = [(cx, cy, cz, sx, sy, sz)]."""
+    bm = bmesh.new()
+    for cx, cy, cz, sx, sy, sz in items:
+        r = bmesh.ops.create_cube(bm, size=1.0)
+        for v in r["verts"]: v.co = Vector((cx + v.co.x * sx, cy + v.co.y * sy, cz + v.co.z * sz))
+    return mesh_obj(name, bm, m, False)
+
+
+def fillet_path(P, r=0.08, n=8):
+    """Polyline with rounded corners -> dense (N,3) array (pipes, cable, cube paths)."""
+    P = [np.array(p, float) for p in P]; out = [P[0]]
+    for i in range(1, len(P) - 1):
+        a, b, c = P[i - 1], P[i], P[i + 1]; d1 = (b - a) / np.linalg.norm(b - a); d2 = (c - b) / np.linalg.norm(c - b)
+        rr = min(r, np.linalg.norm(b - a) / 2, np.linalg.norm(c - b) / 2); p0, p1 = b - d1 * rr, b + d2 * rr
+        for u in np.linspace(0, 1, n): out.append((1 - u) ** 2 * p0 + 2 * u * (1 - u) * b + u * u * p1)
+    out.append(P[-1]); Q = [out[0]]
+    for q in out[1:]:                       # resample every 1 cm
+        L = np.linalg.norm(q - Q[-1]); k = max(1, int(L / 0.01))
+        for j in range(1, k + 1): Q.append(Q[-1] + (q - Q[-1]) * (1.0 / (k - j + 1)))
+    return np.array(Q)
+
+
+def path_at(Q, u):
+    """Point at fraction u (0..1) of the arc length of path Q."""
+    d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); s = max(0.0, min(1.0, u)) * d[-1]
+    i = min(len(d) - 2, int(np.searchsorted(d, s) - 1)); i = max(0, i); w = (s - d[i]) / max(1e-9, d[i + 1] - d[i]); return Vector(Q[i] * (1 - w) + Q[i + 1] * w)
+
+
+def tube(name, Q, r, m, res=10):
+    cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = r; cu.bevel_resolution = 3; cu.use_fill_caps = True
+    sp = cu.splines.new("POLY"); sp.points.add(len(Q) - 1)
+    p = np.ones((len(Q), 4)); p[:, :3] = Q; sp.points.foreach_set("co", p.ravel().astype(np.float32))
+    o = link(bpy.data.objects.new(name, cu)); cu.materials.append(m); return o
+
+
+def torus(R, r, loc, m, rot=(0, 0, 0), seg_=64):
+    bpy.ops.mesh.primitive_torus_add(major_radius=R, minor_radius=r, major_segments=seg_, minor_segments=10, location=loc, rotation=rot)
+    o = bpy.context.active_object; o.data.materials.append(m)
+    for p in o.data.polygons: p.use_smooth = True
+    return o
+
+
+def blade(m, parent):
+    """One fan blade: swept, pitched plate built from a bmesh grid (r 0.05 -> 0.235 m)."""
+    bm = bmesh.new(); nr, nc = 10, 6; V = []
+    for i in range(nr):
+        rr = lerp(0.05, 0.235, i / (nr - 1)); ch = lerp(0.07, 0.13, i / (nr - 1)); sweep = 0.35 * (i / (nr - 1)) ** 1.5; pitch = math.radians(lerp(38, 22, i / (nr - 1)))
+        row = []
+        for j in range(nc):
+            c = (j / (nc - 1) - 0.5) * ch; a = sweep + c / rr
+            x, z = rr * math.cos(a), rr * math.sin(a); y = -c * math.tan(pitch) * 0.8 + 0.01 * math.sin(math.pi * j / (nc - 1))
+            row.append(bm.verts.new((x, y, z)))
+        V.append(row)
+    for i in range(nr - 1):
+        for j in range(nc - 1): bm.faces.new((V[i][j], V[i][j + 1], V[i + 1][j + 1], V[i + 1][j]))
+    o = mesh_obj("blade", bm, m, True); sol = o.modifiers.new("s", "SOLIDIFY"); sol.thickness = 0.006; o.parent = parent; return o
+
+
+# ---------------------------------------------------------------- build
+def build(spp, res=RES):
+    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; M = mats()
+    sc.world.node_tree.nodes["Background"].inputs[0].default_value = (0.010, 0.011, 0.013, 1)
+    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+    sc.cycles.seed = 0
+    bpy.ops.mesh.primitive_plane_add(size=400); fl = bpy.context.active_object; fl.data.materials.append(M["floor"])
+    S = {"M": M}
+    # --- house wall (cut model): outside x < 0, inside x > 0
+    S["wall"] = bx(0.24, 1.9, 1.55, (0.0, 0.15, 0.775), M["plaster"], 0.01)
+    # --- outdoor unit: casing panels (front panel with fan opening), feet, grille, fan, finned coil, compressor
+    x0, x1, z0, z1, yf, yb = UX - UWX / 2, UX + UWX / 2, UZ0, UZ0 + UWZ, -UWY / 2, UWY / 2
+    unit = []
+    unit.append(bx(UWX, UWY, 0.02, (UX, 0, z1 - 0.01), M["case"]))                                   # top
+    unit.append(bx(UWX, UWY, 0.02, (UX, 0, z0 + 0.01), M["case"]))                                   # bottom
+    unit.append(bx(0.02, UWY, UWZ, (x0 + 0.01, 0, (z0 + z1) / 2), M["case"]))                        # left side
+    S["rside"] = bx(0.02, UWY, UWZ, (x1 - 0.01, 0, (z0 + z1) / 2), M["case"]); unit.append(S["rside"])   # right side (service side)
+    fp = bx(0.675, 0.02, UWZ, (x0 + 0.3375, yf + 0.01, (z0 + z1) / 2), M["case"], 0.004)               # front panel, fan side
+    cut = cyl(FAN_R + 0.025, 0.2, (FAN.x, yf, FAN.z), M["case"], v=96, rot=(math.pi / 2, 0, 0)); cut.hide_render = True; cut.hide_viewport = True
+    bo = fp.modifiers.new("hole", "BOOLEAN"); bo.object = cut; bo.operation = "DIFFERENCE"; unit.append(fp)
+    S["rfront"] = bx(UWX - 0.675, 0.02, UWZ, (x1 - (UWX - 0.675) / 2, yf + 0.01, (z0 + z1) / 2), M["case"], 0.004); unit.append(S["rfront"])  # service panel
+    for i in range(7):                                                                                # louvre lines on the service panel
+        unit.append(bx(0.20, 0.006, 0.010, (x1 - 0.1375, yf - 0.002, z0 + 0.42 + 0.035 * i), M["grille"], 0))
+    S["badge"] = bx(0.16, 0.004, 0.035, (x1 - 0.1375, yf - 0.003, z0 + 0.70), M["graph"], 0.002)
+    for sx in (-1, 1):
+        unit.append(bx(0.06, UWY + 0.08, 0.10, (UX + sx * 0.33, 0, 0.05), M["graph"], 0.008))           # feet rails
+    rim = torus(FAN_R + 0.025, 0.012, (FAN.x, yf - 0.004, FAN.z), M["grille"], rot=(math.pi / 2, 0, 0)); unit.append(rim)
+    for R in (0.06, 0.12, 0.18, 0.24):
+        unit.append(torus(R, 0.0035, (FAN.x, yf - 0.03, FAN.z), M["grille"], rot=(math.pi / 2, 0, 0)))
+    for k in range(4):
+        a = math.radians(45 + 90 * k); s_ = cyl(0.004, 2 * (FAN_R + 0.02), (FAN.x, yf - 0.03, FAN.z), M["grille"], v=8, rot=(0, a, 0)); s_.rotation_euler = (math.pi / 2, 0, 0)
+        s_.rotation_mode = "XYZ"; s_.rotation_euler = (0, a, 0); s_.rotation_euler.x = 0
+        # cylinder along z rotated about y by a -> lies in the x-z plane (front grille plane)
+        unit.append(s_)
+    hub = link(bpy.data.objects.new("fanhub", None)); hub.location = (FAN.x, yf + 0.07, FAN.z); S["fan"] = hub
+    hc = cyl(0.05, 0.06, (0, 0, 0), M["graph"], v=32, rot=(math.pi / 2, 0, 0)); hc.parent = hub
+    for k in range(3):
+        e = link(bpy.data.objects.new("bl", None)); e.parent = hub; e.rotation_euler = (0, math.radians(120 * k), 0); blade(M["graph"], e)
+    motor = cyl(0.06, 0.07, (FAN.x, yf + 0.15, FAN.z), M["titan"], v=32, rot=(math.pi / 2, 0, 0)); unit.append(motor)
+    # evaporator coil (back + left side), fins every 9 mm (drawn), 8 tube rows with U-bends
+    fins = [(UX - 0.455 + 0.009 * i, yb - 0.035, (z0 + z1) / 2, 0.0012, 0.045, UWZ - 0.08) for i in range(int(0.62 / 0.009))]
+    S["fins"] = boxes("fins", fins, M["alu"]); unit.append(S["fins"])
+    S["coilz"] = [z0 + 0.10 + 0.085 * k for k in range(8)]
+    for zz in S["coilz"]:
+        unit.append(cyl(0.0048, 0.64, (UX - 0.455 + 0.31, yb - 0.035, zz), M["titan"], v=12, rot=(0, math.pi / 2, 0)))
+    for k in range(0, 8, 2):                                  # U-bends (alternate ends)
+        for xe, kk in ((UX - 0.47, k), (UX + 0.175, k + 1)):
+            if kk + 1 > 7: continue
+            zc = (S["coilz"][kk] + S["coilz"][kk + 1]) / 2; torus(0.0425, 0.0048, (xe, yb - 0.035, zc), M["titan"], rot=(math.pi / 2, 0, 0), seg_=24)
+    backg = boxes("backgrille", [(UX - 0.14, yb + 0.004, z0 + 0.06 + 0.07 * i, 0.66, 0.004, 0.004) for i in range(11)], M["grille"]); unit.append(backg)
+    # compressor (rotary type: shell + accumulator) in the service compartment, hidden behind the service panel in part 1
+    S["comp"] = [cyl(0.075, 0.27, (COMP.x, COMP.y, COMP.z + 0.135), M["titan"], v=48)]
+    S["comp"].append(cyl(0.035, 0.18, (COMP.x + 0.095, COMP.y - 0.02, COMP.z + 0.17), M["steel"], v=32))
+    S["unit"] = unit
+    # --- refrigerant lines (insulated, graphite) outdoor unit -> wall -> tank
+    gas = fillet_path([(x1 + 0.0, 0.07, 0.36), (-0.45, 0.07, 0.36), (-0.45, 0.07, 1.15), (TANK.x - TANK_R - 0.02, 0.07, 1.15)], 0.10)
+    liq = fillet_path([(x1 + 0.0, -0.06, 0.26), (TANK.x - TANK_R - 0.02, -0.06, 0.26)], 0.10)
+    S["gasQ"], S["liqQ"] = gas, liq
+    S["gas"] = tube("gasline", gas, 0.024, M["graph"]); S["liq"] = tube("liqline", liq, 0.018, M["graph"])
+    for x in (-0.13, 0.13):                                    # wall sleeves
+        for zz, r in ((1.15, 0.032), (0.26, 0.026)): torus(r, 0.006, (x, 0.07 if zz > 1 else -0.06, zz), M["steel"], rot=(0, math.pi / 2, 0), seg_=32)
+    # --- indoor glass tank with the condenser coil inside
+    S["tank"] = [cyl(TANK_R, TANK_Z1 - TANK_Z0, (TANK.x, TANK.y, (TANK_Z0 + TANK_Z1) / 2), M["water"], v=96)]
+    S["tank"] += [cyl(TANK_R + 0.012, 0.05, (TANK.x, TANK.y, TANK_Z0 - 0.025), M["steel"], v=96), cyl(TANK_R + 0.012, 0.05, (TANK.x, TANK.y, TANK_Z1 + 0.025), M["steel"], v=96)]
+    S["tank"].append(cyl(TANK_R - 0.02, 0.06, (TANK.x, TANK.y, 0.03), M["graph"], v=64))
+    th = np.linspace(0, 7 * 2 * math.pi, 700); hz = np.linspace(1.12, 0.30, 700)
+    helix = np.stack([TANK.x + 0.19 * np.cos(th + math.pi), TANK.y + 0.19 * np.sin(th + math.pi), hz], 1)
+    S["coilQ"] = helix; S["coil"] = tube("condcoil", helix, 0.011, M["titan"])
+    tube("stub_g", fillet_path([(TANK.x - TANK_R - 0.03, 0.07, 1.15), (TANK.x - 0.19, 0.07, 1.15), (helix[0][0], helix[0][1], 1.12)], 0.04), 0.011, M["titan"])
+    tube("stub_l", fillet_path([(helix[-1][0], helix[-1][1], 0.30), (TANK.x - 0.19, -0.06, 0.26), (TANK.x - TANK_R - 0.03, -0.06, 0.26)], 0.04), 0.011, M["titan"])
+    # --- power isolator on a post + cable to the unit (electricity in)
+    S["pbox"] = [bx(0.05, 0.05, 1.0, (PBOX.x, PBOX.y, 0.5), M["graph"], 0.004), bx(0.17, 0.10, 0.24, (PBOX.x, PBOX.y, 1.05), M["case"], 0.008),
+                 bx(0.09, 0.004, 0.035, (PBOX.x, PBOX.y - 0.052, 1.09), M["disp"], 0.0), bx(0.03, 0.03, 0.06, (PBOX.x, PBOX.y - 0.06, 1.0), M["graph"], 0.004)]
+    cab = fillet_path([(PBOX.x - 0.085, PBOX.y, 1.00), (PBOX.x - 0.22, PBOX.y, 1.00), (PBOX.x - 0.22, -0.10, 0.60), (x1 + 0.0, -0.10, 0.60)], 0.12)
+    S["cabQ"] = cab; S["cab"] = tube("cable", cab, 0.009, M["graph"])
+    # --- electric panel heater (heater section) on feet, cable to a floor socket
+    hx, hy = HEAT.x, HEAT.y; S["heater"] = []
+    for i in range(8):
+        S["heater"].append(bx(0.065, 0.11, 0.52, (hx - 0.26 + 0.0743 * i, hy, 0.38), M["paint"], 0.025))
+    S["heater"] += [bx(0.58, 0.05, 0.04, (hx, hy, 0.66), M["paint"], 0.01), bx(0.58, 0.05, 0.04, (hx, hy, 0.13), M["paint"], 0.01)]
+    for sx in (-1, 1): S["heater"].append(bx(0.05, 0.26, 0.04, (hx + sx * 0.22, hy, 0.03), M["graph"], 0.008)); S["heater"].append(bx(0.03, 0.03, 0.10, (hx + sx * 0.22, hy, 0.09), M["graph"], 0.004))
+    S["heater"].append(bx(0.09, 0.012, 0.05, (hx + 0.20, hy - 0.06, 0.58), M["graph"], 0.004))          # thermostat knob plate
+    S["heater"].append(cyl(0.018, 0.02, (hx + 0.20, hy - 0.075, 0.58), M["steel"], v=24, rot=(math.pi / 2, 0, 0)))
+    hcab = fillet_path([(hx + 0.29, hy, 0.20), (hx + 0.45, hy, 0.20), (hx + 0.45, hy, 0.012), (hx + 0.85, hy + 0.55, 0.012), (hx + 0.85, hy + 0.55, 0.05)], 0.08)
+    S["hcabQ"] = hcab; S["heater"].append(tube("hcable", hcab, 0.007, M["graph"])); S["heater"].append(bx(0.10, 0.07, 0.06, (hx + 0.85, hy + 0.55, 0.06), M["case"], 0.008))
+    # --- energy cubes (1 cube = 1 kWh)
+    S["eIn"] = bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cE"], 0.012)           # electricity cube (heat pump)
+    S["eStay"] = bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cE"], 0.012)         # parked "1 kWh in" marker above the isolator
+    S["vOut"] = [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cV"], 0.012) for _ in range(4)]
+    S["hE"] = bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cE"], 0.012); S["hV"] = bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cV"], 0.012)
+    S["ghost"] = [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cGhost"], 0.012) for _ in range(3)]
+    # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
+    def L(loc, e, size, tgt, col=(1, 1, 1)):
+        o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
+    L((-5.0, -6.5, 6.0), 800, 5, (0, 0, 0.6))
+    L((6.5, -4.5, 4.0), 380, 6, (0.5, 0, 0.6), (0.95, 0.97, 1.0))
+    L((1.5, 7.5, 5.0), 500, 7, (0, 0, 0.8), (0.92, 0.95, 1.0))
+    L((-3.5, 5.5, 3.0), 280, 5, (UX, 0, 0.5))
+    cam = rk.camera(sc, (0, -6, 2), (0, 0, 0.7), 40); cam.data.dof.use_dof = True; cam.data.clip_end = 600; cam.data.dof.aperture_fstop = 8
+    return sc, cam, S
+
+
+# ---------------------------------------------------------------- camera (each shot labelled in composite.py)
+def orb(c, r, az, z): a = math.radians(az); return (c[0] + r * math.cos(a), c[1] + r * math.sin(a), z)
+
+
+def lshift(loc, tgt, k):
+    """Move the target k metres to the camera's right, so the subject sits left of the formula panel (x < 1270 px)."""
+    f = Vector(tgt) - Vector(loc); r = Vector((f.y, -f.x, 0)).normalized(); return tuple(Vector(tgt) + r * k)
+
+
+T_S2, T_S3, T_S4 = 1.60, 5.90, 8.40
+T_H2, T_H3, T_H4 = T_EXACT + 0.62, T_SO - 0.10, 22.00
+SHOTS = [  # (t0, label) — the composite reads this list
+    (0.0, "MACRO VIEW · OUTDOOR FAN"), (T_S2, "3/4 VIEW · THE WHOLE MACHINE"), (T_S3, "FRONT VIEW · LOW"), (T_S4, "360° ORBIT"),
+    (T_HEATER, "3/4 VIEW · ELECTRIC HEATER"), (T_H2, "MACRO VIEW · ONE IN, ONE OUT"), (T_H3, "WIDE 3/4 VIEW · THE MISSING THREE"), (T_H4, "REAR 3/4 VIEW · OUTDOOR COIL")]
+SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
+
+
+def camera_at(t):
+    """-> location, target, lens, f-stop.  Cuts at SHOTS times, continuous moves inside every shot (no frozen picture)."""
+    if t < T_S2:
+        u = seg(t, -0.3, T_S2 + 0.3); return vlerp((FAN.x - 0.55, -1.30, 0.86), (FAN.x - 0.20, -1.12, 0.70), u), vlerp((FAN.x + 0.05, FAN.y, FAN.z + 0.02), (FAN.x + 0.12, FAN.y, FAN.z), u), 40, 4.5
+    if t < T_S3:
+        u = (t - T_S2) / (T_S3 - T_S2); L_ = orb(SYS, lerp(5.6, 5.1, u), lerp(-122, -108, u), lerp(2.3, 2.05, u)); return L_, lshift(L_, (SYS[0] + 0.1, 0, 1.00), 0.85), 30, 11
+    if t < T_S4:
+        u = (t - T_S3) / (T_S4 - T_S3); L_ = (lerp(-0.9, -0.5, u), lerp(-5.9, -5.6, u), lerp(0.45, 0.55, u)); return L_, lshift(L_, (lerp(-0.5, -0.3, u), 0, 0.98), 1.05), 30, 10
+    if t < T_HEATER:   # title shot: subject centred, formula panel hidden
+        u = (t - T_S4) / (T_HEATER - T_S4); return orb(SYS, lerp(5.5, 5.1, u), lerp(-100, -100 + 75, smooth(u) * 0.6 + u * 0.4), lerp(1.7, 2.5, u)), (SYS[0], 0, 0.80), 32, 12
+    if t < T_H2:
+        u = (t - T_HEATER) / (T_H2 - T_HEATER); c = (HEAT.x + 0.15, HEAT.y); L_ = orb(c, lerp(3.2, 2.6, u), lerp(-128, -112, u), lerp(1.25, 1.05, u)); return L_, lshift(L_, (HEAT.x + 0.2, HEAT.y, 0.50), 0.55), 36, 8
+    if t < T_H3:
+        u = (t - T_H2) / (T_H3 - T_H2); L_ = (HEAT.x + lerp(-0.45, -0.25, u), HEAT.y - lerp(1.55, 1.40, u), lerp(1.05, 1.00, u)); return L_, lshift(L_, (HEAT.x - 0.02, HEAT.y, lerp(0.70, 0.76, u)), 0.25), 36, 6
+    if t < T_H4:
+        u = (t - T_H3) / (T_H4 - T_H3); L_ = orb(SYS, lerp(6.1, 5.2, smooth(u)), lerp(-112, -128, u), lerp(2.4, 2.0, u)); return L_, lshift(L_, (lerp(-0.2, -0.9, smooth(u)), 0, lerp(1.0, 0.85, u)), 1.0), 30, 11
+    # 22.0 -> 24.42 (into part 2): orbit to the back of the outdoor unit; part 2 starts a new shot at T_AIR
+    u = (t - T_H4) / (T_AIR + 2.0 - T_H4); c = (UX, 0.0); L_ = orb(c, lerp(3.3, 2.7, u), lerp(-150, -205, smooth(u)), lerp(1.55, 1.30, u)); return L_, lshift(L_, (UX, 0.05, 0.50), 0.55), 34, 9
+
+
+# ---------------------------------------------------------------- energy-cube choreography
+def cube_place(o, p, s=1.0, spin=0.0):
+    o.location = p; o.scale = (s, s, s); o.rotation_euler = (0, 0, spin); o.hide_render = s <= 1e-3
+
+
+def stack_pos(k): return Vector((TANK.x, TANK.y, TANK_Z1 + 0.10 + CUBE / 2 + k * (CUBE + 0.025)))
+
+
+def make_update(sc, cam, S):
+    def update(t):
+        f = int(round(t * FPS)); sc.frame_set(0)
+        L_, T_, lens, fst = camera_at(t); cam.location = L_; rk.look_at(cam, T_); cam.data.lens = lens; cam.data.dof.aperture_fstop = fst
+        cam.data.dof.focus_distance = (Vector(T_) - Vector(L_)).length
+        set_vis(S["heater"], T_HEATER <= t < T_H3)
+        S["fan"].rotation_euler = (0, 2 * math.pi * FAN_RPS * t, 0)
+        # hook: one electricity cube rides the cable into the unit (T_ONE+1.3 .. T_IN+0.4), a copy stays above the isolator
+        a0, a1 = T_ONE + 1.30, T_IN + 0.40
+        if t < a0: cube_place(S["eIn"], path_at(S["cabQ"], 0) + Vector((0, 0, 0.0)), seg(t, T_ONE + 0.6, a0))
+        elif t < a1: u = seg(t, a0, a1); cube_place(S["eIn"], path_at(S["cabQ"], u) + Vector((0, 0, 0.0)), 1.0 - 0.9 * seg(t, a1 - 0.25, a1), u * 2.0)
+        else: cube_place(S["eIn"], Vector((0, 0, 0)), 0.0)
+        cube_place(S["eStay"], Vector((PBOX.x, PBOX.y, 1.32)), seg(t, a1 - 0.1, a1 + 0.35) if t < T_HEATER else (1.0 if t >= T_H3 else 0.0), 0.25 * t)
+        # four heat cubes rise out of the tank top, one per word beat, and stack (stay for the hook and from T_H3)
+        for k, o in enumerate(S["vOut"]):
+            s0 = T_FOUR + 0.05 + 0.30 * k
+            if t < T_HEATER:
+                u = seg(t, s0, s0 + 0.55); p = Vector((TANK.x, TANK.y, TANK_Z1 - 0.15)).lerp(stack_pos(k), u); cube_place(o, p, min(1.0, u * 3.0))
+            else: cube_place(o, stack_pos(k), 1.0 if t >= T_H3 else 0.0)
+        # heater: one electricity cube along the cable on "turns", one heat cube rises out of the heater on "exactly one"
+        b0, b1 = T_TURNS - 0.20, T_TURNS + 1.20
+        if T_HEATER <= t < T_H3 + 0.1:
+            if t < b0: cube_place(S["hE"], path_at(S["hcabQ"], 1.0) + Vector((0, 0, 0.10)), seg(t, T_HEATER + 0.3, b0))
+            elif t < b1: u = seg(t, b0, b1); cube_place(S["hE"], path_at(S["hcabQ"], 1.0 - u) + Vector((0, 0, 0.10)), 1.0 - 0.95 * seg(t, b1 - 0.3, b1))
+            else: cube_place(S["hE"], Vector((0, 0, 0)), 0.0)
+            c0 = T_EXACT - 0.25; u = seg(t, c0, c0 + 0.9); cube_place(S["hV"], Vector((HEAT.x, HEAT.y, 0.55 + 0.42 * u)), min(1.0, u * 3.0), 0.3 * max(0, t - c0))
+        else:
+            cube_place(S["hE"], Vector((0, 0, 0)), 0.0); cube_place(S["hV"], Vector((0, 0, 0)), 0.0)
+        # the missing three: ghost cubes appear behind the outdoor coil on "three" (stay into part 2: they enter the coil there)
+        for k, o in enumerate(S["ghost"]):
+            g0 = T_THREE + 0.1 + 0.2 * k; bob = 0.02 * math.sin(2 * math.pi * 0.5 * t + k)
+            cube_place(o, Vector((UX - 0.30 + 0.30 * k, UWY / 2 + 0.55, 0.62 + bob)), seg(t, g0, g0 + 0.4) if t < T_AIR else 1.0, 0.2 * t + k)
+    return update
+
+
+def wpt(x, y, z): return Vector((x, y, z))
+
+
+ANCHORS = {   # name -> function(S, t): world points for overlay labels
+    "fan": lambda S, t: wpt(FAN.x, FAN.y, FAN.z + FAN_R + 0.05),
+    "eIn": lambda S, t: S["eIn"].location + Vector((0, 0, 0.14)), "eStay": lambda S, t: wpt(PBOX.x, PBOX.y, 1.50),
+    "stack": lambda S, t: stack_pos(3) + Vector((0, 0, 0.16)), "tank": lambda S, t: wpt(TANK.x, TANK.y - TANK_R, 0.75),
+    "unit": lambda S, t: wpt(UX, 0, UZ0 + UWZ + 0.12), "outside": lambda S, t: wpt(-0.9, -0.9, 0.04), "inside": lambda S, t: wpt(0.9, -0.9, 0.04),
+    "heater": lambda S, t: wpt(HEAT.x, HEAT.y, 0.75), "hE": lambda S, t: S["hE"].location + Vector((0, 0, 0.13)), "hV": lambda S, t: S["hV"].location + Vector((0, 0, 0.13)),
+    "ghost": lambda S, t: wpt(UX, UWY / 2 + 0.55, 0.85), "coil": lambda S, t: wpt(UX - 0.14, UWY / 2, UZ0 + UWZ + 0.05),
+}
+
+
+if __name__ == "__main__":
+    mode = sys.argv[1]
+    if mode == "anchors":
+        from bpy_extras.object_utils import world_to_camera_view
+        sc, cam, S = build(1); update = make_update(sc, cam, S); out = {}
+        f0 = int(sys.argv[3]) if len(sys.argv) > 3 else 0; f1 = int(sys.argv[4]) if len(sys.argv) > 4 else NF - 1
+        old = json.load(open(sys.argv[2])) if os.path.exists(sys.argv[2]) else {}
+        for f in range(f0, f1 + 1):
+            t = f / FPS; update(t); bpy.context.view_layer.update(); row = {}
+            for k, fn in ANCHORS.items():
+                p = world_to_camera_view(sc, cam, fn(S, t)); row[k] = (round(p.x, 4), round(1 - p.y, 4), round(p.z, 2))
+            old[str(f)] = row
+        json.dump(old, open(sys.argv[2], "w")); print("anchors", f0, f1); sys.exit()
+    ia = 3 if mode == "still" else 4
+    spp = int(sys.argv[ia + 1]) if len(sys.argv) > ia + 1 else 6
+    sc, cam, S = build(spp); update = make_update(sc, cam, S)
+    outd = sys.argv[ia]; os.makedirs(outd, exist_ok=True)
+    if mode == "still":
+        if len(sys.argv) > ia + 2: sc.render.resolution_percentage = int(sys.argv[ia + 2])
+        for tt in sys.argv[2].split(","):
+            t0 = time.time(); f = round(float(tt) * FPS); update(f / FPS); sc.render.filepath = f"{outd}/f_{f:04d}.jpg"; bpy.ops.render.render(write_still=True)
+            print("still", tt, round(time.time() - t0, 1), "s", flush=True)
+    else:
+        for f in range(int(sys.argv[2]), int(sys.argv[3]) + 1):
+            p = f"{outd}/f_{f:04d}.jpg"
+            if os.path.exists(p): continue
+            t0 = time.time(); update(f / FPS); sc.render.filepath = p; bpy.ops.render.render(write_still=True)
+            print("frame", f, round(time.time() - t0, 2), flush=True)
