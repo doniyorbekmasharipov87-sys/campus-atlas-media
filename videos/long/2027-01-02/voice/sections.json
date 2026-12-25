@@ -1,0 +1,1287 @@
+[
+ {
+  "name": "hook",
+  "dur": 8.64,
+  "words": [
+   {
+    "text": "One",
+    "start": 0.1,
+    "end": 0.467666
+   },
+   {
+    "text": "kilowatt-hour",
+    "start": 0.482333,
+    "end": 1.305874
+   },
+   {
+    "text": "of",
+    "start": 1.320583,
+    "end": 1.4235410000000002
+   },
+   {
+    "text": "electricity",
+    "start": 1.43825,
+    "end": 2.144125
+   },
+   {
+    "text": "goes",
+    "start": 2.158833,
+    "end": 2.482374
+   },
+   {
+    "text": "in.",
+    "start": 2.497041,
+    "end": 2.732332
+   },
+   {
+    "text": "Four",
+    "start": 3.167666,
+    "end": 3.476499
+   },
+   {
+    "text": "kilowatt-hours",
+    "start": 3.491166,
+    "end": 4.314707
+   },
+   {
+    "text": "of",
+    "start": 4.329416,
+    "end": 4.4176660000000005
+   },
+   {
+    "text": "heat",
+    "start": 4.432333,
+    "end": 4.667624
+   },
+   {
+    "text": "come",
+    "start": 4.682333,
+    "end": 4.888208
+   },
+   {
+    "text": "out.",
+    "start": 4.902958,
+    "end": 5.197083
+   },
+   {
+    "text": "Is",
+    "start": 5.623541,
+    "end": 5.8588320000000005
+   },
+   {
+    "text": "this",
+    "start": 5.873541,
+    "end": 6.079416
+   },
+   {
+    "text": "machine",
+    "start": 6.094125,
+    "end": 6.491166
+   },
+   {
+    "text": "breaking",
+    "start": 6.505875,
+    "end": 6.932333
+   },
+   {
+    "text": "the",
+    "start": 6.947041,
+    "end": 7.049999
+   },
+   {
+    "text": "laws",
+    "start": 7.064708,
+    "end": 7.432374
+   },
+   {
+    "text": "of",
+    "start": 7.447041,
+    "end": 7.535291
+   },
+   {
+    "text": "physics?",
+    "start": 7.55,
+    "end": 8.21175
+   }
+  ]
+ },
+ {
+  "name": "heater",
+  "dur": 9.984,
+  "words": [
+   {
+    "text": "A",
+    "start": 0.1,
+    "end": 0.29116600000000004
+   },
+   {
+    "text": "simple",
+    "start": 0.305875,
+    "end": 0.732333
+   },
+   {
+    "text": "electric",
+    "start": 0.747041,
+    "end": 1.232332
+   },
+   {
+    "text": "heater",
+    "start": 1.247041,
+    "end": 1.6587910000000001
+   },
+   {
+    "text": "turns",
+    "start": 1.673541,
+    "end": 2.0558739999999998
+   },
+   {
+    "text": "one",
+    "start": 2.070583,
+    "end": 2.3352910000000002
+   },
+   {
+    "text": "kilowatt-hour",
+    "start": 2.35,
+    "end": 3.2176660000000004
+   },
+   {
+    "text": "into",
+    "start": 3.232333,
+    "end": 3.4970410000000003
+   },
+   {
+    "text": "exactly",
+    "start": 3.51175,
+    "end": 4.129416
+   },
+   {
+    "text": "one.",
+    "start": 4.144125,
+    "end": 4.482375
+   },
+   {
+    "text": "Energy",
+    "start": 4.917666,
+    "end": 5.417666
+   },
+   {
+    "text": "cannot",
+    "start": 5.432333,
+    "end": 5.858791
+   },
+   {
+    "text": "be",
+    "start": 5.873541,
+    "end": 6.005874
+   },
+   {
+    "text": "created.",
+    "start": 6.020583,
+    "end": 6.579416
+   },
+   {
+    "text": "So",
+    "start": 7.005875,
+    "end": 7.285291
+   },
+   {
+    "text": "the",
+    "start": 7.3,
+    "end": 7.417666
+   },
+   {
+    "text": "other",
+    "start": 7.432333,
+    "end": 7.697041
+   },
+   {
+    "text": "three",
+    "start": 7.71175,
+    "end": 8.005875
+   },
+   {
+    "text": "must",
+    "start": 8.020583,
+    "end": 8.314708
+   },
+   {
+    "text": "come",
+    "start": 8.329416,
+    "end": 8.535291
+   },
+   {
+    "text": "from",
+    "start": 8.55,
+    "end": 8.697041
+   },
+   {
+    "text": "somewhere",
+    "start": 8.71175,
+    "end": 9.138208
+   },
+   {
+    "text": "else.",
+    "start": 9.152958,
+    "end": 9.549999
+   }
+  ]
+ },
+ {
+  "name": "air",
+  "dur": 12.096,
+  "words": [
+   {
+    "text": "They",
+    "start": 0.1,
+    "end": 0.320583
+   },
+   {
+    "text": "come",
+    "start": 0.335291,
+    "end": 0.585291
+   },
+   {
+    "text": "from",
+    "start": 0.6,
+    "end": 0.7617499999999999
+   },
+   {
+    "text": "outside.",
+    "start": 0.776458,
+    "end": 1.423499
+   },
+   {
+    "text": "Even",
+    "start": 1.858833,
+    "end": 2.211791
+   },
+   {
+    "text": "air",
+    "start": 2.226458,
+    "end": 2.417624
+   },
+   {
+    "text": "at",
+    "start": 2.432333,
+    "end": 2.535291
+   },
+   {
+    "text": "zero",
+    "start": 2.55,
+    "end": 2.8882499999999998
+   },
+   {
+    "text": "degrees",
+    "start": 2.902958,
+    "end": 3.417666
+   },
+   {
+    "text": "still",
+    "start": 3.432333,
+    "end": 3.7411659999999998
+   },
+   {
+    "text": "holds",
+    "start": 3.755875,
+    "end": 4.152916
+   },
+   {
+    "text": "heat.",
+    "start": 4.167666,
+    "end": 4.5353319999999995
+   },
+   {
+    "text": "Cool",
+    "start": 4.96175,
+    "end": 5.402916
+   },
+   {
+    "text": "almost",
+    "start": 5.417666,
+    "end": 5.858832
+   },
+   {
+    "text": "seventeen",
+    "start": 5.873541,
+    "end": 6.549999000000001
+   },
+   {
+    "text": "hundred",
+    "start": 6.564708,
+    "end": 6.961749
+   },
+   {
+    "text": "cubic",
+    "start": 6.976458,
+    "end": 7.417624
+   },
+   {
+    "text": "metres",
+    "start": 7.432333,
+    "end": 7.873499
+   },
+   {
+    "text": "of",
+    "start": 7.88825,
+    "end": 8.005916000000001
+   },
+   {
+    "text": "it",
+    "start": 8.020583,
+    "end": 8.123541
+   },
+   {
+    "text": "by",
+    "start": 8.13825,
+    "end": 8.329416
+   },
+   {
+    "text": "five",
+    "start": 8.344125,
+    "end": 8.785291
+   },
+   {
+    "text": "degrees,",
+    "start": 8.8,
+    "end": 9.505875000000001
+   },
+   {
+    "text": "and",
+    "start": 9.741166,
+    "end": 9.888207
+   },
+   {
+    "text": "you",
+    "start": 9.902958,
+    "end": 10.005916
+   },
+   {
+    "text": "collect",
+    "start": 10.020583,
+    "end": 10.402916
+   },
+   {
+    "text": "three",
+    "start": 10.417666,
+    "end": 10.697082
+   },
+   {
+    "text": "kilowatt-hours.",
+    "start": 10.71175,
+    "end": 11.652916000000001
+   }
+  ]
+ },
+ {
+  "name": "evap",
+  "dur": 11.4,
+  "words": [
+   {
+    "text": "But",
+    "start": 0.1,
+    "end": 0.320583
+   },
+   {
+    "text": "heat",
+    "start": 0.335291,
+    "end": 0.599999
+   },
+   {
+    "text": "flows",
+    "start": 0.614708,
+    "end": 1.026458
+   },
+   {
+    "text": "only",
+    "start": 1.041166,
+    "end": 1.335291
+   },
+   {
+    "text": "from",
+    "start": 1.35,
+    "end": 1.541166
+   },
+   {
+    "text": "warm",
+    "start": 1.555875,
+    "end": 1.8352909999999998
+   },
+   {
+    "text": "to",
+    "start": 1.85,
+    "end": 1.93825
+   },
+   {
+    "text": "cold.",
+    "start": 1.952958,
+    "end": 2.379416
+   },
+   {
+    "text": "So",
+    "start": 2.814708,
+    "end": 3.138249
+   },
+   {
+    "text": "inside",
+    "start": 3.152958,
+    "end": 3.535291
+   },
+   {
+    "text": "the",
+    "start": 3.55,
+    "end": 3.652958
+   },
+   {
+    "text": "outdoor",
+    "start": 3.667666,
+    "end": 4.1676660000000005
+   },
+   {
+    "text": "coil,",
+    "start": 4.182333,
+    "end": 4.638208
+   },
+   {
+    "text": "the",
+    "start": 4.873541,
+    "end": 4.9764990000000004
+   },
+   {
+    "text": "refrigerant",
+    "start": 4.991166,
+    "end": 5.549999
+   },
+   {
+    "text": "boils",
+    "start": 5.564708,
+    "end": 5.991166000000001
+   },
+   {
+    "text": "at",
+    "start": 6.005875,
+    "end": 6.108833
+   },
+   {
+    "text": "minus",
+    "start": 6.123541,
+    "end": 6.594124000000001
+   },
+   {
+    "text": "eight",
+    "start": 6.623541,
+    "end": 6.799999000000001
+   },
+   {
+    "text": "degrees.",
+    "start": 6.814708,
+    "end": 7.491166000000001
+   },
+   {
+    "text": "It",
+    "start": 7.917666,
+    "end": 8.108832
+   },
+   {
+    "text": "is",
+    "start": 8.123541,
+    "end": 8.241207
+   },
+   {
+    "text": "colder",
+    "start": 8.255875,
+    "end": 8.667625
+   },
+   {
+    "text": "than",
+    "start": 8.682333,
+    "end": 8.799999
+   },
+   {
+    "text": "the",
+    "start": 8.814708,
+    "end": 8.917665999999999
+   },
+   {
+    "text": "winter",
+    "start": 8.932333,
+    "end": 9.255874
+   },
+   {
+    "text": "air,",
+    "start": 9.270583,
+    "end": 9.564708
+   },
+   {
+    "text": "and",
+    "start": 9.873541,
+    "end": 9.961791
+   },
+   {
+    "text": "heat",
+    "start": 9.976458,
+    "end": 10.255873999999999
+   },
+   {
+    "text": "flows",
+    "start": 10.270583,
+    "end": 10.682333
+   },
+   {
+    "text": "in.",
+    "start": 10.697041,
+    "end": 10.961749000000001
+   }
+  ]
+ },
+ {
+  "name": "compress",
+  "dur": 13.056,
+  "words": [
+   {
+    "text": "Now",
+    "start": 0.1,
+    "end": 0.42354100000000006
+   },
+   {
+    "text": "the",
+    "start": 0.43825,
+    "end": 0.5412079999999999
+   },
+   {
+    "text": "compressor",
+    "start": 0.555875,
+    "end": 1.1735410000000002
+   },
+   {
+    "text": "squeezes",
+    "start": 1.18825,
+    "end": 1.805916
+   },
+   {
+    "text": "the",
+    "start": 1.820583,
+    "end": 1.908833
+   },
+   {
+    "text": "vapour,",
+    "start": 1.923541,
+    "end": 2.423541
+   },
+   {
+    "text": "from",
+    "start": 2.673541,
+    "end": 2.879416
+   },
+   {
+    "text": "three",
+    "start": 2.894125,
+    "end": 3.247083
+   },
+   {
+    "text": "point",
+    "start": 3.26175,
+    "end": 3.658791
+   },
+   {
+    "text": "seven",
+    "start": 3.673541,
+    "end": 4.055874
+   },
+   {
+    "text": "to",
+    "start": 4.070583,
+    "end": 4.188249
+   },
+   {
+    "text": "almost",
+    "start": 4.202958,
+    "end": 4.702958
+   },
+   {
+    "text": "fourteen",
+    "start": 4.717666,
+    "end": 5.291207
+   },
+   {
+    "text": "bar.",
+    "start": 5.305875,
+    "end": 5.732333000000001
+   },
+   {
+    "text": "It",
+    "start": 6.167666,
+    "end": 6.388249
+   },
+   {
+    "text": "gets",
+    "start": 6.402958,
+    "end": 6.638249
+   },
+   {
+    "text": "hot,",
+    "start": 6.652958,
+    "end": 7.020624
+   },
+   {
+    "text": "over",
+    "start": 7.402958,
+    "end": 7.594124
+   },
+   {
+    "text": "sixty",
+    "start": 7.608833,
+    "end": 8.035290999999999
+   },
+   {
+    "text": "degrees.",
+    "start": 8.05,
+    "end": 8.726458000000001
+   },
+   {
+    "text": "This",
+    "start": 9.152958,
+    "end": 9.461791
+   },
+   {
+    "text": "is",
+    "start": 9.476458,
+    "end": 9.608790999999998
+   },
+   {
+    "text": "where",
+    "start": 9.623541,
+    "end": 9.770582
+   },
+   {
+    "text": "the",
+    "start": 9.785291,
+    "end": 9.888249
+   },
+   {
+    "text": "one",
+    "start": 9.902958,
+    "end": 10.255916
+   },
+   {
+    "text": "kilowatt-hour",
+    "start": 10.270583,
+    "end": 11.123541
+   },
+   {
+    "text": "of",
+    "start": 11.13825,
+    "end": 11.2265
+   },
+   {
+    "text": "electricity",
+    "start": 11.241166,
+    "end": 12.005874
+   },
+   {
+    "text": "is",
+    "start": 12.020583,
+    "end": 12.138249
+   },
+   {
+    "text": "spent.",
+    "start": 12.152958,
+    "end": 12.623541
+   }
+  ]
+ },
+ {
+  "name": "condense",
+  "dur": 12.744,
+  "words": [
+   {
+    "text": "Indoors,",
+    "start": 0.1,
+    "end": 0.820583
+   },
+   {
+    "text": "the",
+    "start": 1.041166,
+    "end": 1.129416
+   },
+   {
+    "text": "hot",
+    "start": 1.144125,
+    "end": 1.4529580000000002
+   },
+   {
+    "text": "gas",
+    "start": 1.467666,
+    "end": 1.849999
+   },
+   {
+    "text": "meets",
+    "start": 1.864708,
+    "end": 2.144124
+   },
+   {
+    "text": "water",
+    "start": 2.158833,
+    "end": 2.658833
+   },
+   {
+    "text": "at",
+    "start": 2.673541,
+    "end": 2.791207
+   },
+   {
+    "text": "thirty-five",
+    "start": 2.805875,
+    "end": 3.526458
+   },
+   {
+    "text": "degrees.",
+    "start": 3.541166,
+    "end": 4.247041
+   },
+   {
+    "text": "It",
+    "start": 4.682333,
+    "end": 4.888208
+   },
+   {
+    "text": "condenses",
+    "start": 4.902958,
+    "end": 5.594124
+   },
+   {
+    "text": "and",
+    "start": 5.608833,
+    "end": 5.697083
+   },
+   {
+    "text": "hands",
+    "start": 5.71175,
+    "end": 6.1235
+   },
+   {
+    "text": "over",
+    "start": 6.13825,
+    "end": 6.461791
+   },
+   {
+    "text": "its",
+    "start": 6.476458,
+    "end": 6.623499
+   },
+   {
+    "text": "heat:",
+    "start": 6.63825,
+    "end": 6.976500000000001
+   },
+   {
+    "text": "three",
+    "start": 7.476458,
+    "end": 7.755874
+   },
+   {
+    "text": "from",
+    "start": 7.770583,
+    "end": 7.961749
+   },
+   {
+    "text": "outside,",
+    "start": 7.976458,
+    "end": 8.682333
+   },
+   {
+    "text": "plus",
+    "start": 9.108833,
+    "end": 9.388249
+   },
+   {
+    "text": "one",
+    "start": 9.402958,
+    "end": 9.608833
+   },
+   {
+    "text": "from",
+    "start": 9.623541,
+    "end": 9.799999
+   },
+   {
+    "text": "the",
+    "start": 9.814708,
+    "end": 9.902958
+   },
+   {
+    "text": "compressor.",
+    "start": 9.917666,
+    "end": 10.638249
+   },
+   {
+    "text": "Four",
+    "start": 11.064708,
+    "end": 11.314708
+   },
+   {
+    "text": "kilowatt-hours.",
+    "start": 11.329416,
+    "end": 12.299999
+   }
+  ]
+ },
+ {
+  "name": "valve",
+  "dur": 8.232,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.1,
+    "end": 0.35
+   },
+   {
+    "text": "a",
+    "start": 0.364708,
+    "end": 0.394124
+   },
+   {
+    "text": "narrow",
+    "start": 0.408833,
+    "end": 0.864708
+   },
+   {
+    "text": "valve",
+    "start": 0.879416,
+    "end": 1.1882489999999999
+   },
+   {
+    "text": "drops",
+    "start": 1.202958,
+    "end": 1.658833
+   },
+   {
+    "text": "the",
+    "start": 1.673541,
+    "end": 1.7764989999999998
+   },
+   {
+    "text": "pressure.",
+    "start": 1.791166,
+    "end": 2.335291
+   },
+   {
+    "text": "The",
+    "start": 2.770583,
+    "end": 2.9911659999999998
+   },
+   {
+    "text": "liquid",
+    "start": 3.005875,
+    "end": 3.329416
+   },
+   {
+    "text": "flashes",
+    "start": 3.344125,
+    "end": 3.976458
+   },
+   {
+    "text": "and",
+    "start": 3.991166,
+    "end": 4.1088320000000005
+   },
+   {
+    "text": "cools",
+    "start": 4.123541,
+    "end": 4.579416
+   },
+   {
+    "text": "to",
+    "start": 4.594125,
+    "end": 4.697083
+   },
+   {
+    "text": "minus",
+    "start": 4.71175,
+    "end": 5.182333
+   },
+   {
+    "text": "eight",
+    "start": 5.226458,
+    "end": 5.388208
+   },
+   {
+    "text": "degrees,",
+    "start": 5.402958,
+    "end": 6.094124
+   },
+   {
+    "text": "ready",
+    "start": 6.447041,
+    "end": 6.682332
+   },
+   {
+    "text": "to",
+    "start": 6.697041,
+    "end": 6.785291
+   },
+   {
+    "text": "collect",
+    "start": 6.8,
+    "end": 7.182333
+   },
+   {
+    "text": "heat",
+    "start": 7.197041,
+    "end": 7.3882069999999995
+   },
+   {
+    "text": "again.",
+    "start": 7.402958,
+    "end": 7.785291
+   }
+  ]
+ },
+ {
+  "name": "limit",
+  "dur": 15.216,
+  "words": [
+   {
+    "text": "Is",
+    "start": 0.1,
+    "end": 0.320583
+   },
+   {
+    "text": "there",
+    "start": 0.335291,
+    "end": 0.46762400000000004
+   },
+   {
+    "text": "a",
+    "start": 0.482333,
+    "end": 0.555874
+   },
+   {
+    "text": "limit?",
+    "start": 0.570583,
+    "end": 0.9529159999999999
+   },
+   {
+    "text": "Yes.",
+    "start": 1.38825,
+    "end": 1.9912079999999999
+   },
+   {
+    "text": "At",
+    "start": 2.417666,
+    "end": 2.6529570000000002
+   },
+   {
+    "text": "zero",
+    "start": 2.667666,
+    "end": 3.049999
+   },
+   {
+    "text": "degrees",
+    "start": 3.064708,
+    "end": 3.520583
+   },
+   {
+    "text": "outside,",
+    "start": 3.535291,
+    "end": 4.226457
+   },
+   {
+    "text": "physics",
+    "start": 4.697041,
+    "end": 5.108790999999999
+   },
+   {
+    "text": "allows",
+    "start": 5.123541,
+    "end": 5.564707
+   },
+   {
+    "text": "at",
+    "start": 5.579416,
+    "end": 5.6676660000000005
+   },
+   {
+    "text": "most",
+    "start": 5.682333,
+    "end": 6.035291
+   },
+   {
+    "text": "eight",
+    "start": 6.079416,
+    "end": 6.226457
+   },
+   {
+    "text": "point",
+    "start": 6.241166,
+    "end": 6.6382069999999995
+   },
+   {
+    "text": "eight.",
+    "start": 6.652958,
+    "end": 6.917666
+   },
+   {
+    "text": "Our",
+    "start": 7.344125,
+    "end": 7.594125
+   },
+   {
+    "text": "model",
+    "start": 7.608833,
+    "end": 7.961791
+   },
+   {
+    "text": "reaches",
+    "start": 7.976458,
+    "end": 8.329416
+   },
+   {
+    "text": "four,",
+    "start": 8.344125,
+    "end": 8.741166
+   },
+   {
+    "text": "about",
+    "start": 9.152958,
+    "end": 9.417666
+   },
+   {
+    "text": "half.",
+    "start": 9.432333,
+    "end": 9.902916
+   },
+   {
+    "text": "When",
+    "start": 10.329416,
+    "end": 10.564707
+   },
+   {
+    "text": "it",
+    "start": 10.579416,
+    "end": 10.667666
+   },
+   {
+    "text": "gets",
+    "start": 10.682333,
+    "end": 10.902916
+   },
+   {
+    "text": "colder",
+    "start": 10.917666,
+    "end": 11.329416
+   },
+   {
+    "text": "outside,",
+    "start": 11.344125,
+    "end": 11.961791
+   },
+   {
+    "text": "the",
+    "start": 12.285291,
+    "end": 12.388249
+   },
+   {
+    "text": "lift",
+    "start": 12.402958,
+    "end": 12.741208
+   },
+   {
+    "text": "is",
+    "start": 12.755875,
+    "end": 12.873541
+   },
+   {
+    "text": "bigger,",
+    "start": 12.902958,
+    "end": 13.388249
+   },
+   {
+    "text": "and",
+    "start": 13.741166,
+    "end": 13.799999
+   },
+   {
+    "text": "the",
+    "start": 13.814708,
+    "end": 13.888249
+   },
+   {
+    "text": "number",
+    "start": 13.902958,
+    "end": 14.226499
+   },
+   {
+    "text": "falls.",
+    "start": 14.241166,
+    "end": 14.785290999999999
+   }
+  ]
+ },
+ {
+  "name": "close",
+  "dur": 4.68,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.1,
+    "end": 0.408833
+   },
+   {
+    "text": "a",
+    "start": 0.423541,
+    "end": 0.467666
+   },
+   {
+    "text": "heat",
+    "start": 0.482333,
+    "end": 0.805874
+   },
+   {
+    "text": "pump",
+    "start": 0.820583,
+    "end": 1.114708
+   },
+   {
+    "text": "does",
+    "start": 1.129416,
+    "end": 1.305874
+   },
+   {
+    "text": "not",
+    "start": 1.320583,
+    "end": 1.599999
+   },
+   {
+    "text": "make",
+    "start": 1.614708,
+    "end": 1.820583
+   },
+   {
+    "text": "heat.",
+    "start": 1.835291,
+    "end": 2.217624
+   },
+   {
+    "text": "It",
+    "start": 2.652958,
+    "end": 2.8588329999999997
+   },
+   {
+    "text": "moves",
+    "start": 2.873541,
+    "end": 3.255874
+   },
+   {
+    "text": "it,",
+    "start": 3.270583,
+    "end": 3.402916
+   },
+   {
+    "text": "uphill.",
+    "start": 3.814708,
+    "end": 4.241166
+   }
+  ]
+ },
+ {
+  "name": "cta",
+  "dur": 6.312,
+  "words": [
+   {
+    "text": "If",
+    "start": 0.1,
+    "end": 0.305875
+   },
+   {
+    "text": "you",
+    "start": 0.320583,
+    "end": 0.423541
+   },
+   {
+    "text": "learned",
+    "start": 0.43825,
+    "end": 0.658833
+   },
+   {
+    "text": "something",
+    "start": 0.673541,
+    "end": 1.070582
+   },
+   {
+    "text": "new,",
+    "start": 1.085291,
+    "end": 1.379416
+   },
+   {
+    "text": "a",
+    "start": 1.51175,
+    "end": 1.541166
+   },
+   {
+    "text": "like",
+    "start": 1.555875,
+    "end": 1.8941249999999998
+   },
+   {
+    "text": "and",
+    "start": 1.908833,
+    "end": 2.011791
+   },
+   {
+    "text": "a",
+    "start": 2.026458,
+    "end": 2.085291
+   },
+   {
+    "text": "subscribe",
+    "start": 2.1,
+    "end": 2.732333
+   },
+   {
+    "text": "really",
+    "start": 2.747041,
+    "end": 3.0558739999999998
+   },
+   {
+    "text": "help",
+    "start": 3.070583,
+    "end": 3.305874
+   },
+   {
+    "text": "our",
+    "start": 3.320583,
+    "end": 3.438249
+   },
+   {
+    "text": "small",
+    "start": 3.452958,
+    "end": 3.791208
+   },
+   {
+    "text": "channel.",
+    "start": 3.805875,
+    "end": 4.320583
+   },
+   {
+    "text": "Thank",
+    "start": 4.755875,
+    "end": 5.094125
+   },
+   {
+    "text": "you",
+    "start": 5.108833,
+    "end": 5.211791
+   },
+   {
+    "text": "for",
+    "start": 5.226458,
+    "end": 5.373499
+   },
+   {
+    "text": "watching!",
+    "start": 5.38825,
+    "end": 5.873541
+   }
+  ]
+ }
+]

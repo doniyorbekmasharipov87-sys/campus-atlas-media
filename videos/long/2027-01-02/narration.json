@@ -1,0 +1,12 @@
+[
+ ["hook", "One kilowatt-hour of electricity goes in. Four kilowatt-hours of heat come out. Is this machine breaking the laws of physics?"],
+ ["heater", "A simple electric heater turns one kilowatt-hour into exactly one. Energy cannot be created. So the other three must come from somewhere else."],
+ ["air", "They come from outside. Even air at zero degrees still holds heat. Cool almost seventeen hundred cubic metres of it by five degrees, and you collect three kilowatt-hours."],
+ ["evap", "But heat flows only from warm to cold. So inside the outdoor coil, the refrigerant boils at minus eight degrees. It is colder than the winter air, and heat flows in."],
+ ["compress", "Now the compressor squeezes the vapour, from three point seven to almost fourteen bar. It gets hot, over sixty degrees. This is where the one kilowatt-hour of electricity is spent."],
+ ["condense", "Indoors, the hot gas meets water at thirty-five degrees. It condenses and hands over its heat: three from outside, plus one from the compressor. Four kilowatt-hours."],
+ ["valve", "Then a narrow valve drops the pressure. The liquid flashes and cools to minus eight degrees, ready to collect heat again."],
+ ["limit", "Is there a limit? Yes. At zero degrees outside, physics allows at most eight point eight. Our model reaches four, about half. When it gets colder outside, the lift is bigger, and the number falls."],
+ ["close", "So a heat pump does not make heat. It moves it, uphill."],
+ ["cta", "If you learned something new, a like and a subscribe really help our small channel. Thank you for watching!"]
+]

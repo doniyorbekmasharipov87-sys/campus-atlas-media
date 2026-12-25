@@ -1,0 +1,174 @@
+"""HOW CAN 1 kWh OF ELECTRICITY GIVE 4 kWh OF HEAT? — composite for CAE-L-20270102-HEATPUMP (Cycles frames 960x540, lanczos upscale to 1920x1080, no interpolation).
+  python3 composite.py part <n> [f0 f1]  -> ../parts/part<n>[_f0_f1].mp4  (video only, CRF 14; frames from $FR, default /home/claude/work/fr02)
+  python3 composite.py still <t1,t2,..>  -> overlay previews in /home/claude/work/ov02
+  python3 composite.py audio / final     -> last-part run (copy the pattern of ../../2026-12-30/scenes/composite.py: voice + sfx.py, 0 % music, -14 LUFS)
+Anchors first: python3 heatpump.py anchors /home/claude/work/anchors02.json <f0> <f1>
+Overlay text exists for the sections built in heatpump.py (hook + heater = part 1); later runs add theirs to F / EXT / NOTES / overlay()."""
+import sys, os, json, subprocess, functools, io, math
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, ".."))
+sys.path.insert(0, HERE); sys.path.insert(0, "/home/claude/campus-atlas-media/studio")
+import heatpump as S
+import glowkit as gk
+
+WORK = "/home/claude/work"; FR = os.environ.get("FR", f"{WORK}/fr02")
+FPS, W, H, NF, DUR = 60, 1920, 1080, 8100, 135.0
+PARTS = {n: ((n - 1) * 1350, n * 1350 - 1) for n in range(1, 7)}
+CY, VI, EM, WH, GR = (0, 229, 255), (190, 140, 255), (0, 245, 160), (240, 244, 248), (150, 158, 170)
+fB = lambda s: gk.font(gk.INTER_B, s); fI = lambda s: gk.font(gk.INTER_IT, s)
+WD = S.W["words"]; T = S.WT
+AN = json.load(open(f"{WORK}/anchors02.json")) if os.path.exists(f"{WORK}/anchors02.json") else {}
+END_T = S.T_CARD
+
+LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
+EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2, S.T_AIR, "1 CUBE = 1 kWh")]
+F = []
+def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
+c, v, e, w = CY, VI, EM, WH
+add(S.T_ONE + 0.3, S.T_S4, [(r"$E_{el} = $", w), (r"$1\ \mathrm{kWh}$", e)], "electricity from the grid", 46)
+add(S.T_FOUR + 0.3, S.T_S4, [(r"$Q_{H} = $", w), (r"$4\ \mathrm{kWh}$", v)], "heat delivered into the water", 46)
+add(S.T_IS, S.T_S4, [(r"$COP = \frac{Q_H}{E_{el}} = $", w), (r"$4$", c)], "coefficient of performance (typical household value)", 40)
+add(S.T_TURNS, S.T_H3, [(r"$\mathrm{heater:}\ Q = E_{el}$", w)], "resistance wire: electricity becomes heat", 44)
+add(S.T_EXACT + 0.3, S.T_H3, [(r"$1\ \mathrm{kWh} \rightarrow 1\ \mathrm{kWh}:\ COP = $", w), (r"$1$", e)], None, 42)
+add(S.T_ENERGY, S.T_AIR, [(r"$E_{in} = E_{out}$", w)], "energy is conserved (first law of thermodynamics)", 46)
+add(S.T_THREE, S.T_AIR, [(r"$4 - 1 = $", w), (r"$3\ \mathrm{kWh}\ ?$", c)], "heat pump: where do the other three come from?", 44)
+
+NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layout · COP 4 = typical value (IEA); our R290 cycle model: 4.05"),
+         (S.T_HEATER, S.T_H3, "Electric resistance heater: all electrical energy becomes heat, never more"),
+         (S.T_H3, S.T_AIR, "Energy cubes: 1 cube = 1 kWh · emerald = electricity · violet = heat delivered · cyan = still unknown")]
+
+
+# ------------------------------------------------------------------ helpers
+@functools.lru_cache(None)
+def tex_img(s, size, rgb): return Image.open(io.BytesIO(gk._tex_png(s, size, rgb))).convert("RGBA")
+
+
+@functools.lru_cache(maxsize=64)
+def formula_img(idx):
+    t0, t1, pieces, note, size = F[idx]; ims = [tex_img(p, int(size * 0.82), col) for p, col in pieces]
+    pw = 600; im = Image.new("RGBA", (pw, 118), (0, 0, 0, 0)); total = sum(i.width for i in ims) + 10 * (len(ims) - 1); sc = min(1.0, (pw - 30) / total); x = (pw - total * sc) / 2
+    for i in ims:
+        j = i.resize((max(1, int(i.width * sc)), max(1, int(i.height * sc))), Image.LANCZOS) if sc < 1 else i
+        im.alpha_composite(j, (int(x), max(0, int((44 if note else 56) - j.height / 2)))); x += j.width + 10 * sc
+    if note:
+        d = ImageDraw.Draw(im); f = fI(20); tw = d.textlength(note, font=f); d.text(((pw - tw) / 2, 90), note, font=f, fill=(172, 180, 192))
+    return im
+
+
+CHUNKS = []; _cur = []
+for wd in WD:
+    _cur.append(wd)
+    if len(_cur) >= 7 or wd["text"][-1] in ".,;:?!" or wd is WD[-1]: CHUNKS.append(_cur); _cur = []
+
+
+def caption(im, t):
+    for i, ch in enumerate(CHUNKS):
+        nx = CHUNKS[i + 1][0]["start"] - 0.05 if i + 1 < len(CHUNKS) else 1e9
+        if ch[0]["start"] - 0.05 <= t < min(ch[-1]["end"] + 0.3, nx):
+            d = ImageDraw.Draw(im); f = fB(44); txt = " ".join(x["text"] for x in ch); tw = d.textlength(txt, font=f); x = (W - tw) / 2; y = 960
+            d.rounded_rectangle([x - 26, y - 12, x + tw + 26, y + 60], radius=26, fill=(6, 8, 12, 190))
+            for wd in ch:
+                d.text((x, y), wd["text"], font=f, fill=CY if wd["start"] <= t <= wd["end"] + 0.1 else WH); x += d.textlength(wd["text"] + " ", font=f)
+            return
+
+
+def anchor(f, name):
+    r = AN.get(str(f), {}).get(name)
+    if not r or r[2] <= 0 or not (0.02 < r[0] < 0.98 and 0.04 < r[1] < 0.96): return None
+    return r[0] * W, r[1] * H
+
+
+def tag(d, xy, text, col, size=26):
+    x, y = xy; f = fB(size); tw = d.textlength(text, font=f); x = min(max(x, tw / 2 + 40), 1240 - tw / 2); y = min(max(y, 170), 880)
+    d.rounded_rectangle([x - tw / 2 - 16, y - 6, x + tw / 2 + 16, y + size + 12], radius=18, fill=(0, 0, 0, 165), outline=col + (200,), width=2); d.text((x - tw / 2, y), text, font=f, fill=col)
+
+
+def pill(d, xy, s, col, size, fillA=190):
+    ft = fB(size); tw = d.textlength(s, font=ft); x, y = xy; h = size + 18; d.rounded_rectangle([x, y, x + tw + 32, y + h], radius=h // 2, fill=(0, 0, 0, fillA), outline=col + (200,), width=2); d.text((x + 16, y + 6), s, font=ft, fill=col)
+
+
+def big_title(im, t, t0, t1, lines, y0):
+    a = int(255 * max(0, min(1, (t - t0) / .4, (t1 - t) / .4)))
+    if a <= 0: return
+    hgt = 110 * len(lines) + 120; bd = np.zeros((hgt, W, 4), np.uint8); prof = np.sin(np.linspace(0, np.pi, hgt)) ** .6; bd[..., 3] = (prof[:, None] * 185 * a / 255).astype(np.uint8)
+    im.alpha_composite(Image.fromarray(bd), (0, y0 - 60)); d = ImageDraw.Draw(im); y = y0
+    for s, sz, col in lines:
+        ft = fB(sz); d.text(((W - d.textlength(s, font=ft)) / 2, y), s, font=ft, fill=col + (a,)); y += sz + 22
+
+
+def overlay(f):
+    t = f / FPS; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); end = t >= END_T
+    ttl = S.T_S4 <= t < S.T_HEATER - .2
+    if not end:
+        lab = next((l for a, b, l in LABELS if a <= t < b), None); ex = next((l for a, b, l in EXT if a <= t < b), None)
+        if lab: pill(d, (56, 48), lab, CY, 24)
+        if ex: pill(d, (56, 104), ex, EM, 21)
+    def tg(nm, s, col, size=26, dy=0):
+        p = anchor(f, nm)
+        if p: tag(d, (p[0], p[1] + dy), s, col, size)
+    # --- hook
+    if S.T_ONE + 1.2 <= t < S.T_IN + .4: tg("eIn", "1 kWh electricity", EM, 26, -50)
+    if S.T_IN + .4 <= t < S.T_S4 - .1: tg("eStay", "1 kWh in", EM, 26, -50)
+    if S.T_FOUR + 1.2 <= t < S.T_S4 - .1: tg("stack", "4 kWh heat out", VI, 26, -50)
+    if S.T_S2 + .4 <= t < S.T_S4 - .1: tg("outside", "OUTSIDE · 0 °C", CY, 24, 0); tg("inside", "INSIDE", WH, 24, 0)
+    big_title(im, t, S.T_S4, S.T_HEATER - .2, [("1 kWh IN.", 92, EM), ("4 kWh OUT?", 104, VI)], 150)
+    d = ImageDraw.Draw(im)
+    # --- heater
+    if S.T_HEATER + .5 <= t < S.T_TURNS + 1.0: tg("heater", "electric heater", WH, 26, -110)
+    if S.T_TURNS - .1 <= t < S.T_TURNS + 1.0: tg("hE", "1 kWh in", EM, 26, -50)
+    if S.T_EXACT + .3 <= t < S.T_H3: tg("hV", "1 kWh heat", VI, 26, -50)
+    if S.T_H3 + .4 <= t < S.T_THREE: tg("eStay", "1 kWh in", EM, 24, -45); tg("stack", "4 kWh out", VI, 24, -45)
+    if S.T_THREE + .5 <= t < S.T_AIR: tg("ghost", "3 kWh: from where?", CY, 28, -60)
+    vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
+    if vis and not end and not ttl:
+        rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
+        for j, i in enumerate(vis):
+            fi = formula_img(i); fd = min(1.0, (t - F[i][0]) / 0.3)
+            if fd < 1: a = np.array(fi); a[..., 3] = (a[..., 3] * fd).astype(np.uint8); fi = Image.fromarray(a)
+            im.alpha_composite(fi, (1280, top + 124 * j))
+    note = next((n for a, b, n in NOTES if a <= t < b), None)
+    if note and not end and not ttl:
+        ft = fI(20); tw = d.textlength(note, font=ft); d.rounded_rectangle([W - 70 - tw, 1036, W - 42, 1072], radius=14, fill=(0, 0, 0, 165)); d.text((W - 56 - tw, 1042), note, font=ft, fill=(172, 180, 192))
+    caption(im, t)
+    if not end: ft = fI(22); s = "@campusatlaseurope · AI narration"; d.text((W - 56 - d.textlength(s, font=ft), 58), s, font=ft, fill=(110, 116, 126))
+    return im
+
+
+def compose(f):
+    img = cv2.imread(f"{FR}/f_{f:04d}.jpg")
+    if img is None: img = np.zeros((H, W, 3), np.uint8)               # preview only; part() checks that every frame exists
+    if img.shape[1] != W: img = cv2.resize(img, (W, H), interpolation=cv2.INTER_LANCZOS4)
+    a = np.asarray(overlay(f)); al = a[..., 3:4].astype(np.uint16); rgb = a[..., 2::-1].astype(np.uint16); return ((img.astype(np.uint16) * (255 - al) + rgb * al) // 255).astype(np.uint8)
+
+
+def part(n, f0=None, f1=None):
+    """Whole part, or a sub-range f0..f1 -> part<n>_<f0>_<f1>.mp4 (when a run cannot finish the part)."""
+    a, b = PARTS[n]; sub = f0 is not None; f0, f1 = (f0, f1) if sub else (a, b); out = f"{ROOT}/parts/part{n}{f'_{f0}_{f1}' if sub else ''}.mp4"; os.makedirs(os.path.dirname(out), exist_ok=True)
+    miss = [f for f in range(f0, f1 + 1) if not os.path.exists(f"{FR}/f_{f:04d}.jpg")]
+    if miss: raise SystemExit(f"missing {len(miss)} frames, first {miss[0]}")
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", "-r", str(FPS), out], stdin=subprocess.PIPE)
+    for f in range(f0, f1 + 1): p.stdin.write(compose(f).tobytes())
+    p.stdin.close(); p.wait(); print(out)
+
+
+def pieces(n):
+    """Files that make up part n: part<n>.mp4, or the committed sub-ranges part<n>_<f0>_<f1>.mp4 (must tile the part without gap or overlap)."""
+    import glob
+    full = f"{ROOT}/parts/part{n}.mp4"
+    if os.path.exists(full): return [full]
+    r = sorted((int(q[:-4].split("_")[-2]), int(q[:-4].split("_")[-1]), q) for q in glob.glob(f"{ROOT}/parts/part{n}_*_*.mp4")); out, f = [], PARTS[n][0]
+    while f <= PARTS[n][1]:
+        c_ = [x for x in r if x[0] == f]
+        if not c_: raise SystemExit(f"part {n}: no piece starts at frame {f}")
+        out.append(c_[-1][2]); f = c_[-1][1] + 1
+    return out
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "part": part(int(sys.argv[2]), *[int(x) for x in sys.argv[3:5]])
+    elif cmd == "still":
+        os.makedirs(f"{WORK}/ov02", exist_ok=True)
+        for s in sys.argv[2].split(","): f = int(round(float(s) * FPS)); cv2.imwrite(f"{WORK}/ov02/ov_{f:04d}.jpg", compose(f))
