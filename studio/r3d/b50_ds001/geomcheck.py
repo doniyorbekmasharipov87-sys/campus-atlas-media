@@ -4,7 +4,7 @@ from scipy.spatial import cKDTree
 from chain import *
 from motion import NF, FPS, pulled
 fails = 0; worst = 9; wl = (9, 0)
-for f in list(range(0, NF, 12)) + [NF - 1]:
+for f in range(NF):
     D = pulled(f / FPS); X = beads(D)
     t = cKDTree(X); pr = t.query_pairs(2 * RB - 1e-4, output_type="ndarray")
     if len(pr): fails += 1; print("OVERLAP frame", f, len(pr), pr[:3])

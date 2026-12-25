@@ -1,0 +1,1 @@
+min centre distance 4.50 mm (ball dia 4.5 mm); link length range 4.50-6.07 mm; FAILS 0
