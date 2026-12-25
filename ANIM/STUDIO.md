@@ -29,6 +29,9 @@ Steps (each only after the previous passes QA): 1) Character Bible (ANIM/CHARACT
 - **First-month budget €200 (plan, every cent logged in the cost log below):** Runway credits €40 (comparison test, test-episode shots, audio) · cloud GPU €40 (benchmark + test-episode render) · licences / checks €20 · reserve for retakes €60 · held back €40. Nothing is spent until the owner has created the accounts; Claude never enters cards.
 - **For Gemini (creative):** review the Character Bible; 8-expression sheets; 10 dialogue-free gags per series; storyboard of the 60–90 s test episode. **For DeepSeek (technical):** headless Blender on a cloud GPU (Docker image, OptiX/OIDN), render-farm splitting of a 25 200-frame episode, 60 vs 30 fps cost, asset caching. Their answers go into this file via the owner.
 
+### Key check 25.12 20:10 (owner's live chat 'fal.ai vs Runway kalitlari', Default environment)
+- RUNWAYML_API_SECRET and FAL_KEY are environment variables of the Default environment (+ allowed domains api.dev.runwayml.com, dnznrvs05pmza.cloudfront.net, queue.fal.run, fal.run, fal.media, v3.fal.media, v3b.fal.media, rest.alpha.fal.ai). Both keys WORK. Balances: Runway 4068 credits (≈ $40.68, of 5000 bought → ≈ 932 used on 25.12, incl. happywan ×11 and nano_banana_3 ×12 generations by live sessions), fal.ai $25.14. Runway = main tool, fal.ai = backup / models Runway lacks. Use: Runway header 'Authorization: Bearer $RUNWAYML_API_SECRET'; fal header 'Authorization: Key $FAL_KEY' (studio/falapi.py reads FAL_KEY). Never print keys.
+
 ### Cost log
 | Date | Item | Provider | Cost | Result |
 |---|---|---|---|---|
