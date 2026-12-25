@@ -1,6 +1,6 @@
 # ML01 — Miko & Lili Adventures, episode 1 (ocean) — 28 s, 9:16
 
-Status: DRAFT video done (ML01_draft_1080x1920.mp4), waiting for the owner's review. Nothing published.
+Status: v2 done (ML01_v2_1080x1920.mp4), waiting for the owner's review. Nothing published.
 
 ## Inspiration (owner's screenshots, 25 Dec 2026)
 Source: two Instagram profile screenshots. The videos themselves were NOT watched (Instagram is not reachable from this environment), so notes on motion, sound and length are not included. View counts are as shown; upload dates are unknown, and three Yuuva reels are pinned.
@@ -40,3 +40,11 @@ Video estimate, happywan image_to_video: 28 s x 10 = 280 credits at 720p, x 20 =
 - Dialogue-free: sound effects from the video model plus an instrumental track. Audio was checked by level only, not by listening.
 - Not done: the loop ending with the whale's nose.
 - Small flaw: in K2 the octopus's knotted tentacles turn into green net rope half-way.
+
+## v2 (25 Dec 2026) — owner feedback on the draft: 75/100, joins visible, not natural enough, needs a voice, free tools only
+Owner decisions: everything in English, spoken lines only, NO on-screen text.
+- Joins: hard cuts replaced by rising-bubble wipes; colour of each shot eased from the previous one; the end flows back into the first frame (loop).
+- Voice: free Edge TTS. Lili and Miko = en-US-AnaNeural (Miko pitched lower), narrator = en-US-AndrewMultilingualNeural. Lines: "Uh oh! The whale sneezed!" / "Miko, look! The turtle is stuck!" / "Hey! Let go, Mister Crab!" / "Here! This is for you!" / "One, two, three, and free!" / "Yay! Best friends!"
+- Sound: effects and music dip under the voice; bubble sounds on the joins.
+- 25.5 s, 24 fps, 0 credits. Script: edit2.py. Clip analysis found no frozen or dropped frames; the visible breaks were the cuts.
+- Limits: lips are not synced to the lines; clips are still 720p sources; sound was measured, not listened to.
