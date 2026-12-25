@@ -68,6 +68,18 @@ Warmth vs boundaries. Fli wants to be close, Mugo needs space; every story finds
 
 ---
 
+## MIKO & LILI ADVENTURES — owner's characters (live chat, 25 Dec 2026)
+The owner sent three pictures and said these are our characters. **The pictures are the master reference**: ANIM/ref/miko_lili/. The text below only describes what they show. Status of Tiny Campus / Frosty Box next to this series: not decided by the owner yet.
+- **MIKO:** boy, messy brown hair, big brown eyes, thick brows, wide smile. Ocean: blue-yellow diving suit, blue-yellow goggles on the forehead, yellow air tank, dark watch. Jungle: yellow hoodie, khaki trousers, brown boots, dark backpack, brass goggles on the head.
+- **LILI:** girl, brown hair, big brown eyes, big pink bow. Ocean: hair tied up, pink diving suit with yellow details, pink mask over the eyes, yellow air tank. Jungle: long hair, pink hoodie, pink shoes, backpack.
+- **Ocean cast (ocean_cast.png):** baby sea turtle (green eyes, brown-patterned shell and skin), red-orange octopus, orange starfish with a face, red crab, blue whale, grey dolphin, clownfish, grey seal.
+- **Jungle cast (jungle_cast.png):** friendly tiger cub; lion, tiger, leopard, wolf, eagle, python, cobra, crocodile.
+- **Forest cast (forest_cast.png):** bear, wolf, fox, rabbit, hedgehog, squirrel, fawn, owl, woodpecker, otter-like river animal with big front teeth, frog.
+- **Look:** colourful 3D animated film, large expressive eyes, soft detailed fur and skin, bright warm light. Prompts describe the look directly and never name another studio.
+- **AI shots:** always give the matching cast picture as reference image; never text-only.
+
+---
+
 ## Production rules per character (for the 3D library)
 - One master Blender file/module per character (studio/anim/lib/), plain-transform controls (root, body squash, head, lids, pupils, arms, feet, ears/tail/thread/branches) driven by code; no hand keyframes needed.
 - Required deliverables per character: turnaround (front, 3/4, side, back), 8 expressions, scale chart beside a pencil / mug, palette card, 5 core actions (idle, walk/hop, look, surprise, fall + recover), sound palette list.
