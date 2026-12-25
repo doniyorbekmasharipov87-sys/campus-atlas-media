@@ -1,0 +1,7 @@
+0 4.17 This chain is falling. So why does it jump up, out of the cup, first?
+1 4.37 Drop it one metre, and it pours out at about three and a half metres per second.
+2 4.59 Now slow it down forty times. Each ball and its tiny rod act like a stiff link.
+3 5.78 Lift one end of a free link, and the other end dips. On the pile, it can't dip, so the pile pushes back.
+4 5.21 That push, about twelve percent of lambda v squared, flings the chain upward before it falls.
+5 5.37 For a one metre drop, the arch rises about fourteen centimetres. Gravity still pays for all of it.
+6 4.2 Would a soft rope do the same? Thank you for watching! Please like and subscribe.
