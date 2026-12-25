@@ -18,3 +18,11 @@
 - Stills checked: raw 50 % (25.3, 27.6, 31.0, 33.8, 35.3, 38.5, 40.5, 43.5, 44.5 s) + overlays; full-size rendered frames 1640, 1900, 2440; from part2.mp4 at 22.8, 24.5, 27.0, 30.0, 32.0, 34.3, 36.5, 40.0, 42.0, 44.0, 44.8 s.
 - Fixed during the render: air tracers were faceted icospheres in the 85 mm macro (from 26.2 s now smooth subdivision-2 spheres; 1350–1571 keep the old tracers — tiny at that distance, not visible).
 - Notes for the final score: the air-cube edges thicken as the cube grows (edge tubes scale with the cube, reads as a neon frame); the half-cut tube looks like a trough (labelled CUTAWAY).
+
+## Part 3 — frames 2700–4049 (45–67.48 s) — 25 Dec 2026, same 06:13 run
+- Same master scene and settings (960×540, 6 spp + OIDN, AgX, light tree off, **upscaled** lanczos to 1920×1080, native 60 fps, no interpolation). Wall clock 09:50 → 11:19 = 1 h 29 min on a 2-core server, ≈ 4.2 s/frame.
+- File: parts/part3.mp4 — ffprobe h264 1920×1080 yuv420p 60/1, 1350 frames, 22.500 s, video only (sandbox x264 veryfast CRF 11). Join 2699/2700 inside the magnified-tube shot (continuous).
+- Content: evaporator (magnified tube, boiling, heat arrows, q_C = 276 kJ/kg) → compressor (exploded service panels, magnified rolling-piston compressor with chambers computed every frame from the roller geometry and p = 3.69·(A0/A)^1.1 capped at 13.69 bar, discharge port 63 °C, the 1 kWh cube rides the cable into the compressor, top 3/4 view).
+- Science re-checked: pressure ratio 13.69/3.69 = 3.71; area ratio at valve opening 3.71^(1/1.1) = 3.29; discharge 63.1 °C (η_is 0.70, assumed, stated); w = 90.3 kJ/kg; q_C + w = 366.1 = q_H.
+- Stills checked: full-size frames 3000, 3300, 3500; from part3.mp4 at 45.5, 48, 50.5, 53, 55.5, 57.5, 59.5, 61.5, 63.5, 65.5, 67.3 s.
+- Notes for the final score: in the exploded view the gas-line stub ends in the air where the side panel was (exploded, reads as a disconnected pipe); the isolator box is close to the camera in the top 3/4 view.
