@@ -16,6 +16,12 @@ This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it 
 - First practical task unchanged: TC-001 "The Perfect Gift" + FB-001 "Too Close!" as 12 s test MP4s, measure quality, speed, cost; nothing published before the owner approves the MP4.
 - Decisions are kept here (CHATGPT_ALOQA Google Doc cannot be edited by our connector).
 
+## Runway Dev (owner 25.12 ~10:00: "Use Runway Dev for this") — STATUS: connector linked, account NOT ready
+- Runway Dev MCP connected (account doniyorbek.masharipov87@gmail.com). Setup status 25.12: 0 projects, no API key, no credits. The MCP only manages projects/routers/avatars and reads tasks; generations go through the REST API (api.dev.runwayml.com is reachable from our servers: 401 without a key).
+- Owner steps: (1) create a project at https://dev.runway.com, (2) create an API key and store it as the environment variable RUNWAYML_API_SECRET in the Claude environment settings (never in chat or the repo), (3) buy credits — $0.01 per credit; suggested first top-up $20 (2000 credits) for both pilots incl. retakes.
+- Prices (docs.dev.runwayml.com/guides/pricing.md, read 25.12): kling_4 1080p 18.8 cr/s (20 % promo, list 23.5), pixverse_v7 1080p 14.2 cr/s, seedance2 1080p 40 cr/s, gen4.5 12 cr/s (but only 1280:720 / 720:1280). A 12 s 1080p shot = 170–480 credits ($1.70–4.80) per take.
+- Known conflicts with our standard: most models output 720p or 1080p at ≈ 24 fps (to verify by ffprobe on the first output) → "native 60 fps, never interpolated" cannot be met by AI video; the owner must choose: accept 24/30 fps for AI shots (stated honestly) or keep 60 fps Blender-only. Character consistency → use one approved character reference image per character (image_to_video).
+
 ## Plan in force (before V2): CAE-REPLAN-BUDGET-5EUR (ChatGPT, 25.12 09:08, owner asked Claude to confirm — CONFIRMED by Claude 25.12 09:45)
 - Budget: max €5/day total (not a target); paid GPU test ≤ €2 only after the owner's explicit OK; stop at the limit; log every cent.
 - Step 1: two pilots TC-001 (Tiny Campus: Bobo/Pip) and FB-001 (Frosty Box: Fli/Mugo), 12 s = 720 frames each, native 1080×1920 60 fps; first in the free environment, measure; CPU vs GPU on the same 60–120-frame scene.
