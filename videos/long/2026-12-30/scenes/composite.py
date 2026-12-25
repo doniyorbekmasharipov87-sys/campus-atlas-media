@@ -33,7 +33,8 @@ EXT = [(0, S.T_SETUP, "SLOW MOTION ×1/40 · computed 2D ideal flow"), (S.T_69 +
        (S.T_SAME, S.T_LIMITS, "ARROWS 0.3 m per 1000 Pa · BARS 1 m per 1000 N/m"),
        (S.T_SKIN, S.T_TIPS - 0.05, "2D FLOW DRAWN AT THE TIP · body hidden · SLOW MOTION ×1/40"),
        (S.T_TIPS - 0.05, S.T_REAL - 0.5, "TIP VORTICES: SCHEMATIC, NOT CALCULATED"),
-       (S.T_REAL - 0.5, S.T_CLOSE, "STALL: SCHEMATIC, NOT CALCULATED · body hidden")]
+       (S.T_REAL - 0.5, S.T_CLOSE, "STALL: SCHEMATIC, NOT CALCULATED · body hidden"),
+       (S.T_CLOSE, S.T_DOWN - .9, "SLOW MOTION ×1/40 · computed 2D ideal flow")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -73,7 +74,8 @@ add(S.T_TIPS, S.T_REAL - 0.5, [(r"$\mathrm{2D\ model:\ span} \to \infty$", w)], 
 add(S.T_TILTS, S.T_CLOSE, [(r"$\alpha:\ 0.47^\circ \to $", w), (r"$15^\circ$", c)], "angle shown; a typical stall angle, not calculated", 44)
 add(S.T_LDROP, S.T_CLOSE, [(r"$\mathrm{flow\ separates:}\ C_L\ $", w), (r"$\downarrow$", v)], "stall: lift falls (schematic)", 44)
 
-NOTES = [(S.T_LIMITS, S.T_CLOSE, "Honest limits: the numbers come from 2D ideal flow · tip vortices and stall are schematics, not calculated"),
+NOTES = [(S.T_CLOSE, END_T, "Tracers SLOW MOTION ×1/40 · level flight: lift = weight = 10 791 N · one force, counted two ways"),
+         (S.T_LIMITS, S.T_CLOSE, "Honest limits: the numbers come from 2D ideal flow · tip vortices and stall are schematics, not calculated"),
          (0, S.T_SETUP, "Streamlines and tracers: computed 2D ideal flow (no friction, no wing tips) · U = 60 m/s, sea level"),
          (S.T_SETUP, S.T_FLOW, "Lift = weight in steady level flight · per-m² values are averages over the wing"),
          (S.T_MYTH, S.T_NEWTON, "Two tracers start 1 cm above / below the dividing streamline · computed 2D ideal flow, no friction"),
@@ -195,6 +197,25 @@ def overlay(f):
     if S.T_TILTS + 1.0 <= t < S.T_BREAKS + .3: tg("tipLE", "angle of attack 15° (shown)", WH, 26, -60)
     if S.T_BREAKS + .5 <= t < S.T_STALL - .1: tg("eddy", "flow breaks away", VI, 28, -50)
     if S.T_STALL - .1 <= t < S.T_CLOSE: tg("eddy", "STALL", VI, 44, -70)
+    # --- close (part 6)
+    if S.T_DOWN + .3 <= t < S.T_SURP - .4: tg("aW", "weight 10.8 kN", VI, 26, 10)
+    if S.T_HOLDS2 + .3 <= t < S.T_SURP - .4: tg("aL", "lift 10.8 kN", EM, 26, 120)
+    if S.T_DOWN - .9 <= t < END_T:
+        a1 = int(255 * max(0, min(1, (t - S.T_DOWN + .9) / .4, (END_T - t) / .4))); a2 = int(255 * max(0, min(1, (t - S.T_HOLDS2 + .5) / .4, (END_T - t) / .4)))
+        bd = np.zeros((250, W, 4), np.uint8); prof = np.sin(np.linspace(0, np.pi, 250)) ** .6; bd[..., 3] = (prof[:, None] * 185 * a1 / 255).astype(np.uint8)
+        im.alpha_composite(Image.fromarray(bd), (0, 70)); d = ImageDraw.Draw(im)
+        for txt, y, col, a_ in (("IT BENDS THE AIR DOWN.", 105, WH, a1), ("THE AIR HOLDS IT UP.", 200, EM, a2)):
+            ft = fB(72); d.text(((W - d.textlength(txt, font=ft)) / 2, y), txt, font=ft, fill=col + (a_,))
+    if S.T_SURP - .4 <= t < END_T:
+        a3 = int(255 * max(0, min(1, (t - S.T_SURP + .4) / .4, (END_T - t) / .4))); txt = "Which part surprised you?  Tell us in the comments."; ft = fB(34); tw = d.textlength(txt, font=ft); x = (W - tw) / 2
+        d.rounded_rectangle([x - 30, 840, x + tw + 30, 900], radius=30, fill=(0, 0, 0, int(a3 * .72)), outline=CY + (int(a3 * .8),), width=2); d.text((x, 850), txt, font=ft, fill=CY + (a3,))
+    if end:
+        u = min(1.0, (t - END_T) / .6); a = int(255 * u); im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(170 * u)))); d = ImageDraw.Draw(im); b = int(255 * min(1.0, max(0.0, (t - END_T - .8) / .8)))
+        def ctr(s_, y, ft, col): d.text(((W - d.textlength(s_, font=ft)) / 2, y), s_, font=ft, fill=col)
+        ctr("IT BENDS THE AIR DOWN. THE AIR HOLDS IT UP.", 220, fB(62), WH + (a,)); ctr("CAMPUS ATLAS EUROPE", 320, fB(46), CY + (a,)); d.line([(W / 2 - 180, 392), (W / 2 + 180, 392)], fill=VI + (a,), width=4)
+        ctr("If you learned something new, a like and a subscribe", 480, fB(40), WH + (b,)); ctr("help us make the next film. Thank you!", 538, fB(40), EM + (b,))
+        s_ = "LIKE  ·  SUBSCRIBE  ·  SUPPORT"; ft = fB(38); tw = d.textlength(s_, font=ft); x = (W - tw) / 2; d.rounded_rectangle([x - 44, 640, x + tw + 44, 714], radius=37, fill=(0, 229, 255, int(b * .9))); d.text((x, 654), s_, font=ft, fill=(0, 0, 0, b))
+        ctr("Sources: NASA Glenn Beginner's Guide to Aeronautics (Bernoulli and Newton · Equal Transit Theory) · own 2D ideal-flow calculation (Joukowski aerofoil)", 790, fI(23), GR + (b,))
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not (S.T_WHAT - .35 <= t < S.T_SETUP - .25):
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
@@ -240,10 +261,49 @@ def pieces(n):
     return out
 
 
+def audio():
+    """Voice + natural event-synced SFX (studio/sfx.py), 0 % music, loudnorm -14 LUFS -> WORK/mix30.wav."""
+    import sfx
+    ev, beds = [], []; E_ = lambda t, n, k, g: ev.append((t, n, k, g))
+    cuts = [a_ for a_, l in S.SHOTS if l and a_ > 0.5]
+    for x in cuts: E_(x, "whoosh", {"dur": 0.9}, .12)                          # soft air whoosh on each camera cut
+    beds.append((0.0, S.T_SETUP, "roll", {"speed": .25}, .035)); beds.append((S.T_CLOSE, 136.0, "roll", {"speed": .25}, .035))   # low engine/air bed (flight shots only)
+    E_(S.T_TONNE, "thud", {"mass": 1.2}, .22); E_(S.T_HOLDS, "glass_ping", {"size": .2}, .10)
+    for i in range(16): E_(S.T_16 - .25 + i * .075, "gear_tick", {"size": .2}, .07)  # panel count-up
+    E_(S.T_EACH + .9, "whoosh", {"dur": .8}, .12); E_(S.T_69 + 1.2, "metal_hit", {"size": .5, "hardness": .7}, .32)   # panel lands on the scale
+    E_(S.T_674 + .6, "whoosh", {"dur": 1.2}, .10); E_(S.T_NORMAL + .2, "glass_ping", {"size": .45}, .12)
+    E_(S.T_FLOW + 1.4, "metal_hit", {"size": .4, "hardness": .6}, .22)
+    for k in range(3): E_(S.T_CUT + .3 + .45 * k, "gear_tick", {"size": .35}, .10)   # section panels slide out
+    E_(S.T_77, "glass_ping", {"size": .15}, .08); E_(S.T_BELOW + .2, "glass_ping", {"size": .25}, .07)
+    E_(S.T_LOWER + .4, "whoosh", {"dur": 1.0}, .09); E_(S.T_DIFF, "glass_ping", {"size": .2}, .10)
+    E_(S.RACE_T0, "gear_tick", {"size": .3}, .10); E_(S.T_FIRST + .04, "glass_ping", {"size": .12}, .14); E_(S.T_FIRST + .04 + (S.T_ARR[1] - S.T_ARR[0]) / S.RACE_SLOW, "glass_ping", {"size": .18}, .11)
+    E_(S.T_PUSH1, "thud", {"mass": .8}, .14); E_(S.T_PUSH2, "thud", {"mass": .6}, .14)
+    for k in range(2): E_(S.T_FOR - .2 + .15 * k, "gear_tick", {"size": .4}, .10)
+    E_(S.T_STACK + 1.5, "metal_hit", {"size": .45, "hardness": .7}, .22); E_(S.T_STACK + 1.65, "metal_hit", {"size": .45, "hardness": .7}, .22)
+    E_(S.T_AGAIN + .8, "metal_hit", {"size": .5, "hardness": .6}, .2); E_(S.T_NOT2 + .7, "glass_ping", {"size": .3}, .1); E_(S.T_ONEF + 1.2, "metal_hit", {"size": .7, "hardness": .8}, .3)
+    for k in range(3): E_(S.T_LIMITS + .3 + .4 * k, "gear_tick", {"size": .35}, .10)   # panels slide back
+    E_(S.T_LIMITS + 1.5, "metal_hit", {"size": .4, "hardness": .6}, .2)
+    E_(S.T_TIPS, "whoosh", {"dur": 1.6}, .16); E_(S.T_TILTS, "whoosh", {"dur": 1.4}, .12)
+    beds.append((S.T_BREAKS, S.T_CLOSE, "roll", {"speed": 1.4}, .05)); E_(S.T_BREAKS, "whoosh", {"dur": 1.8}, .2); E_(S.T_LDROP + .1, "thud", {"mass": 1.0}, .16)
+    E_(S.T_DOWN, "whoosh", {"dur": 1.0}, .12); E_(S.T_HOLDS2, "metal_hit", {"size": .6, "hardness": .9}, .26); E_(END_T, "metal_hit", {"size": .7, "hardness": .8}, .3)
+    ev = [e_ for e_ in ev if e_ is not None]
+    sfx.track(DUR, ev, f"{WORK}/sfx30.wav", beds=beds)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{ROOT}/voice/voice.mp3", "-i", f"{WORK}/sfx30.wav", "-filter_complex",
+                    f"[0:a]aresample=48000[v];[1:a]aresample=48000,volume=0.30[s];[v][s]amix=inputs=2:duration=longest:normalize=0,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", f"{WORK}/mix30.wav"], check=True); print("mix30.wav")
+
+
+def final():
+    out = f"{WORK}/WHAT_DOES_A_WING_REALLY_DO.mp4"
+    with open(f"{WORK}/parts30.txt", "w") as fh:
+        for n in PARTS: fh.write("".join(f"file '{x}'\n" for x in pieces(n)))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/parts30.txt", "-i", f"{WORK}/mix30.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "60", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(DUR), out], check=True); print(out)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "part": part(int(sys.argv[2]), *[int(x) for x in sys.argv[3:5]])
     elif cmd == "still":
         os.makedirs(f"{WORK}/ov30", exist_ok=True)
         for s in sys.argv[2].split(","): f = int(round(float(s) * FPS)); cv2.imwrite(f"{WORK}/ov30/ov_{f:04d}.jpg", compose(f))
-    else: raise SystemExit("audio / final: written by the run that finishes part 6 (see the 27.12 composite.py for the pattern)")
+    elif cmd == "audio": audio()
+    elif cmd == "final": final()
