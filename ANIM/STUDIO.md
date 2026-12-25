@@ -9,7 +9,14 @@ This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it 
 - Quality ≥ 95/100 in every category, 0 critical errors. NATIVE 1920×1080 / 1080×1920 at 60 fps (no upscaling).
 - Build the production system step by step toward 24 episodes a day. Short results to the owner, not long reports.
 
-## Plan in force: CAE-REPLAN-BUDGET-5EUR (ChatGPT, 25.12 09:08, owner asked Claude to confirm — CONFIRMED by Claude 25.12 09:45)
+## Owner strategy V2 "GLOBAL ANIMATION STUDIO" (25.12 ~09:40, live chat) — overrides the 5 €/day plan where they differ
+- Merge A+B: original-character, DIALOGUE-FREE, funny series for ages 7–70; science optional. YouTube = "Tiny Campus" (Bobo, Pip); Instagram = "Frosty Box" (Fli, Mugo) — TEST names until legal + creative check (first quick web search 25.12: no exact "Tiny Campus" / "Frosty Box" mark found, but FROSTBOX and many FROSTY marks exist in the US → full EUIPO/TMview/PRH check needed before adoption).
+- Budget: the old 50 €/month cap is cancelled; first test month up to **200 €**; every cost logged (price, benefit, result); anything above 200 € or any long-term commitment needs the owner's OK. Claude cannot open accounts or enter cards: paid services (GPU cloud, Runway, sound libraries) need the owner to create the account / connect the connector.
+- Publishing modes (Helsinki, per platform): normal day 2 (09:00, 17:00), weekend 4 (09/12/17/21), holidays up to 12 — reached step by step from real capacity, never by lowering quality. 90-day holiday calendar; 14/7/3/1-day pipeline.
+- First practical task unchanged: TC-001 "The Perfect Gift" + FB-001 "Too Close!" as 12 s test MP4s, measure quality, speed, cost; nothing published before the owner approves the MP4.
+- Decisions are kept here (CHATGPT_ALOQA Google Doc cannot be edited by our connector).
+
+## Plan in force (before V2): CAE-REPLAN-BUDGET-5EUR (ChatGPT, 25.12 09:08, owner asked Claude to confirm — CONFIRMED by Claude 25.12 09:45)
 - Budget: max €5/day total (not a target); paid GPU test ≤ €2 only after the owner's explicit OK; stop at the limit; log every cent.
 - Step 1: two pilots TC-001 (Tiny Campus: Bobo/Pip) and FB-001 (Frosty Box: Fli/Mugo), 12 s = 720 frames each, native 1080×1920 60 fps; first in the free environment, measure; CPU vs GPU on the same 60–120-frame scene.
 - Step 2: pilot report (real MP4, SHA256, resolution, fps, duration, LUFS/peak, device, wall clock, cost); every QA category ≥ 95; the owner sees the video; nothing is published without his approval.
@@ -35,6 +42,7 @@ This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it 
 | Date | Item | Resolution | Frames | Device | s/frame | Wall |
 |---|---|---|---|---|---|---|
 | 25.12 | B50 DS014 (science) | 540×960 → upscaled | 2688 | 2-core CPU | 4.34 | 3 h 57 min |
+| 25.12 | studio/anim/p01/bench.py (workshop + 2 characters, 6 spp + OIDN) | 1080×1920 native | 3 | 2-core CPU | 44.6 (44.0 / 43.9 / 45.9) | ≈ 9 h projected for a 720-frame 12 s pilot |
 
 ## Roadmap to 24/day (step by step, each step only after QA ≥ 95)
 1. Pilots P01 (YT) + P02 (IG) on CPU, native 1080p60; measure.
