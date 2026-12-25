@@ -1,0 +1,82 @@
+{
+ "id": "ep01",
+ "title": "Little Turtle, Big Sea",
+ "format": "9:16 short, ~30 s, no dialogue",
+ "style": "Pixar-style 3D animated family film, soft subsurface scattering, warm golden-hour rim light, shallow depth of field, sunlit beach with golden sand, turquoise water and pine-covered cliffs, vertical composition, no text, no logos",
+ "refs": {
+  "lili": "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/ANIM/miko_lili/ref/lili_face.png",
+  "lilibody": "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/ANIM/miko_lili/ref/lili_body.png",
+  "beach": "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/ANIM/miko_lili/ref/owner_ref_05.jpg"
+ },
+ "lili": "Lili (face like @lili, outfit like @lilibody): little girl with brown hair, a big pink bow on a pink headband, freckles, big brown eyes, pink T-shirt, blue denim shorts, pink sneakers",
+ "music": "gentle cheerful ukulele and marimba, light and playful, no vocals",
+ "shots": [
+  {
+   "n": 1,
+   "dur": 5,
+   "refs": [
+    "beach"
+   ],
+   "key": "A tiny baby sea turtle on golden sand looks toward the far-away sea; a cheeky black crow lands next to it with a curious head tilt. Beach like @beach.",
+   "move": "The crow hops closer, the baby turtle blinks and shuffles; slow camera push-in.",
+   "sfx": "soft beach waves, crow wings flapping and landing on sand, tiny shuffle in sand"
+  },
+  {
+   "n": 2,
+   "dur": 5,
+   "refs": [
+    "lili",
+    "lilibody",
+    "beach"
+   ],
+   "key": "{lili} gasps and runs across the sand toward the camera; beside her a fluffy baby sea otter with round eyes waddles and an orange crab scuttles, waving its claws. Beach like @beach.",
+   "move": "Lili runs into frame, the otter waddles, the crab scuttles sideways; tracking shot.",
+   "sfx": "quick footsteps on sand, crab claws clicking, cheerful child gasp"
+  },
+  {
+   "n": 3,
+   "dur": 5,
+   "refs": [
+    "beach"
+   ],
+   "key": "The orange crab stands bravely in front of the baby turtle with claws up while a baby sea otter splashes a big sparkly wave of water at the black crow; comic, not scary. Beach like @beach.",
+   "move": "The splash hits the crow, the crow shakes off the water and flies away offended; the crab does a proud little dance.",
+   "sfx": "big water splash, crow squawk and flapping away, small proud crab clicks"
+  },
+  {
+   "n": 4,
+   "dur": 5,
+   "refs": [
+    "lili",
+    "lilibody",
+    "beach"
+   ],
+   "key": "{lili} gently cradles the baby sea turtle in both hands and walks toward the surf; the sea otter and the crab trot beside her; glittering ocean spray. Beach like @beach.",
+   "move": "Lili walks slowly to the water holding the turtle, small waves wash over her sneakers; soft dolly backwards.",
+   "sfx": "gentle waves washing over sand, soft footsteps in wet sand"
+  },
+  {
+   "n": 5,
+   "dur": 5,
+   "refs": [
+    "beach"
+   ],
+   "key": "The baby sea otter lies on its back and slides down the wet shiny sand, making a smooth water slide; the baby turtle zooms down it into crystal-clear turquoise water. Beach like @beach.",
+   "move": "The otter slides on its back, the turtle follows down the wet slide and splashes into the sea, then waves a flipper; low angle.",
+   "sfx": "playful sliding on wet sand, small splash into the sea, happy squeak"
+  },
+  {
+   "n": 6,
+   "dur": 5,
+   "refs": [
+    "lili",
+    "lilibody",
+    "beach"
+   ],
+   "key": "The sea otter opens a shell on its tummy and finds a glowing pearl, gives it to the orange crab whose eyes fill with happy tears; {lili} and the otter laugh together. Beach like @beach.",
+   "move": "A sparkle as the pearl appears, the crab cries happily, Lili and the otter laugh; slow push-in, ends on smiles.",
+   "sfx": "shell opening click, magical sparkle chime, children laughing softly, waves"
+  }
+ ],
+ "end_card": "Thank you!  Like + Subscribe"
+}
