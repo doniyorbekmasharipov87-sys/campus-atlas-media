@@ -2,7 +2,7 @@
 
 **Slot:** YouTube @campusatlaseurope, **2026-12-30 11:00 Europe/Helsinki**, regular video, public, madeForKids false, AI content yes.
 **Format:** 136.0 s · 1920×1080 · native 60 fps (8160 frames) · voice en-US-AndrewNeural (free Edge TTS, −13 %) · 0 % music · natural SFX · −14 LUFS.
-**STATUS 25 Dec 06:20: ALL 6 PARTS DONE · FINAL FILE WHAT_DOES_A_WING_REALLY_DO.mp4 (89.7 MB) · QA 97/100 · scheduling in Metricool for 30 Dec 11:00 (see POSTED.md).**
+**STATUS 25 Dec 06:20: ALL 6 PARTS DONE · FINAL FILE WHAT_DOES_A_WING_REALLY_DO.mp4 (89.7 MB) · QA 97/100 · SCHEDULED Metricool 485141054 (30 Dec 11:00, YouTube video, public, not for kids, AI label on). Nothing left to do.**
 **Status (old):** 24 Dec 06:35: scene build started (27.12 RESONANCE paused by owner order 24 Dec 05:40, so 30.12 is the earliest free long slot). Style follows the owner's 23.12 rules (matte/semi-matte natural materials, roughness 0.45–0.70, soft medium light, no strong neon/glare) — these replace the glossy-obsidian/chrome look below. Earlier: PLANNED — numbers, narration, voice and word timings done (21 Dec 16:35, 12:13 long run). Scene NOT built. Build it after all 27.12 parts are claimed.
 **Brief:** CHATGPT_ALOQA 30.12 (BERNOULLI 82→93) with the corrections at the top of PLANNED.md. Changed by Claude: the 2 → 4 m/s water pipe and the 50 → 60 m/s example are left out (they do not explain a wing); one computed aerofoil flow carries the whole film. Not in POSTED.md: no lift/aerofoil video before (Magnus Reel is only planned, IG 23.12).
 
