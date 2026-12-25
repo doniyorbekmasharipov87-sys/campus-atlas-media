@@ -22,6 +22,18 @@ This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it 
 - Prices (docs.dev.runwayml.com/guides/pricing.md, read 25.12): kling_4 1080p 23.5 cr/s list (the 18.8 promo ended 30 Nov 2026), pixverse_v7 1080p 14.2 cr/s, seedance2 1080p 40 cr/s, gen4.5 12 cr/s (but only 1280:720 / 720:1280). A 12 s 1080p shot = 170–480 credits ($1.70–4.80) per take.
 - Known conflicts with our standard: most models output 720p or 1080p at ≈ 24 fps (to verify by ffprobe on the first output) → "native 60 fps, never interpolated" cannot be met by AI video; the owner must choose: accept 24/30 fps for AI shots (stated honestly) or keep 60 fps Blender-only. Character consistency → use one approved character reference image per character (image_to_video).
 
+## PLAN IN FORCE — owner 25.12 ~10:20: hybrid Blender + GPU + Runway system (not one service), goal: hundreds of 7–19 min episodes
+Steps (each only after the previous passes QA): 1) Character Bible (ANIM/CHARACTER_BIBLE.md — v1 draft done 25.12) → 2) reusable 3D models + animation library → 3) same scene in Blender (CPU and GPU) vs Runway: quality, time, € → 4) 60–90 s professional test episode → 5) 7-min, later 19-min episodes.
+- **Architecture:** Blender master assets are the source of truth (consistency + strongest authorship). Runway = selected shots via image_to_video from Blender keyframes, plus audio. Runway gives several providers (Kling, Seedance, PixVerse, Veo, Wan …) behind one API, and Blender alone stays a complete fallback → no single-service lock-in. GPU render: an owner-opened cloud GPU account (RunPod or similar), Blender headless.
+- **Audio (owner 25.12 ~10:25: sound AND music generated from prompts — overrides the older "no music" rule for the animation series):** Runway API already has it, no new subscription: /v1/sound_effect (eleven_text_to_sound_v2, 1 credit/s), /v1/video_to_audio (motion-synced foley from the finished shot), /v1/text_to_music (ace_music_v1, 12 credits per track), mirelo_sfx_2_1 2 credits/s. Our procedural studio/sfx.py stays as the free fallback. Commercial-use terms of each audio model to be checked before publishing.
+- **First-month budget €200 (plan, every cent logged in the cost log below):** Runway credits €40 (comparison test, test-episode shots, audio) · cloud GPU €40 (benchmark + test-episode render) · licences / checks €20 · reserve for retakes €60 · held back €40. Nothing is spent until the owner has created the accounts; Claude never enters cards.
+- **For Gemini (creative):** review the Character Bible; 8-expression sheets; 10 dialogue-free gags per series; storyboard of the 60–90 s test episode. **For DeepSeek (technical):** headless Blender on a cloud GPU (Docker image, OptiX/OIDN), render-farm splitting of a 25 200-frame episode, 60 vs 30 fps cost, asset caching. Their answers go into this file via the owner.
+
+### Cost log
+| Date | Item | Provider | Cost | Result |
+|---|---|---|---|---|
+| 25.12 | CPU benchmark native 1080p | own server | €0 | 44.6 s/frame |
+
 ## Owner correction 25.12 ~10:10: target format = 7–19 MINUTE professional episodes (not seconds)
 One take per second of 1080p output (no retakes): pixverse_v7 7 min $59.67 / 19 min $161.97 · kling_4 $98.70 / $267.90 · seedance2 $168 / $456. Real AI production needs ≈ 3× takes → a 7-min episode ≈ $180–500. Each clip is 10–15 s → 30–115 clips per episode that must keep the same characters. Blender on our 2-core CPU at 44.6 s/frame: 7 min × 60 fps = 25 200 frames ≈ 312 h → impossible without GPU. Instagram Reels length limit must be checked before planning long episodes there.
 
