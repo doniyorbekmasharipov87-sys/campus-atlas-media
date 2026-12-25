@@ -189,6 +189,7 @@ def overlay(f):
         tg("lEvap", "evaporator", CY, 24, -40); tg("lComp", "compressor", EM, 24, 20); tg("lCond", "condenser", VI, 24, -40); tg("lValve", "valve", CY, 24, 30)
     # --- limit
     if S.T_L2 <= t < S.T_CLOSE:
+        if S.WT("limit", "zero") + .1 <= t < S.T_L4: tg("c0", "0 °C outside · water 35 °C", WH, 24, 10)
         if t >= S.T_EIGHT + .3: tg("carn0", "limit 8.8", CY, 26, -50)
         if t >= S.T_FOUR3 + .3: tg("mod0", "model 4.05", EM, 26, -50)
         if t >= S.T_HALF + .2 and t < S.T_L4: tg("half0", "half of 8.8", VI, 24, -10)

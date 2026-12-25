@@ -445,6 +445,7 @@ def build(spp, res=RES):
         S["barC"][T] = bx(0.17, 0.17, 1.0, (x, 0.13, 0.5), M["glassB"], 0.006, ch); S["barM"][T] = bx(0.17, 0.17, 1.0, (x, -0.13, 0.5), M["cE"], 0.006, ch)
         S["halfm"][T] = bx(0.24, 0.24, 0.012, (x, 0.13, 0.04 + 0.5 * S["carnot"][T] * CH_S), M["violetE"], 0.0, ch)
         S["cobj2"] += [S["barC"][T], S["barM"][T], S["halfm"][T]]
+        S.setdefault("tick", {})[T] = bx(0.022, 0.78, 0.006, (x, 0.0, 0.043), M["cyanE"] if T == 0.0 else M["violetE"], 0.0, ch); S["cobj2"].append(S["tick"][T])
     Tc = np.linspace(10, -20, 61); cc = (CYC.T_WATER + 273.15) / (CYC.T_WATER - Tc); mm = np.array([CYC.cycle(T - 8.0, CYC.T_CD)["cop"] for T in Tc])
     S["curveC"] = tube("curveC", np.stack([[chart_x(T) for T in Tc], np.full(61, 0.13), 0.04 + cc * CH_S], 1), 0.009, M["cyanE"]); S["curveC"].parent = ch
     S["curveM"] = tube("curveM", np.stack([[chart_x(T) for T in Tc], np.full(61, -0.13), 0.04 + mm * CH_S], 1), 0.009, M["emE"]); S["curveM"].parent = ch
@@ -578,9 +579,9 @@ def cam_valve(t):
 def cam_limit(t):
     c = STG4
     if t < T_L2:
-        u = seg(t, T_LIMIT - 0.3, T_L2 + 0.3); L_ = orb((c.x, c.y), lerp(6.0, 4.6, u), lerp(-128, -112, u), lerp(2.6, 1.9, u)); return L_, lshift(L_, (c.x, c.y, 0.8), 0.9), 32, 12
+        u = seg(t, T_LIMIT - 0.3, T_L2 + 0.3); tg_ = (lerp(1.2, 2.2, u), lerp(0.5, 0.8, u), 0.55); L_ = orb(tg_[:2], lerp(8.4, 7.4, u), lerp(-104, -98, u), lerp(3.6, 3.0, u)); return L_, tg_, 28, 12
     if t < T_L3:
-        u = (t - T_L2) / (T_L3 - T_L2); L_ = (c.x + chart_x(0.0) + lerp(-0.2, -0.05, u), c.y - lerp(3.2, 2.9, u), lerp(1.25, 1.15, u)); return L_, lshift(L_, (c.x + chart_x(0.0), c.y, lerp(1.0, 0.9, u)), 0.55), 34, 10
+        u = seg(t, T_L2, T_L3); L_ = (c.x + chart_x(0.0) + lerp(-0.35, -0.05, u), c.y - lerp(3.6, 2.9, u), lerp(1.45, 1.15, u)); return L_, lshift(L_, (c.x + chart_x(0.0), c.y, lerp(0.35, 0.9, u)), 0.55), 34, 10
     if t < T_L4:
         u = (t - T_L3) / (T_L4 - T_L3); L_ = (c.x + chart_x(0.0) + lerp(0.05, 0.15, u), c.y - lerp(3.9, 3.7, u), lerp(1.10, 1.05, u)); return L_, lshift(L_, (c.x + chart_x(0.0), c.y - 0.13, 0.85), 0.55), 36, 9
     if t < T_L5:
@@ -598,10 +599,11 @@ def limit_pose(S, t):
     for o in S["cobj2"]: o.hide_render = not on
     if not on: return
     for T in T_OUTS:
-        tc = T_EIGHT - 0.6 if T == 0.0 else T_COLDER2 + 0.25 * T_OUTS.index(T)
+        tc = T_ALLOWS - 0.4 if T == 0.0 else T_COLDER2 + 0.25 * T_OUTS.index(T)
         tm = T_FOUR3 - 0.3 if T == 0.0 else T_LIFT + 0.25 * T_OUTS.index(T)
         for bar, val, t0, y in ((S["barC"][T], S["carnot"][T], tc, 0.13), (S["barM"][T], S["model"][T], tm, -0.13)):
-            h = max(1e-3, val * CH_S * seg(t, t0, t0 + 0.9)); bar.scale = (1, 1, h); bar.location = (chart_x(T), y, 0.04 + h / 2); bar.hide_render = h < 2e-3
+            dt = (T_EIGHT + 0.5 - t0) if (T == 0.0 and y > 0) else 0.9
+            h = max(1e-3, val * CH_S * seg(t, t0, t0 + dt)); bar.scale = (1, 1, h); bar.location = (chart_x(T), y, 0.04 + h / 2); bar.hide_render = h < 2e-3
         S["halfm"][T].hide_render = not (t >= T_HALF - 0.2 and (T == 0.0 or t >= T_FALLS))
     S["curveC"].hide_render = t < T_FALLS - 0.3; S["curveM"].hide_render = t < T_FALLS - 0.3
 
@@ -634,7 +636,7 @@ def valve_pose(S, t):
             if not on_: continue
             tau = ((t - T_VALVE) * 0.45 + ph) % 1.0; x = 0.04 + 0.88 * tau; r_ = (0.003 + 0.010 * min(1.0, tau / 0.4)) * seg(t, T_FLASH - 0.2, T_FLASH + 0.6) * min(1.0, (1 - tau) / 0.08)
             o.location = (x, rho * math.cos(al), rho * math.sin(al)); o.scale = (r_, r_, r_)
-    lon = (T_V3 - 0.05 <= t < T_LIMIT) or (t >= T_CLOSE + 1.4); Q = S["loop"]; d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); Lt = d[-1]
+    lon = (T_V3 - 0.05 <= t < T_L2) or (t >= T_CLOSE + 1.4); Q = S["loop"]; d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); Lt = d[-1]
     for i, o in enumerate(S["lrings"]):
         o.hide_render = not lon
         if not lon: continue
