@@ -28,7 +28,8 @@ EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2
        (S.T_EVAP, S.T_E2, "AIR AT REAL SPEED"), (S.T_E2, S.T_COMP, "MAGNIFIED ×20 · AIR SLOWED ×1/120 · bubbles schematic"),
        (S.T_COMP, S.T_C2, "panels go back on at the end"), (S.T_C2, S.T_C4, "MAGNIFIED · SHAFT SLOWED ×1/100 · gas colour = pressure"), (S.T_C4, S.T_COND, "1 CUBE = 1 kWh"),
        (S.T_COND, S.T_D4, "RINGS MARK THE FLOW DIRECTION (schematic speed)"), (S.T_D4, S.T_VALVE, "1 CUBE = 1 kWh"),
-       (S.T_VALVE, S.T_V3, "MAGNIFIED · SLOW MOTION · particles schematic"), (S.T_V3, S.T_LIMIT, "RINGS: refrigerant state · violet hot gas · pale warm liquid · cyan cold")]
+       (S.T_VALVE, S.T_V3, "MAGNIFIED · SLOW MOTION · particles schematic"), (S.T_V3, S.T_LIMIT, "RINGS: refrigerant state · violet hot gas · pale warm liquid · cyan cold"),
+       (S.T_L2, S.T_CLOSE, "BARS: 0.17 m per 1 unit of COP · glass = physics limit · green = our model"), (S.T_CLOSE + 1.4, S.T_CARD, "RINGS: refrigerant state · 1 CUBE = 1 kWh")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -55,6 +56,9 @@ add(S.T_3OUT, S.T_VALVE, [(r"$Q_H = Q_C + W = $", w), (r"$3 + 1 = 4\ \mathrm{kWh
 add(S.T_DROPS, S.T_LIMIT, [(r"$13.69 \rightarrow $", w), (r"$3.69\ \mathrm{bar}$", c)], "no work and no heat: h_in = h_out (throttling)", 44)
 add(S.T_FLASH, S.T_LIMIT, [(r"$37\ ^\circ\mathrm{C} \rightarrow $", w), (r"$-8\ ^\circ\mathrm{C},\ 31\,\%\ \mathrm{vapour}$", c)], "part of the liquid boils off at once and cools the rest", 40)
 add(S.T_V3 + 0.3, S.T_LIMIT, [(r"$\mathrm{loop:}\ Q_C + W = Q_H$", w)], "every kilogram goes round again and again", 44)
+add(S.T_ALLOWS, S.T_CLOSE, [(r"$COP_{max} = \frac{T_H}{T_H - T_C} = \frac{308}{35} = $", w), (r"$8.8$", c)], "Carnot limit, 35 °C water, 0 °C outside (kelvin)", 34)
+add(S.T_FOUR3, S.T_CLOSE, [(r"$COP_{model} = 4.05 \approx $", w), (r"$0.46 \times 8.8$", e)], "our R290 model: about half of the limit", 38)
+add(S.T_LIFT, S.T_CLOSE, [(r"$\mathrm{lift:}\ 35\ \mathrm{K} \rightarrow 50\ \mathrm{K} \Rightarrow$", w), (r"$\ 6.2,\ 3.0$", c)], "at −15 °C outside: limit 6.2, model 3.0", 38)
 add(S.T_COLLECT, S.T_EVAP, [(r"$2149 \cdot 1005 \cdot 5\ \mathrm{J} = 10.8\ \mathrm{MJ} = $", w), (r"$3\ \mathrm{kWh}$", c)], "1 kWh = 3.6 MJ", 36)
 
 NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layout · COP 4 = typical value (IEA); our R290 cycle model: 4.05"),
@@ -65,7 +69,9 @@ NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layou
          (S.T_EVAP, S.T_COMP, "Evaporating at −8 °C, 8 K below the air (typical design) · boiling two-phase flow drawn schematically"),
          (S.T_COMP, S.T_COND, "Rotary (rolling-piston) compressor, simplified · pressures and 63 °C from our R290 cycle model (cycle.py)"),
          (S.T_COND, S.T_VALVE, "Simplified layout: condenser coil inside the hot-water tank · violet water = warmed to 35 °C"),
-         (S.T_VALVE, S.T_LIMIT, "Expansion valve: pressure 13.69 → 3.69 bar, 37 °C liquid → −8 °C, vapour mass fraction 30.7 % (cycle.py)")]
+         (S.T_VALVE, S.T_LIMIT, "Expansion valve: pressure 13.69 → 3.69 bar, 37 °C liquid → −8 °C, vapour mass fraction 30.7 % (cycle.py)"),
+         (S.T_LIMIT, S.T_CLOSE, "Model COP from cycle.py (R290, water 35 °C, evaporating 8 K below the air) · compressor work only, no fan/defrost losses"),
+         (S.T_CLOSE, S.T_CARD, "Typical household COP ≈ 4 (IEA) · real values depend on the machine, the weather and the water temperature")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -181,6 +187,28 @@ def overlay(f):
     if S.T_FLASH + .2 <= t < S.T_V3: tg("vout", "flashes: −8 °C, 31 % vapour", CY, 26, -40)
     if S.T_V3 + .5 <= t < S.T_LIMIT:
         tg("lEvap", "evaporator", CY, 24, -40); tg("lComp", "compressor", EM, 24, 20); tg("lCond", "condenser", VI, 24, -40); tg("lValve", "valve", CY, 24, 30)
+    # --- limit
+    if S.T_L2 <= t < S.T_CLOSE:
+        if t >= S.T_EIGHT + .3: tg("carn0", "limit 8.8", CY, 26, -50)
+        if t >= S.T_FOUR3 + .3: tg("mod0", "model 4.05", EM, 26, -50)
+        if t >= S.T_HALF + .2 and t < S.T_L4: tg("half0", "half of 8.8", VI, 24, -10)
+        if t >= S.T_L4: tg("c7", "7 °C", WH, 22, 10); tg("c0", "0 °C", WH, 22, 10); tg("c-7", "−7 °C", WH, 22, 10); tg("c-15", "−15 °C outside", WH, 22, 10)
+        if t >= S.T_FALLS: tg("mod-15", "3.0", EM, 24, -45); tg("carn-15", "6.2", CY, 24, -45); tg("mod7", "4.8", EM, 24, -45); tg("carn7", "11.0", CY, 24, -45)
+    # --- close + end card
+    if S.T_CLOSE + .1 <= t < END_T:
+        a1 = int(255 * max(0, min(1, (t - S.T_CLOSE - .1) / .4, (END_T - t) / .4))); a2 = int(255 * max(0, min(1, (t - S.T_UPHILL + 1.2) / .4, (END_T - t) / .4)))
+        bd = np.zeros((250, W, 4), np.uint8); prof = np.sin(np.linspace(0, np.pi, 250)) ** .6; bd[..., 3] = (prof[:, None] * 185 * a1 / 255).astype(np.uint8)
+        im.alpha_composite(Image.fromarray(bd), (0, 70)); d = ImageDraw.Draw(im)
+        for txt, y, col, a_ in (("IT DOESN'T MAKE HEAT.", 105, WH, a1), ("IT MOVES IT — UPHILL.", 200, VI, a2)):
+            ft = fB(72); d.text(((W - d.textlength(txt, font=ft)) / 2, y), txt, font=ft, fill=col + (a_,))
+    if end:
+        u = min(1.0, (t - END_T) / .6); a = int(255 * u); im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(170 * u)))); d = ImageDraw.Draw(im); b = int(255 * min(1.0, max(0.0, (t - END_T - .8) / .8)))
+        def ctr(s_, y, ft, col): d.text(((W - d.textlength(s_, font=ft)) / 2, y), s_, font=ft, fill=col)
+        ctr("1 kWh IN · 3 kWh MOVED · 4 kWh OF HEAT", 220, fB(62), WH + (a,)); ctr("CAMPUS ATLAS EUROPE", 320, fB(46), CY + (a,)); d.line([(W / 2 - 180, 392), (W / 2 + 180, 392)], fill=VI + (a,), width=4)
+        ctr("If you learned something new, a like and a subscribe", 480, fB(40), WH + (b,)); ctr("really help our small channel. Thank you for watching!", 538, fB(40), EM + (b,))
+        s_ = "LIKE  ·  SUBSCRIBE  ·  SUPPORT"; ft = fB(38); tw = d.textlength(s_, font=ft); x = (W - tw) / 2; d.rounded_rectangle([x - 44, 640, x + tw + 44, 714], radius=37, fill=(0, 229, 255, int(b * .9))); d.text((x, 654), s_, font=ft, fill=(0, 0, 0, b))
+        ctr("Sources: IEA — The Future of Heat Pumps · OpenLearn — Energy in buildings · CoolProp (R290 properties) · own cycle model (cycle.py)", 790, fI(23), GR + (b,))
+        ctr("Which machine should we open up next? Tell us in the comments.", 850, fI(28), CY + (b,))
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not ttl:
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
@@ -226,9 +254,47 @@ def pieces(n):
     return out
 
 
+def audio():
+    """Voice + natural event-synced SFX (studio/sfx.py), 0 % music, loudnorm -14 LUFS -> WORK/mix02.wav."""
+    import sfx
+    ev, beds = [], []; E_ = lambda t, n, k, g: ev.append((t, n, k, g))
+    for x in [a_ for a_, l in S.SHOTS if l and a_ > 0.5]: E_(x, "whoosh", {"dur": 0.9}, .10)            # soft air whoosh on each camera cut
+    beds.append((0.0, S.T_HEATER, "roll", {"speed": .35}, .030)); beds.append((S.T_AIR, S.T_COMP, "roll", {"speed": .35}, .035))   # fan hum (outdoor shots)
+    beds.append((S.T_CLOSE + 1.4, DUR, "roll", {"speed": .35}, .025))
+    E_(S.T_ONE + 1.3, "gear_tick", {"size": .3}, .12); E_(S.T_IN + .35, "metal_hit", {"size": .3, "hardness": .5}, .14)
+    for k in range(4): E_(S.T_FOUR + .05 + .30 * k + .5, "glass_ping", {"size": .25}, .10)          # heat cubes stack
+    E_(S.T_TURNS + 1.1, "metal_hit", {"size": .3, "hardness": .5}, .12); E_(S.T_EXACT + .5, "glass_ping", {"size": .3}, .10)
+    for k in range(3): E_(S.T_THREE + .1 + .2 * k, "glass_ping", {"size": .2}, .07)
+    E_(S.T_COOL + .2, "whoosh", {"dur": 2.0}, .12); E_(S.T_FIVE, "glass_ping", {"size": .4}, .09)
+    for k in range(3): E_(S.T_COLLECT + 1.3 + .35 * k, "thud", {"mass": .4}, .10)
+    beds.append((S.T_BOILS - .3, S.T_COMP, "water", {}, .05))                                          # boiling refrigerant
+    E_(S.T_COMP + .2, "metal_hit", {"size": .5, "hardness": .6}, .16); E_(S.T_COMP + .5, "whoosh", {"dur": .9}, .10)
+    beds.append((S.T_C2, S.T_C4, "roll", {"speed": 1.2}, .045))                                        # compressor running
+    E_(S.T_SPENT, "metal_hit", {"size": .3, "hardness": .6}, .12)
+    beds.append((S.T_COND, S.T_VALVE, "water", {}, .035))
+    for k in range(3): E_(S.T_3OUT + .15 * k + .6, "glass_ping", {"size": .25}, .08)
+    E_(S.T_PLUS + .7, "glass_ping", {"size": .3}, .09); E_(S.T_FOUR2, "metal_hit", {"size": .5, "hardness": .7}, .16)
+    E_(S.T_DROPS, "whoosh", {"dur": 1.4}, .14); beds.append((S.T_FLASH - .2, S.T_V3, "water", {}, .05))
+    E_(S.T_EIGHT, "glass_ping", {"size": .5}, .12); E_(S.T_FOUR3, "metal_hit", {"size": .4, "hardness": .6}, .14)
+    for k in range(3): E_(S.T_COLDER2 + .25 * (k + 1), "gear_tick", {"size": .35}, .08)
+    E_(S.T_CLOSE + 1.3, "metal_hit", {"size": .5, "hardness": .6}, .18); E_(S.T_UPHILL, "glass_ping", {"size": .4}, .10); E_(END_T, "metal_hit", {"size": .7, "hardness": .8}, .22)
+    sfx.track(DUR, ev, f"{WORK}/sfx02.wav", beds=beds)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{ROOT}/voice/voice.mp3", "-i", f"{WORK}/sfx02.wav", "-filter_complex",
+                    f"[0:a]aresample=48000[v];[1:a]aresample=48000,volume=0.30[s];[v][s]amix=inputs=2:duration=longest:normalize=0,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", f"{WORK}/mix02.wav"], check=True); print("mix02.wav")
+
+
+def final():
+    out = f"{WORK}/HOW_CAN_1_KWH_GIVE_4_KWH_OF_HEAT.mp4"
+    with open(f"{WORK}/parts02.txt", "w") as fh:
+        for n in PARTS: fh.write("".join(f"file '{x}'\n" for x in pieces(n)))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/parts02.txt", "-i", f"{WORK}/mix02.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "60", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(DUR), out], check=True); print(out)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "part": part(int(sys.argv[2]), *[int(x) for x in sys.argv[3:5]])
+    elif cmd == "audio": audio()
+    elif cmd == "final": final()
     elif cmd == "still":
         os.makedirs(f"{WORK}/ov02", exist_ok=True)
         for s in sys.argv[2].split(","): f = int(round(float(s) * FPS)); cv2.imwrite(f"{WORK}/ov02/ov_{f:04d}.jpg", compose(f))

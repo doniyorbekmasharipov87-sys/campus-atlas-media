@@ -55,6 +55,10 @@ T_MEETS, T_CONDS, T_3OUT, T_PLUS, T_FOUR2 = WT("condense", "meets"), WT("condens
 T_D2, T_D3, T_D4, T_D5 = T_MEETS - 0.35, T_CONDS - 0.15, T_3OUT - 0.25, T_FOUR2 + 1.20   # condenser cuts
 T_NARROW, T_DROPS, T_FLASH, T_MINUS3, T_READY = WT("valve", "narrow"), WT("valve", "drops"), WT("valve", "flashes"), WT("valve", "minus"), WT("valve", "ready")
 T_V2, T_V3 = WT("valve", "the", 2) - 0.15, T_READY - 0.20   # valve cuts: flashing close-up / top view of the whole loop
+T_YES, T_ALLOWS, T_EIGHT, T_OURM, T_FOUR3, T_HALF, T_COLDER2, T_LIFT, T_FALLS = (WT("limit", "yes"), WT("limit", "allows"), WT("limit", "eight"), WT("limit", "our"),
+    WT("limit", "four"), WT("limit", "half"), WT("limit", "colder"), WT("limit", "lift"), WT("limit", "falls"))
+T_L2, T_L3, T_L4, T_L5 = T_YES + 0.7, T_OURM - 0.25, T_COLDER2 - 0.55, T_FALLS + 0.35   # limit cuts
+T_UPHILL = WT("close", "uphill")
 
 # ---------------------------------------------------------------- layout (m)
 UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
@@ -89,6 +93,10 @@ STG3 = Vector((-5.0, 1.0, 0.45))            # centre of the magnified valve (flo
 VT_R, VH_R = 0.12, 0.025                     # shown tube bore radius, orifice radius
 X_VAP = 0.307                                # vapour mass fraction after the valve (cycle.py)
 N_VP = 170
+# ---- limit section (part 5, built 25 Dec 06:13 run): 3D bar chart, Carnot limit vs our R290 model, 4 outside temperatures
+STG4 = Vector((4.6, 1.2, 0.0)); CH_S = 0.17   # chart centre on the floor; 0.17 m per COP unit
+T_OUTS = (7.0, 0.0, -7.0, -15.0)
+def chart_x(T): return -0.9 + (7.0 - T) * (1.8 / 22.0)
 
 
 # ---------------------------------------------------------------- materials
@@ -424,6 +432,25 @@ def build(spp, res=RES):
     liq_back = S["liqQ"][::-1]
     parts_ = [("comp", seg_comp), ("gas", S["gasQ"]), ("cond", S["coilQ"]), ("liq", liq_back), ("valve", seg_valve), ("evap", seg_ev), ("suc", seg_suc)]
     S["loop"] = np.concatenate([p for _, p in parts_]); idx = np.cumsum([len(p) for _, p in parts_]); S["loopidx"] = dict(zip([n for n, _ in parts_], idx))
+    # --- limit chart: base plate, Carnot bars (glass, emissive edge), model bars (emerald), both curves, half markers
+    sys.path.insert(0, HERE); import cycle as CYC
+    S["carnot"] = {T: (CYC.T_WATER + 273.15) / (CYC.T_WATER - T) for T in T_OUTS}; S["model"] = {T: CYC.cycle(T - 8.0, CYC.T_CD)["cop"] for T in T_OUTS}
+    ch = link(bpy.data.objects.new("chart", None)); ch.location = STG4; S["chart"] = ch; S["cobj2"] = []
+    S["cobj2"].append(bx(2.5, 0.85, 0.04, (0, 0, 0.02), M["graph"], 0.01, ch))
+    M["glassB"] = rk.material("glassB", (0.70, 0.88, 1.0), metal=0.0, rough=0.10, trans=0.9, ior=1.45)
+    S["barC"], S["barM"], S["halfm"] = {}, {}, {}
+    for T in T_OUTS:
+        x = chart_x(T)
+        S["barC"][T] = bx(0.17, 0.17, 1.0, (x, 0.13, 0.5), M["glassB"], 0.006, ch); S["barM"][T] = bx(0.17, 0.17, 1.0, (x, -0.13, 0.5), M["cE"], 0.006, ch)
+        S["halfm"][T] = bx(0.24, 0.24, 0.012, (x, 0.13, 0.04 + 0.5 * S["carnot"][T] * CH_S), M["violetE"], 0.0, ch)
+        S["cobj2"] += [S["barC"][T], S["barM"][T], S["halfm"][T]]
+    Tc = np.linspace(10, -20, 61); cc = (CYC.T_WATER + 273.15) / (CYC.T_WATER - Tc); mm = np.array([CYC.cycle(T - 8.0, CYC.T_CD)["cop"] for T in Tc])
+    S["curveC"] = tube("curveC", np.stack([[chart_x(T) for T in Tc], np.full(61, 0.13), 0.04 + cc * CH_S], 1), 0.009, M["cyanE"]); S["curveC"].parent = ch
+    S["curveM"] = tube("curveM", np.stack([[chart_x(T) for T in Tc], np.full(61, -0.13), 0.04 + mm * CH_S], 1), 0.009, M["emE"]); S["curveM"].parent = ch
+    S["cobj2"] += [S["curveC"], S["curveM"]]
+    for o in S["curveC"].data.splines: pass
+    ch.hide_render = True
+    for o in S["cobj2"]: o.hide_render = True
     S["lrings"] = []
     for i in range(56): o = link(bpy.data.objects.new("lring", tme)); o.hide_render = True; S["lrings"].append(o)
     # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
@@ -455,7 +482,9 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_EVAP, "MACRO VIEW · COIL TUBES AND BENDS"), (T_E2, "CUTAWAY · ONE TUBE, MAGNIFIED ×20"), (T_E3, "END VIEW · HEAT FLOWS IN"), (T_E4, "3/4 ORBIT · BOILING AT −8 °C"),
     (T_COMP, "EXPLODED VIEW · SERVICE PANELS OFF"), (T_C2, "CUTAWAY · ROTARY COMPRESSOR, MAGNIFIED"), (T_C3, "MACRO VIEW · DISCHARGE PORT"), (T_C4, "3/4 VIEW · WHERE THE 1 kWh GOES"), (T_C5, "TOP 3/4 VIEW · COMPRESSOR"),
     (T_COND, "WIDE 3/4 VIEW · HOT GAS TO THE TANK"), (T_D2, "SIDE VIEW · INSIDE THE TANK"), (T_D3, "MACRO VIEW · CONDENSING COIL"), (T_D4, "FRONT VIEW · ENERGY BALANCE"), (T_D5, "3/4 ORBIT · HOT WATER"),
-    (T_VALVE, "CUTAWAY · EXPANSION VALVE, MAGNIFIED"), (T_V2, "MACRO VIEW · THE LIQUID FLASHES"), (T_V3, "TOP VIEW · THE WHOLE LOOP")]
+    (T_VALVE, "CUTAWAY · EXPANSION VALVE, MAGNIFIED"), (T_V2, "MACRO VIEW · THE LIQUID FLASHES"), (T_V3, "TOP VIEW · THE WHOLE LOOP"),
+    (T_LIMIT, "WIDE VIEW · IS THERE A LIMIT?"), (T_L2, "FRONT VIEW · THE CARNOT LIMIT"), (T_L3, "FRONT VIEW · OUR MODEL"), (T_L4, "3/4 VIEW · COLDER OUTSIDE"), (T_L5, "3/4 ORBIT · COP vs OUTSIDE TEMPERATURE"),
+    (T_CLOSE, "360° ORBIT · REASSEMBLY")]
 SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
 
 
@@ -507,6 +536,8 @@ def camera_at(t):
         a = VANE_TH - math.radians(22); u = (t - T_C3) / (T_C4 - T_C3); L_ = (k.x + lerp(1.05, 1.15, u), k.y - lerp(1.05, 0.90, u), lerp(1.35, 1.25, u)); return L_, lshift(L_, (k.x + 0.35 * math.cos(a), k.y + 0.35 * math.sin(a), 0.18), 0.25), 40, 8
     if t < T_C5:
         u = seg(t, T_C4 - 0.2, T_C5); L_ = orb((-1.0, -0.2), lerp(3.2, 2.8, u), lerp(-142, -128, u), lerp(1.55, 1.35, u)); return L_, lshift(L_, (lerp(-0.85, -1.15, u), -0.25, 0.65), 0.45), 32, 9
+    if t >= T_CLOSE: return cam_close(t)
+    if t >= T_LIMIT: return cam_limit(t)
     if t >= T_VALVE: return cam_valve(t)
     if t >= T_COND: return cam_cond(t)
     # T_C5 -> T_COND
@@ -543,6 +574,37 @@ def cam_valve(t):
     return L_, lshift(L_, (-0.15, 0.05, 0.4), 0.80), 28, 14
 
 
+def cam_limit(t):
+    c = STG4
+    if t < T_L2:
+        u = seg(t, T_LIMIT - 0.3, T_L2 + 0.3); L_ = orb((c.x, c.y), lerp(6.0, 4.6, u), lerp(-128, -112, u), lerp(2.6, 1.9, u)); return L_, lshift(L_, (c.x, c.y, 0.8), 0.9), 32, 12
+    if t < T_L3:
+        u = (t - T_L2) / (T_L3 - T_L2); L_ = (c.x + chart_x(0.0) + lerp(-0.2, -0.05, u), c.y - lerp(3.2, 2.9, u), lerp(1.25, 1.15, u)); return L_, lshift(L_, (c.x + chart_x(0.0), c.y, lerp(1.0, 0.9, u)), 0.55), 34, 10
+    if t < T_L4:
+        u = (t - T_L3) / (T_L4 - T_L3); L_ = (c.x + chart_x(0.0) + lerp(0.05, 0.15, u), c.y - lerp(3.9, 3.7, u), lerp(1.10, 1.05, u)); return L_, lshift(L_, (c.x + chart_x(0.0), c.y - 0.13, 0.85), 0.55), 36, 9
+    if t < T_L5:
+        u = (t - T_L4) / (T_L5 - T_L4); L_ = orb((c.x, c.y), lerp(5.2, 4.8, u), lerp(-112, -100, u), lerp(1.8, 1.6, u)); return L_, lshift(L_, (c.x, c.y, 0.95), 0.85), 32, 12
+    u = (t - T_L5) / (T_CLOSE - T_L5); L_ = orb((c.x, c.y), lerp(4.8, 4.5, u), lerp(-100, -58, smooth(u)), lerp(1.6, 1.5, u)); return L_, lshift(L_, (c.x, c.y, 0.95), 0.80), 32, 12
+
+
+def cam_close(t):
+    """Close + end card: one slow 360-degree orbit of the reassembled machine (115.57 -> 135)."""
+    u = (t - T_CLOSE) / (DUR - T_CLOSE); L_ = orb(SYS, lerp(5.2, 6.0, smooth(u)), -150 + 360 * u, lerp(2.0, 2.6, smooth(u))); return L_, (SYS[0] + 0.15, 0, lerp(0.9, 1.0, u)), 30, 12
+
+
+def limit_pose(S, t):
+    on = T_LIMIT - 0.05 <= t < T_CLOSE; S["chart"].hide_render = not on
+    for o in S["cobj2"]: o.hide_render = not on
+    if not on: return
+    for T in T_OUTS:
+        tc = T_EIGHT - 0.6 if T == 0.0 else T_COLDER2 + 0.25 * T_OUTS.index(T)
+        tm = T_FOUR3 - 0.3 if T == 0.0 else T_LIFT + 0.25 * T_OUTS.index(T)
+        for bar, val, t0, y in ((S["barC"][T], S["carnot"][T], tc, 0.13), (S["barM"][T], S["model"][T], tm, -0.13)):
+            h = max(1e-3, val * CH_S * seg(t, t0, t0 + 0.9)); bar.scale = (1, 1, h); bar.location = (chart_x(T), y, 0.04 + h / 2); bar.hide_render = h < 2e-3
+        S["halfm"][T].hide_render = not (t >= T_HALF - 0.2 and (T == 0.0 or t >= T_FALLS))
+    S["curveC"].hide_render = t < T_FALLS - 0.3; S["curveM"].hide_render = t < T_FALLS - 0.3
+
+
 def loop_color(j, S):
     """State of the refrigerant along the loop (index j): violet hot gas, pale violet warm liquid, cyan cold two-phase / vapour."""
     I = S["loopidx"]
@@ -571,7 +633,7 @@ def valve_pose(S, t):
             if not on_: continue
             tau = ((t - T_VALVE) * 0.45 + ph) % 1.0; x = 0.04 + 0.88 * tau; r_ = (0.003 + 0.010 * min(1.0, tau / 0.4)) * seg(t, T_FLASH - 0.2, T_FLASH + 0.6) * min(1.0, (1 - tau) / 0.08)
             o.location = (x, rho * math.cos(al), rho * math.sin(al)); o.scale = (r_, r_, r_)
-    lon = T_V3 - 0.05 <= t < T_LIMIT; Q = S["loop"]; d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); Lt = d[-1]
+    lon = (T_V3 - 0.05 <= t < T_LIMIT) or (t >= T_CLOSE + 1.4); Q = S["loop"]; d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); Lt = d[-1]
     for i, o in enumerate(S["lrings"]):
         o.hide_render = not lon
         if not lon: continue
@@ -598,8 +660,8 @@ def cond_pose(S, t):
         o.location = p; o.rotation_mode = "QUATERNION"; o.rotation_quaternion = tg.to_track_quat("Z", "Y"); g = min(1.0, (t - T_COND) / 0.5); o.scale = (r_ * g, r_ * g, r_ * g)
         k = 0.0 if not in_coil else min(1.0, (j - len(S["gasQ"])) / (len(S["coilQ"]) * 0.8))   # violet hot gas -> pale violet liquid at the coil end
         o.color = (lerp(0.55, 0.80, k), lerp(0.22, 0.70, k), lerp(1.0, 0.95, k), 1)
-    h = warm_h(t); S["warmw"].hide_render = not (on and h > 0.01)
-    if on and h > 0.01: S["warmw"].scale = (1, 1, h); S["warmw"].location = (TANK.x, TANK.y, TANK_Z1 - 0.01 - h / 2)
+    h = warm_h(t); won = t >= T_COND and h > 0.01; S["warmw"].hide_render = not won   # the water stays warm to the end
+    if won: S["warmw"].scale = (1, 1, h); S["warmw"].location = (TANK.x, TANK.y, TANK_Z1 - 0.01 - h / 2)
     a_on = on and T_CONDS - 0.1 <= t < T_D4 + 0.3
     for e_, k in S["carr"]:
         set_vis([e_], a_on)
@@ -712,7 +774,7 @@ def make_update(sc, cam, S):
             dst = Vector((COMP.x, COMP.y, COMP.z + 0.30)); p = Vector((PBOX.x, PBOX.y, 1.32)).lerp(q, seg(t, T_THIS + 0.0, T_THIS + 0.35)) if u <= 0 else q.lerp(dst, seg(t, T_SPENT - 0.3, T_SPENT + 0.3))
             cube_place(S["eStay"], p, 1.0 - seg(t, T_SPENT + 0.1, T_SPENT + 0.45), 0.25 * t)
         elif t >= T_COND: cube_place(S["eStay"], Vector((0, 0, 0)), 0.0)
-        cond_pose(S, t); valve_pose(S, t)
+        cond_pose(S, t); valve_pose(S, t); limit_pose(S, t)
     return update
 
 
@@ -784,6 +846,11 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "bal3": lambda S, t: stack_pos(1) + Vector((-0.45, 0, 0)), "bal1": lambda S, t: stack_pos(3) + Vector((0.40, 0, 0)), "stack2": lambda S, t: stack_pos(3) + Vector((0, 0, 0.17)),
     "vin": lambda S, t: STG3 + Vector((-0.60, 0, VT_R + 0.10)), "vout": lambda S, t: STG3 + Vector((0.55, 0, VT_R + 0.10)), "vhole": lambda S, t: STG3 + Vector((0.0, 0, VT_R + 0.14)),
     "lEvap": lambda S, t: wpt(UX - 0.15, 0.30, 0.95), "lComp": lambda S, t: COMP + Vector((0, -0.1, 0.45)), "lCond": lambda S, t: wpt(TANK.x, TANK.y - 0.35, 1.45), "lValve": lambda S, t: wpt(UX + 0.47, -0.25, 0.30),
+    "c7": lambda S, t: STG4 + Vector((chart_x(7), -0.42, 0.05)), "c0": lambda S, t: STG4 + Vector((chart_x(0), -0.42, 0.05)), "c-7": lambda S, t: STG4 + Vector((chart_x(-7), -0.42, 0.05)), "c-15": lambda S, t: STG4 + Vector((chart_x(-15), -0.42, 0.05)),
+    "carn0": lambda S, t: STG4 + Vector((chart_x(0), 0.13, 0.10 + S["carnot"][0.0] * CH_S)), "mod0": lambda S, t: STG4 + Vector((chart_x(0), -0.13, 0.10 + S["model"][0.0] * CH_S)),
+    "carn-15": lambda S, t: STG4 + Vector((chart_x(-15), 0.13, 0.10 + S["carnot"][-15.0] * CH_S)), "mod-15": lambda S, t: STG4 + Vector((chart_x(-15), -0.13, 0.10 + S["model"][-15.0] * CH_S)),
+    "carn7": lambda S, t: STG4 + Vector((chart_x(7), 0.13, 0.10 + S["carnot"][7.0] * CH_S)), "mod7": lambda S, t: STG4 + Vector((chart_x(7), -0.13, 0.10 + S["model"][7.0] * CH_S)),
+    "half0": lambda S, t: STG4 + Vector((chart_x(0) + 0.15, 0.13, 0.04 + 0.5 * S["carnot"][0.0] * CH_S)),
 }
 
 
