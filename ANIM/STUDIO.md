@@ -81,6 +81,7 @@ One take per second of 1080p output (no retakes): pixverse_v7 7 min $59.67 / 19 
 | 25.12 | studio/anim/p01/bench.py (workshop + 2 characters, 6 spp + OIDN) | 1080×1920 native | 3 | 2-core CPU | 44.6 (44.0 / 43.9 / 45.9) | ≈ 9 h projected for a 720-frame 12 s pilot |
 | 25.12 | CPU benchmark (workshop set + 2 characters, studio/anim/p01/bench.py) | **1080×1920 native**, 16 spp adaptive + OIDN high | 60 | 2-core CPU | **71.5** (59.8–77.1) | 09:14:39 → ~10:26 (≈ 72 min) |
 | 25.12 | A02 model sheets BOBO + PIP (studio/anim/a02/sheet.py, paper cyc, 1 character) | 1080×1080 stills, 48 spp adaptive + OIDN high | 33 | 2-core CPU | **≈ 89** (66–128) | 2 931 s render (≈ 49 min) |
+| 26.12 | A03 model sheet FLI (studio/anim/a03/sheet.py, frosty paper cyc, 1 character, knit bump shader) | 1080×1080 stills, 48 spp adaptive + OIDN high | 12 | 2-core CPU | **≈ 87** (77.6–97.2) | 1 048 s render (≈ 17.5 min); first pass 965 s discarded after the eye-recess fix |
 
 Extrapolation from this benchmark (same CPU): 12 s pilot (720 frames) ≈ 14.3 h; 30 s episode (1800 frames) ≈ 35.7 h → native 1080p60 is not practical on CPU; GPU test needed (blocked on account). Evidence: studio/anim/p01/bench_cpu_1080x1920_60f.mp4, bench_cpu_log.txt.
 
