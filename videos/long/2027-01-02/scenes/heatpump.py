@@ -47,6 +47,8 @@ T_EVAP, T_COMP, T_COND, T_VALVE, T_LIMIT, T_CLOSE, T_CTA = ST["evap"], ST["compr
 T_CARD = T_CTA - 0.2                         # end card (composite END_T)
 T_OUTS, T_ZERO, T_COOL, T_FIVE, T_COLLECT = WT("air", "outside"), WT("air", "zero"), WT("air", "cool"), WT("air", "five"), WT("air", "collect")
 T_A2, T_A3, T_A4 = 26.20, 29.20, 34.20           # air-section cuts: macro fins / wide volume / into the coil
+T_WARM, T_SO2, T_BOILS, T_COLDER, T_FLOWSIN = WT("evap", "warm"), WT("evap", "so"), WT("evap", "boils"), WT("evap", "colder"), WT("evap", "in")
+T_E2, T_E3, T_E4 = T_SO2 - 0.10, T_COLDER - 0.15, T_FLOWSIN + 0.25   # evaporator cuts: magnified tube / end view / orbit
 
 # ---------------------------------------------------------------- layout (m)
 UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
@@ -62,6 +64,11 @@ CUBE = 0.16                                  # 1 kWh energy cube edge
 V_AIR = 1664.0; A_AIR = V_AIR ** (1 / 3)      # 11.85 m cube of air
 FACE_V = 1.0                                 # coil face speed, m/s (0.46 m^3/s over 0.45 m^2 at 1664 m^3/h) -> shown at REAL speed
 N_AIR = 150
+# ---- evaporator section (part 2/3, built 25 Dec 06:13 run): magnified model of one coil tube (x20), refrigerant boiling at -8 degC
+STG = Vector((-5.0, 4.0, 0.62))              # centre of the magnified tube model (tube axis along x)
+MAG = 20.0; TR_O, TR_I = 0.0048 * MAG, 0.0042 * MAG   # tube 9.6 mm OD, 0.6 mm wall (typical), shown x20
+LIQ_Z = -0.012                               # liquid level relative to the axis (about half full: boiling two-phase flow, schematic)
+N_BUB = 70
 
 
 # ---------------------------------------------------------------- materials
@@ -272,6 +279,45 @@ def build(spp, res=RES):
                 e_ = bx(*sz, tuple(p), M["cyanE"], 0.0, vol); S["voledge"].append(e_)
     vol.hide_render = True
     for o in [fillo] + S["voledge"]: o.hide_render = True
+    # --- evaporator: magnified tube model (cut open), fins on its far half, liquid, bubbles, heat arrows, air tracers
+    mg = link(bpy.data.objects.new("magtube", None)); mg.location = STG; S["mag"] = mg; S["magobjs"] = []
+    bm = bmesh.new(); nth, nx = 72, 2; A = []
+    for i in range(nth + 1):
+        th = math.radians(lerp(10, 260, i / nth)); A.append([bm.verts.new((x, TR_O * math.cos(th) * 0 + TR_O * math.sin(th) * -1 * -1 * 0 + TR_O * math.cos(th + math.pi / 2) * -1, TR_O * math.sin(th + math.pi / 2))) for x in (-0.45, 0.45)])
+    for i in range(nth): bm.faces.new((A[i][0], A[i + 1][0], A[i + 1][1], A[i][1]))
+    sh = mesh_obj("tubeshell", bm, M["titan"], True); so_ = sh.modifiers.new("s", "SOLIDIFY"); so_.thickness = TR_O - TR_I; so_.offset = -1; sh.parent = mg; S["magobjs"].append(sh)
+    rest = cyl(TR_O, 0.0, (0, 0, 0), M["titan"]); bpy.data.objects.remove(rest)
+    fins2 = []
+    for i in range(int(0.40 / 0.036)):
+        xx = 0.06 + 0.036 * i
+        fins2 += [(xx, 0, 0.5 * (TR_O + 0.30), 0.0024, 0.34, 0.30 - TR_O), (xx, 0, -0.5 * (TR_O + 0.30), 0.0024, 0.34, 0.30 - TR_O),
+                  (xx, 0.5 * (TR_O + 0.17), 0, 0.0024, 0.17 - TR_O, 2 * TR_O), (xx, -0.5 * (TR_O + 0.17), 0, 0.0024, 0.17 - TR_O, 2 * TR_O)]
+    fo = boxes("magfins", fins2, M["alu"]); fo.parent = mg; S["magobjs"].append(fo)
+    M["liq"] = rk.material("liq", (0.35, 0.80, 1.0), metal=0.0, rough=0.08, trans=0.85, ior=1.25); b = M["liq"].node_tree.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = (*CYAN, 1); b.inputs["Emission Strength"].default_value = 0.25
+    bm = bmesh.new(); ring = []
+    for i in range(49):
+        a_ = math.asin(max(-1, min(1, LIQ_Z / TR_I))); th = lerp(math.pi - a_, 2 * math.pi + a_, i / 48)
+        ring.append((TR_I * 0.97 * math.cos(th), TR_I * 0.97 * math.sin(th)))
+    V0 = [bm.verts.new((-0.44, y, z)) for y, z in ring]; V1 = [bm.verts.new((0.44, y, z)) for y, z in ring]
+    for i in range(48): bm.faces.new((V0[i], V0[i + 1], V1[i + 1], V1[i]))
+    bm.faces.new((V0[-1], V0[0], V1[0], V1[-1])); bm.faces.new(V0[::-1]); bm.faces.new(V1); bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    lq = mesh_obj("liquid", bm, M["liq"], False); lq.parent = mg; S["magobjs"].append(lq)
+    M["bub"] = rk.material("bub", (0.85, 0.95, 1.0), metal=0.0, rough=0.10, trans=0.6, ior=1.10); b = M["bub"].node_tree.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = (0.8, 0.95, 1.0, 1); b.inputs["Emission Strength"].default_value = 0.5
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=16, ring_count=8, radius=1.0); bb = bpy.context.active_object; bme = bb.data; bme.materials.append(M["bub"]); bpy.data.objects.remove(bb)
+    for p in bme.polygons: p.use_smooth = True
+    rng = np.random.default_rng(11); S["bub"] = []
+    for i in range(N_BUB):
+        o = link(bpy.data.objects.new("bub", bme)); o.parent = mg; S["bub"].append((o, rng.uniform(-0.42, 0.42), rng.uniform(-0.6, 0.6), rng.random(), rng.uniform(0.7, 1.3)))
+    S["harr"] = []
+    for k in range(10):
+        th = math.radians(200 + 140 * (k % 5) / 4); xx = -0.30 + 0.14 * (k // 5) * 2 - 0.05
+        e_ = arrow(0.13, 0.006, M["cyanE"], "harr"); e_.parent = mg; S["harr"].append((e_, xx, th))
+    S["air2"] = []
+    for i in range(36):
+        o = link(bpy.data.objects.new("airp2", me)); o.parent = mg; S["air2"].append((o, rng.uniform(-0.40, 0.42), rng.uniform(-0.28, 0.28), rng.random()))
+    mg.hide_render = True
     # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -297,7 +343,8 @@ T_H2, T_H3, T_H4 = T_EXACT + 0.62, T_SO - 0.10, 22.00
 SHOTS = [  # (t0, label) — the composite reads this list
     (0.0, "MACRO VIEW · OUTDOOR FAN"), (T_S2, "3/4 VIEW · THE WHOLE MACHINE"), (T_S3, "FRONT VIEW · LOW"), (T_S4, "360° ORBIT"),
     (T_HEATER, "3/4 VIEW · ELECTRIC HEATER"), (T_H2, "MACRO VIEW · ONE IN, ONE OUT"), (T_H3, "WIDE 3/4 VIEW · THE MISSING THREE"), (T_H4, "REAR 3/4 VIEW · OUTDOOR COIL"),
-    (T_AIR, "REAR VIEW · AIR THROUGH THE COIL"), (T_A2, "MACRO VIEW · BETWEEN THE FINS"), (T_A3, "WIDE VIEW · THE AIR THAT GIVES 3 kWh"), (T_A4, "REAR 3/4 VIEW · 3 kWh INTO THE COIL")]
+    (T_AIR, "REAR VIEW · AIR THROUGH THE COIL"), (T_A2, "MACRO VIEW · BETWEEN THE FINS"), (T_A3, "WIDE VIEW · THE AIR THAT GIVES 3 kWh"), (T_A4, "REAR 3/4 VIEW · 3 kWh INTO THE COIL"),
+    (T_EVAP, "MACRO VIEW · COIL TUBES AND BENDS"), (T_E2, "CUTAWAY · ONE TUBE, MAGNIFIED ×20"), (T_E3, "END VIEW · HEAT FLOWS IN"), (T_E4, "3/4 ORBIT · BOILING AT −8 °C")]
 SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
 
 
@@ -327,8 +374,18 @@ def camera_at(t):
     if t < T_A4:
         u = smooth((t - T_A3) / (T_A4 - T_A3)); c = (UX, 3.6); L_ = orb(c, lerp(5.5, 34.0, u), lerp(160, 132, u), lerp(1.6, 12.0, u))
         return L_, lshift(L_, vlerp((UX, 0.4, 0.5), (UX, 0.18 + 0.3 + A_AIR / 2, A_AIR / 2 - 0.6), u), lerp(0.4, 4.6, u)), 30, 16
-    # 34.2 -> (part 3 continues the evaporator from T_EVAP = 39.52 with its own shots; this shot runs until T_EVAP)
-    u = (t - T_A4) / (T_EVAP - T_A4); c = (UX - 0.1, 0.25); L_ = orb(c, lerp(3.0, 2.2, smooth(u)), lerp(118, 92, u), lerp(1.35, 1.00, u)); return L_, lshift(L_, (UX - 0.12, 0.25, 0.55), 0.5), 34, 9
+    if t < T_EVAP:
+        u = (t - T_A4) / (T_EVAP - T_A4); c = (UX - 0.1, 0.25); L_ = orb(c, lerp(3.0, 2.2, smooth(u)), lerp(118, 92, u), lerp(1.35, 1.00, u)); return L_, lshift(L_, (UX - 0.12, 0.25, 0.55), 0.5), 34, 9
+    # ---- evaporator (39.52-53.92), 25 Dec 06:13 run
+    if t < T_E2:
+        u = seg(t, T_EVAP - 0.3, T_E2 + 0.3); return vlerp((UX - 1.05, 0.95, 0.78), (UX - 0.85, 0.72, 0.64), u), vlerp((UX - 0.42, 0.13, 0.50), (UX - 0.40, 0.13, 0.48), u), 55, 9
+    m = STG
+    if t < T_E3:
+        u = (t - T_E2) / (T_E3 - T_E2); L_ = orb((m.x, m.y), lerp(2.35, 2.00, u), lerp(-72, -56, u), m.z + lerp(0.60, 0.48, u)); return L_, lshift(L_, (m.x - 0.05, m.y, m.z), 0.42), 40, 8
+    if t < T_E4:
+        u = (t - T_E3) / (T_E4 - T_E3); L_ = (m.x - lerp(1.80, 1.62, u), m.y - lerp(0.62, 0.52, u), m.z + lerp(0.24, 0.20, u)); return L_, lshift(L_, (m.x - 0.40, m.y, m.z), 0.28), 45, 8
+    # T_E4 -> T_COMP (part 3 starts the compressor at 53.92 with its own shots)
+    u = (t - T_E4) / (T_COMP - T_E4); L_ = orb((m.x, m.y), lerp(2.20, 2.00, u), lerp(-125, -70, smooth(u)), m.z + lerp(0.75, 0.60, u)); return L_, lshift(L_, (m.x, m.y, m.z), 0.40), 38, 9
 
 
 # ---------------------------------------------------------------- energy-cube choreography
@@ -394,6 +451,28 @@ def make_update(sc, cam, S):
         if von:
             sv = max(1e-3, vol_scale(t)); a = A_AIR * sv; S["vol"].location = (UX, UWY / 2 + 0.30 + a / 2, 0.0); S["vol"].scale = (a, a, a)
             k_ = seg(t, T_FIVE - 0.1, T_FIVE + 0.9); S["volfill"].color = (lerp(0.55, CYAN[0], k_), lerp(0.72, CYAN[1], k_), lerp(0.85, CYAN[2], k_), 1)
+        # evaporator: magnified tube (shown from T_E2 - 0.05), bubbles from "boils", heat arrows from "colder" (heat flows in), air tracers x1/20
+        mon = T_E2 - 0.05 <= t < T_COMP; S["mag"].hide_render = not mon
+        for o in S["magobjs"]: o.hide_render = not mon
+        bon = mon and t >= T_BOILS - 0.3; g = seg(t, T_BOILS - 0.3, T_BOILS + 0.8)
+        for o, x0, ph0, ph, sp in S["bub"]:
+            o.hide_render = not bon
+            if not bon: continue
+            per = 0.9 / sp; tau = ((t + ph * per) % per) / per          # life: born on the hot wall, rise, grow, burst at the surface
+            ang = math.radians(270 + 55 * ph0); r0 = TR_I * 0.93
+            y0, z0 = r0 * math.cos(ang), r0 * math.sin(ang); zl = LIQ_Z - 0.004
+            o.location = (x0 + 0.05 * tau, y0 * (1 - tau), lerp(z0, zl, tau)); rb = (0.004 + 0.009 * tau) * g * min(1.0, (1 - tau) / 0.08); o.scale = (rb, rb, rb)
+        hon = mon and t >= T_COLDER + 0.3; hg = seg(t, T_COLDER + 0.3, T_COLDER + 1.0)
+        for e_, xx, th in S["harr"]:
+            set_vis([e_], hon)
+            if not hon: continue
+            d = (t * 0.6 + xx) % 1.0; r = TR_O + 0.20 - 0.13 * d          # arrows creep inwards: air (0 degC) -> tube wall (-8 degC)
+            e_.location = (xx, r * math.cos(th), r * math.sin(th)); e_.rotation_euler = (th + math.pi / 2, 0, 0); s_ = hg * min(1.0, (1 - d) / 0.15, d / 0.15); e_.scale = (s_, s_, s_)
+        for o, x0, z0, ph in S["air2"]:
+            o.hide_render = not mon
+            if not mon: continue
+            tau = (t * 0.25 + ph) % 1.0; o.location = (x0, lerp(0.34, -0.34, tau), z0 + (0.0 if abs(z0) > TR_O + 0.02 else math.copysign(TR_O + 0.03, z0 if z0 else 1) * math.sin(math.pi * tau) ** 2))
+            o.color = (0.30, 0.42, 0.52, 1) if tau < 0.5 else CYAN + (1,); k_ = min(1.0, tau / 0.1, (1 - tau) / 0.1) * 1.3; o.scale = (k_, k_, k_)
     return update
 
 
@@ -414,6 +493,8 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "ghost": lambda S, t: wpt(UX, UWY / 2 + 0.55, 0.85), "coil": lambda S, t: wpt(UX - 0.14, UWY / 2, UZ0 + UWZ + 0.05),
     "airIn": lambda S, t: wpt(UX + 0.05, 1.05, 0.95), "airOut": lambda S, t: wpt(FAN.x, -0.9, FAN.z + 0.45), "fins": lambda S, t: wpt(UX - 0.16, UWY / 2 - 0.03, 0.80),
     "vol": lambda S, t: wpt(UX, UWY / 2 + 0.30 + A_AIR * vol_scale(t) / 2, A_AIR * vol_scale(t) + 0.3), "intoCoil": lambda S, t: wpt(UX - 0.05, UWY / 2 + 0.3, 0.95),
+    "tubes": lambda S, t: wpt(UX - 0.19, 0.14, 0.62), "liq": lambda S, t: STG + Vector((-0.30, -0.02, -0.05)), "tAir": lambda S, t: STG + Vector((0.25, -0.20, 0.33)),
+    "wall": lambda S, t: STG + Vector((-0.40, -0.06, 0.09)), "bubs": lambda S, t: STG + Vector((0.0, -0.03, LIQ_Z + 0.02)),
 }
 
 

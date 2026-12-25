@@ -24,7 +24,8 @@ END_T = S.T_CARD
 
 LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
 EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2, S.T_AIR, "1 CUBE = 1 kWh"),
-       (S.T_AIR, S.T_A3, "AIR AT REAL SPEED · 1.0 m/s into the coil"), (S.T_A3, S.T_A4, "TRUE SIZE · 1664 m³ = a cube 11.85 m wide"), (S.T_A4, S.T_EVAP, "1 CUBE = 1 kWh · air at real speed")]
+       (S.T_AIR, S.T_A3, "AIR AT REAL SPEED · 1.0 m/s into the coil"), (S.T_A3, S.T_A4, "TRUE SIZE · 1664 m³ = a cube 11.85 m wide"), (S.T_A4, S.T_EVAP, "1 CUBE = 1 kWh · air at real speed"),
+       (S.T_EVAP, S.T_E2, "AIR AT REAL SPEED"), (S.T_E2, S.T_COMP, "MAGNIFIED ×20 · AIR SLOWED ×1/120 · bubbles schematic")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -38,13 +39,18 @@ add(S.T_THREE, S.T_AIR, [(r"$4 - 1 = $", w), (r"$3\ \mathrm{kWh}\ ?$", c)], "hea
 add(S.T_ZERO, S.T_EVAP, [(r"$0\ ^\circ\mathrm{C} = $", w), (r"$273\ \mathrm{K}$", c)], "far above absolute zero (−273 °C): still holds heat", 46)
 add(S.T_COOL, S.T_EVAP, [(r"$Q = m\,c_p\,\Delta T$", w)], "air: c_p = 1005 J/(kg·K)", 46)
 add(S.WT("air", "metres"), S.T_EVAP, [(r"$V = 1664\ \mathrm{m^3} \Rightarrow m = $", w), (r"$2149\ \mathrm{kg}$", c)], "ρ = 1.29 kg/m³ at 0 °C", 40)
+add(S.T_WARM - 0.3, S.T_COMP, [(r"$\mathrm{heat:\ warm} \rightarrow \mathrm{cold}$", w)], "by itself, heat never flows the other way (second law)", 44)
+add(S.T_BOILS, S.T_COMP, [(r"$\mathrm{R290\ at\ 3.69\ bar:}\ T_{boil} = $", w), (r"$-8\ ^\circ\mathrm{C}$", c)], "refrigerant propane: the pressure sets the boiling point", 38)
+add(S.T_COLDER, S.T_COMP, [(r"$0\ ^\circ\mathrm{C} > -8\ ^\circ\mathrm{C}\ \Rightarrow\ $", w), (r"$Q_C\ \mathrm{flows\ in}$", c)], "air is warmer than the boiling refrigerant", 40)
+add(S.T_E4, S.T_COMP, [(r"$q_C = $", w), (r"$276\ \mathrm{kJ\ per\ kg}$", c)], "1 kg boiling off (+5 K superheat) takes 276 kJ from the air", 40)
 add(S.T_COLLECT, S.T_EVAP, [(r"$2149 \cdot 1005 \cdot 5\ \mathrm{J} = 10.8\ \mathrm{MJ} = $", w), (r"$3\ \mathrm{kWh}$", c)], "1 kWh = 3.6 MJ", 36)
 
 NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layout · COP 4 = typical value (IEA); our R290 cycle model: 4.05"),
          (S.T_HEATER, S.T_H3, "Electric resistance heater: all electrical energy becomes heat, never more"),
          (S.T_H3, S.T_AIR, "Energy cubes: 1 cube = 1 kWh · emerald = electricity · violet = heat delivered · cyan = still unknown"),
          (S.T_AIR, S.T_A4, "3 kWh in one hour: 0.46 m³/s through a 0.45 m² coil → 1.0 m/s (our model)"),
-         (S.T_A4, S.T_EVAP, "Heat taken from the outside air: 3 kWh per 1 kWh of electricity (R290 model: 3.05)")]
+         (S.T_A4, S.T_EVAP, "Heat taken from the outside air: 3 kWh per 1 kWh of electricity (R290 model: 3.05)"),
+         (S.T_EVAP, S.T_COMP, "Evaporating at −8 °C, 8 K below the air (typical design) · boiling two-phase flow drawn schematically")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -135,6 +141,12 @@ def overlay(f):
     if S.T_COOL + .1 <= t < S.T_A4:
         vv = 1664.0 * S.vol_scale(t) ** 3; tg("vol", f"{vv:,.0f} m³ of air" + ("  ·  cooled by 5 K" if t >= S.T_FIVE + .3 else ""), CY, 30, -60)
     if S.T_COLLECT + .5 <= t < S.T_EVAP: tg("intoCoil", "3 kWh into the coil", CY, 28, -70)
+    # --- evaporator
+    if S.T_EVAP + .4 <= t < S.T_E2: tg("tubes", "refrigerant tubes", WH, 26, -60)
+    if S.T_E2 + .5 <= t < S.T_E3: tg("tAir", "air 0 °C", WH, 26, -40)
+    if S.T_BOILS <= t < S.T_E3: tg("liq", "liquid R290  −8 °C", CY, 26, 40)
+    if S.T_BOILS + .6 <= t < S.T_COMP and t >= S.T_E3: tg("bubs", "boiling", CY, 28, -60)
+    if S.T_COLDER + .5 <= t < S.T_E4: tg("wall", "heat flows in", CY, 26, 60)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not ttl:
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
