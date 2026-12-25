@@ -1,6 +1,6 @@
 # ML01 — Miko & Lili Adventures, episode 1 (ocean) — 28 s, 9:16
 
-Status: 5 keyframes done, waiting for the owner's OK on the look and on the video budget. Nothing published.
+Status: DRAFT video done (ML01_draft_1080x1920.mp4), waiting for the owner's review. Nothing published.
 
 ## Inspiration (owner's screenshots, 25 Dec 2026)
 Source: two Instagram profile screenshots. The videos themselves were NOT watched (Instagram is not reachable from this environment), so notes on motion, sound and length are not included. View counts are as shown; upload dates are unknown, and three Yuuva reels are pinned.
@@ -34,3 +34,9 @@ Our reading (hypothesis, to test with our own numbers): the strongest covers hav
 ## Cost
 Keyframes: nano_banana_3 2K, reference ANIM/ref/miko_lili/ocean_cast.png, 5 x 6 = 30 credits (one blocked attempt was not charged; balance 4755 -> 4725).
 Video estimate, happywan image_to_video: 28 s x 10 = 280 credits at 720p, x 20 = 560 at 1080p, before retakes.
+
+## Draft result (25 Dec 2026)
+28.0 s, 24 fps, H.264/AAC, -14.3 LUFS, peak -1.3 dBFS. Clips are 720x1280 and upscaled to 1080x1920 in the edit (edit.sh). No retakes; total for the episode 320 credits.
+- Dialogue-free: sound effects from the video model plus an instrumental track. Audio was checked by level only, not by listening.
+- Not done: the loop ending with the whale's nose.
+- Small flaw: in K2 the octopus's knotted tentacles turn into green net rope half-way.
