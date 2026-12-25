@@ -26,3 +26,11 @@
 - Science re-checked: pressure ratio 13.69/3.69 = 3.71; area ratio at valve opening 3.71^(1/1.1) = 3.29; discharge 63.1 °C (η_is 0.70, assumed, stated); w = 90.3 kJ/kg; q_C + w = 366.1 = q_H.
 - Stills checked: full-size frames 3000, 3300, 3500; from part3.mp4 at 45.5, 48, 50.5, 53, 55.5, 57.5, 59.5, 61.5, 63.5, 65.5, 67.3 s.
 - Notes for the final score: in the exploded view the gas-line stub ends in the air where the side panel was (exploded, reads as a disconnected pipe); the isolator box is close to the camera in the top 3/4 view.
+
+## Part 4 — frames 4050–5399 (67.5–89.98 s) — 25 Dec 2026, same 06:13 run
+- Same master scene and settings (960×540, 6 spp + OIDN, AgX, light tree off, **upscaled** lanczos to 1920×1080, native 60 fps, no interpolation). Wall clock 11:27 → 12:58 = 1 h 31 min on a 2-core server, ≈ 4.0 s/frame (2.6–7.3 s).
+- File: parts/part4.mp4 — ffprobe h264 1920×1080 yuv420p 60/1, 1350 frames, 22.500 s, video only (sandbox x264 veryfast CRF 11). Join 4049/4050 inside the TOP 3/4 compressor shot (continuous). Rendered with the 06:13-run code; the 12:13 run's limit-section edits only touch t ≥ 97.35 s.
+- Content: top 3/4 compressor → CONDENSER (hot gas to the tank with flow rings, inside the tank, condensing coil with heat arrows, energy balance 3 cyan + 1 emerald → 4 violet on "four", orbit) → VALVE (magnified expansion valve: pale liquid → jet → cyan two-phase, flash bubbles).
+- Science re-checked: q_H = 275.8 + 90.3 = 366.1 kJ/kg; 3.05 + 1 = 4.05 kWh per kWh of work; condensing 40 °C at 13.69 bar, 5 K above 35 °C water; valve: h constant, 37 °C → −8 °C, x = 0.307.
+- Stills checked: full-size frame 4400; from part4.mp4 at 68.5, 71, 73.5, 76, 78.5, 80.5, 82.5, 85, 86.5, 88, 89.8 s.
+- Notes for the final score: the 4-cube stack touches the top edge in the 3/4 orbit (84–86 s); the condenser-coil heat arrows are white (heat), the rings mark direction at a schematic speed (labelled).
