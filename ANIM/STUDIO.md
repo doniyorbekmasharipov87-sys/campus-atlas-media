@@ -32,6 +32,11 @@ Steps (each only after the previous passes QA): 1) Character Bible (ANIM/CHARACT
 ### Key check 25.12 20:10 (owner's live chat 'fal.ai vs Runway kalitlari', Default environment)
 - RUNWAYML_API_SECRET and FAL_KEY are environment variables of the Default environment (+ allowed domains api.dev.runwayml.com, dnznrvs05pmza.cloudfront.net, queue.fal.run, fal.run, fal.media, v3.fal.media, v3b.fal.media, rest.alpha.fal.ai). Both keys WORK. Balances: Runway 4068 credits (≈ $40.68, of 5000 bought → ≈ 932 used on 25.12, incl. happywan ×11 and nano_banana_3 ×12 generations by live sessions), fal.ai $25.14. Runway = main tool, fal.ai = backup / models Runway lacks. Use: Runway header 'Authorization: Bearer $RUNWAYML_API_SECRET'; fal header 'Authorization: Key $FAL_KEY' (studio/falapi.py reads FAL_KEY). Never print keys.
 
+### Freesound (owner 25.12 21:00) — key WORKS
+- FREESOUND_API_KEY in the Default environment (+ freesound.org, cdn.freesound.org allowed); search returns HTTP 200. Token auth gives search + preview files (mp3/ogg); original WAV download needs OAuth2 (not set up) — previews are enough for most SFX, else synthesize (studio/sfx.py).
+- LICENCE RULE: use only CC0 freely, CC BY only with attribution in the description (author, sound name, link, licence); NEVER CC BY-NC (channels are monetised) or sampling+ . Log every used sound (id, author, licence) in the episode folder sounds.md.
+- RunPod: account exists, card declined 25.12 (owner tries another card/bank); no RUNPOD_API_KEY yet. Free fallback to try: Kaggle (≈30 GPU h/week, needs KAGGLE_USERNAME/KAGGLE_KEY).
+
 ### Cost log
 | Date | Item | Provider | Cost | Result |
 |---|---|---|---|---|
