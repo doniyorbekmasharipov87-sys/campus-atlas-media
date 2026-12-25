@@ -192,7 +192,7 @@ def overlay(f):
         if S.WT("limit", "zero") + .1 <= t < S.T_L4: tg("c0", "0 °C outside · water 35 °C", WH, 24, 10)
         if t >= S.T_EIGHT + .3: tg("carn0", "limit 8.8", CY, 26, -50)
         if t >= S.T_FOUR3 + .3: tg("mod0", "model 4.05", EM, 26, -50)
-        if t >= S.T_HALF + .2 and t < S.T_L4: tg("half0", "half of 8.8", VI, 24, -10)
+        if t >= S.T_HALF + .2 and t < S.T_L4: tg("half0", "half of 8.8", VI, 24, 42)
         if t >= S.T_L4: tg("c7", "7 °C", WH, 22, 10); tg("c0", "0 °C", WH, 22, 10); tg("c-7", "−7 °C", WH, 22, 10); tg("c-15", "−15 °C outside", WH, 22, 10)
         if t >= S.T_FALLS: tg("mod-15", "3.0", EM, 24, -45); tg("carn-15", "6.2", CY, 24, -45); tg("mod7", "4.8", EM, 24, -45); tg("carn7", "11.0", CY, 24, -45)
     # --- close + end card

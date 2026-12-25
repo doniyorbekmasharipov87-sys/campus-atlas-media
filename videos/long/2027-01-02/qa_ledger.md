@@ -34,3 +34,12 @@
 - Science re-checked: q_H = 275.8 + 90.3 = 366.1 kJ/kg; 3.05 + 1 = 4.05 kWh per kWh of work; condensing 40 °C at 13.69 bar, 5 K above 35 °C water; valve: h constant, 37 °C → −8 °C, x = 0.307.
 - Stills checked: full-size frame 4400; from part4.mp4 at 68.5, 71, 73.5, 76, 78.5, 80.5, 82.5, 85, 86.5, 88, 89.8 s.
 - Notes for the final score: the 4-cube stack touches the top edge in the 3/4 orbit (84–86 s); the condenser-coil heat arrows are white (heat), the rings mark direction at a schematic speed (labelled).
+
+## Part 5 — frames 5400–6749 (90–112.48 s) — 25 Dec 2026, long builder 12:13 run
+- Same master scene and settings (960×540, 6 spp + OIDN, AgX, light tree off, **upscaled** lanczos to 1920×1080, native 60 fps, no interpolation). Wall clock 12:22 → 13:37 = 1 h 15 min on a 2-core server for 1350 frames, ≈ 3.3 s/frame (2.2–4.4 s).
+- File: parts/part5.mp4 — ffprobe h264 1920×1080 yuv420p 60/1, 1350 frames, 22.500 s, video only (sandbox x264 veryfast CRF 11). Join 5399/5400 inside the valve MACRO shot (same camera function, continuous).
+- Fixed before the render (full-size stills at 98.0 / 101.0 s showed an empty base plate for ≈ 5 s): limit shot 1 is now a WIDE VIEW of the running machine with the chart beside it (loop rings run until 99.44 s); four temperature ticks on the plate (0 °C cyan); the 0 °C Carnot bar rises over "physics allows at most eight point eight" (102.07 → 103.93 s) instead of after it; tag "0 °C outside · water 35 °C" on "zero". Frames before 97.35 s unchanged.
+- After the render: "half of 8.8" tag overlapped "model 4.05" → moved 42 px below the half marker (overlay only, re-composited, no re-render).
+- Science re-checked (cycle.py): Carnot 308.15/35 = 8.80 (7 °C 11.0, −7 °C 7.34, −15 °C 6.16); model 4.79 / 4.05 / 3.51 / 3.04; 4.05 / 8.80 = 0.46; bar scale 0.17 m per COP unit (labelled).
+- Stills checked: full-size raw 90.5, 92.0, 93.5, 96.5, 97.6, 98.0, 98.5, 99.3, 100.5, 101.0, 102.6, 103.6, 104.0, 104.3, 105.0, 106.9, 108.0, 110.0, 112.2 s; from part5.mp4 at 90.8, 92.5, 94.0, 96.8, 98.4, 99.6, 100.6, 102.0, 103.8, 105.0, 107.0, 107.4, 108.5, 109.8, 111.5, 112.3 s.
+- Notes for the final score: the front view of the 0 °C bars (99.4–104.4 s) is mostly dark background until the bar rises; the 11.0 tag at 112.3 s sits near the top edge.
