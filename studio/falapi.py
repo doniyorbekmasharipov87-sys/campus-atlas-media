@@ -1,11 +1,14 @@
-"""Minimal fal.ai queue client. Key is read from ~/.secrets/fal_key (never printed or committed).
+"""Minimal fal.ai queue client. Key is read from the FAL_KEY environment variable (cloud environment setting), else ~/.secrets/fal_key (never printed or committed).
 Usage:
   python3 falapi.py tts  "<text>" out.mp3            # ElevenLabs Eleven v3
   python3 falapi.py stt  audio.mp3 out.json [lang]    # ElevenLabs Scribe, word timestamps
 """
 import json, os, sys, time, base64, requests
 
-KEY = open(os.path.expanduser("~/.secrets/fal_key")).read().strip()
+_kf = os.path.expanduser("~/.secrets/fal_key")
+KEY = (os.environ.get("FAL_KEY") or (open(_kf).read() if os.path.exists(_kf) else "")).strip()
+if not KEY:
+    sys.exit("fal.ai key missing: set FAL_KEY in the Default cloud environment (Environment variables)")
 HDR = {"Authorization": f"Key {KEY}", "Content-Type": "application/json"}
 VERIFY = "/root/.ccr/ca-bundle.crt" if os.path.exists("/root/.ccr/ca-bundle.crt") else True
 
