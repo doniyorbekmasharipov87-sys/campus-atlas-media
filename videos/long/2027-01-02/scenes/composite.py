@@ -25,7 +25,8 @@ END_T = S.T_CARD
 LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
 EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2, S.T_AIR, "1 CUBE = 1 kWh"),
        (S.T_AIR, S.T_A3, "AIR AT REAL SPEED · 1.0 m/s into the coil"), (S.T_A3, S.T_A4, "TRUE SIZE · 1664 m³ = a cube 11.85 m wide"), (S.T_A4, S.T_EVAP, "1 CUBE = 1 kWh · air at real speed"),
-       (S.T_EVAP, S.T_E2, "AIR AT REAL SPEED"), (S.T_E2, S.T_COMP, "MAGNIFIED ×20 · AIR SLOWED ×1/120 · bubbles schematic")]
+       (S.T_EVAP, S.T_E2, "AIR AT REAL SPEED"), (S.T_E2, S.T_COMP, "MAGNIFIED ×20 · AIR SLOWED ×1/120 · bubbles schematic"),
+       (S.T_COMP, S.T_C2, "panels go back on at the end"), (S.T_C2, S.T_C4, "MAGNIFIED · SHAFT SLOWED ×1/100 · gas colour = pressure"), (S.T_C4, S.T_COND, "1 CUBE = 1 kWh")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -43,6 +44,9 @@ add(S.T_WARM - 0.3, S.T_COMP, [(r"$\mathrm{heat:\ warm} \rightarrow \mathrm{cold
 add(S.T_BOILS, S.T_COMP, [(r"$\mathrm{R290\ at\ 3.69\ bar:}\ T_{boil} = $", w), (r"$-8\ ^\circ\mathrm{C}$", c)], "refrigerant propane: the pressure sets the boiling point", 38)
 add(S.T_COLDER, S.T_COMP, [(r"$0\ ^\circ\mathrm{C} > -8\ ^\circ\mathrm{C}\ \Rightarrow\ $", w), (r"$Q_C\ \mathrm{flows\ in}$", c)], "air is warmer than the boiling refrigerant", 40)
 add(S.T_E4, S.T_COMP, [(r"$q_C = $", w), (r"$276\ \mathrm{kJ\ per\ kg}$", c)], "1 kg boiling off (+5 K superheat) takes 276 kJ from the air", 40)
+add(S.T_FROM, S.T_COND, [(r"$p:\ 3.69 \rightarrow $", w), (r"$13.69\ \mathrm{bar}$", v)], "ratio 3.71: R290 saturation at −8 °C and at 40 °C", 42)
+add(S.T_HOT, S.T_COND, [(r"$T_{out} = $", w), (r"$63\ ^\circ\mathrm{C}$", v)], "discharge temperature (isentropic efficiency 0.70, assumed)", 46)
+add(S.T_THIS, S.T_COND, [(r"$w = $", w), (r"$90.3\ \mathrm{kJ\ per\ kg}$", e)], "compressor work = the electricity (motor losses not shown)", 42)
 add(S.T_COLLECT, S.T_EVAP, [(r"$2149 \cdot 1005 \cdot 5\ \mathrm{J} = 10.8\ \mathrm{MJ} = $", w), (r"$3\ \mathrm{kWh}$", c)], "1 kWh = 3.6 MJ", 36)
 
 NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layout · COP 4 = typical value (IEA); our R290 cycle model: 4.05"),
@@ -50,7 +54,8 @@ NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layou
          (S.T_H3, S.T_AIR, "Energy cubes: 1 cube = 1 kWh · emerald = electricity · violet = heat delivered · cyan = still unknown"),
          (S.T_AIR, S.T_A4, "3 kWh in one hour: 0.46 m³/s through a 0.45 m² coil → 1.0 m/s (our model)"),
          (S.T_A4, S.T_EVAP, "Heat taken from the outside air: 3 kWh per 1 kWh of electricity (R290 model: 3.05)"),
-         (S.T_EVAP, S.T_COMP, "Evaporating at −8 °C, 8 K below the air (typical design) · boiling two-phase flow drawn schematically")]
+         (S.T_EVAP, S.T_COMP, "Evaporating at −8 °C, 8 K below the air (typical design) · boiling two-phase flow drawn schematically"),
+         (S.T_COMP, S.T_COND, "Rotary (rolling-piston) compressor, simplified · pressures and 63 °C from our R290 cycle model (cycle.py)")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -147,6 +152,12 @@ def overlay(f):
     if S.T_BOILS <= t < S.T_E3: tg("liq", "liquid R290  −8 °C", CY, 26, 40)
     if S.T_BOILS + .6 <= t < S.T_COMP and t >= S.T_E3: tg("bubs", "boiling", CY, 28, -60)
     if S.T_COLDER + .5 <= t < S.T_E4: tg("wall", "heat flows in", CY, 26, 60)
+    # --- compressor
+    if S.T_COMP + 1.3 <= t < S.T_C2: tg("comp", "compressor", WH, 28, -60)
+    if S.T_C2 + .3 <= t < S.T_C4:
+        pp = S.comp_state(t)[3]; tg("chC", f"{pp:5.2f} bar", CY if pp < 8 else VI, 28, -50)
+    if S.T_HOT <= t < S.T_C4: tg("dport", "gas out: 63 °C, 13.7 bar", VI, 26, -50)
+    if S.T_THIS + .2 <= t < S.T_SPENT + .1: tg("cube", "1 kWh", EM, 26, -45)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not ttl:
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)

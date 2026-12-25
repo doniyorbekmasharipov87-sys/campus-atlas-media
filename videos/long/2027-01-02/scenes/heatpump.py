@@ -49,6 +49,8 @@ T_OUTS, T_ZERO, T_COOL, T_FIVE, T_COLLECT = WT("air", "outside"), WT("air", "zer
 T_A2, T_A3, T_A4 = 26.20, 29.20, 34.20           # air-section cuts: macro fins / wide volume / into the coil
 T_WARM, T_SO2, T_BOILS, T_COLDER, T_FLOWSIN = WT("evap", "warm"), WT("evap", "so"), WT("evap", "boils"), WT("evap", "colder"), WT("evap", "in")
 T_E2, T_E3, T_E4 = T_SO2 - 0.10, T_COLDER - 0.15, T_FLOWSIN + 0.25   # evaporator cuts: magnified tube / end view / orbit
+T_SQZ, T_FROM, T_BAR, T_HOT, T_THIS, T_SPENT = WT("compress", "squeezes"), WT("compress", "from"), WT("compress", "bar"), WT("compress", "hot"), WT("compress", "this"), WT("compress", "spent")
+T_C2, T_C3, T_C4, T_C5 = T_FROM - 0.20, T_HOT - 0.15, T_THIS - 0.15, T_SPENT + 0.45   # compressor cuts
 
 # ---------------------------------------------------------------- layout (m)
 UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
@@ -69,6 +71,13 @@ STG = Vector((-5.0, 4.0, 0.62))              # centre of the magnified tube mode
 MAG = 20.0; TR_O, TR_I = 0.0048 * MAG, 0.0042 * MAG   # tube 9.6 mm OD, 0.6 mm wall (typical), shown x20
 LIQ_Z = -0.012                               # liquid level relative to the axis (about half full: boiling two-phase flow, schematic)
 N_BUB = 70
+# ---- compressor section (part 3, built 25 Dec 06:13 run): magnified rolling-piston (rotary) compressor, real kinematics
+STG2 = Vector((-5.0, 7.6, 0.0))              # centre of the magnified compressor cylinder (axis vertical)
+CR, CRR = 0.35, 0.28; CE = CR - CRR          # bore radius, roller radius, eccentricity (shown size; geometry ratio typical)
+CH0, CH1 = 0.05, 0.33                        # chamber bottom / top (z)
+VANE_TH = math.radians(90.0)                 # vane direction (+y, away from the camera)
+P_S, P_D, N_POLY = 3.69, 13.69, 1.10         # bar (cycle.py), polytropic exponent (assumed) -> discharge opens at area ratio (P_D/P_S)^(1/n)
+CRPS = 0.5                                   # shown shaft speed rev/s (real ~50 rev/s -> slowed x1/100, labelled)
 
 
 # ---------------------------------------------------------------- materials
@@ -318,6 +327,37 @@ def build(spp, res=RES):
     for i in range(36):
         o = link(bpy.data.objects.new("airp2", me)); o.parent = mg; S["air2"].append((o, rng.uniform(-0.40, 0.42), rng.uniform(-0.28, 0.28), rng.random()))
     mg.hide_render = True
+    # --- compressor: base positions of the service panels (exploded view), magnified rolling-piston model
+    S["rfront0"], S["rside0"] = S["rfront"].location.copy(), S["rside"].location.copy()
+    S["badge0"] = S["badge"].location.copy(); S["louv"] = [o for o in unit if o.name.startswith("Cube") and abs(o.location.y - (yf - 0.002)) < 1e-4]
+    S["louv0"] = [o.location.copy() for o in S["louv"]]
+    cm = link(bpy.data.objects.new("magcomp", None)); cm.location = STG2; S["cmag"] = cm; S["cobjs"] = []
+    bm = bmesh.new(); n_ = 96; slot = math.radians(4.2)
+    th_ = [VANE_TH + slot + (2 * math.pi - 2 * slot) * i / n_ for i in range(n_ + 1)]
+    for z in (CH0 - 0.04, CH1):
+        pass
+    I0 = [bm.verts.new((CR * math.cos(a), CR * math.sin(a), CH0 - 0.04)) for a in th_]; I1 = [bm.verts.new((CR * math.cos(a), CR * math.sin(a), CH1 + 0.035)) for a in th_]
+    O0 = [bm.verts.new((0.52 * math.cos(a), 0.52 * math.sin(a), CH0 - 0.04)) for a in th_]; O1 = [bm.verts.new((0.52 * math.cos(a), 0.52 * math.sin(a), CH1 + 0.035)) for a in th_]
+    for i in range(n_):
+        bm.faces.new((I0[i + 1], I0[i], I1[i], I1[i + 1])); bm.faces.new((O0[i], O0[i + 1], O1[i + 1], O1[i])); bm.faces.new((I1[i], O1[i], O1[i + 1], I1[i + 1])); bm.faces.new((I0[i], I0[i + 1], O0[i + 1], O0[i]))
+    bm.faces.new((I0[0], O0[0], O1[0], I1[0])); bm.faces.new((I0[-1], I1[-1], O1[-1], O0[-1]))
+    M["cast"] = rk.material("cast", (0.22, 0.23, 0.25), metal=0.25, rough=0.55); M["rollM"] = rk.material("rollM", (0.78, 0.79, 0.81), metal=0.30, rough=0.40)
+    hs = mesh_obj("cylhousing", bm, M["cast"], False); hs.parent = cm; S["cobjs"].append(hs)
+    bp = cyl(0.56, 0.04, (0, 0, CH0 - 0.06), M["titan"], v=96); bp.parent = cm; S["cobjs"].append(bp)          # lower bearing plate
+    S["roller"] = cyl(CRR, CH1 - CH0 - 0.004, (0, 0, (CH0 + CH1) / 2), M["rollM"], v=96); S["roller"].parent = cm; S["cobjs"].append(S["roller"])
+    S["shaft"] = cyl(0.07, 0.42, (0, 0, (CH0 + CH1) / 2 + 0.05), M["steel"], v=48); S["shaft"].parent = cm; S["cobjs"].append(S["shaft"])
+    S["vane"] = bx(0.028, 0.22, CH1 - CH0 - 0.004, (0, 0, (CH0 + CH1) / 2), M["steel"], 0.004); S["vane"].parent = cm; S["cobjs"].append(S["vane"])
+    for sg, mat, nm in ((1, M["cyanE"], "suc"), (-1, M["violetE"], "dis")):           # suction port (cyan side) / discharge port (violet side)
+        a = VANE_TH + sg * math.radians(22); p_ = cyl(0.035, 0.30, (0.66 * math.cos(a), 0.66 * math.sin(a), (CH0 + CH1) / 2), mat, v=24); p_.rotation_euler = (math.pi / 2, 0, a - math.pi / 2 + math.pi / 2 * 0); p_.rotation_mode = "XYZ"
+        p_.rotation_euler = (0, math.pi / 2, a); p_.parent = cm; S["cobjs"].append(p_)
+    M["gasC"] = rk.material("gasC", (1, 1, 1), metal=0.0, rough=0.4); nt = M["gasC"].node_tree; b = nt.nodes["Principled BSDF"]
+    oi = nt.nodes.new("ShaderNodeObjectInfo"); nt.links.new(oi.outputs["Color"], b.inputs["Base Color"]); nt.links.new(oi.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = 0.9; b.inputs["Alpha"].default_value = 0.70
+    S["chS"] = link(bpy.data.objects.new("chS", bpy.data.meshes.new("chS"))); S["chS"].data.materials.append(M["gasC"]); S["chS"].parent = cm; S["chS"].color = (0.0, 0.55, 0.85, 1)
+    S["chC"] = link(bpy.data.objects.new("chC", bpy.data.meshes.new("chC"))); S["chC"].data.materials.append(M["gasC"]); S["chC"].parent = cm
+    S["cobjs"] += [S["chS"], S["chC"]]
+    cm.hide_render = True
+    for o in S["cobjs"]: o.hide_render = True
     # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -344,7 +384,8 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (0.0, "MACRO VIEW · OUTDOOR FAN"), (T_S2, "3/4 VIEW · THE WHOLE MACHINE"), (T_S3, "FRONT VIEW · LOW"), (T_S4, "360° ORBIT"),
     (T_HEATER, "3/4 VIEW · ELECTRIC HEATER"), (T_H2, "MACRO VIEW · ONE IN, ONE OUT"), (T_H3, "WIDE 3/4 VIEW · THE MISSING THREE"), (T_H4, "REAR 3/4 VIEW · OUTDOOR COIL"),
     (T_AIR, "REAR VIEW · AIR THROUGH THE COIL"), (T_A2, "MACRO VIEW · BETWEEN THE FINS"), (T_A3, "WIDE VIEW · THE AIR THAT GIVES 3 kWh"), (T_A4, "REAR 3/4 VIEW · 3 kWh INTO THE COIL"),
-    (T_EVAP, "MACRO VIEW · COIL TUBES AND BENDS"), (T_E2, "CUTAWAY · ONE TUBE, MAGNIFIED ×20"), (T_E3, "END VIEW · HEAT FLOWS IN"), (T_E4, "3/4 ORBIT · BOILING AT −8 °C")]
+    (T_EVAP, "MACRO VIEW · COIL TUBES AND BENDS"), (T_E2, "CUTAWAY · ONE TUBE, MAGNIFIED ×20"), (T_E3, "END VIEW · HEAT FLOWS IN"), (T_E4, "3/4 ORBIT · BOILING AT −8 °C"),
+    (T_COMP, "EXPLODED VIEW · SERVICE PANELS OFF"), (T_C2, "CUTAWAY · ROTARY COMPRESSOR, MAGNIFIED"), (T_C3, "MACRO VIEW · DISCHARGE PORT"), (T_C4, "3/4 VIEW · WHERE THE 1 kWh GOES"), (T_C5, "TOP 3/4 VIEW · COMPRESSOR")]
 SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
 
 
@@ -384,8 +425,20 @@ def camera_at(t):
         u = (t - T_E2) / (T_E3 - T_E2); L_ = orb((m.x, m.y), lerp(2.35, 2.00, u), lerp(-72, -56, u), m.z + lerp(0.60, 0.48, u)); return L_, lshift(L_, (m.x - 0.05, m.y, m.z), 0.42), 40, 8
     if t < T_E4:
         u = (t - T_E3) / (T_E4 - T_E3); L_ = (m.x - lerp(1.80, 1.62, u), m.y - lerp(0.62, 0.52, u), m.z + lerp(0.24, 0.20, u)); return L_, lshift(L_, (m.x - 0.40, m.y, m.z), 0.28), 45, 8
-    # T_E4 -> T_COMP (part 3 starts the compressor at 53.92 with its own shots)
-    u = (t - T_E4) / (T_COMP - T_E4); L_ = orb((m.x, m.y), lerp(2.20, 2.00, u), lerp(-125, -70, smooth(u)), m.z + lerp(0.75, 0.60, u)); return L_, lshift(L_, (m.x, m.y, m.z), 0.40), 38, 9
+    if t < T_COMP:
+        u = (t - T_E4) / (T_COMP - T_E4); L_ = orb((m.x, m.y), lerp(2.20, 2.00, u), lerp(-125, -70, smooth(u)), m.z + lerp(0.75, 0.60, u)); return L_, lshift(L_, (m.x, m.y, m.z), 0.40), 38, 9
+    # ---- compressor (53.92-70.18), 25 Dec 06:13 run
+    if t < T_C2:
+        u = seg(t, T_COMP - 0.3, T_C2 + 0.3); c = (UX + 0.2, 0.0); L_ = orb(c, lerp(2.2, 1.8, u), lerp(-112, -96, u), lerp(1.20, 1.02, u)); return L_, lshift(L_, (UX + 0.28, -0.05, 0.42), 0.30), 36, 8
+    k = STG2
+    if t < T_C3:
+        u = (t - T_C2) / (T_C3 - T_C2); L_ = orb((k.x, k.y), lerp(1.75, 1.55, u), lerp(-104, -84, u), lerp(1.55, 1.40, u)); return L_, lshift(L_, (k.x, k.y, 0.15), 0.18), 34, 9
+    if t < T_C4:
+        a = VANE_TH - math.radians(22); u = (t - T_C3) / (T_C4 - T_C3); L_ = (k.x + lerp(1.05, 1.15, u), k.y - lerp(1.05, 0.90, u), lerp(1.35, 1.25, u)); return L_, lshift(L_, (k.x + 0.35 * math.cos(a), k.y + 0.35 * math.sin(a), 0.18), 0.25), 40, 8
+    if t < T_C5:
+        u = seg(t, T_C4 - 0.2, T_C5); L_ = orb((-1.0, -0.2), lerp(3.2, 2.8, u), lerp(-142, -128, u), lerp(1.55, 1.35, u)); return L_, lshift(L_, (lerp(-0.85, -1.15, u), -0.25, 0.65), 0.45), 32, 9
+    # T_C5 -> T_COND (part 4 starts the condenser at 70.18 with its own shots)
+    u = (t - T_C5) / (T_COND - T_C5); c = (COMP.x, COMP.y); L_ = orb(c, lerp(1.25, 1.05, u), lerp(-70, -100, smooth(u)), lerp(2.05, 1.85, u)); return L_, lshift(L_, (COMP.x, COMP.y, 0.30), 0.18), 34, 8
 
 
 # ---------------------------------------------------------------- energy-cube choreography
@@ -473,7 +526,62 @@ def make_update(sc, cam, S):
             if not mon: continue
             tau = (t * 0.25 + ph) % 1.0; o.location = (x0, lerp(0.34, -0.34, tau), z0 + (0.0 if abs(z0) > TR_O + 0.02 else math.copysign(TR_O + 0.03, z0 if z0 else 1) * math.sin(math.pi * tau) ** 2))
             o.color = (0.30, 0.42, 0.52, 1) if tau < 0.5 else CYAN + (1,); k_ = min(1.0, tau / 0.1, (1 - tau) / 0.1) * 1.3; o.scale = (k_, k_, k_)
+        # compressor: service panels slide off (exploded view) from T_COMP, back on T_CLOSE (reassembly, close section)
+        po = seg(t, T_COMP + 0.1, T_COMP + 1.3) - seg(t, T_CLOSE + 0.2, T_CLOSE + 1.4)
+        S["rfront"].location = S["rfront0"] + Vector((0.10, -0.55, 0.12)) * po; S["rside"].location = S["rside0"] + Vector((0.55, 0.0, 0.10)) * po
+        S["badge"].location = S["badge0"] + Vector((0.10, -0.55, 0.12)) * po
+        for o, l0 in zip(S["louv"], S["louv0"]): o.location = l0 + Vector((0.10, -0.55, 0.12)) * po
+        con = T_C2 - 0.05 <= t < T_C4; S["cmag"].hide_render = not con
+        for o in S["cobjs"]: o.hide_render = not con
+        if con: comp_pose(S, t)
+        # the parked electricity cube rides the cable into the compressor on "this is where ... spent"
+        if T_C4 <= t < T_COND:
+            u = seg(t, T_THIS + 0.2, T_SPENT - 0.1); q = path_at(S["cabQ"], u) if u < 1 else path_at(S["cabQ"], 1.0)
+            dst = Vector((COMP.x, COMP.y, COMP.z + 0.30)); p = Vector((PBOX.x, PBOX.y, 1.32)).lerp(q, seg(t, T_THIS + 0.0, T_THIS + 0.35)) if u <= 0 else q.lerp(dst, seg(t, T_SPENT - 0.3, T_SPENT + 0.3))
+            cube_place(S["eStay"], p, 1.0 - seg(t, T_SPENT + 0.1, T_SPENT + 0.45), 0.25 * t)
+        elif t >= T_COND: cube_place(S["eStay"], Vector((0, 0, 0)), 0.0)
     return update
+
+
+def roller_rho(th, psi):
+    """Distance from the bore centre to the roller surface in direction th (roller touches the bore at angle psi)."""
+    d = th - psi; return CE * np.cos(d) + np.sqrt(CRR ** 2 - (CE * np.sin(d)) ** 2)
+
+
+def chamber_area(a, b, psi, n=400):
+    th = np.linspace(a, b, n); return float(np.trapezoid(0.5 * (CR ** 2 - roller_rho(th, psi) ** 2), th))
+
+
+A0_COMP = chamber_area(VANE_TH, VANE_TH + 2 * math.pi, VANE_TH)
+R_OPEN = (P_D / P_S) ** (1 / N_POLY)          # area ratio at which the discharge valve opens
+
+
+def comp_state(t):
+    """Shaft angle phi (0..2pi from the vane), contact angle psi, compression-chamber pressure (bar)."""
+    phi = (2 * math.pi * CRPS * (t - T_C2) + 0.35) % (2 * math.pi); psi = VANE_TH + phi
+    A = chamber_area(psi, VANE_TH + 2 * math.pi, psi); p = min(P_D, P_S * (A0_COMP / max(A, 1e-6)) ** N_POLY)
+    return phi, psi, A, p
+
+
+def prism(me, a, b, psi, n=60):
+    th = np.linspace(a, b, n); Pb = [(CR * 0.995 * math.cos(x), CR * 0.995 * math.sin(x)) for x in th]; rr = roller_rho(th, psi) * 1.004
+    Pr = [(r * math.cos(x), r * math.sin(x)) for x, r in zip(th[::-1], rr[::-1])]; P = Pb + Pr; m_ = len(P)
+    V = [(x, y, CH0 + 0.003) for x, y in P] + [(x, y, CH1 - 0.003) for x, y in P]
+    F = [tuple(range(m_))[::-1], tuple(range(m_, 2 * m_))] + [(i, (i + 1) % m_, m_ + (i + 1) % m_, m_ + i) for i in range(m_)]
+    me.clear_geometry(); me.from_pydata(V, [], F); me.update()
+
+
+def comp_pose(S, t):
+    phi, psi, A, p = comp_state(t); S["cstate"] = (phi, p)
+    S["roller"].location = (CE * math.cos(psi), CE * math.sin(psi), (CH0 + CH1) / 2)
+    S["shaft"].rotation_euler = (0, 0, psi)
+    tip = float(roller_rho(np.array([VANE_TH]), psi)[0]); S["vane"].location = ((tip + 0.11) * math.cos(VANE_TH), (tip + 0.11) * math.sin(VANE_TH), (CH0 + CH1) / 2)
+    gap = math.radians(3.0)
+    if phi > 2 * gap: prism(S["chS"].data, VANE_TH + gap, psi - 0.02, psi)
+    else: S["chS"].data.clear_geometry()
+    if phi < 2 * math.pi - 2 * gap: prism(S["chC"].data, psi + 0.02, VANE_TH + 2 * math.pi - gap, psi)
+    else: S["chC"].data.clear_geometry()
+    k = (p - P_S) / (P_D - P_S); S["chC"].color = (lerp(0.0, 0.55, k), lerp(0.55, 0.18, k), lerp(0.85, 1.0, k), 1)
 
 
 def vol_scale(t):
@@ -495,6 +603,10 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "vol": lambda S, t: wpt(UX, UWY / 2 + 0.30 + A_AIR * vol_scale(t) / 2, A_AIR * vol_scale(t) + 0.3), "intoCoil": lambda S, t: wpt(UX - 0.05, UWY / 2 + 0.3, 0.95),
     "tubes": lambda S, t: wpt(UX - 0.19, 0.14, 0.62), "liq": lambda S, t: STG + Vector((-0.30, -0.02, -0.05)), "tAir": lambda S, t: STG + Vector((0.25, -0.20, 0.33)),
     "wall": lambda S, t: STG + Vector((-0.40, -0.06, 0.09)), "bubs": lambda S, t: STG + Vector((0.0, -0.03, LIQ_Z + 0.02)),
+    "comp": lambda S, t: COMP + Vector((0, -0.08, 0.36)), "cmag": lambda S, t: STG2 + Vector((0, -0.55, 0.40)),
+    "chC": lambda S, t: STG2 + Vector((0.25 * math.cos(VANE_TH + comp_state(t)[0] / 2 + math.pi), 0.25 * math.sin(VANE_TH + comp_state(t)[0] / 2 + math.pi), CH1 + 0.05)),
+    "dport": lambda S, t: STG2 + Vector((0.70 * math.cos(VANE_TH - math.radians(22)), 0.70 * math.sin(VANE_TH - math.radians(22)), CH1 + 0.10)),
+    "cube": lambda S, t: S["eStay"].location + Vector((0, 0, 0.13)),
 }
 
 
