@@ -47,13 +47,15 @@ Section starts (s): hook 0.5 · heater 11.64 · air 24.42 · evap 39.52 · compr
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
 | 1 | 0–1349 | 0–22.48 | **IN_PROGRESS** 25 Dec 06:13 run (render started 06:28) | | parts/part1.mp4 |
-| 2 | 1350–2699 | 22.5–44.98 | TODO (build AIR + start of EVAP first) | | |
-| 3 | 2700–4049 | 45–67.48 | TODO | | |
+| 2 | 1350–2699 | 22.5–44.98 | TODO — **scene READY** (air + evaporator built and checked at 50 % with overlays, 25 Dec 06:13 run): run anchors 1350 2699, one full-size still, then render | | |
+| 3 | 2700–4049 | 45–67.48 | TODO — evaporator built to 53.92 s; build the COMPRESSOR section (53.92–70.18) first | | |
 | 4 | 4050–5399 | 67.5–89.98 | TODO | | |
 | 5 | 5400–6749 | 90–112.48 | TODO | | |
 | 6 | 6750–8099 | 112.5–135 | TODO + audio mix, end card, final, QA, schedule | | |
 
 ## Build notes (25 Dec 06:13 run)
+- **Built for part 2/3:** AIR 24.42–39.52 (REAR VIEW: 150 air tracers at REAL speed 1.0 m/s to the fins, 1.5 m/s inside, 3 m/s out of the fan, colour grey-blue → cyan after the coil; MACRO between the fins (85 mm, from behind the stream); WIDE VIEW: wire cube of air grows from the coil back face, edge 11.85 m·s, V = 1664 s³ m³ (counter tag), tint colder on "five"; REAR 3/4: ghost cubes step aside at 24.6 s, turn solid on "collect", fly into the coil). EVAP 39.52–53.92 (MACRO of the coil bends from the left; magnified ×20 tube model at STG = (−5, 4, 0.62): half-cut tube shell, liquid R290 (cyan, ≈ half full, schematic), 70 bubbles from "boils", 10 inward heat arrows from "colder", air tracers ×1/120; END VIEW; 3/4 ORBIT until T_COMP). Overlays: formulas 273 K, Q = m c_p ΔT, 2149 kg, 10.8 MJ = 3 kWh, warm → cold, T_boil −8 °C at 3.69 bar, q_C = 276 kJ/kg.
+- Compressor section (part 3 builder): S["comp"] (rotary shell + accumulator, titanium) sits at COMP behind S["rfront"] (service panel) and S["rside"]; lift the panel off as an EXPLODED VIEW, cut the shell (rolling-piston geometry by real kinematics), p 3.69 → 13.69 bar, T −3 → 63 °C, the emerald cube S["eStay"] flies down the cable into it. Keep air tracers on until T_COMP only (they are switched off at T_COMP — extend if the fan should keep running).
 - Scene coordinates: outdoor unit centre x = −1.50 (casing 0.95 × 0.36 × 0.80 m from z = 0.10; fan centre FAN, service compartment on the right with compressor S["comp"] already placed, hidden behind S["rfront"] / S["rside"]); fins S["fins"] at the back (y ≈ +0.145), tube rows S["coilz"]; wall at x = 0 (outside x < 0); tank at x = 1.22 (glass r 0.30, z 0.10–1.40) with helix S["coilQ"]; gas line S["gasQ"] (z 0.36 → 1.15), liquid line S["liqQ"] (z 0.26); isolator PBOX + cable S["cabQ"]; heater only visible T_HEATER…T_H3.
 - Cubes: S["eStay"] (1 kWh in, above the isolator), S["vOut"] 4-stack above the tank (stack_pos), S["ghost"] 3 cyan ghosts behind the unit (y = 0.73) — part 2 must take them over at T_AIR (they are fully visible at 24.42) and fly them into the coil.
 - Helpers: fillet_path / path_at / tube (pipes, cube paths, a follow-the-refrigerant loop can be made from coilz rows + gasQ + coilQ + liqQ).
