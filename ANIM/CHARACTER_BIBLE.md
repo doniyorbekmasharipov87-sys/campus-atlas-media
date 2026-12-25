@@ -75,6 +75,8 @@ The owner sent three pictures and said these are our characters. **The pictures 
 - **Ocean cast (ocean_cast.png):** baby sea turtle (green eyes, brown-patterned shell and skin), red-orange octopus, orange starfish with a face, red crab, blue whale, grey dolphin, clownfish, grey seal.
 - **Jungle cast (jungle_cast.png):** friendly tiger cub; lion, tiger, leopard, wolf, eagle, python, cobra, crocodile.
 - **Forest cast (forest_cast.png):** bear, wolf, fox, rabbit, hedgehog, squirrel, fawn, owl, woodpecker, otter-like river animal with big front teeth, frog.
+- **Family (family_beach.jpg):** grandmother (grey bun, glasses, apron), grandfather (flat cap, moustache, braces), mother (dark bob, coral T-shirt), father (dark hair, short beard, yellow shirt), boy in a yellow hoodie, girl with a pink bow. Here the girl has curly hair and a darker skin tone than Lili in the other pictures: owner to confirm which look is final.
+- **Clownfish:** do not use in AI shots; the image model blocked it as third-party content.
 - **Look:** colourful 3D animated film, large expressive eyes, soft detailed fur and skin, bright warm light. Prompts describe the look directly and never name another studio.
 - **AI shots:** always give the matching cast picture as reference image; never text-only.
 
