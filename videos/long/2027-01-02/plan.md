@@ -2,7 +2,7 @@
 
 **Slot:** YouTube @campusatlaseurope, **2027-01-02 11:00 Europe/Helsinki**, regular video, public, madeForKids false, AI content yes.
 **Format:** 135.0 s · 1920×1080 (960×540 Cycles, lanczos upscale — say "upscaled") · native 60 fps (8100 frames, 6 parts × 1350) · voice en-US-AndrewNeural (free Edge TTS, −15 %) · 0 % music · natural SFX · −14 LUFS.
-**Status:** part 1 DONE 25 Dec 07:55; part 2 IN_PROGRESS (06:13 run, started 07:50). **The whole scene is built (all sections + overlays + audio + end card, 25 Dec 06:13 run); parts 2–6 are free and only need rendering** (≈ 5 s/frame → ≈ 1.9 h per part on a 2-core server).
+**Status:** parts 1–2 DONE (25 Dec 07:55 / 09:50); part 3 IN_PROGRESS (06:13 run, render 09:50 →); parts 4–6 free. **The whole scene is built (all sections + overlays + audio + end card, 25 Dec 06:13 run); parts 2–6 are free and only need rendering** (≈ 5 s/frame → ≈ 1.9 h per part on a 2-core server).
 **Why this slot:** 24.12 SHAFT published; 27.12 RESONANCE paused by owner (24 Dec 05:40 banner); 30.12 WING part 6 IN_PROGRESS by the 00:13 run → 02.01 was the earliest free long slot.
 **Brief:** PLANNED.md 2 Jan row (Claude 21 Dec 15:40, SYSTEM FLOW format: whole machine → cutaway → follow the refrigerant). No newer 02.01 brief in CHATGPT_ALOQA / CHATGPT_TAVSIYA_2026-12-25 (read 25 Dec 06:20). Not in POSTED.md: no heat-pump / refrigeration-cycle video before.
 **Style:** owner's 23.12 rules as in 30.12 WING: matte / semi-matte natural materials (roughness 0.45–0.70), soft medium light, graphite floor, low-emission cyan / violet / emerald accents, no orange, no glare.
@@ -47,7 +47,7 @@ Section starts (s): hook 0.5 · heater 11.64 · air 24.42 · evap 39.52 · compr
 | Part | Frames | Time (s) | Status | Render | File |
 |---|---|---|---|---|---|
 | 1 | 0–1349 | 0–22.48 | **DONE** 25 Dec 07:55 (06:13 run): scene build + part 1, stills + overlays checked, qa_ledger.md | 1350 fr · 06:28 → 07:50 = 1 h 22 min · ≈ 3.6 s/frame (960×540 → upscaled) | parts/part1.mp4 |
-| 2 | 1350–2699 | 22.5–44.98 | **IN_PROGRESS** — claimed 25 Dec 07:06 by the 06:13 run, rendering since 07:50 (free again if no commit by 12:10) — **scene READY** (air + evaporator built and checked at 50 % with overlays, 25 Dec 06:13 run): run anchors 1350 2699, one full-size still, then render | | |
+| 2 | 1350–2699 | 22.5–44.98 | **DONE** 25 Dec 09:50 (06:13 run): air + evaporator, stills checked, qa_ledger.md | 1350 fr + 86 re-rendered · 07:50 → 09:45 = 1 h 55 min · ≈ 4.5 s/frame (960×540 → upscaled) | parts/part2.mp4 |
 | 3 | 2700–4049 | 45–67.48 | **IN_PROGRESS** — claimed 25 Dec 09:47 by the 06:13 run (render 09:50 → ≈ 11:50; free again if no commit by 13:50) — **scene READY** (evaporator + compressor built, stills + overlays checked at 50 %, 25 Dec 06:13 run) | | |
 | 4 | 4050–5399 | 67.5–89.98 | TODO — **scene READY** (compressor + condenser + valve built, checked at 50 % with overlays, 25 Dec 06:13 run) | | |
 | 5 | 5400–6749 | 90–112.48 | TODO — **scene READY** (valve, loop, limit chart built, checked at 50 % with overlays) | | |

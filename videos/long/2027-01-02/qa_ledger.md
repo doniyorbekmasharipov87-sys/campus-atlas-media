@@ -9,3 +9,12 @@
 - Labels on screen: every camera shot (MACRO VIEW · OUTDOOR FAN, 3/4 VIEW, FRONT VIEW · LOW, 360° ORBIT, 3/4 VIEW · ELECTRIC HEATER, MACRO VIEW · ONE IN, ONE OUT, WIDE 3/4 VIEW · THE MISSING THREE, REAR 3/4 VIEW · OUTDOOR COIL); "AI narration"; karaoke captions; formulas one at a time in the side panel synced to the words.
 - Look (owner 23.12): satin/matte painted casing (0.50), aluminium fins 0.45, titanium-grey tubes 0.50, graphite floor 0.55, soft white lights, low-emission cyan / violet / emerald cubes; no orange/amber.
 - Notes for the final score: the "360° ORBIT" is a 75° arc in 3.2 s (title shot) — rename to "ORBIT VIEW" in SHOTS if the final QA wants it exact (overlay only, frames unaffected); the 3.4 s "1 kWh in" tag sits on the shrinking cube for 0.3 s.
+
+## Part 2 — frames 1350–2699 (22.5–44.98 s) — 25 Dec 2026, same 06:13 run
+- Same master scene and settings (960×540, 6 spp + OIDN, AgX, light tree off, **upscaled** lanczos to 1920×1080, native 60 fps, no interpolation). Wall clock 07:50 → 09:45 = 1 h 55 min for 1350 frames + 86 re-rendered (1572–1657 after the tracer fix) on a 2-core server, ≈ 4.5 s/frame (3–6.5 s).
+- File: parts/part2.mp4 — ffprobe h264 1920×1080 yuv420p 60/1, 1350 frames, 22.500 s, video only (sandbox x264 veryfast CRF 11). Join 1349/1350 is inside the REAR 3/4 orbit shot (same camera function, frames continuous).
+- Content: rear orbit to the coil → AIR (tracers at real speed 1.0 m/s, macro between the fins, 1664 m³ air cube with live volume counter, cooled by 5 K, three cyan cubes into the coil) → EVAPORATOR (macro of the coil bends, magnified ×20 tube cut open, liquid R290 at −8 °C, bubbles from "boils").
+- Science re-checked (cycle.py): 2149 kg × 1005 J/(kg·K) × 5 K = 10.80 MJ = 3.00 kWh; V = 2149 / 1.292 = 1664 m³ = (11.85 m)³; face speed 0.462 m³/s / 0.446 m² ≈ 1.0 m/s; R290 saturation at 3.69 bar = −8.0 °C; q_C = 275.8 kJ/kg.
+- Stills checked: raw 50 % (25.3, 27.6, 31.0, 33.8, 35.3, 38.5, 40.5, 43.5, 44.5 s) + overlays; full-size rendered frames 1640, 1900, 2440; from part2.mp4 at 22.8, 24.5, 27.0, 30.0, 32.0, 34.3, 36.5, 40.0, 42.0, 44.0, 44.8 s.
+- Fixed during the render: air tracers were faceted icospheres in the 85 mm macro (from 26.2 s now smooth subdivision-2 spheres; 1350–1571 keep the old tracers — tiny at that distance, not visible).
+- Notes for the final score: the air-cube edges thicken as the cube grows (edge tubes scale with the cube, reads as a neon frame); the half-cut tube looks like a trough (labelled CUTAWAY).
