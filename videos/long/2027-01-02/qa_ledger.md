@@ -43,3 +43,21 @@
 - Science re-checked (cycle.py): Carnot 308.15/35 = 8.80 (7 °C 11.0, −7 °C 7.34, −15 °C 6.16); model 4.79 / 4.05 / 3.51 / 3.04; 4.05 / 8.80 = 0.46; bar scale 0.17 m per COP unit (labelled).
 - Stills checked: full-size raw 90.5, 92.0, 93.5, 96.5, 97.6, 98.0, 98.5, 99.3, 100.5, 101.0, 102.6, 103.6, 104.0, 104.3, 105.0, 106.9, 108.0, 110.0, 112.2 s; from part5.mp4 at 90.8, 92.5, 94.0, 96.8, 98.4, 99.6, 100.6, 102.0, 103.8, 105.0, 107.0, 107.4, 108.5, 109.8, 111.5, 112.3 s.
 - Notes for the final score: the front view of the 0 °C bars (99.4–104.4 s) is mostly dark background until the bar rises; the 11.0 tag at 112.3 s sits near the top edge.
+
+## Part 6 — frames 6750–8099 (112.5–135 s) + FINAL — 25 Dec 2026, long builder 12:13 run (same server as part 5)
+- Render: 1350 frames 13:37 → 15:00 (≈ 3.7 s/frame, 960×540 6 spp + OIDN, **upscaled** to 1920×1080, native 60 fps, no interpolation). Stills checked before the render at 113.0, 115.0, 116.5, 118.0, 120.5, 122.8 s (limit orbit, reassembly, 360° orbit). parts/part6.mp4 (1350 fr).
+- Audio: composite.py audio → voice (Edge en-US-AndrewNeural −15 %) + natural event-synced SFX (studio/sfx.py: soft whooshes on cuts, fan hum, boiling bed, compressor run, glass pings on key numbers, metal hits), **0 % music**; loudnorm → **−14.3 LUFS**, LRA 9.9 LU, true peak −1.5 dBFS; 135.000 s. Closing request (voice + end card): "If you learned something new, a like and a subscribe really help our small channel. Thank you for watching!" + LIKE · SUBSCRIBE · SUPPORT.
+- Final: concat of parts 1–6 + mix → 160 MB master (CRF 17); re-encoded 2-pass 5.2 Mb/s (GitHub 100 MB limit) → **HOW_CAN_1_KWH_GIVE_4_KWH_OF_HEAT.mp4, 90.2 MB**, SSIM vs master 0.9971 (60–80 s). ffprobe: h264 High, 1920×1080, yuv420p, 60/1 CFR (avg 60/1), 8100 frames, 135.000 s, AAC LC 48 kHz stereo.
+- Full-length check (every frame decoded, 320×180 mean abs diff): part joins seamless (1349/1350 0.57 vs 0.53/0.57 · 2699/2700 0.51 vs 0.36/0.37 · 4049/4050 1.52 vs 1.47/1.48 · 5399/5400 2.56 vs 2.47/2.59 · 6749/6750 0.26 vs 0.46/0.20); longest near-still run 3 frames; freezedetect (1 s) and blackdetect: none. Contact sheet 2–132 s (24 stills) checked; formula panels fade in with their first line (27 s). Captions use the voice word timings (w.json) → in sync.
+- Notes: titles "IT MOVES IT — UPHILL" pass over the cube stack at 119 s (readable); end card 11.9 s.
+
+### 100-point rubric (scored from the real MP4)
+| Category | Score | Notes |
+|---|---|---|
+| Scientific accuracy (25) | **24** | every number from cycle.py (CoolProp R290) and re-checked: 3.69 → 13.69 bar, 63.1 °C, q_C 275.8 + w 90.3 = q_H 366.2 kJ/kg, COP 4.05, Carnot 8.80, 1664 m³; schematics (flow rings, bubbles, particles) labelled; −1: compressor-work-only COP (fan/defrost left out, stated in the description and the footnote) |
+| 3D / geometry / material / lighting (25) | **24** | one master scene, matte/semi-matte natural materials (owner 23.12), cut tube, exploded unit, magnified rolling-piston compressor with computed chambers, valve cutaway, glass/emerald chart; −1: 960×540 upscaled |
+| Hook and story (20) | **19** | 1 in / 4 out paradox → heater 1 = 1 → air gives 3 → boiling at −8 °C → compressor → 3 + 1 = 4 → valve → Carnot limit → "moves heat uphill"; −1: front view of the empty 0 °C slot 99.4–102 s |
+| Physics motion and camera (15) | **15** | air tracers at real speed, chambers and pressure from roller geometry, cubes, bars rise with the words; labelled macro, top, side, cutaway, exploded view, reassembly, slow motion, 360° orbit; no frozen picture |
+| Voice / English (10) | **10** | Edge Andrew −15 %, clear, karaoke captions in sync, "AI narration" label |
+| Technical export (5) | **5** | 1920×1080 60 fps H.264 yuv420p, 135.0 s, −14.3 LUFS, no music |
+| **Total** | **97 / 100** | **0 critical errors** — each category ≥ 95 % of its maximum → PUBLISH |
