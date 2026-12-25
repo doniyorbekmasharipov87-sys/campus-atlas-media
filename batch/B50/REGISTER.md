@@ -1,4 +1,6 @@
-# CAE-B50 production register (owner order 24 Dec 2026 ~06:10: 4 videos a day, 24/7, may run into January, quality never lowered)
+# CAE-B50 production register — ⏸ RESERVE since owner order 25 Dec 2026 ~08:45 (no new units; TODO rows stay for later)
+
+# (owner order 24 Dec 2026 ~06:10: 4 videos a day, 24/7, may run into January, quality never lowered)
 
 Source: batch/B50/MASTER_PACK.md (copy of ChatGPT master doc 1LnklzGyTA4KfNuaMp-cGxVvpg2MlPnBBMzE3Aso2Ebk, read 24 Dec 06:10). The pack is a brief: verify every number and source yourself; fix anything wrong.
 
