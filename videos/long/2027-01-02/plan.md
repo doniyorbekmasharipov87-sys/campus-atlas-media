@@ -50,7 +50,7 @@ Section starts (s): hook 0.5 · heater 11.64 · air 24.42 · evap 39.52 · compr
 | 2 | 1350–2699 | 22.5–44.98 | **DONE** 25 Dec 09:50 (06:13 run): air + evaporator, stills checked, qa_ledger.md | 1350 fr + 86 re-rendered · 07:50 → 09:45 = 1 h 55 min · ≈ 4.5 s/frame (960×540 → upscaled) | parts/part2.mp4 |
 | 3 | 2700–4049 | 45–67.48 | **DONE** 25 Dec 11:25 (06:13 run): evaporator + compressor, stills checked, qa_ledger.md | 1350 fr · 09:50 → 11:19 · ≈ 4.2 s/frame (960×540 → upscaled) | parts/part3.mp4 |
 | 4 | 4050–5399 | 67.5–89.98 | **IN_PROGRESS** — claimed 25 Dec 11:26 by the 06:13 run (render 11:27 → ≈ 13:00; free again if no commit by 15:30) — **scene READY** (compressor + condenser + valve built, checked at 50 % with overlays, 25 Dec 06:13 run) | | |
-| 5 | 5400–6749 | 90–112.48 | TODO — **scene READY** (valve, loop, limit chart built, checked at 50 % with overlays) | | |
+| 5 | 5400–6749 | 90–112.48 | **IN_PROGRESS** — claimed 25 Dec 12:16 by the 12:13 run (render ≈ 12:40 → ≈ 14:40; free again if no commit by 16:30) — **scene READY** (valve, loop, limit chart built, checked at 50 % with overlays) | | |
 | 6 | 6750–8099 | 112.5–135 | TODO — **scene READY** (limit, close 360° orbit + reassembly, end card built + checked); then `composite.py audio` (tested: 135.0 s, −14.3 LUFS) + `final`, QA, schedule | | |
 
 ## Build notes (25 Dec 06:13 run)
