@@ -45,6 +45,8 @@ T_TURNS, T_EXACT, T_ENERGY, T_SO, T_THREE = WT("heater", "turns"), WT("heater", 
 T_AIR = ST["air"]                            # 24.42 (part 2 builds from here)
 T_EVAP, T_COMP, T_COND, T_VALVE, T_LIMIT, T_CLOSE, T_CTA = ST["evap"], ST["compress"], ST["condense"], ST["valve"], ST["limit"], ST["close"], ST["cta"]
 T_CARD = T_CTA - 0.2                         # end card (composite END_T)
+T_OUTS, T_ZERO, T_COOL, T_FIVE, T_COLLECT = WT("air", "outside"), WT("air", "zero"), WT("air", "cool"), WT("air", "five"), WT("air", "collect")
+T_A2, T_A3, T_A4 = 26.20, 29.20, 34.20           # air-section cuts: macro fins / wide volume / into the coil
 
 # ---------------------------------------------------------------- layout (m)
 UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
@@ -56,6 +58,10 @@ TANK = Vector((1.22, 0.0, 0.0)); TANK_R, TANK_Z0, TANK_Z1 = 0.30, 0.10, 1.40
 PBOX = Vector((-0.70, -0.55, 0.0))           # power isolator on a post (electricity in)
 HEAT = Vector((2.85, -0.35, 0.0))            # electric panel heater (heater section)
 CUBE = 0.16                                  # 1 kWh energy cube edge
+# ---- air section (part 2, built 25 Dec 06:13 run): cycle.py -> 3 kWh from air cooled by 5 K = 2149 kg = 1664 m^3 at 0 degC
+V_AIR = 1664.0; A_AIR = V_AIR ** (1 / 3)      # 11.85 m cube of air
+FACE_V = 1.0                                 # coil face speed, m/s (0.46 m^3/s over 0.45 m^2 at 1664 m^3/h) -> shown at REAL speed
+N_AIR = 150
 
 
 # ---------------------------------------------------------------- materials
@@ -173,6 +179,7 @@ def build(spp, res=RES):
     S["rfront"] = bx(UWX - 0.675, 0.02, UWZ, (x1 - (UWX - 0.675) / 2, yf + 0.01, (z0 + z1) / 2), M["case"], 0.004); unit.append(S["rfront"])  # service panel
     for i in range(7):                                                                                # louvre lines on the service panel
         unit.append(bx(0.20, 0.006, 0.010, (x1 - 0.1375, yf - 0.002, z0 + 0.42 + 0.035 * i), M["grille"], 0))
+    unit.append(bx(x1 - (UX + 0.20), 0.02, UWZ, ((x1 + UX + 0.20) / 2, yb - 0.01, (z0 + z1) / 2), M["case"], 0.004))   # back panel of the service compartment
     S["badge"] = bx(0.16, 0.004, 0.035, (x1 - 0.1375, yf - 0.003, z0 + 0.70), M["graph"], 0.002)
     for sx in (-1, 1):
         unit.append(bx(0.06, UWY + 0.08, 0.10, (UX + sx * 0.33, 0, 0.05), M["graph"], 0.008))           # feet rails
@@ -241,6 +248,30 @@ def build(spp, res=RES):
     S["vOut"] = [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cV"], 0.012) for _ in range(4)]
     S["hE"] = bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cE"], 0.012); S["hV"] = bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cV"], 0.012)
     S["ghost"] = [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cGhost"], 0.012) for _ in range(3)]
+    # --- air section: particles through the coil (real speed), the 1664 m^3 volume of air, solid cyan cubes
+    M["airP"] = rk.material("airP", (1, 1, 1), metal=0.0, rough=0.5); nt = M["airP"].node_tree; b = nt.nodes["Principled BSDF"]
+    oi = nt.nodes.new("ShaderNodeObjectInfo"); nt.links.new(oi.outputs["Color"], b.inputs["Base Color"]); nt.links.new(oi.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = 0.9
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.008); base = bpy.context.active_object; me = base.data; me.materials.append(M["airP"]); bpy.data.objects.remove(base)
+    rng = np.random.default_rng(7); S["air"] = []
+    for i in range(N_AIR):
+        o = link(bpy.data.objects.new("airp", me)); x0 = UX - 0.44 + 0.60 * rng.random(); z0 = 0.20 + 0.64 * rng.random(); ph = rng.random()
+        S["air"].append((o, x0, z0, ph)); o.hide_render = True
+    M["volF"] = rk.material("volF", (1, 1, 1), metal=0.0, rough=0.5); nt = M["volF"].node_tree; b = nt.nodes["Principled BSDF"]
+    oi = nt.nodes.new("ShaderNodeObjectInfo"); nt.links.new(oi.outputs["Color"], b.inputs["Base Color"]); nt.links.new(oi.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = 0.35; b.inputs["Alpha"].default_value = 0.07
+    vol = link(bpy.data.objects.new("airvol", None)); S["vol"] = vol
+    fillo = bx(1.0, 1.0, 1.0, (0, 0, 0.5), M["volF"], 0.0, vol); fillo.color = (0.55, 0.72, 0.85, 1); S["volfill"] = fillo
+    S["voledge"] = []
+    for a_ in (-0.5, 0.5):
+        for b_ in (-0.5, 0.5):
+            for ax in range(3):
+                p = [0, 0, 0]; q = [a_, b_]; j = 0
+                for k in range(3):
+                    if k != ax: p[k] = q[j]; j += 1
+                sz = [0.012, 0.012, 0.012]; sz[ax] = 1.0; p[2] += 0.5
+                e_ = bx(*sz, tuple(p), M["cyanE"], 0.0, vol); S["voledge"].append(e_)
+    vol.hide_render = True
+    for o in [fillo] + S["voledge"]: o.hide_render = True
     # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -265,7 +296,8 @@ T_S2, T_S3, T_S4 = 1.60, 5.90, 8.40
 T_H2, T_H3, T_H4 = T_EXACT + 0.62, T_SO - 0.10, 22.00
 SHOTS = [  # (t0, label) — the composite reads this list
     (0.0, "MACRO VIEW · OUTDOOR FAN"), (T_S2, "3/4 VIEW · THE WHOLE MACHINE"), (T_S3, "FRONT VIEW · LOW"), (T_S4, "360° ORBIT"),
-    (T_HEATER, "3/4 VIEW · ELECTRIC HEATER"), (T_H2, "MACRO VIEW · ONE IN, ONE OUT"), (T_H3, "WIDE 3/4 VIEW · THE MISSING THREE"), (T_H4, "REAR 3/4 VIEW · OUTDOOR COIL")]
+    (T_HEATER, "3/4 VIEW · ELECTRIC HEATER"), (T_H2, "MACRO VIEW · ONE IN, ONE OUT"), (T_H3, "WIDE 3/4 VIEW · THE MISSING THREE"), (T_H4, "REAR 3/4 VIEW · OUTDOOR COIL"),
+    (T_AIR, "REAR VIEW · AIR THROUGH THE COIL"), (T_A2, "MACRO VIEW · BETWEEN THE FINS"), (T_A3, "WIDE VIEW · THE AIR THAT GIVES 3 kWh"), (T_A4, "REAR 3/4 VIEW · 3 kWh INTO THE COIL")]
 SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
 
 
@@ -285,8 +317,18 @@ def camera_at(t):
         u = (t - T_H2) / (T_H3 - T_H2); L_ = (HEAT.x + lerp(-0.45, -0.25, u), HEAT.y - lerp(1.55, 1.40, u), lerp(1.05, 1.00, u)); return L_, lshift(L_, (HEAT.x - 0.02, HEAT.y, lerp(0.70, 0.76, u)), 0.25), 36, 6
     if t < T_H4:
         u = (t - T_H3) / (T_H4 - T_H3); L_ = orb(SYS, lerp(6.1, 5.2, smooth(u)), lerp(-112, -128, u), lerp(2.4, 2.0, u)); return L_, lshift(L_, (lerp(-0.2, -0.9, smooth(u)), 0, lerp(1.0, 0.85, u)), 1.0), 30, 11
-    # 22.0 -> 24.42 (into part 2): orbit to the back of the outdoor unit; part 2 starts a new shot at T_AIR
-    u = (t - T_H4) / (T_AIR + 2.0 - T_H4); c = (UX, 0.0); L_ = orb(c, lerp(3.3, 2.7, u), lerp(-150, -205, smooth(u)), lerp(1.55, 1.30, u)); return L_, lshift(L_, (UX, 0.05, 0.50), 0.55), 34, 9
+    if t < T_AIR:   # 22.0 -> 24.42: orbit to the back of the outdoor unit (part 1 frames; the formula keeps its old end time)
+        u = (t - T_H4) / (T_AIR + 2.0 - T_H4); c = (UX, 0.0); L_ = orb(c, lerp(3.3, 2.7, u), lerp(-150, -205, smooth(u)), lerp(1.55, 1.30, u)); return L_, lshift(L_, (UX, 0.05, 0.50), 0.55), 34, 9
+    # ---- air section (24.42-39.52), 25 Dec 06:13 run
+    if t < T_A2:
+        u = seg(t, T_AIR - 0.3, T_A2 + 0.3); L_ = vlerp((UX + 1.05, 2.75, 1.10), (UX + 0.75, 2.35, 0.95), u); return L_, lshift(L_, (UX - 0.10, 0.10, 0.50), 0.45), 34, 9
+    if t < T_A3:
+        u = seg(t, T_A2 - 0.3, T_A3 + 0.3); return vlerp((UX + 0.10, 2.05, 0.70), (UX - 0.05, 1.85, 0.64), u), vlerp((UX - 0.10, 0.14, 0.56), (UX - 0.16, 0.14, 0.54), u), 85, 11
+    if t < T_A4:
+        u = smooth((t - T_A3) / (T_A4 - T_A3)); c = (UX, 3.6); L_ = orb(c, lerp(5.5, 34.0, u), lerp(160, 132, u), lerp(1.6, 12.0, u))
+        return L_, lshift(L_, vlerp((UX, 0.4, 0.5), (UX, 0.18 + 0.3 + A_AIR / 2, A_AIR / 2 - 0.6), u), lerp(0.4, 4.6, u)), 30, 16
+    # 34.2 -> (part 3 continues the evaporator from T_EVAP = 39.52 with its own shots; this shot runs until T_EVAP)
+    u = (t - T_A4) / (T_EVAP - T_A4); c = (UX - 0.1, 0.25); L_ = orb(c, lerp(3.0, 2.2, smooth(u)), lerp(118, 92, u), lerp(1.35, 1.00, u)); return L_, lshift(L_, (UX - 0.12, 0.25, 0.55), 0.5), 34, 9
 
 
 # ---------------------------------------------------------------- energy-cube choreography
@@ -328,8 +370,36 @@ def make_update(sc, cam, S):
         # the missing three: ghost cubes appear behind the outdoor coil on "three" (stay into part 2: they enter the coil there)
         for k, o in enumerate(S["ghost"]):
             g0 = T_THREE + 0.1 + 0.2 * k; bob = 0.02 * math.sin(2 * math.pi * 0.5 * t + k)
-            cube_place(o, Vector((UX - 0.30 + 0.30 * k, UWY / 2 + 0.55, 0.62 + bob)), seg(t, g0, g0 + 0.4) if t < T_AIR else 1.0, 0.2 * t + k)
+            home = Vector((UX - 0.30 + 0.30 * k, UWY / 2 + 0.55, 0.62 + bob))
+            if t < T_AIR: cube_place(o, home, seg(t, g0, g0 + 0.4), 0.2 * t + k); continue
+            home = home + Vector((-0.95, 0.35, 0.30)) * seg(t, T_AIR + 0.2, T_AIR + 1.8)   # step aside, out of the air stream
+            # part 2: on "collect" the cubes turn solid (heat now counted) and fly into the coil one by one, then vanish into it
+            o.material_slots[0].material = S["M"]["cGhost"] if t < T_COLLECT - 0.1 else S["M"]["cC"]
+            f0_ = T_COLLECT + 0.45 + 0.35 * k; u = seg(t, f0_, f0_ + 1.0); dst = Vector((UX - 0.30 + 0.25 * k, UWY / 2 - 0.02, 0.50))
+            cube_place(o, home.lerp(dst, u), 1.0 - seg(t, f0_ + 0.75, f0_ + 1.0), 0.2 * t + k)
+        # air particles: real speed 1.0 m/s to the fins, through the unit, out of the fan at 3 m/s (shown T_AIR .. T_COMP)
+        on = T_AIR <= t < T_COMP; cx, cz = UX - 0.14, 0.52
+        for o, x0, z0, ph in S["air"]:
+            o.hide_render = not on
+            if not on: continue
+            P0 = Vector((x0, 1.55, z0)); P1 = Vector((x0, UWY / 2 - 0.035, z0)); P2 = Vector((FAN.x + (x0 - cx) * 0.45, -0.10, FAN.z + (z0 - cz) * 0.45)); P3 = Vector((FAN.x + (x0 - cx) * 1.1, -2.4, FAN.z + (z0 - cz) * 1.1))
+            d1, d2, d3 = (P1 - P0).length / FACE_V, (P2 - P1).length / 1.5, (P3 - P2).length / 3.0; per = d1 + d2 + d3; tau = (t + ph * per) % per
+            if tau < d1: p = P0.lerp(P1, tau / d1); col = (0.30, 0.42, 0.52, 1)
+            elif tau < d1 + d2: p = P1.lerp(P2, (tau - d1) / d2); col = CYAN + (1,)
+            else: p = P2.lerp(P3, (tau - d1 - d2) / d3); col = CYAN + (1,)
+            o.location = p; o.color = col; sc_ = min(1.0, tau / 0.25, (per - tau) / 0.25); o.scale = (sc_, sc_, sc_)
+        # the volume of air (shot T_A3 .. T_A4): grows from the back of the coil to 11.85 m (V = 1664 s^3 m^3), turns colder on "five"
+        von = T_A3 <= t < T_A4; S["vol"].hide_render = not von
+        for o in [S["volfill"]] + S["voledge"]: o.hide_render = not von
+        if von:
+            sv = max(1e-3, vol_scale(t)); a = A_AIR * sv; S["vol"].location = (UX, UWY / 2 + 0.30 + a / 2, 0.0); S["vol"].scale = (a, a, a)
+            k_ = seg(t, T_FIVE - 0.1, T_FIVE + 0.9); S["volfill"].color = (lerp(0.55, CYAN[0], k_), lerp(0.72, CYAN[1], k_), lerp(0.85, CYAN[2], k_), 1)
     return update
+
+
+def vol_scale(t):
+    """Edge factor s of the air cube (volume = 1664 s^3 m^3): grows from 'cool' to 'metres'."""
+    return seg(t, T_COOL + 0.1, WT("air", "metres") + 0.4)
 
 
 def wpt(x, y, z): return Vector((x, y, z))
@@ -342,6 +412,8 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "unit": lambda S, t: wpt(UX, 0, UZ0 + UWZ + 0.12), "outside": lambda S, t: wpt(-0.9, -0.9, 0.04), "inside": lambda S, t: wpt(0.9, -0.9, 0.04),
     "heater": lambda S, t: wpt(HEAT.x, HEAT.y, 0.75), "hE": lambda S, t: S["hE"].location + Vector((0, 0, 0.13)), "hV": lambda S, t: S["hV"].location + Vector((0, 0, 0.13)),
     "ghost": lambda S, t: wpt(UX, UWY / 2 + 0.55, 0.85), "coil": lambda S, t: wpt(UX - 0.14, UWY / 2, UZ0 + UWZ + 0.05),
+    "airIn": lambda S, t: wpt(UX + 0.05, 1.05, 0.95), "airOut": lambda S, t: wpt(FAN.x, -0.9, FAN.z + 0.45), "fins": lambda S, t: wpt(UX - 0.16, UWY / 2 - 0.03, 0.80),
+    "vol": lambda S, t: wpt(UX, UWY / 2 + 0.30 + A_AIR * vol_scale(t) / 2, A_AIR * vol_scale(t) + 0.3), "intoCoil": lambda S, t: wpt(UX - 0.05, UWY / 2 + 0.3, 0.95),
 }
 
 

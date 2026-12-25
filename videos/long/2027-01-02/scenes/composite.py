@@ -23,7 +23,8 @@ AN = json.load(open(f"{WORK}/anchors02.json")) if os.path.exists(f"{WORK}/anchor
 END_T = S.T_CARD
 
 LABELS = [(a, (S.SHOTS[i + 1][0] if i + 1 < len(S.SHOTS) else END_T), l) for i, (a, l) in enumerate(S.SHOTS) if l]
-EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2, S.T_AIR, "1 CUBE = 1 kWh")]
+EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2, S.T_AIR, "1 CUBE = 1 kWh"),
+       (S.T_AIR, S.T_A3, "AIR AT REAL SPEED · 1.0 m/s into the coil"), (S.T_A3, S.T_A4, "TRUE SIZE · 1664 m³ = a cube 11.85 m wide"), (S.T_A4, S.T_EVAP, "1 CUBE = 1 kWh · air at real speed")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -34,10 +35,16 @@ add(S.T_TURNS, S.T_H3, [(r"$\mathrm{heater:}\ Q = E_{el}$", w)], "resistance wir
 add(S.T_EXACT + 0.3, S.T_H3, [(r"$1\ \mathrm{kWh} \rightarrow 1\ \mathrm{kWh}:\ COP = $", w), (r"$1$", e)], None, 42)
 add(S.T_ENERGY, S.T_AIR, [(r"$E_{in} = E_{out}$", w)], "energy is conserved (first law of thermodynamics)", 46)
 add(S.T_THREE, S.T_AIR, [(r"$4 - 1 = $", w), (r"$3\ \mathrm{kWh}\ ?$", c)], "heat pump: where do the other three come from?", 44)
+add(S.T_ZERO, S.T_EVAP, [(r"$0\ ^\circ\mathrm{C} = $", w), (r"$273\ \mathrm{K}$", c)], "far above absolute zero (−273 °C): still holds heat", 46)
+add(S.T_COOL, S.T_EVAP, [(r"$Q = m\,c_p\,\Delta T$", w)], "air: c_p = 1005 J/(kg·K)", 46)
+add(S.WT("air", "metres"), S.T_EVAP, [(r"$V = 1664\ \mathrm{m^3} \Rightarrow m = $", w), (r"$2149\ \mathrm{kg}$", c)], "ρ = 1.29 kg/m³ at 0 °C", 40)
+add(S.T_COLLECT, S.T_EVAP, [(r"$2149 \cdot 1005 \cdot 5\ \mathrm{J} = 10.8\ \mathrm{MJ} = $", w), (r"$3\ \mathrm{kWh}$", c)], "1 kWh = 3.6 MJ", 36)
 
 NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layout · COP 4 = typical value (IEA); our R290 cycle model: 4.05"),
          (S.T_HEATER, S.T_H3, "Electric resistance heater: all electrical energy becomes heat, never more"),
-         (S.T_H3, S.T_AIR, "Energy cubes: 1 cube = 1 kWh · emerald = electricity · violet = heat delivered · cyan = still unknown")]
+         (S.T_H3, S.T_AIR, "Energy cubes: 1 cube = 1 kWh · emerald = electricity · violet = heat delivered · cyan = still unknown"),
+         (S.T_AIR, S.T_A4, "3 kWh in one hour: 0.46 m³/s through a 0.45 m² coil → 1.0 m/s (our model)"),
+         (S.T_A4, S.T_EVAP, "Heat taken from the outside air: 3 kWh per 1 kWh of electricity (R290 model: 3.05)")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -121,6 +128,13 @@ def overlay(f):
     if S.T_EXACT + .3 <= t < S.T_H3: tg("hV", "1 kWh heat", VI, 26, -50)
     if S.T_H3 + .4 <= t < S.T_THREE: tg("eStay", "1 kWh in", EM, 24, -45); tg("stack", "4 kWh out", VI, 24, -45)
     if S.T_THREE + .5 <= t < S.T_AIR: tg("ghost", "3 kWh: from where?", CY, 28, -60)
+    # --- air (part 2)
+    if S.T_AIR + .6 <= t < S.T_A3: tg("airIn", "air in: 0 °C", WH, 26, -40)
+    if S.T_ZERO <= t < S.T_A3 and t < S.T_A2: tg("airOut", "air out: −5 °C", CY, 26, -40)
+    if S.T_A2 + .3 <= t < S.T_A3: tg("fins", "aluminium fins · refrigerant tubes", WH, 24, -60)
+    if S.T_COOL + .1 <= t < S.T_A4:
+        vv = 1664.0 * S.vol_scale(t) ** 3; tg("vol", f"{vv:,.0f} m³ of air" + ("  ·  cooled by 5 K" if t >= S.T_FIVE + .3 else ""), CY, 30, -60)
+    if S.T_COLLECT + .5 <= t < S.T_EVAP: tg("intoCoil", "3 kWh into the coil", CY, 28, -70)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not ttl:
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
