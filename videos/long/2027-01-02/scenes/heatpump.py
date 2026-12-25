@@ -53,6 +53,8 @@ T_SQZ, T_FROM, T_BAR, T_HOT, T_THIS, T_SPENT = WT("compress", "squeezes"), WT("c
 T_C2, T_C3, T_C4, T_C5 = T_FROM - 0.20, T_HOT - 0.15, T_THIS - 0.15, T_SPENT + 0.45   # compressor cuts
 T_MEETS, T_CONDS, T_3OUT, T_PLUS, T_FOUR2 = WT("condense", "meets"), WT("condense", "condenses"), WT("condense", "three"), WT("condense", "plus"), WT("condense", "four")
 T_D2, T_D3, T_D4, T_D5 = T_MEETS - 0.35, T_CONDS - 0.15, T_3OUT - 0.25, T_FOUR2 + 1.20   # condenser cuts
+T_NARROW, T_DROPS, T_FLASH, T_MINUS3, T_READY = WT("valve", "narrow"), WT("valve", "drops"), WT("valve", "flashes"), WT("valve", "minus"), WT("valve", "ready")
+T_V2, T_V3 = WT("valve", "the", 2) - 0.15, T_READY - 0.20   # valve cuts: flashing close-up / top view of the whole loop
 
 # ---------------------------------------------------------------- layout (m)
 UX, UZ0 = -1.50, 0.10                        # outdoor unit centre x, bottom of the casing
@@ -82,6 +84,11 @@ P_S, P_D, N_POLY = 3.69, 13.69, 1.10         # bar (cycle.py), polytropic expone
 CRPS = 0.5                                   # shown shaft speed rev/s (real ~50 rev/s -> slowed x1/100, labelled)
 # ---- condenser section (part 4, built 25 Dec 06:13 run): flow rings along the hot-gas line and the coil, warm water layer, energy balance
 RING_V = 0.35                                # shown speed of the flow rings along the pipes (m/s, schematic: marks the direction)
+# ---- valve section (part 4/5, built 25 Dec 06:13 run): magnified expansion valve + whole refrigerant loop
+STG3 = Vector((-5.0, 1.0, 0.45))            # centre of the magnified valve (flow along +x)
+VT_R, VH_R = 0.12, 0.025                     # shown tube bore radius, orifice radius
+X_VAP = 0.307                                # vapour mass fraction after the valve (cycle.py)
+N_VP = 170
 
 
 # ---------------------------------------------------------------- materials
@@ -133,7 +140,7 @@ def fillet_path(P, r=0.08, n=8):
         a, b, c = P[i - 1], P[i], P[i + 1]; d1 = (b - a) / np.linalg.norm(b - a); d2 = (c - b) / np.linalg.norm(c - b)
         rr = min(r, np.linalg.norm(b - a) / 2, np.linalg.norm(c - b) / 2); p0, p1 = b - d1 * rr, b + d2 * rr
         for u in np.linspace(0, 1, n): out.append((1 - u) ** 2 * p0 + 2 * u * (1 - u) * b + u * u * p1)
-    out.append(P[-1]); Q = [out[0]]
+    out.append(P[-1]); out = [p for i, p in enumerate(out) if i == 0 or np.linalg.norm(p - out[i - 1]) > 1e-9]; Q = [out[0]]
     for q in out[1:]:                       # resample every 1 cm
         L = np.linalg.norm(q - Q[-1]); k = max(1, int(L / 0.01))
         for j in range(1, k + 1): Q.append(Q[-1] + (q - Q[-1]) * (1.0 / (k - j + 1)))
@@ -378,6 +385,47 @@ def build(spp, res=RES):
     for o in S["carr"]: set_vis([o[0]], False)
     S["bal"] = [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cC"], 0.012) for _ in range(3)] + [bx(CUBE, CUBE, CUBE, (0, 0, 0), M["cE"], 0.012)]
     for o in S["bal"]: o.hide_render = True
+    # --- valve: magnified glass section with orifice plate and needle, liquid -> flash particles; real valve body; whole-loop rings
+    vg = link(bpy.data.objects.new("magvalve", None)); vg.location = STG3; S["vmag"] = vg; S["vobjs"] = []
+    M["glass2"] = rk.material("glass2", (0.85, 0.92, 0.97), metal=0.0, rough=0.06, trans=1.0, ior=1.45)
+    bm = bmesh.new(); nth = 64; A = []
+    for i in range(nth + 1):
+        th = math.radians(lerp(105, 345, i / nth)); A.append([bm.verts.new((x, (VT_R + 0.008) * math.sin(th) * -1, (VT_R + 0.008) * math.cos(th))) for x in (-0.95, 0.95)])
+    for i in range(nth): bm.faces.new((A[i][0], A[i + 1][0], A[i + 1][1], A[i][1]))
+    gt = mesh_obj("vglass", bm, M["glass2"], True); sg_ = gt.modifiers.new("s", "SOLIDIFY"); sg_.thickness = 0.008; gt.parent = vg; S["vobjs"].append(gt)
+    bm = bmesh.new(); n_ = 64; R0 = [bm.verts.new((x, VH_R * math.cos(2 * math.pi * i / n_), VH_R * math.sin(2 * math.pi * i / n_))) for x in (-0.03, 0.03) for i in range(n_)]
+    R1 = [bm.verts.new((x, VT_R * math.cos(2 * math.pi * i / n_), VT_R * math.sin(2 * math.pi * i / n_))) for x in (-0.03, 0.03) for i in range(n_)]
+    for i in range(n_):
+        j = (i + 1) % n_
+        bm.faces.new((R0[i], R0[j], R1[j], R1[i])); bm.faces.new((R0[n_ + j], R0[n_ + i], R1[n_ + i], R1[n_ + j])); bm.faces.new((R0[j], R0[i], R0[n_ + i], R0[n_ + j])); bm.faces.new((R1[i], R1[j], R1[n_ + j], R1[n_ + i]))
+    op = mesh_obj("orifice", bm, M["steel"], True); op.parent = vg; S["vobjs"].append(op)
+    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.045, radius2=0.004, depth=0.20, location=(-0.11, 0, 0), rotation=(0, math.pi / 2, 0)); nd = bpy.context.active_object; nd.data.materials.append(M["titan"]); nd.parent = vg; S["vobjs"].append(nd)
+    st_ = cyl(0.012, 0.30, (-0.22, 0, 0), M["titan"], v=16, rot=(0, math.pi / 2, 0)); st_.parent = vg; S["vobjs"].append(st_)
+    S["vp"] = []; rng = np.random.default_rng(5)
+    for i in range(N_VP):
+        o = link(bpy.data.objects.new("vp", me)); o.parent = vg; rho = 0.10 * math.sqrt(rng.random()); al = 2 * math.pi * rng.random()
+        S["vp"].append((o, rho, al, rng.random(), rng.random() < X_VAP * 1.6)); S["vobjs"].append(o)
+    S["vbub"] = []
+    for i in range(40):
+        o = link(bpy.data.objects.new("vbub", bme)); o.parent = vg; S["vbub"].append((o, 0.09 * math.sqrt(rng.random()), 2 * math.pi * rng.random(), rng.random())); S["vobjs"].append(o)
+    vg.hide_render = True
+    for o in S["vobjs"]: o.hide_render = True
+    vb = [cyl(0.022, 0.06, (x1 - 0.06, -0.06, 0.26), M["titan"], v=24, rot=(0, math.pi / 2, 0)), cyl(0.016, 0.05, (x1 - 0.06, -0.06, 0.30), M["steel"], v=16)]
+    S["vbody"] = vb
+    for o in vb: o.hide_render = True
+    # whole refrigerant loop (top view): compressor -> gas line -> condenser coil -> liquid line -> valve -> evaporator serpentine -> compressor
+    zc = S["coilz"]; ev = []
+    for r_ in range(8):
+        xa, xb = (UX + 0.175, UX - 0.47) if r_ % 2 == 0 else (UX - 0.47, UX + 0.175); ev += [(xa, 0.145, zc[r_]), (xb, 0.145, zc[r_])]
+    seg_comp = fillet_path([(COMP.x, COMP.y, COMP.z + 0.30), (COMP.x, 0.07, COMP.z + 0.30), (x1, 0.07, 0.36)], 0.05)
+    seg_valve = fillet_path([(x1, -0.06, 0.26), (x1 - 0.06, -0.06, 0.26), (UX + 0.23, 0.03, 0.20), (UX + 0.175, 0.145, zc[0])], 0.05)
+    seg_ev = fillet_path(ev, 0.03)
+    seg_suc = fillet_path([ev[-1], (UX + 0.22, 0.145, zc[7]), (COMP.x + 0.095, 0.10, 0.62), (COMP.x + 0.095, COMP.y - 0.02, COMP.z + 0.26)], 0.05)
+    liq_back = S["liqQ"][::-1]
+    parts_ = [("comp", seg_comp), ("gas", S["gasQ"]), ("cond", S["coilQ"]), ("liq", liq_back), ("valve", seg_valve), ("evap", seg_ev), ("suc", seg_suc)]
+    S["loop"] = np.concatenate([p for _, p in parts_]); idx = np.cumsum([len(p) for _, p in parts_]); S["loopidx"] = dict(zip([n for n, _ in parts_], idx))
+    S["lrings"] = []
+    for i in range(56): o = link(bpy.data.objects.new("lring", tme)); o.hide_render = True; S["lrings"].append(o)
     # lights: soft medium studio light (no coloured rims, no glare) — never change after part 1
     def L(loc, e, size, tgt, col=(1, 1, 1)):
         o = rk.area_light(sc, loc, e, size, tgt); o.data.color = col; o.visible_camera = False; o.visible_glossy = True; return o
@@ -406,7 +454,8 @@ SHOTS = [  # (t0, label) — the composite reads this list
     (T_AIR, "REAR VIEW · AIR THROUGH THE COIL"), (T_A2, "MACRO VIEW · BETWEEN THE FINS"), (T_A3, "WIDE VIEW · THE AIR THAT GIVES 3 kWh"), (T_A4, "REAR 3/4 VIEW · 3 kWh INTO THE COIL"),
     (T_EVAP, "MACRO VIEW · COIL TUBES AND BENDS"), (T_E2, "CUTAWAY · ONE TUBE, MAGNIFIED ×20"), (T_E3, "END VIEW · HEAT FLOWS IN"), (T_E4, "3/4 ORBIT · BOILING AT −8 °C"),
     (T_COMP, "EXPLODED VIEW · SERVICE PANELS OFF"), (T_C2, "CUTAWAY · ROTARY COMPRESSOR, MAGNIFIED"), (T_C3, "MACRO VIEW · DISCHARGE PORT"), (T_C4, "3/4 VIEW · WHERE THE 1 kWh GOES"), (T_C5, "TOP 3/4 VIEW · COMPRESSOR"),
-    (T_COND, "WIDE 3/4 VIEW · HOT GAS TO THE TANK"), (T_D2, "SIDE VIEW · INSIDE THE TANK"), (T_D3, "MACRO VIEW · CONDENSING COIL"), (T_D4, "FRONT VIEW · ENERGY BALANCE"), (T_D5, "3/4 ORBIT · HOT WATER")]
+    (T_COND, "WIDE 3/4 VIEW · HOT GAS TO THE TANK"), (T_D2, "SIDE VIEW · INSIDE THE TANK"), (T_D3, "MACRO VIEW · CONDENSING COIL"), (T_D4, "FRONT VIEW · ENERGY BALANCE"), (T_D5, "3/4 ORBIT · HOT WATER"),
+    (T_VALVE, "CUTAWAY · EXPANSION VALVE, MAGNIFIED"), (T_V2, "MACRO VIEW · THE LIQUID FLASHES"), (T_V3, "TOP VIEW · THE WHOLE LOOP")]
 SYS = (-0.1, 0.0, 0.70)                       # middle of the whole system
 
 
@@ -458,6 +507,7 @@ def camera_at(t):
         a = VANE_TH - math.radians(22); u = (t - T_C3) / (T_C4 - T_C3); L_ = (k.x + lerp(1.05, 1.15, u), k.y - lerp(1.05, 0.90, u), lerp(1.35, 1.25, u)); return L_, lshift(L_, (k.x + 0.35 * math.cos(a), k.y + 0.35 * math.sin(a), 0.18), 0.25), 40, 8
     if t < T_C5:
         u = seg(t, T_C4 - 0.2, T_C5); L_ = orb((-1.0, -0.2), lerp(3.2, 2.8, u), lerp(-142, -128, u), lerp(1.55, 1.35, u)); return L_, lshift(L_, (lerp(-0.85, -1.15, u), -0.25, 0.65), 0.45), 32, 9
+    if t >= T_VALVE: return cam_valve(t)
     if t >= T_COND: return cam_cond(t)
     # T_C5 -> T_COND
     u = (t - T_C5) / (T_COND - T_C5); c = (COMP.x, COMP.y); L_ = orb(c, lerp(1.25, 1.05, u), lerp(-70, -100, smooth(u)), lerp(2.05, 1.85, u)); return L_, lshift(L_, (COMP.x, COMP.y, 0.30), 0.18), 34, 8
@@ -480,6 +530,55 @@ def cam_cond(t):
     if t < T_D5:
         u = (t - T_D4) / (T_D5 - T_D4); L_ = (TANK.x + lerp(-0.35, -0.25, u), TANK.y - lerp(4.6, 4.3, u), lerp(1.45, 1.40, u)); return L_, lshift(L_, (TANK.x, TANK.y, lerp(1.30, 1.35, u)), 0.70), 34, 10
     u = (t - T_D5) / (T_VALVE - T_D5); L_ = orb(tk, lerp(3.9, 3.6, u), lerp(-70, -35, smooth(u)), lerp(1.9, 1.7, u)); return L_, lshift(L_, (TANK.x, TANK.y, 1.15), 0.60), 34, 10
+
+
+def cam_valve(t):
+    """Valve shots (86.12 -> 97.35; the limit section starts at T_LIMIT in a later run)."""
+    v = STG3
+    if t < T_V2:
+        u = seg(t, T_VALVE - 0.3, T_V2 + 0.3); L_ = (v.x + lerp(-0.35, -0.15, u), v.y - lerp(2.6, 2.3, u), v.z + lerp(0.80, 0.68, u)); return L_, lshift(L_, (v.x - 0.05, v.y, v.z), 0.62), 34, 9
+    if t < T_V3:
+        u = (t - T_V2) / (T_V3 - T_V2); L_ = (v.x + lerp(0.25, 0.45, u), v.y - lerp(1.25, 1.10, u), v.z + lerp(0.38, 0.32, u)); return L_, lshift(L_, (v.x + lerp(0.30, 0.42, u), v.y, v.z), 0.18), 40, 7
+    u = (t - T_V3) / (T_LIMIT - T_V3); a = lerp(-96, -76, u); L_ = (-0.15 + 3.4 * math.cos(math.radians(a)), 0.0 + 3.4 * math.sin(math.radians(a)), lerp(5.6, 5.2, u))
+    return L_, lshift(L_, (-0.15, 0.05, 0.4), 0.80), 28, 14
+
+
+def loop_color(j, S):
+    """State of the refrigerant along the loop (index j): violet hot gas, pale violet warm liquid, cyan cold two-phase / vapour."""
+    I = S["loopidx"]
+    if j < I["gas"]: return (0.55, 0.22, 1.0, 1)
+    if j < I["cond"]: k = (j - I["gas"]) / max(1, I["cond"] - I["gas"]); return (lerp(0.55, 0.80, k), lerp(0.22, 0.70, k), lerp(1.0, 0.95, k), 1)
+    if j < I["liq"]: return (0.80, 0.70, 0.95, 1)
+    if j < I["valve"] - 4: return (0.80, 0.70, 0.95, 1)
+    return CYAN + (1,)
+
+
+def valve_pose(S, t):
+    vb_on = t >= T_COMP; set_vis(S["vbody"], vb_on and t < T_CLOSE + 1.4)
+    von = T_VALVE - 0.05 <= t < T_V3; S["vmag"].hide_render = not von
+    for o in S["vobjs"]: o.hide_render = not von
+    if von:
+        L1, L2, L3 = 0.95, 0.30, 0.95; v1, v2, v3 = 0.16, 1.10, 0.48           # shown speeds (schematic): liquid slow, jet fast, two-phase faster than liquid
+        per = L1 / v1 + L2 / v2 + (L3 - L2) / v3
+        for o, rho, al, ph, vap in S["vp"]:
+            tau = ((t - T_VALVE) + ph * per) % per; d1, d2 = L1 / v1, L2 / v2
+            if tau < d1: x = -L1 + v1 * tau; r = rho * (1.0 if x < -0.25 else lerp(1.0, 0.22, (x + 0.25) / 0.25)); col = (0.80, 0.70, 0.95, 1); sz = 1.0
+            elif tau < d1 + d2: x = v2 * (tau - d1); r = rho * lerp(0.22, 1.0, x / L2) + 0.01 * math.sin(40 * x + al); col = CYAN + (1,); sz = 1.0
+            else: x = L2 + v3 * (tau - d1 - d2); r = rho + 0.004 * math.sin(25 * x + 3 * al); col = CYAN + (1,); sz = 1.0
+            o.location = (x, r * math.cos(al), r * math.sin(al)); o.color = col; k_ = min(1.0, tau / 0.3, (per - tau) / 0.3) * sz; o.scale = (k_, k_, k_)
+        for o, rho, al, ph in S["vbub"]:
+            on_ = t >= T_FLASH - 0.2; o.hide_render = not on_
+            if not on_: continue
+            tau = ((t - T_VALVE) * 0.45 + ph) % 1.0; x = 0.04 + 0.88 * tau; r_ = (0.003 + 0.010 * min(1.0, tau / 0.4)) * seg(t, T_FLASH - 0.2, T_FLASH + 0.6) * min(1.0, (1 - tau) / 0.08)
+            o.location = (x, rho * math.cos(al), rho * math.sin(al)); o.scale = (r_, r_, r_)
+    lon = T_V3 - 0.05 <= t < T_LIMIT; Q = S["loop"]; d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(Q, axis=0), axis=1))]); Lt = d[-1]
+    for i, o in enumerate(S["lrings"]):
+        o.hide_render = not lon
+        if not lon: continue
+        s_ = (i * Lt / len(S["lrings"]) + 0.45 * (t - T_V3)) % Lt; j = min(len(d) - 2, max(0, int(np.searchsorted(d, s_) - 1)))
+        tg = Vector(Q[j + 1] - Q[j]); tg = tg.normalized() if tg.length > 1e-9 else Vector((1, 0, 0)); o.location = Vector(Q[j]); o.rotation_mode = "QUATERNION"; o.rotation_quaternion = tg.to_track_quat("Z", "Y")
+        r_ = 0.034 if S["loopidx"]["comp"] <= j < S["loopidx"]["liq"] and j >= S["loopidx"]["gas"] - 1 and j < S["loopidx"]["gas"] else (0.022 if S["loopidx"]["gas"] <= j < S["loopidx"]["cond"] else 0.030)
+        r_ *= 1.35; o.scale = (r_, r_, r_); o.color = loop_color(j, S)
 
 
 def warm_h(t):
@@ -613,7 +712,7 @@ def make_update(sc, cam, S):
             dst = Vector((COMP.x, COMP.y, COMP.z + 0.30)); p = Vector((PBOX.x, PBOX.y, 1.32)).lerp(q, seg(t, T_THIS + 0.0, T_THIS + 0.35)) if u <= 0 else q.lerp(dst, seg(t, T_SPENT - 0.3, T_SPENT + 0.3))
             cube_place(S["eStay"], p, 1.0 - seg(t, T_SPENT + 0.1, T_SPENT + 0.45), 0.25 * t)
         elif t >= T_COND: cube_place(S["eStay"], Vector((0, 0, 0)), 0.0)
-        cond_pose(S, t)
+        cond_pose(S, t); valve_pose(S, t)
     return update
 
 
@@ -683,6 +782,8 @@ ANCHORS = {   # name -> function(S, t): world points for overlay labels
     "cube": lambda S, t: S["eStay"].location + Vector((0, 0, 0.13)),
     "gasline": lambda S, t: wpt(-0.45, 0.07, 1.25), "water": lambda S, t: wpt(TANK.x - 0.05, TANK.y - TANK_R, 1.25), "ccoil": lambda S, t: wpt(TANK.x - 0.12, TANK.y - 0.19, 0.95),
     "bal3": lambda S, t: stack_pos(1) + Vector((-0.45, 0, 0)), "bal1": lambda S, t: stack_pos(3) + Vector((0.40, 0, 0)), "stack2": lambda S, t: stack_pos(3) + Vector((0, 0, 0.17)),
+    "vin": lambda S, t: STG3 + Vector((-0.60, 0, VT_R + 0.10)), "vout": lambda S, t: STG3 + Vector((0.55, 0, VT_R + 0.10)), "vhole": lambda S, t: STG3 + Vector((0.0, 0, VT_R + 0.14)),
+    "lEvap": lambda S, t: wpt(UX - 0.15, 0.30, 0.95), "lComp": lambda S, t: COMP + Vector((0, -0.1, 0.45)), "lCond": lambda S, t: wpt(TANK.x, TANK.y - 0.35, 1.45), "lValve": lambda S, t: wpt(UX + 0.47, -0.25, 0.30),
 }
 
 

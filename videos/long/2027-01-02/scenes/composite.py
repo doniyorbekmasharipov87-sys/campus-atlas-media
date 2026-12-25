@@ -27,7 +27,8 @@ EXT = [(0, S.T_S2, "FAN SHOWN SLOWED ×1/5 · generic model, no brand"), (S.T_S2
        (S.T_AIR, S.T_A3, "AIR AT REAL SPEED · 1.0 m/s into the coil"), (S.T_A3, S.T_A4, "TRUE SIZE · 1664 m³ = a cube 11.85 m wide"), (S.T_A4, S.T_EVAP, "1 CUBE = 1 kWh · air at real speed"),
        (S.T_EVAP, S.T_E2, "AIR AT REAL SPEED"), (S.T_E2, S.T_COMP, "MAGNIFIED ×20 · AIR SLOWED ×1/120 · bubbles schematic"),
        (S.T_COMP, S.T_C2, "panels go back on at the end"), (S.T_C2, S.T_C4, "MAGNIFIED · SHAFT SLOWED ×1/100 · gas colour = pressure"), (S.T_C4, S.T_COND, "1 CUBE = 1 kWh"),
-       (S.T_COND, S.T_D4, "RINGS MARK THE FLOW DIRECTION (schematic speed)"), (S.T_D4, S.T_VALVE, "1 CUBE = 1 kWh")]
+       (S.T_COND, S.T_D4, "RINGS MARK THE FLOW DIRECTION (schematic speed)"), (S.T_D4, S.T_VALVE, "1 CUBE = 1 kWh"),
+       (S.T_VALVE, S.T_V3, "MAGNIFIED · SLOW MOTION · particles schematic"), (S.T_V3, S.T_LIMIT, "RINGS: refrigerant state · violet hot gas · pale warm liquid · cyan cold")]
 F = []
 def add(t0, t1, pieces, note=None, size=40): F.append((t0, t1, pieces, note, size))
 c, v, e, w = CY, VI, EM, WH
@@ -51,6 +52,9 @@ add(S.T_THIS, S.T_COND, [(r"$w = $", w), (r"$90.3\ \mathrm{kJ\ per\ kg}$", e)], 
 add(S.T_MEETS, S.T_VALVE, [(r"$63\ ^\circ\mathrm{C\ gas} \rightarrow 40\ ^\circ\mathrm{C}:\ $", w), (r"$\mathrm{condenses}$", v)], "R290 condenses at 40 °C (13.69 bar), 5 K above the 35 °C water", 38)
 add(S.T_CONDS + 0.8, S.T_VALVE, [(r"$q_H = 276 + 90 = $", w), (r"$366\ \mathrm{kJ\ per\ kg}$", v)], "heat given to the water per kg of refrigerant", 40)
 add(S.T_3OUT, S.T_VALVE, [(r"$Q_H = Q_C + W = $", w), (r"$3 + 1 = 4\ \mathrm{kWh}$", v)], "energy is conserved: nothing is created (model: 3.05 + 1 = 4.05)", 40)
+add(S.T_DROPS, S.T_LIMIT, [(r"$13.69 \rightarrow $", w), (r"$3.69\ \mathrm{bar}$", c)], "no work and no heat: h_in = h_out (throttling)", 44)
+add(S.T_FLASH, S.T_LIMIT, [(r"$37\ ^\circ\mathrm{C} \rightarrow $", w), (r"$-8\ ^\circ\mathrm{C},\ 31\,\%\ \mathrm{vapour}$", c)], "part of the liquid boils off at once and cools the rest", 40)
+add(S.T_V3 + 0.3, S.T_LIMIT, [(r"$\mathrm{loop:}\ Q_C + W = Q_H$", w)], "every kilogram goes round again and again", 44)
 add(S.T_COLLECT, S.T_EVAP, [(r"$2149 \cdot 1005 \cdot 5\ \mathrm{J} = 10.8\ \mathrm{MJ} = $", w), (r"$3\ \mathrm{kWh}$", c)], "1 kWh = 3.6 MJ", 36)
 
 NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layout · COP 4 = typical value (IEA); our R290 cycle model: 4.05"),
@@ -60,7 +64,8 @@ NOTES = [(0, S.T_HEATER, "Generic air-to-water heat pump, simplified split layou
          (S.T_A4, S.T_EVAP, "Heat taken from the outside air: 3 kWh per 1 kWh of electricity (R290 model: 3.05)"),
          (S.T_EVAP, S.T_COMP, "Evaporating at −8 °C, 8 K below the air (typical design) · boiling two-phase flow drawn schematically"),
          (S.T_COMP, S.T_COND, "Rotary (rolling-piston) compressor, simplified · pressures and 63 °C from our R290 cycle model (cycle.py)"),
-         (S.T_COND, S.T_VALVE, "Simplified layout: condenser coil inside the hot-water tank · violet water = warmed to 35 °C")]
+         (S.T_COND, S.T_VALVE, "Simplified layout: condenser coil inside the hot-water tank · violet water = warmed to 35 °C"),
+         (S.T_VALVE, S.T_LIMIT, "Expansion valve: pressure 13.69 → 3.69 bar, 37 °C liquid → −8 °C, vapour mass fraction 30.7 % (cycle.py)")]
 
 
 # ------------------------------------------------------------------ helpers
@@ -170,6 +175,12 @@ def overlay(f):
     if S.T_3OUT + .4 <= t < S.T_FOUR2: tg("bal3", "3 from outside", CY, 26, 0)
     if S.T_PLUS + .4 <= t < S.T_FOUR2: tg("bal1", "+1 electricity", EM, 26, 0)
     if S.T_FOUR2 <= t < S.T_VALVE: tg("stack2", "4 kWh of heat", VI, 28, -50)
+    # --- valve + loop
+    if S.T_VALVE + .3 <= t < S.T_V2: tg("vin", "warm liquid 37 °C · 13.7 bar", VI, 24, -40); tg("vout", "3.7 bar", CY, 24, -40)
+    if S.T_NARROW + .3 <= t < S.T_V2: tg("vhole", "narrow opening", WH, 24, -90)
+    if S.T_FLASH + .2 <= t < S.T_V3: tg("vout", "flashes: −8 °C, 31 % vapour", CY, 26, -40)
+    if S.T_V3 + .5 <= t < S.T_LIMIT:
+        tg("lEvap", "evaporator", CY, 24, -40); tg("lComp", "compressor", EM, 24, 20); tg("lCond", "condenser", VI, 24, -40); tg("lValve", "valve", CY, 24, 30)
     vis = [i for i, x in enumerate(F) if x[0] <= t < x[1]][-3:]
     if vis and not end and not ttl:
         rows = len(vis); top = 470 - rows * 124 // 2; d.rounded_rectangle([1272, top - 16, 1888, top + rows * 124 + 2], radius=26, fill=(3, 5, 8, 222), outline=CY + (90,), width=2)
