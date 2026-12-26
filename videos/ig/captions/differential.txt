@@ -1,0 +1,25 @@
+Car differential explained in 3D: one engine drives both rear wheels, so why does one spin faster in a turn? 🚗
+
+Answer: the outer wheel has a longer way to go. A differential inside the axle lets it speed up by exactly as much as the inner wheel slows down.
+
+The numbers (our model car):
+• turn radius 7.5 m, track 1.5 m: outer wheel 8.25 m, inner wheel 6.75 m → 22 % more road
+• cage 100 rpm, tyre rolling radius 0.35 m → 3.67 m/s = 13 km/h
+• outer wheel: 100 × 8.25 / 7.5 = 110 rpm
+• inner wheel: 100 × 6.75 / 7.5 = 90 rpm
+• the rule: n(left) + n(right) = 2 × n(cage) → 90 + 110 = 2 × 100
+• hold one wheel still: 0 + 200 = 2 × 100 → the other spins twice as fast
+
+Going straight, the small (spider) gears just travel round with the cage. In a turn they also roll on their own pin: with 10 teeth against 16 on the side gears, that is 16 rpm here.
+
+Assumptions: open differential with equal side gears, equal tyres, no slip, cage speed held constant while one wheel is held. The differential is drawn larger than in a real car, with straight bevel gears for clarity. Speeds are slowed down where labelled; in the close-up the camera turns with the cage. Computer model, not something to try on a real car.
+
+Sources:
+https://www.firgelliauto.com/blogs/mechanisms/differential-mechanical-device
+https://auto.howstuffworks.com/differential.htm/printable
+
+Original 3D animation (Blender), AI narration, natural mechanical sounds, no music.
+
+Thank you for watching! If you learned something, a like, a follow and a share truly help our small team make the next one. 🙏 Which hidden mechanism should we open next?
+
+#engineering #cars #science #howitworks #3danimation

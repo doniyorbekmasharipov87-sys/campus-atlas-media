@@ -1,0 +1,26 @@
+Geneva drive explained in 3D: the projector motor never stops, so how does the film stop 24 times a second? 🎞️
+
+Answer: one pin and a wheel with four slots. Each turn, the pin slides into a slot, swings the wheel exactly a quarter turn and slides out. Then a round locking disc sits in the wheel's hollow and holds it dead still. A quarter turn of the sprocket = 4 perforations = one picture.
+
+THE NUMBERS
+• 24 pictures per second → the drive turns 1440 times a minute; one cycle = 41.67 ms
+• 4 slots: the wheel moves during 90° of the drive's turn and rests during 270°
+• Still time per picture: t = 270°/360° × 1/24 s = 31.25 ms; moving time 10.42 ms
+• Our model: crank radius r = 20 mm, centre distance C = r / sin 45° = 28.28 mm; peak wheel speed = r/(C − r) = 2.41 × the drive speed
+• 35 mm film: 4 perforations (4.75 mm apart) = 1 picture = 19 mm
+• Without the stop, every picture would smear over the next one (bottom screen)
+
+ASSUMPTIONS
+Ideal rigid parts, generic model drawn larger than real; slow motion ×1/30, ×1/60 and ×1/240 is labelled; the blur screen ignores the shutter. In a real projector a rotating shutter also hides the jump. Today's digital cinemas no longer use film.
+
+SOURCES
+https://en.wikipedia.org/wiki/Geneva_drive
+https://patents.google.com/patent/US6183087 (4-slot star wheel, engaged for 90° of 360°, 24 frames/s)
+https://patents.google.com/patent/US4863262
+https://www.firgelliauto.com/blogs/mechanisms/maltese-cross-mechanism
+
+Original 3D animation (Blender Cycles), AI narration, natural mechanical sound, no music.
+
+If you enjoyed the hidden engineering, a like, a follow and a share really help our small team. Thank you! What machine should we open next?
+
+#engineering #physics #science #howitworks #3danimation

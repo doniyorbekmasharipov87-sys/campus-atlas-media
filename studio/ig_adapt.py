@@ -43,7 +43,7 @@ Style: FT,Inter,30,&H00909090&,{WH},&H00000000&,&H00000000&,0,0,0,0,100,100,1,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-END = json.load(open(f"{D}/voice/w.json"))["total"]
+END = json.load(open(f"{D}/voice/w.json")).get("total") or float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f"{D}/{SRC}"],capture_output=True,text=True).stdout)
 ev = [
     f"Dialogue: 0,{ts(0)},{ts(END)},T1,,0,0,0,,{T1}",
     f"Dialogue: 0,{ts(0)},{ts(END)},T2,,0,0,0,,{{\\pos(540,470)\\an8}}{T2}",

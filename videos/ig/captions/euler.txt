@@ -1,0 +1,21 @@
+Euler buckling explained in 3D: this spring steel could carry 13 tonnes, so why does a 1 metre rod of it fold at just 104 kg? 🔩
+
+Answer: it is never crushed. A long thin rod escapes sideways, and every millimetre of bend gives the load a longer lever.
+
+The numbers (ideal model):
+• rod: 1 m long, 10 mm thick, both ends free to turn, E = 210 GPa
+• Euler's formula: P = π²EI / L² = 1017 N, about 104 kg
+• squeezing stress at that load: only 13 MPa, while this steel yields at 1650 MPa (13.2 tonnes on a short block)
+• half the length: 4070 N, about 415 kg = 4 times as much
+• 1 m rod held in the middle by a ring: 415 kg again, and it bends in an S shape
+• a piece 10 times shorter has a buckling load 100 times higher. That's why cranes are full of braces.
+
+The bends are drawn at true scale from the exact bending equations. The live load climbs slightly past these values because a bent rod pushes back a little more.
+Assumptions: straight rod, pinned ends, slow loading, no fatigue. The crane is a generic model. Computer simulation, please don't try it with real loads.
+
+Sources: LibreTexts Strength of Materials ch. 15 (Columns); MIT OpenCourseWare 16.001 Buckling of Beams; matmatch.com 60SiCrV7 data sheet
+
+If you enjoyed it, a like, a follow and a share really help our small team. Thank you! 💚
+AI narration. 3D animation computed and rendered in Blender.
+
+#engineering #physics #science #didyouknow #3danimation

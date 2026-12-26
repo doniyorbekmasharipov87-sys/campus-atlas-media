@@ -1,0 +1,285 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: T1,Inter,84,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,1,0,1,0,0,8,60,60,250,1
+Style: T2,Inter,50,&H00D8D8D8&,&H00FFFFFF&,&H00000000&,&H00000000&,0,0,0,0,100,100,0,0,1,0,0,8,60,60,0,1
+Style: T3,Inter,40,&H00A0F500&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,2,0,1,0,0,8,60,60,0,1
+Style: CAP,Inter,64,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,0,0,1,0,0,8,70,70,0,1
+Style: FT,Inter,30,&H00909090&,&H00FFFFFF&,&H00000000&,&H00000000&,0,0,0,0,100,100,1,0,1,0,0,2,60,60,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:02:30.00,T1,,0,0,0,,CAN EMPTY BE STIFFER?
+Dialogue: 0,0:00:00.00,0:02:30.00,T2,,0,0,0,,{\pos(540,470)\an8}Hollow vs solid steel shaft, same mass
+Dialogue: 0,0:00:00.00,0:02:30.00,T3,,0,0,0,,{\pos(540,560)\an8}REAL NUMBERS · 3D · 4.56× STIFFER
+Dialogue: 0,0:00:00.00,0:02:30.00,FT,,0,0,0,,@campusatlaseurope · AI narration · full calculation in the caption
+Dialogue: 1,0:00:00.60,0:00:00.91,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Two{\c&H00FFFFFF&} steel shafts.
+Dialogue: 1,0:00:00.91,0:00:01.25,CAP,,0,0,0,,{\pos(540,1420)\an8}Two {\c&H00FFE500&}steel{\c&H00FFFFFF&} shafts.
+Dialogue: 1,0:00:01.25,0:00:02.22,CAP,,0,0,0,,{\pos(540,1420)\an8}Two steel {\c&H00FFE500&}shafts.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.41,0:00:02.84,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Same{\c&H00FFFFFF&} length,
+Dialogue: 1,0:00:02.84,0:00:03.49,CAP,,0,0,0,,{\pos(540,1420)\an8}Same {\c&H00FFE500&}length,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.53,0:00:04.09,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}exactly{\c&H00FFFFFF&} the same mass.
+Dialogue: 1,0:00:04.09,0:00:04.18,CAP,,0,0,0,,{\pos(540,1420)\an8}exactly {\c&H00FFE500&}the{\c&H00FFFFFF&} same mass.
+Dialogue: 1,0:00:04.18,0:00:04.54,CAP,,0,0,0,,{\pos(540,1420)\an8}exactly the {\c&H00FFE500&}same{\c&H00FFFFFF&} mass.
+Dialogue: 1,0:00:04.54,0:00:05.26,CAP,,0,0,0,,{\pos(540,1420)\an8}exactly the same {\c&H00FFE500&}mass.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.45,0:00:05.79,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}One{\c&H00FFFFFF&} solid,
+Dialogue: 1,0:00:05.79,0:00:06.57,CAP,,0,0,0,,{\pos(540,1420)\an8}One {\c&H00FFE500&}solid,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.70,0:00:06.86,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}one{\c&H00FFFFFF&} hollow.
+Dialogue: 1,0:00:06.86,0:00:07.60,CAP,,0,0,0,,{\pos(540,1420)\an8}one {\c&H00FFE500&}hollow.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.78,0:00:08.26,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Twist{\c&H00FFFFFF&} both with the same
+Dialogue: 1,0:00:08.26,0:00:08.57,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist {\c&H00FFE500&}both{\c&H00FFFFFF&} with the same
+Dialogue: 1,0:00:08.57,0:00:08.71,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist both {\c&H00FFE500&}with{\c&H00FFFFFF&} the same
+Dialogue: 1,0:00:08.71,0:00:08.79,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist both with {\c&H00FFE500&}the{\c&H00FFFFFF&} same
+Dialogue: 1,0:00:08.79,0:00:09.37,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist both with the {\c&H00FFE500&}same{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.14,0:00:09.80,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}torque.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.98,0:00:10.28,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Which{\c&H00FFFFFF&} one turns less?
+Dialogue: 1,0:00:10.28,0:00:10.45,CAP,,0,0,0,,{\pos(540,1420)\an8}Which {\c&H00FFE500&}one{\c&H00FFFFFF&} turns less?
+Dialogue: 1,0:00:10.45,0:00:10.80,CAP,,0,0,0,,{\pos(540,1420)\an8}Which one {\c&H00FFE500&}turns{\c&H00FFFFFF&} less?
+Dialogue: 1,0:00:10.80,0:00:11.57,CAP,,0,0,0,,{\pos(540,1420)\an8}Which one turns {\c&H00FFE500&}less?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.76,0:00:12.01,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Can{\c&H00FFFFFF&} empty be stiffer?
+Dialogue: 1,0:00:12.01,0:00:12.29,CAP,,0,0,0,,{\pos(540,1420)\an8}Can {\c&H00FFE500&}empty{\c&H00FFFFFF&} be stiffer?
+Dialogue: 1,0:00:12.29,0:00:12.43,CAP,,0,0,0,,{\pos(540,1420)\an8}Can empty {\c&H00FFE500&}be{\c&H00FFFFFF&} stiffer?
+Dialogue: 1,0:00:12.43,0:00:13.17,CAP,,0,0,0,,{\pos(540,1420)\an8}Can empty be {\c&H00FFE500&}stiffer?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.70,0:00:15.01,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Each{\c&H00FFFFFF&} shaft is clamped at
+Dialogue: 1,0:00:15.01,0:00:15.49,CAP,,0,0,0,,{\pos(540,1420)\an8}Each {\c&H00FFE500&}shaft{\c&H00FFFFFF&} is clamped at
+Dialogue: 1,0:00:15.49,0:00:15.64,CAP,,0,0,0,,{\pos(540,1420)\an8}Each shaft {\c&H00FFE500&}is{\c&H00FFFFFF&} clamped at
+Dialogue: 1,0:00:15.64,0:00:16.08,CAP,,0,0,0,,{\pos(540,1420)\an8}Each shaft is {\c&H00FFE500&}clamped{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:16.08,0:00:16.45,CAP,,0,0,0,,{\pos(540,1420)\an8}Each shaft is clamped {\c&H00FFE500&}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.22,0:00:16.41,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}one{\c&H00FFFFFF&} end,
+Dialogue: 1,0:00:16.41,0:00:17.03,CAP,,0,0,0,,{\pos(540,1420)\an8}one {\c&H00FFE500&}end,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.14,0:00:17.32,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}half{\c&H00FFFFFF&} a metre long,
+Dialogue: 1,0:00:17.32,0:00:17.38,CAP,,0,0,0,,{\pos(540,1420)\an8}half {\c&H00FFE500&}a{\c&H00FFFFFF&} metre long,
+Dialogue: 1,0:00:17.38,0:00:17.80,CAP,,0,0,0,,{\pos(540,1420)\an8}half a {\c&H00FFE500&}metre{\c&H00FFFFFF&} long,
+Dialogue: 1,0:00:17.80,0:00:18.46,CAP,,0,0,0,,{\pos(540,1420)\an8}half a metre {\c&H00FFE500&}long,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.54,0:00:18.88,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}steel{\c&H00FFFFFF&} with a shear modulus
+Dialogue: 1,0:00:18.88,0:00:19.05,CAP,,0,0,0,,{\pos(540,1420)\an8}steel {\c&H00FFE500&}with{\c&H00FFFFFF&} a shear modulus
+Dialogue: 1,0:00:19.05,0:00:19.09,CAP,,0,0,0,,{\pos(540,1420)\an8}steel with {\c&H00FFE500&}a{\c&H00FFFFFF&} shear modulus
+Dialogue: 1,0:00:19.09,0:00:19.49,CAP,,0,0,0,,{\pos(540,1420)\an8}steel with a {\c&H00FFE500&}shear{\c&H00FFFFFF&} modulus
+Dialogue: 1,0:00:19.49,0:00:20.40,CAP,,0,0,0,,{\pos(540,1420)\an8}steel with a shear {\c&H00FFE500&}modulus{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.16,0:00:20.36,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}of{\c&H00FFFFFF&} eighty gigapascals.
+Dialogue: 1,0:00:20.36,0:00:20.65,CAP,,0,0,0,,{\pos(540,1420)\an8}of {\c&H00FFE500&}eighty{\c&H00FFFFFF&} gigapascals.
+Dialogue: 1,0:00:20.65,0:00:22.02,CAP,,0,0,0,,{\pos(540,1420)\an8}of eighty {\c&H00FFE500&}gigapascals.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.70,0:00:23.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Cut{\c&H00FFFFFF&} them open.
+Dialogue: 1,0:00:23.95,0:00:24.12,CAP,,0,0,0,,{\pos(540,1420)\an8}Cut {\c&H00FFE500&}them{\c&H00FFFFFF&} open.
+Dialogue: 1,0:00:24.12,0:00:24.75,CAP,,0,0,0,,{\pos(540,1420)\an8}Cut them {\c&H00FFE500&}open.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.95,0:00:25.18,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} solid shaft:
+Dialogue: 1,0:00:25.18,0:00:25.60,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}solid{\c&H00FFFFFF&} shaft:
+Dialogue: 1,0:00:25.60,0:00:26.41,CAP,,0,0,0,,{\pos(540,1420)\an8}The solid {\c&H00FFE500&}shaft:{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.52,0:00:27.04,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}radius{\c&H00FFFFFF&} twelve millimetres.
+Dialogue: 1,0:00:27.04,0:00:27.40,CAP,,0,0,0,,{\pos(540,1420)\an8}radius {\c&H00FFE500&}twelve{\c&H00FFFFFF&} millimetres.
+Dialogue: 1,0:00:27.40,0:00:28.48,CAP,,0,0,0,,{\pos(540,1420)\an8}radius twelve {\c&H00FFE500&}millimetres.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.66,0:00:28.92,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} tube:
+Dialogue: 1,0:00:28.92,0:00:29.59,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}tube:{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.74,0:00:29.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}outer{\c&H00FFFFFF&} radius twenty,
+Dialogue: 1,0:00:29.99,0:00:30.50,CAP,,0,0,0,,{\pos(540,1420)\an8}outer {\c&H00FFE500&}radius{\c&H00FFFFFF&} twenty,
+Dialogue: 1,0:00:30.50,0:00:31.28,CAP,,0,0,0,,{\pos(540,1420)\an8}outer radius {\c&H00FFE500&}twenty,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.28,0:00:31.51,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}inner{\c&H00FFFFFF&} sixteen.
+Dialogue: 1,0:00:31.51,0:00:32.41,CAP,,0,0,0,,{\pos(540,1420)\an8}inner {\c&H00FFE500&}sixteen.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.59,0:00:32.97,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Twenty{\c&H00FFFFFF&} squared minus sixteen squared
+Dialogue: 1,0:00:32.97,0:00:33.38,CAP,,0,0,0,,{\pos(540,1420)\an8}Twenty {\c&H00FFE500&}squared{\c&H00FFFFFF&} minus sixteen squared
+Dialogue: 1,0:00:33.38,0:00:33.81,CAP,,0,0,0,,{\pos(540,1420)\an8}Twenty squared {\c&H00FFE500&}minus{\c&H00FFFFFF&} sixteen squared
+Dialogue: 1,0:00:33.81,0:00:34.41,CAP,,0,0,0,,{\pos(540,1420)\an8}Twenty squared minus {\c&H00FFE500&}sixteen{\c&H00FFFFFF&} squared
+Dialogue: 1,0:00:34.41,0:00:35.15,CAP,,0,0,0,,{\pos(540,1420)\an8}Twenty squared minus sixteen {\c&H00FFE500&}squared{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.95,0:00:35.11,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}is{\c&H00FFFFFF&} one hundred forty-four,
+Dialogue: 1,0:00:35.11,0:00:35.30,CAP,,0,0,0,,{\pos(540,1420)\an8}is {\c&H00FFE500&}one{\c&H00FFFFFF&} hundred forty-four,
+Dialogue: 1,0:00:35.30,0:00:35.73,CAP,,0,0,0,,{\pos(540,1420)\an8}is one {\c&H00FFE500&}hundred{\c&H00FFFFFF&} forty-four,
+Dialogue: 1,0:00:35.73,0:00:36.80,CAP,,0,0,0,,{\pos(540,1420)\an8}is one hundred {\c&H00FFE500&}forty-four,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.94,0:00:37.61,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}exactly{\c&H00FFFFFF&} twelve squared.
+Dialogue: 1,0:00:37.61,0:00:38.02,CAP,,0,0,0,,{\pos(540,1420)\an8}exactly {\c&H00FFE500&}twelve{\c&H00FFFFFF&} squared.
+Dialogue: 1,0:00:38.02,0:00:38.75,CAP,,0,0,0,,{\pos(540,1420)\an8}exactly twelve {\c&H00FFE500&}squared.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.93,0:00:39.36,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Same{\c&H00FFFFFF&} area,
+Dialogue: 1,0:00:39.36,0:00:40.10,CAP,,0,0,0,,{\pos(540,1420)\an8}Same {\c&H00FFE500&}area,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.32,0:00:40.48,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}so{\c&H00FFFFFF&} both weigh about one
+Dialogue: 1,0:00:40.48,0:00:40.84,CAP,,0,0,0,,{\pos(540,1420)\an8}so {\c&H00FFE500&}both{\c&H00FFFFFF&} weigh about one
+Dialogue: 1,0:00:40.84,0:00:41.00,CAP,,0,0,0,,{\pos(540,1420)\an8}so both {\c&H00FFE500&}weigh{\c&H00FFFFFF&} about one
+Dialogue: 1,0:00:41.00,0:00:41.31,CAP,,0,0,0,,{\pos(540,1420)\an8}so both weigh {\c&H00FFE500&}about{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:41.31,0:00:41.80,CAP,,0,0,0,,{\pos(540,1420)\an8}so both weigh about {\c&H00FFE500&}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.57,0:00:41.97,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}point{\c&H00FFFFFF&} seven eight kilograms.
+Dialogue: 1,0:00:41.97,0:00:42.35,CAP,,0,0,0,,{\pos(540,1420)\an8}point {\c&H00FFE500&}seven{\c&H00FFFFFF&} eight kilograms.
+Dialogue: 1,0:00:42.35,0:00:42.55,CAP,,0,0,0,,{\pos(540,1420)\an8}point seven {\c&H00FFE500&}eight{\c&H00FFFFFF&} kilograms.
+Dialogue: 1,0:00:42.55,0:00:43.68,CAP,,0,0,0,,{\pos(540,1420)\an8}point seven eight {\c&H00FFE500&}kilograms.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.90,0:00:46.23,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}So{\c&H00FFFFFF&} where is the difference?
+Dialogue: 1,0:00:46.23,0:00:46.44,CAP,,0,0,0,,{\pos(540,1420)\an8}So {\c&H00FFE500&}where{\c&H00FFFFFF&} is the difference?
+Dialogue: 1,0:00:46.44,0:00:46.55,CAP,,0,0,0,,{\pos(540,1420)\an8}So where {\c&H00FFE500&}is{\c&H00FFFFFF&} the difference?
+Dialogue: 1,0:00:46.55,0:00:46.66,CAP,,0,0,0,,{\pos(540,1420)\an8}So where is {\c&H00FFE500&}the{\c&H00FFFFFF&} difference?
+Dialogue: 1,0:00:46.66,0:00:47.53,CAP,,0,0,0,,{\pos(540,1420)\an8}So where is the {\c&H00FFE500&}difference?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.73,0:00:48.42,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Material{\c&H00FFFFFF&} far from the axis
+Dialogue: 1,0:00:48.42,0:00:48.77,CAP,,0,0,0,,{\pos(540,1420)\an8}Material {\c&H00FFE500&}far{\c&H00FFFFFF&} from the axis
+Dialogue: 1,0:00:48.77,0:00:48.95,CAP,,0,0,0,,{\pos(540,1420)\an8}Material far {\c&H00FFE500&}from{\c&H00FFFFFF&} the axis
+Dialogue: 1,0:00:48.95,0:00:49.08,CAP,,0,0,0,,{\pos(540,1420)\an8}Material far from {\c&H00FFE500&}the{\c&H00FFFFFF&} axis
+Dialogue: 1,0:00:49.08,0:00:49.80,CAP,,0,0,0,,{\pos(540,1420)\an8}Material far from the {\c&H00FFE500&}axis{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.57,0:00:49.96,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}shears{\c&H00FFFFFF&} more,
+Dialogue: 1,0:00:49.96,0:00:50.65,CAP,,0,0,0,,{\pos(540,1420)\an8}shears {\c&H00FFE500&}more,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.75,0:00:50.84,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} pushes back with a
+Dialogue: 1,0:00:50.84,0:00:51.25,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}pushes{\c&H00FFFFFF&} back with a
+Dialogue: 1,0:00:51.25,0:00:51.58,CAP,,0,0,0,,{\pos(540,1420)\an8}and pushes {\c&H00FFE500&}back{\c&H00FFFFFF&} with a
+Dialogue: 1,0:00:51.58,0:00:51.73,CAP,,0,0,0,,{\pos(540,1420)\an8}and pushes back {\c&H00FFE500&}with{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:51.73,0:00:52.04,CAP,,0,0,0,,{\pos(540,1420)\an8}and pushes back with {\c&H00FFE500&}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:51.80,0:00:52.34,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}longer{\c&H00FFFFFF&} lever arm.
+Dialogue: 1,0:00:52.34,0:00:52.64,CAP,,0,0,0,,{\pos(540,1420)\an8}longer {\c&H00FFE500&}lever{\c&H00FFFFFF&} arm.
+Dialogue: 1,0:00:52.64,0:00:53.21,CAP,,0,0,0,,{\pos(540,1420)\an8}longer lever {\c&H00FFE500&}arm.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:53.40,0:00:53.63,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} polar moment J adds
+Dialogue: 1,0:00:53.63,0:00:54.03,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}polar{\c&H00FFFFFF&} moment J adds
+Dialogue: 1,0:00:54.03,0:00:54.41,CAP,,0,0,0,,{\pos(540,1420)\an8}The polar {\c&H00FFE500&}moment{\c&H00FFFFFF&} J adds
+Dialogue: 1,0:00:54.41,0:00:54.81,CAP,,0,0,0,,{\pos(540,1420)\an8}The polar moment {\c&H00FFE500&}J{\c&H00FFFFFF&} adds
+Dialogue: 1,0:00:54.81,0:00:55.40,CAP,,0,0,0,,{\pos(540,1420)\an8}The polar moment J {\c&H00FFE500&}adds{\c&H00FFFFFF&}
+Dialogue: 1,0:00:55.16,0:00:55.49,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}up{\c&H00FFFFFF&} r squared over the
+Dialogue: 1,0:00:55.49,0:00:55.63,CAP,,0,0,0,,{\pos(540,1420)\an8}up {\c&H00FFE500&}r{\c&H00FFFFFF&} squared over the
+Dialogue: 1,0:00:55.63,0:00:56.10,CAP,,0,0,0,,{\pos(540,1420)\an8}up r {\c&H00FFE500&}squared{\c&H00FFFFFF&} over the
+Dialogue: 1,0:00:56.10,0:00:56.33,CAP,,0,0,0,,{\pos(540,1420)\an8}up r squared {\c&H00FFE500&}over{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:56.33,0:00:56.65,CAP,,0,0,0,,{\pos(540,1420)\an8}up r squared over {\c&H00FFE500&}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:56.41,0:00:57.25,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}section.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:57.43,0:00:58.35,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Solid:{\c&H00FFFFFF&}
+Dialogue: 1,0:00:58.48,0:00:58.78,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}about{\c&H00FFFFFF&} thirty-two thousand six hundred
+Dialogue: 1,0:00:58.78,0:00:59.39,CAP,,0,0,0,,{\pos(540,1420)\an8}about {\c&H00FFE500&}thirty-two{\c&H00FFFFFF&} thousand six hundred
+Dialogue: 1,0:00:59.39,0:00:59.91,CAP,,0,0,0,,{\pos(540,1420)\an8}about thirty-two {\c&H00FFE500&}thousand{\c&H00FFFFFF&} six hundred
+Dialogue: 1,0:00:59.91,0:01:00.28,CAP,,0,0,0,,{\pos(540,1420)\an8}about thirty-two thousand {\c&H00FFE500&}six{\c&H00FFFFFF&} hundred
+Dialogue: 1,0:01:00.28,0:01:00.91,CAP,,0,0,0,,{\pos(540,1420)\an8}about thirty-two thousand six {\c&H00FFE500&}hundred{\c&H00FFFFFF&}
+Dialogue: 1,0:01:00.67,0:01:01.36,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}millimetres{\c&H00FFFFFF&} to the fourth.
+Dialogue: 1,0:01:01.36,0:01:01.48,CAP,,0,0,0,,{\pos(540,1420)\an8}millimetres {\c&H00FFE500&}to{\c&H00FFFFFF&} the fourth.
+Dialogue: 1,0:01:01.48,0:01:01.59,CAP,,0,0,0,,{\pos(540,1420)\an8}millimetres to {\c&H00FFE500&}the{\c&H00FFFFFF&} fourth.
+Dialogue: 1,0:01:01.59,0:01:02.35,CAP,,0,0,0,,{\pos(540,1420)\an8}millimetres to the {\c&H00FFE500&}fourth.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:02.53,0:01:03.30,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Tube:{\c&H00FFFFFF&}
+Dialogue: 1,0:01:03.38,0:01:03.66,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}about{\c&H00FFFFFF&} one hundred forty-eight thousand
+Dialogue: 1,0:01:03.66,0:01:03.83,CAP,,0,0,0,,{\pos(540,1420)\an8}about {\c&H00FFE500&}one{\c&H00FFFFFF&} hundred forty-eight thousand
+Dialogue: 1,0:01:03.83,0:01:04.24,CAP,,0,0,0,,{\pos(540,1420)\an8}about one {\c&H00FFE500&}hundred{\c&H00FFFFFF&} forty-eight thousand
+Dialogue: 1,0:01:04.24,0:01:04.87,CAP,,0,0,0,,{\pos(540,1420)\an8}about one hundred {\c&H00FFE500&}forty-eight{\c&H00FFFFFF&} thousand
+Dialogue: 1,0:01:04.87,0:01:05.58,CAP,,0,0,0,,{\pos(540,1420)\an8}about one hundred forty-eight {\c&H00FFE500&}thousand{\c&H00FFFFFF&}
+Dialogue: 1,0:01:05.34,0:01:05.61,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}four{\c&H00FFFFFF&} hundred.
+Dialogue: 1,0:01:05.61,0:01:06.29,CAP,,0,0,0,,{\pos(540,1420)\an8}four {\c&H00FFE500&}hundred.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:06.47,0:01:06.77,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Four{\c&H00FFFFFF&} point five six times
+Dialogue: 1,0:01:06.77,0:01:07.11,CAP,,0,0,0,,{\pos(540,1420)\an8}Four {\c&H00FFE500&}point{\c&H00FFFFFF&} five six times
+Dialogue: 1,0:01:07.11,0:01:07.50,CAP,,0,0,0,,{\pos(540,1420)\an8}Four point {\c&H00FFE500&}five{\c&H00FFFFFF&} six times
+Dialogue: 1,0:01:07.50,0:01:07.83,CAP,,0,0,0,,{\pos(540,1420)\an8}Four point five {\c&H00FFE500&}six{\c&H00FFFFFF&} times
+Dialogue: 1,0:01:07.83,0:01:08.45,CAP,,0,0,0,,{\pos(540,1420)\an8}Four point five six {\c&H00FFE500&}times{\c&H00FFFFFF&}
+Dialogue: 1,0:01:08.22,0:01:08.85,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}more.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:12.50,0:01:13.23,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Now,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:13.09,0:01:13.45,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}fifty{\c&H00FFFFFF&} newton-metres on both.
+Dialogue: 1,0:01:13.45,0:01:14.17,CAP,,0,0,0,,{\pos(540,1420)\an8}fifty {\c&H00FFE500&}newton-metres{\c&H00FFFFFF&} on both.
+Dialogue: 1,0:01:14.17,0:01:14.33,CAP,,0,0,0,,{\pos(540,1420)\an8}fifty newton-metres {\c&H00FFE500&}on{\c&H00FFFFFF&} both.
+Dialogue: 1,0:01:14.33,0:01:15.09,CAP,,0,0,0,,{\pos(540,1420)\an8}fifty newton-metres on {\c&H00FFE500&}both.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:15.28,0:01:15.75,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Twist{\c&H00FFFFFF&} angle equals T L
+Dialogue: 1,0:01:15.75,0:01:16.11,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist {\c&H00FFE500&}angle{\c&H00FFFFFF&} equals T L
+Dialogue: 1,0:01:16.11,0:01:16.57,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist angle {\c&H00FFE500&}equals{\c&H00FFFFFF&} T L
+Dialogue: 1,0:01:16.57,0:01:16.87,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist angle equals {\c&H00FFE500&}T{\c&H00FFFFFF&} L
+Dialogue: 1,0:01:16.87,0:01:17.40,CAP,,0,0,0,,{\pos(540,1420)\an8}Twist angle equals T {\c&H00FFE500&}L{\c&H00FFFFFF&}
+Dialogue: 1,0:01:17.17,0:01:17.39,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}over{\c&H00FFFFFF&} G J.
+Dialogue: 1,0:01:17.39,0:01:17.66,CAP,,0,0,0,,{\pos(540,1420)\an8}over {\c&H00FFE500&}G{\c&H00FFFFFF&} J.
+Dialogue: 1,0:01:17.66,0:01:18.27,CAP,,0,0,0,,{\pos(540,1420)\an8}over G {\c&H00FFE500&}J.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:18.45,0:01:18.69,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} solid shaft turns zero
+Dialogue: 1,0:01:18.69,0:01:19.12,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}solid{\c&H00FFFFFF&} shaft turns zero
+Dialogue: 1,0:01:19.12,0:01:19.56,CAP,,0,0,0,,{\pos(540,1420)\an8}The solid {\c&H00FFE500&}shaft{\c&H00FFFFFF&} turns zero
+Dialogue: 1,0:01:19.56,0:01:20.01,CAP,,0,0,0,,{\pos(540,1420)\an8}The solid shaft {\c&H00FFE500&}turns{\c&H00FFFFFF&} zero
+Dialogue: 1,0:01:20.01,0:01:20.65,CAP,,0,0,0,,{\pos(540,1420)\an8}The solid shaft turns {\c&H00FFE500&}zero{\c&H00FFFFFF&}
+Dialogue: 1,0:01:20.41,0:01:20.81,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}point{\c&H00FFFFFF&} five five degrees.
+Dialogue: 1,0:01:20.81,0:01:21.23,CAP,,0,0,0,,{\pos(540,1420)\an8}point {\c&H00FFE500&}five{\c&H00FFFFFF&} five degrees.
+Dialogue: 1,0:01:21.23,0:01:21.59,CAP,,0,0,0,,{\pos(540,1420)\an8}point five {\c&H00FFE500&}five{\c&H00FFFFFF&} degrees.
+Dialogue: 1,0:01:21.59,0:01:22.57,CAP,,0,0,0,,{\pos(540,1420)\an8}point five five {\c&H00FFE500&}degrees.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:22.75,0:01:23.02,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} tube,
+Dialogue: 1,0:01:23.02,0:01:23.71,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}tube,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:23.79,0:01:24.07,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}only{\c&H00FFFFFF&} zero point one two.
+Dialogue: 1,0:01:24.07,0:01:24.53,CAP,,0,0,0,,{\pos(540,1420)\an8}only {\c&H00FFE500&}zero{\c&H00FFFFFF&} point one two.
+Dialogue: 1,0:01:24.53,0:01:24.91,CAP,,0,0,0,,{\pos(540,1420)\an8}only zero {\c&H00FFE500&}point{\c&H00FFFFFF&} one two.
+Dialogue: 1,0:01:24.91,0:01:25.14,CAP,,0,0,0,,{\pos(540,1420)\an8}only zero point {\c&H00FFE500&}one{\c&H00FFFFFF&} two.
+Dialogue: 1,0:01:25.14,0:01:25.80,CAP,,0,0,0,,{\pos(540,1420)\an8}only zero point one {\c&H00FFE500&}two.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:25.98,0:01:26.23,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} twist is enlarged twenty
+Dialogue: 1,0:01:26.23,0:01:26.72,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}twist{\c&H00FFFFFF&} is enlarged twenty
+Dialogue: 1,0:01:26.72,0:01:26.87,CAP,,0,0,0,,{\pos(540,1420)\an8}The twist {\c&H00FFE500&}is{\c&H00FFFFFF&} enlarged twenty
+Dialogue: 1,0:01:26.87,0:01:27.47,CAP,,0,0,0,,{\pos(540,1420)\an8}The twist is {\c&H00FFE500&}enlarged{\c&H00FFFFFF&} twenty
+Dialogue: 1,0:01:27.47,0:01:28.04,CAP,,0,0,0,,{\pos(540,1420)\an8}The twist is enlarged {\c&H00FFE500&}twenty{\c&H00FFFFFF&}
+Dialogue: 1,0:01:27.81,0:01:28.67,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}times.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:28.85,0:01:29.04,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} numbers are not.
+Dialogue: 1,0:01:29.04,0:01:29.47,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}numbers{\c&H00FFFFFF&} are not.
+Dialogue: 1,0:01:29.47,0:01:29.59,CAP,,0,0,0,,{\pos(540,1420)\an8}The numbers {\c&H00FFE500&}are{\c&H00FFFFFF&} not.
+Dialogue: 1,0:01:29.59,0:01:30.27,CAP,,0,0,0,,{\pos(540,1420)\an8}The numbers are {\c&H00FFE500&}not.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:32.90,0:01:33.26,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Shear{\c&H00FFFFFF&} stress grows linearly to
+Dialogue: 1,0:01:33.26,0:01:33.69,CAP,,0,0,0,,{\pos(540,1420)\an8}Shear {\c&H00FFE500&}stress{\c&H00FFFFFF&} grows linearly to
+Dialogue: 1,0:01:33.69,0:01:34.14,CAP,,0,0,0,,{\pos(540,1420)\an8}Shear stress {\c&H00FFE500&}grows{\c&H00FFFFFF&} linearly to
+Dialogue: 1,0:01:34.14,0:01:34.76,CAP,,0,0,0,,{\pos(540,1420)\an8}Shear stress grows {\c&H00FFE500&}linearly{\c&H00FFFFFF&} to
+Dialogue: 1,0:01:34.76,0:01:35.08,CAP,,0,0,0,,{\pos(540,1420)\an8}Shear stress grows linearly {\c&H00FFE500&}to{\c&H00FFFFFF&}
+Dialogue: 1,0:01:34.85,0:01:34.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} surface:
+Dialogue: 1,0:01:34.95,0:01:35.86,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}surface:{\c&H00FFFFFF&}
+Dialogue: 1,0:01:36.08,0:01:36.62,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}eighteen{\c&H00FFFFFF&} point four megapascals in
+Dialogue: 1,0:01:36.62,0:01:36.98,CAP,,0,0,0,,{\pos(540,1420)\an8}eighteen {\c&H00FFE500&}point{\c&H00FFFFFF&} four megapascals in
+Dialogue: 1,0:01:36.98,0:01:37.26,CAP,,0,0,0,,{\pos(540,1420)\an8}eighteen point {\c&H00FFE500&}four{\c&H00FFFFFF&} megapascals in
+Dialogue: 1,0:01:37.26,0:01:38.24,CAP,,0,0,0,,{\pos(540,1420)\an8}eighteen point four {\c&H00FFE500&}megapascals{\c&H00FFFFFF&} in
+Dialogue: 1,0:01:38.24,0:01:38.55,CAP,,0,0,0,,{\pos(540,1420)\an8}eighteen point four megapascals {\c&H00FFE500&}in{\c&H00FFFFFF&}
+Dialogue: 1,0:01:38.32,0:01:38.41,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} solid shaft,
+Dialogue: 1,0:01:38.41,0:01:38.87,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}solid{\c&H00FFFFFF&} shaft,
+Dialogue: 1,0:01:38.87,0:01:39.64,CAP,,0,0,0,,{\pos(540,1420)\an8}the solid {\c&H00FFE500&}shaft,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:39.88,0:01:40.15,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}only{\c&H00FFFFFF&} six point seven in
+Dialogue: 1,0:01:40.15,0:01:40.52,CAP,,0,0,0,,{\pos(540,1420)\an8}only {\c&H00FFE500&}six{\c&H00FFFFFF&} point seven in
+Dialogue: 1,0:01:40.52,0:01:40.85,CAP,,0,0,0,,{\pos(540,1420)\an8}only six {\c&H00FFE500&}point{\c&H00FFFFFF&} seven in
+Dialogue: 1,0:01:40.85,0:01:41.25,CAP,,0,0,0,,{\pos(540,1420)\an8}only six point {\c&H00FFE500&}seven{\c&H00FFFFFF&} in
+Dialogue: 1,0:01:41.25,0:01:41.59,CAP,,0,0,0,,{\pos(540,1420)\an8}only six point seven {\c&H00FFE500&}in{\c&H00FFFFFF&}
+Dialogue: 1,0:01:41.35,0:01:41.47,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} tube.
+Dialogue: 1,0:01:41.47,0:01:42.14,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}tube.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:44.30,0:01:44.69,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Two{\c&H00FFFFFF&} honest limits.
+Dialogue: 1,0:01:44.69,0:01:45.07,CAP,,0,0,0,,{\pos(540,1420)\an8}Two {\c&H00FFE500&}honest{\c&H00FFFFFF&} limits.
+Dialogue: 1,0:01:45.07,0:01:45.87,CAP,,0,0,0,,{\pos(540,1420)\an8}Two honest {\c&H00FFE500&}limits.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:46.06,0:01:46.30,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} tube is wider,
+Dialogue: 1,0:01:46.30,0:01:46.68,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}tube{\c&H00FFFFFF&} is wider,
+Dialogue: 1,0:01:46.68,0:01:46.81,CAP,,0,0,0,,{\pos(540,1420)\an8}The tube {\c&H00FFE500&}is{\c&H00FFFFFF&} wider,
+Dialogue: 1,0:01:46.81,0:01:47.54,CAP,,0,0,0,,{\pos(540,1420)\an8}The tube is {\c&H00FFE500&}wider,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:47.54,0:01:47.88,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}forty{\c&H00FFFFFF&} millimetres against twenty-four.
+Dialogue: 1,0:01:47.88,0:01:48.59,CAP,,0,0,0,,{\pos(540,1420)\an8}forty {\c&H00FFE500&}millimetres{\c&H00FFFFFF&} against twenty-four.
+Dialogue: 1,0:01:48.59,0:01:48.98,CAP,,0,0,0,,{\pos(540,1420)\an8}forty millimetres {\c&H00FFE500&}against{\c&H00FFFFFF&} twenty-four.
+Dialogue: 1,0:01:48.98,0:01:50.05,CAP,,0,0,0,,{\pos(540,1420)\an8}forty millimetres against {\c&H00FFE500&}twenty-four.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:50.23,0:01:50.47,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}And{\c&H00FFFFFF&} this is elastic stiffness
+Dialogue: 1,0:01:50.47,0:01:50.68,CAP,,0,0,0,,{\pos(540,1420)\an8}And {\c&H00FFE500&}this{\c&H00FFFFFF&} is elastic stiffness
+Dialogue: 1,0:01:50.68,0:01:50.81,CAP,,0,0,0,,{\pos(540,1420)\an8}And this {\c&H00FFE500&}is{\c&H00FFFFFF&} elastic stiffness
+Dialogue: 1,0:01:50.81,0:01:51.41,CAP,,0,0,0,,{\pos(540,1420)\an8}And this is {\c&H00FFE500&}elastic{\c&H00FFFFFF&} stiffness
+Dialogue: 1,0:01:51.41,0:01:52.24,CAP,,0,0,0,,{\pos(540,1420)\an8}And this is elastic {\c&H00FFE500&}stiffness{\c&H00FFFFFF&}
+Dialogue: 1,0:01:52.02,0:01:52.71,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}only:{\c&H00FFFFFF&}
+Dialogue: 1,0:01:52.95,0:01:53.28,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}thin{\c&H00FFFFFF&} walls can buckle,
+Dialogue: 1,0:01:53.28,0:01:53.67,CAP,,0,0,0,,{\pos(540,1420)\an8}thin {\c&H00FFE500&}walls{\c&H00FFFFFF&} can buckle,
+Dialogue: 1,0:01:53.67,0:01:53.86,CAP,,0,0,0,,{\pos(540,1420)\an8}thin walls {\c&H00FFE500&}can{\c&H00FFFFFF&} buckle,
+Dialogue: 1,0:01:53.86,0:01:54.56,CAP,,0,0,0,,{\pos(540,1420)\an8}thin walls can {\c&H00FFE500&}buckle,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:54.49,0:01:54.58,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} fatigue needs its own
+Dialogue: 1,0:01:54.58,0:01:55.14,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}fatigue{\c&H00FFFFFF&} needs its own
+Dialogue: 1,0:01:55.14,0:01:55.41,CAP,,0,0,0,,{\pos(540,1420)\an8}and fatigue {\c&H00FFE500&}needs{\c&H00FFFFFF&} its own
+Dialogue: 1,0:01:55.41,0:01:55.59,CAP,,0,0,0,,{\pos(540,1420)\an8}and fatigue needs {\c&H00FFE500&}its{\c&H00FFFFFF&} own
+Dialogue: 1,0:01:55.59,0:01:56.03,CAP,,0,0,0,,{\pos(540,1420)\an8}and fatigue needs its {\c&H00FFE500&}own{\c&H00FFFFFF&}
+Dialogue: 1,0:01:55.80,0:01:56.52,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}check.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:58.90,0:01:59.33,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Same{\c&H00FFFFFF&} mass,
+Dialogue: 1,0:01:59.33,0:02:00.12,CAP,,0,0,0,,{\pos(540,1420)\an8}Same {\c&H00FFE500&}mass,{\c&H00FFFFFF&}
+Dialogue: 1,0:02:00.03,0:02:00.21,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}four{\c&H00FFFFFF&} point five six times
+Dialogue: 1,0:02:00.21,0:02:00.52,CAP,,0,0,0,,{\pos(540,1420)\an8}four {\c&H00FFE500&}point{\c&H00FFFFFF&} five six times
+Dialogue: 1,0:02:00.52,0:02:00.94,CAP,,0,0,0,,{\pos(540,1420)\an8}four point {\c&H00FFE500&}five{\c&H00FFFFFF&} six times
+Dialogue: 1,0:02:00.94,0:02:01.31,CAP,,0,0,0,,{\pos(540,1420)\an8}four point five {\c&H00FFE500&}six{\c&H00FFFFFF&} times
+Dialogue: 1,0:02:01.31,0:02:01.92,CAP,,0,0,0,,{\pos(540,1420)\an8}four point five six {\c&H00FFE500&}times{\c&H00FFFFFF&}
+Dialogue: 1,0:02:01.68,0:02:01.80,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} torsional stiffness.
+Dialogue: 1,0:02:01.80,0:02:02.32,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}torsional{\c&H00FFFFFF&} stiffness.
+Dialogue: 1,0:02:02.32,0:02:03.32,CAP,,0,0,0,,{\pos(540,1420)\an8}the torsional {\c&H00FFE500&}stiffness.{\c&H00FFFFFF&}
+Dialogue: 1,0:02:03.51,0:02:03.76,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}That{\c&H00FFFFFF&} is one reason many
+Dialogue: 1,0:02:03.76,0:02:03.88,CAP,,0,0,0,,{\pos(540,1420)\an8}That {\c&H00FFE500&}is{\c&H00FFFFFF&} one reason many
+Dialogue: 1,0:02:03.88,0:02:04.12,CAP,,0,0,0,,{\pos(540,1420)\an8}That is {\c&H00FFE500&}one{\c&H00FFFFFF&} reason many
+Dialogue: 1,0:02:04.12,0:02:04.49,CAP,,0,0,0,,{\pos(540,1420)\an8}That is one {\c&H00FFE500&}reason{\c&H00FFFFFF&} many
+Dialogue: 1,0:02:04.49,0:02:05.11,CAP,,0,0,0,,{\pos(540,1420)\an8}That is one reason {\c&H00FFE500&}many{\c&H00FFFFFF&}
+Dialogue: 1,0:02:04.88,0:02:05.23,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}drive{\c&H00FFFFFF&} shafts are tubes.
+Dialogue: 1,0:02:05.23,0:02:05.71,CAP,,0,0,0,,{\pos(540,1420)\an8}drive {\c&H00FFE500&}shafts{\c&H00FFFFFF&} are tubes.
+Dialogue: 1,0:02:05.71,0:02:05.83,CAP,,0,0,0,,{\pos(540,1420)\an8}drive shafts {\c&H00FFE500&}are{\c&H00FFFFFF&} tubes.
+Dialogue: 1,0:02:05.83,0:02:06.73,CAP,,0,0,0,,{\pos(540,1420)\an8}drive shafts are {\c&H00FFE500&}tubes.{\c&H00FFFFFF&}
+Dialogue: 1,0:02:06.92,0:02:07.17,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Where{\c&H00FFFFFF&} would you use it?
+Dialogue: 1,0:02:07.17,0:02:07.30,CAP,,0,0,0,,{\pos(540,1420)\an8}Where {\c&H00FFE500&}would{\c&H00FFFFFF&} you use it?
+Dialogue: 1,0:02:07.30,0:02:07.39,CAP,,0,0,0,,{\pos(540,1420)\an8}Where would {\c&H00FFE500&}you{\c&H00FFFFFF&} use it?
+Dialogue: 1,0:02:07.39,0:02:07.72,CAP,,0,0,0,,{\pos(540,1420)\an8}Where would you {\c&H00FFE500&}use{\c&H00FFFFFF&} it?
+Dialogue: 1,0:02:07.72,0:02:08.13,CAP,,0,0,0,,{\pos(540,1420)\an8}Where would you use {\c&H00FFE500&}it?{\c&H00FFFFFF&}
+Dialogue: 1,0:02:19.10,0:02:19.32,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}If{\c&H00FFFFFF&} you enjoyed this,
+Dialogue: 1,0:02:19.32,0:02:19.46,CAP,,0,0,0,,{\pos(540,1420)\an8}If {\c&H00FFE500&}you{\c&H00FFFFFF&} enjoyed this,
+Dialogue: 1,0:02:19.46,0:02:19.95,CAP,,0,0,0,,{\pos(540,1420)\an8}If you {\c&H00FFE500&}enjoyed{\c&H00FFFFFF&} this,
+Dialogue: 1,0:02:19.95,0:02:20.63,CAP,,0,0,0,,{\pos(540,1420)\an8}If you enjoyed {\c&H00FFE500&}this,{\c&H00FFFFFF&}
+Dialogue: 1,0:02:20.54,0:02:20.91,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}please{\c&H00FFFFFF&} like,
+Dialogue: 1,0:02:20.91,0:02:21.49,CAP,,0,0,0,,{\pos(540,1420)\an8}please {\c&H00FFE500&}like,{\c&H00FFFFFF&}
+Dialogue: 1,0:02:21.62,0:02:22.42,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}subscribe{\c&H00FFFFFF&} and support the channel.
+Dialogue: 1,0:02:22.42,0:02:22.54,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe {\c&H00FFE500&}and{\c&H00FFFFFF&} support the channel.
+Dialogue: 1,0:02:22.54,0:02:23.00,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe and {\c&H00FFE500&}support{\c&H00FFFFFF&} the channel.
+Dialogue: 1,0:02:23.00,0:02:23.10,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe and support {\c&H00FFE500&}the{\c&H00FFFFFF&} channel.
+Dialogue: 1,0:02:23.10,0:02:23.87,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe and support the {\c&H00FFE500&}channel.{\c&H00FFFFFF&}
+Dialogue: 1,0:02:24.06,0:02:24.45,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Thank{\c&H00FFFFFF&} you!
+Dialogue: 1,0:02:24.45,0:02:24.91,CAP,,0,0,0,,{\pos(540,1420)\an8}Thank {\c&H00FFE500&}you!{\c&H00FFFFFF&}
