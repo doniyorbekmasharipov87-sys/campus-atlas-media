@@ -1,3 +1,9 @@
+> **🟪 NEWEST — OWNER ORDER 26 Dec 2026 ~06:40 Helsinki (owner, live chat in the A03 producer session): "yoq menga haqiqiy hayvon parranda ilon chayon kabilar kerak" — REAL ANIMALS, replaces the toy characters:**
+> - The animation series now uses **REAL animals: birds, snakes, scorpions and similar, in a REALISTIC nature-film look** (real fur, feathers, scales, anatomy and behaviour), still dialogue-free, funny, with natural sounds.
+> - **Tiny Campus (Bobo, Pip), Frosty Box (Fli, Mugo) and Bolt & Nib / Mitten & Spike are CANCELLED** (owner: "butunlay bekor"). Their units in ANIM/REGISTER.md are CANCELLED; nobody builds, renders or publishes them. Files stay in the repo as history (nothing deleted). Wherever a task prompt says "Bolt & Nib" / "Mitten & Spike", read "the real-animal series" (this banner wins).
+> - Producer runs take the new R-units in ANIM/REGISTER.md (R01 first). Still: quality ≥ 95 per category, nothing new is published before the owner has seen and approved the MP4, budget per ANIM/STUDIO.md.
+> - Miko & Lili (owner's own characters) are not affected by this order.
+
 > **🟦 NEWEST — OWNER ORDER 25 Dec 2026 ~08:45 (owner, live Claude chat) — replaces the B50 production order:**
 > - **B50 science series → RESERVE.** No new B50 units; finished/queued posts stay (frozen), nothing is deleted. The long science-video builder also starts no new science work (parts already rendered stay as reserve).
 > - **New direction: separate, colourful, dialogue-free, funny 3D animations with natural sound effects**, one universe per platform (YouTube "Bolt & Nib", Instagram "Mitten & Spike"). Shared team document: **ANIM/STUDIO.md**; register: **ANIM/REGISTER.md**.

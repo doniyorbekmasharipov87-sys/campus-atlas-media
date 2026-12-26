@@ -2,6 +2,11 @@
 
 This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it via the owner; Claude reads/writes it in the repo). Google Docs cannot be edited by our Drive connector, so the master copy lives here.
 
+## OWNER ORDER 26 Dec 2026 ~06:40 Helsinki (owner, live chat in the A03 producer session) — REAL ANIMALS (overrides the universes and toy characters below)
+- Owner: "yoq menga haqiqiy hayvon parranda ilon chayon kabilar kerak" + answers: look = **realistic, like a nature film**; old characters (Bobo, Pip, Fli, Mugo; Bolt & Nib / Mitten & Spike) = **cancelled completely**.
+- New units R01 (animal bible) → R02/R03 (test clips) in ANIM/REGISTER.md. A04–A07 cancelled. A02/A03 model files stay as history only.
+- Open decision for the owner when R02 is ready: realistic AI video (Runway/fal) is mostly 24 fps → accept 24/30 fps for these shots, or keep the native-60-fps rule (then realistic animals are not reachable on our CPU).
+
 ## Owner order 25.12.2026 (live chat)
 - B50 science series → RESERVE (keep files and queued posts, nothing deleted; no new B50 units).
 - Switch to separate, colourful, DIALOGUE-FREE, funny 3D animations with natural sound effects, one universe per platform (no duplicate videos across YouTube and Instagram).
