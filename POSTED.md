@@ -799,3 +799,8 @@ Checked PLAYBOOK: newest banners 26 Dec ~06:40 (real-animal series replaces toy 
 
 ## LONG builder 26 Dec 2026 18:13 run — no work taken (owner reserve order)
 PLAYBOOK unchanged since the 12:13 run (newest banners: 26 Dec ~06:40 real-animal series; 25 Dec ~08:45 science series → reserve, long builder starts no new science work). No new commits since 12:13. Status kept: 27.12 RESONANCE paused at 84/144 s (resume only on owner's order, slot stays empty); 30.12 WING scheduled (Metricool 485141054); 02.01 HEATPUMP ready, not scheduled (frozen). Nothing rendered, planned or scheduled; no Google Doc (economy-mode banner). Spend €0.
+
+## OWNER ORDER 26 Dec 2026 ~20:00 — YouTube plan cancelled, long videos moved to Instagram
+- 30.12 WING YouTube post (Metricool 485141054) → changed to **Instagram Reel, 26.12 20:45** (Metricool 487093884). No YouTube post is scheduled any more.
+- 02.01 HEATPUMP (ready, never scheduled on YouTube) → **Instagram Reel, 27.12 17:00** (Metricool 487094246).
+- Adaptation (`studio/ig_adapt.py`): 1080×1920, 60 fps, H.264 yuv420p; the whole 16:9 picture across the width (no crop, no blurred bars), title on top, large karaoke captions from the real word timings, footer; audio stream-copied (md5 identical to the YouTube master); 136 s / 135 s, full length checked; stills checked. AI label on (isAiGenerated). Captions in `videos/ig/*/caption.txt` (with assumptions, numbers, sources, thank-you). Spend €0.
