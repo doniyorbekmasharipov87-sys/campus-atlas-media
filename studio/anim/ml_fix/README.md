@@ -22,3 +22,12 @@ TODO for a session WITH the keys (Default environment):
    1080×1920 (AI output is usually 720p/24 fps → upscale the extension only; band stays native 60 fps).
 4. Colour lift as above, x264 CRF 15, yuv420p, 60 fps CFR, audio stream-copied (md5 of audio must equal the original).
 5. Check stills of every shot at phone size; send both MP4s to the owner. Nothing is scheduled without his OK.
+
+## UPDATE 26.12 ~07:05 — owner sent the ORIGINAL 16:9 videos (use these, not the 9:16 uploads)
+`Toshbaqa_original_16x9_1280x720.mp4` (29.23 s), `Qish_original_16x9_1280x720.mp4` (24.55 s), `Shippak_original_16x9_1280x720.mp4`
+(28.0 s, new third video) — real size 1280×720, 60 fps, AAC (file names said 1080p60, ffprobe says 720p). Owner: "shortsga mosla,
+to'liq va tiniq ko'rinadigan qilib" = 9:16, whole picture visible, sharp. Same three videos, same rules as above.
+Plan: per shot, light side crop only where nothing important is lost (keep ≥ 75 % of the width, framing on the characters),
+then AI outpaint above/below to 9:16 (original pixels unchanged in the middle), Real-ESRGAN animevideov3 on the original
+part (720p → 1080 width), colour lift, 1080×1920 60 fps, audio stream-copied. Reference look: owner's still (snowball, bear,
+white tiger, kids and crab) — bright, crisp, saturated.
