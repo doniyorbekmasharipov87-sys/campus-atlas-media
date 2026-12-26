@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Plastic",
+   "start": 0.1,
+   "end": 0.55675
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 0.604791,
+   "end": 0.833166
+  },
+  {
+   "type": "word",
+   "text": "gives",
+   "start": 0.845208,
+   "end": 1.085583
+  },
+  {
+   "type": "word",
+   "text": "heat",
+   "start": 1.097583,
+   "end": 1.3019159999999999
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 1.313958,
+   "end": 1.4461659999999998
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.458166,
+   "end": 1.518249
+  },
+  {
+   "type": "word",
+   "text": "thin",
+   "start": 1.530291,
+   "end": 1.866832
+  },
+  {
+   "type": "word",
+   "text": "spot",
+   "start": 1.878833,
+   "end": 2.2153739999999997
+  },
+  {
+   "type": "word",
+   "text": "under",
+   "start": 2.227416,
+   "end": 2.371666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.383666,
+   "end": 2.4557909999999996
+  },
+  {
+   "type": "word",
+   "text": "cube.",
+   "start": 2.467791,
+   "end": 2.804332
+  }
+ ]
+}

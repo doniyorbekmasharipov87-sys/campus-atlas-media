@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.36441599999999996
+  },
+  {
+   "type": "word",
+   "text": "watch,",
+   "start": 0.376458,
+   "end": 0.724999
+  },
+  {
+   "type": "word",
+   "text": "thirty",
+   "start": 1.001458,
+   "end": 1.217791
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 1.229791,
+   "end": 1.518249
+  },
+  {
+   "type": "word",
+   "text": "faster.",
+   "start": 1.530291,
+   "end": 1.999041
+  },
+  {
+   "type": "word",
+   "text": "On",
+   "start": 2.345666,
+   "end": 2.586041
+  },
+  {
+   "type": "word",
+   "text": "aluminium,",
+   "start": 2.598083,
+   "end": 3.259124
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.415375,
+   "end": 3.5115410000000002
+  },
+  {
+   "type": "word",
+   "text": "cube",
+   "start": 3.523541,
+   "end": 3.836041
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.848083,
+   "end": 3.968291
+  },
+  {
+   "type": "word",
+   "text": "already",
+   "start": 3.980291,
+   "end": 4.352874
+  },
+  {
+   "type": "word",
+   "text": "sitting",
+   "start": 4.364916,
+   "end": 4.689416
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 4.701458,
+   "end": 4.761540999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.773541,
+   "end": 4.8095818999999995
+  },
+  {
+   "type": "word",
+   "text": "puddle.",
+   "start": 4.821625,
+   "end": 5.242291
+  },
+  {
+   "type": "word",
+   "text": "On",
+   "start": 5.590875,
+   "end": 5.795208
+  },
+  {
+   "type": "word",
+   "text": "plastic,",
+   "start": 5.807208,
+   "end": 6.311999
+  },
+  {
+   "type": "word",
+   "text": "almost",
+   "start": 6.552416,
+   "end": 6.8529160000000005
+  },
+  {
+   "type": "word",
+   "text": "nothing.",
+   "start": 6.864916,
+   "end": 7.189416
+  }
+ ]
+}

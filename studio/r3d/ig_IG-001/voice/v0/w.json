@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Two",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "plates,",
+   "start": 0.364416,
+   "end": 0.8211660000000001
+  },
+  {
+   "type": "word",
+   "text": "both",
+   "start": 1.085583,
+   "end": 1.325958
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.338,
+   "end": 1.422125
+  },
+  {
+   "type": "word",
+   "text": "twenty",
+   "start": 1.434125,
+   "end": 1.6745
+  },
+  {
+   "type": "word",
+   "text": "degrees.",
+   "start": 1.686541,
+   "end": 2.227416
+  },
+  {
+   "type": "word",
+   "text": "Which",
+   "start": 2.574041,
+   "end": 2.802416
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.814416,
+   "end": 2.958666
+  },
+  {
+   "type": "word",
+   "text": "melts",
+   "start": 2.970666,
+   "end": 3.1990410000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.211041,
+   "end": 3.2831659999999996
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 3.295208,
+   "end": 3.547624
+  },
+  {
+   "type": "word",
+   "text": "first?",
+   "start": 3.559625,
+   "end": 3.9802910000000002
+  }
+ ]
+}

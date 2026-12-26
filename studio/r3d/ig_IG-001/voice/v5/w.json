@@ -1,0 +1,160 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "In",
+   "start": 0.1,
+   "end": 0.280291
+  },
+  {
+   "type": "word",
+   "text": "our",
+   "start": 0.292291,
+   "end": 0.364416
+  },
+  {
+   "type": "word",
+   "text": "model,",
+   "start": 0.376458,
+   "end": 0.7490410000000001
+  },
+  {
+   "type": "word",
+   "text": "after",
+   "start": 0.953375,
+   "end": 1.19375
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.20575,
+   "end": 1.374
+  },
+  {
+   "type": "word",
+   "text": "minute,",
+   "start": 1.386041,
+   "end": 1.686541
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 1.963,
+   "end": 2.11925
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.13125,
+   "end": 2.2274160000000003
+  },
+  {
+   "type": "word",
+   "text": "aluminium",
+   "start": 2.239416,
+   "end": 2.864416
+  },
+  {
+   "type": "word",
+   "text": "cube",
+   "start": 2.876458,
+   "end": 3.188958
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.237,
+   "end": 3.3331660000000003
+  },
+  {
+   "type": "word",
+   "text": "gone.",
+   "start": 3.345208,
+   "end": 3.729833
+  },
+  {
+   "type": "word",
+   "text": "On",
+   "start": 4.076458,
+   "end": 4.292790999999999
+  },
+  {
+   "type": "word",
+   "text": "plastic,",
+   "start": 4.304791,
+   "end": 4.8336239999999995
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 5.013958,
+   "end": 5.206249
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 5.21825,
+   "end": 5.338458
+  },
+  {
+   "type": "word",
+   "text": "percent.",
+   "start": 5.3505,
+   "end": 5.771166
+  },
+  {
+   "type": "word",
+   "text": "That",
+   "start": 6.119708,
+   "end": 6.324041
+  },
+  {
+   "type": "word",
+   "text": "cold",
+   "start": 6.336041,
+   "end": 6.540374
+  },
+  {
+   "type": "word",
+   "text": "feeling?",
+   "start": 6.552416,
+   "end": 6.924999
+  },
+  {
+   "type": "word",
+   "text": "It's",
+   "start": 7.273541,
+   "end": 7.4898739999999995
+  },
+  {
+   "type": "word",
+   "text": "heat",
+   "start": 7.501916,
+   "end": 7.730290999999999
+  },
+  {
+   "type": "word",
+   "text": "leaving",
+   "start": 7.742291,
+   "end": 7.9586239999999995
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 7.970666,
+   "end": 8.054791
+  },
+  {
+   "type": "word",
+   "text": "finger",
+   "start": 8.066833,
+   "end": 8.355291000000001
+  },
+  {
+   "type": "word",
+   "text": "fast.",
+   "start": 8.367291,
+   "end": 8.872081999999999
+  }
+ ]
+}

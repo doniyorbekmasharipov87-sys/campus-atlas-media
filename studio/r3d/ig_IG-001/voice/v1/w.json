@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Touch",
+   "start": 0.1,
+   "end": 0.38845799999999997
+  },
+  {
+   "type": "word",
+   "text": "them,",
+   "start": 0.4005,
+   "end": 0.6288750000000001
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 0.941333,
+   "end": 0.989416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.001458,
+   "end": 1.097624
+  },
+  {
+   "type": "word",
+   "text": "aluminium",
+   "start": 1.109625,
+   "end": 1.770666
+  },
+  {
+   "type": "word",
+   "text": "feels",
+   "start": 1.782708,
+   "end": 2.059166
+  },
+  {
+   "type": "word",
+   "text": "colder.",
+   "start": 2.071166,
+   "end": 2.467791
+  },
+  {
+   "type": "word",
+   "text": "Yet",
+   "start": 2.814416,
+   "end": 3.018749
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.03075,
+   "end": 3.078833
+  },
+  {
+   "type": "word",
+   "text": "thermometer",
+   "start": 3.090875,
+   "end": 3.6677910000000002
+  },
+  {
+   "type": "word",
+   "text": "reads",
+   "start": 3.679791,
+   "end": 3.920166
+  },
+  {
+   "type": "word",
+   "text": "twenty",
+   "start": 3.932208,
+   "end": 4.2206660000000005
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 4.232708,
+   "end": 4.533208
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 4.545208,
+   "end": 4.977916
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 4.989916,
+   "end": 5.110124
+  },
+  {
+   "type": "word",
+   "text": "both.",
+   "start": 5.122125,
+   "end": 5.578875
+  }
+ ]
+}

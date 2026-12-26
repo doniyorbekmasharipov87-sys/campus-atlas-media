@@ -1,0 +1,7 @@
+touch aluminium: effusivity e = sqrt(k rho c) = 23958 W s^0.5/m²K -> finger surface 20.5 °C
+touch acrylic: effusivity e = sqrt(k rho c) = 591 W s^0.5/m²K -> finger surface 28.2 °C
+conductivity ratio Al/acrylic = 1185
+ice cube 25 mm: m = 14.3 g, latent heat to melt = 4786 J
+Al disc heat capacity: m = 318 g, C = 285 J/K
+aluminium: start power plate->ice 62.34 W (+ air 0.62 W); after 60 s 22.88 W; ice left after 5 min 5 %, after 10 min 0 %; melted at 22.5 min
+acrylic: start power plate->ice 4.12 W (+ air 0.62 W); after 60 s 0.69 W; ice left after 5 min 92 %, after 10 min 86 %; melted at 180.0 min (not finished)

@@ -1,0 +1,160 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Inside,",
+   "start": 0.1,
+   "end": 0.688958
+  },
+  {
+   "type": "word",
+   "text": "aluminium",
+   "start": 1.0255,
+   "end": 1.578375
+  },
+  {
+   "type": "word",
+   "text": "conducts",
+   "start": 1.590375,
+   "end": 2.035083
+  },
+  {
+   "type": "word",
+   "text": "heat",
+   "start": 2.047125,
+   "end": 2.191375
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 2.203375,
+   "end": 2.419708
+  },
+  {
+   "type": "word",
+   "text": "twelve",
+   "start": 2.43175,
+   "end": 2.73225
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 2.74425,
+   "end": 2.9966660000000003
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 3.008666,
+   "end": 3.357207
+  },
+  {
+   "type": "word",
+   "text": "better",
+   "start": 3.36925,
+   "end": 3.633666
+  },
+  {
+   "type": "word",
+   "text": "than",
+   "start": 3.645666,
+   "end": 3.741832
+  },
+  {
+   "type": "word",
+   "text": "plastic.",
+   "start": 3.753833,
+   "end": 4.270666
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.617291,
+   "end": 4.773541
+  },
+  {
+   "type": "word",
+   "text": "whole",
+   "start": 4.785583,
+   "end": 5.025958
+  },
+  {
+   "type": "word",
+   "text": "plate",
+   "start": 5.038,
+   "end": 5.302416
+  },
+  {
+   "type": "word",
+   "text": "pours",
+   "start": 5.314416,
+   "end": 5.5908739999999995
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 5.602875,
+   "end": 5.711041
+  },
+  {
+   "type": "word",
+   "text": "warmth",
+   "start": 5.723083,
+   "end": 6.071624
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 6.083666,
+   "end": 6.251916
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 6.263958,
+   "end": 6.360124
+  },
+  {
+   "type": "word",
+   "text": "ice,",
+   "start": 6.372125,
+   "end": 6.816833
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 7.009125,
+   "end": 7.117291
+  },
+  {
+   "type": "word",
+   "text": "cools",
+   "start": 7.129333,
+   "end": 7.4658739999999995
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 7.477875,
+   "end": 7.598083
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 7.610083,
+   "end": 7.862499000000001
+  },
+  {
+   "type": "word",
+   "text": "six",
+   "start": 7.8745,
+   "end": 8.114875
+  },
+  {
+   "type": "word",
+   "text": "degrees.",
+   "start": 8.126916,
+   "end": 8.667791
+  }
+ ]
+}
