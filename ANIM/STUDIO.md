@@ -5,6 +5,7 @@ This file is the team's shared document (ChatGPT, Gemini, DeepSeek, Dot read it 
 ## OWNER ORDER 26 Dec 2026 ~06:40 Helsinki (owner, live chat in the A03 producer session) — REAL ANIMALS (overrides the universes and toy characters below)
 - Owner: "yoq menga haqiqiy hayvon parranda ilon chayon kabilar kerak" + answers: look = **realistic, like a nature film**; old characters (Bobo, Pip, Fli, Mugo; Bolt & Nib / Mitten & Spike) = **cancelled completely**.
 - New units R01 (animal bible) → R02/R03 (test clips) in ANIM/REGISTER.md. A04–A07 cancelled. A02/A03 model files stay as history only.
+- **R01 DONE 26.12 (run 06:47): ANIM/ANIMAL_BIBLE.md v1** — YouTube cast "Ground Crew" (hognose, desert hairy scorpion, sidewinder, roadrunner, dung beetle, meerkat, thorny devil, box turtle), Instagram cast "Canopy & Shore" (lyrebird, satin bowerbird, peacock spider, blue-footed booby, shoebill, red-eyed tree frog, panther chameleon, paradise tree snake); 10 sourced gags each. ffprobe 26.12: every Runway clip we hold is 24 fps. This producer server has no Runway/fal/Freesound keys (Freesound 401).
 - Open decision for the owner when R02 is ready: realistic AI video (Runway/fal) is mostly 24 fps → accept 24/30 fps for these shots, or keep the native-60-fps rule (then realistic animals are not reachable on our CPU).
 
 ## Owner order 25.12.2026 (live chat)

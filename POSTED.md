@@ -790,3 +790,6 @@ Output: studio/anim/lib/fb_chars.py + ANIM/ref/a03 (4 turnaround + 8 expressions
 
 ## LONG builder 26 Dec 2026 06:13 run — no work taken (owner reserve order)
 Checked PLAYBOOK (newest banner still 25 Dec ~08:45: science series → reserve, long builder starts no new science work; 27.12 RESONANCE paused at 84/144 s, resume only on the owner's order) and commits since the 00:13 run (only ANIM A03). 30.12 WING scheduled (Metricool 485141054); 02.01 HEATPUMP ready, payload not sent. Nothing rendered, no new plan, nothing scheduled. No Google Doc (economy-mode banner). Spend €0.
+
+## ANIM R01 — ANIMAL BIBLE v1 (producer run 26 Dec 2026 06:47) — document unit, nothing scheduled
+Output: ANIM/ANIMAL_BIBLE.md (2 separate casts × 8 real species, every gag tied to a documented behaviour with source links; look, welfare, sound-licence rules; honest method/fps note). Not a video: no render, no MP4 QA, no Metricool slot (owner approval rule). Facts: ffprobe of our Runway clips = 24 fps; this server lacks RUNWAYML_API_SECRET / FAL_KEY / FREESOUND_API_KEY. Render time: none. Cost €0.
