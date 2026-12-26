@@ -1,0 +1,265 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: T1,Inter,84,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,1,0,1,0,0,8,60,60,250,1
+Style: T2,Inter,50,&H00D8D8D8&,&H00FFFFFF&,&H00000000&,&H00000000&,0,0,0,0,100,100,0,0,1,0,0,8,60,60,0,1
+Style: T3,Inter,40,&H00A0F500&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,2,0,1,0,0,8,60,60,0,1
+Style: CAP,Inter,64,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,0,0,1,0,0,8,70,70,0,1
+Style: FT,Inter,30,&H00909090&,&H00FFFFFF&,&H00000000&,&H00000000&,0,0,0,0,100,100,1,0,1,0,0,2,60,60,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:02:15.00,T1,,0,0,0,,1 kWh IN, 4 kWh OF HEAT OUT?
+Dialogue: 0,0:00:00.00,0:02:15.00,T2,,0,0,0,,{\pos(540,470)\an8}How a heat pump moves heat uphill
+Dialogue: 0,0:00:00.00,0:02:15.00,T3,,0,0,0,,{\pos(540,560)\an8}REAL NUMBERS · 3D · COP 4.05
+Dialogue: 0,0:00:00.00,0:02:15.00,FT,,0,0,0,,@campusatlaseurope · AI narration · full calculation in the caption
+Dialogue: 1,0:00:00.60,0:00:00.98,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}One{\c&H00FFFFFF&} kilowatt-hour of electricity goes
+Dialogue: 1,0:00:00.98,0:00:01.82,CAP,,0,0,0,,{\pos(540,1420)\an8}One {\c&H00FFE500&}kilowatt-hour{\c&H00FFFFFF&} of electricity goes
+Dialogue: 1,0:00:01.82,0:00:01.94,CAP,,0,0,0,,{\pos(540,1420)\an8}One kilowatt-hour {\c&H00FFE500&}of{\c&H00FFFFFF&} electricity goes
+Dialogue: 1,0:00:01.94,0:00:02.66,CAP,,0,0,0,,{\pos(540,1420)\an8}One kilowatt-hour of {\c&H00FFE500&}electricity{\c&H00FFFFFF&} goes
+Dialogue: 1,0:00:02.66,0:00:03.23,CAP,,0,0,0,,{\pos(540,1420)\an8}One kilowatt-hour of electricity {\c&H00FFE500&}goes{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.00,0:00:03.48,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}in.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.67,0:00:03.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Four{\c&H00FFFFFF&} kilowatt-hours of heat come
+Dialogue: 1,0:00:03.99,0:00:04.83,CAP,,0,0,0,,{\pos(540,1420)\an8}Four {\c&H00FFE500&}kilowatt-hours{\c&H00FFFFFF&} of heat come
+Dialogue: 1,0:00:04.83,0:00:04.93,CAP,,0,0,0,,{\pos(540,1420)\an8}Four kilowatt-hours {\c&H00FFE500&}of{\c&H00FFFFFF&} heat come
+Dialogue: 1,0:00:04.93,0:00:05.18,CAP,,0,0,0,,{\pos(540,1420)\an8}Four kilowatt-hours of {\c&H00FFE500&}heat{\c&H00FFFFFF&} come
+Dialogue: 1,0:00:05.18,0:00:05.64,CAP,,0,0,0,,{\pos(540,1420)\an8}Four kilowatt-hours of heat {\c&H00FFE500&}come{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.40,0:00:05.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}out.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.12,0:00:06.37,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Is{\c&H00FFFFFF&} this machine breaking the
+Dialogue: 1,0:00:06.37,0:00:06.59,CAP,,0,0,0,,{\pos(540,1420)\an8}Is {\c&H00FFE500&}this{\c&H00FFFFFF&} machine breaking the
+Dialogue: 1,0:00:06.59,0:00:07.01,CAP,,0,0,0,,{\pos(540,1420)\an8}Is this {\c&H00FFE500&}machine{\c&H00FFFFFF&} breaking the
+Dialogue: 1,0:00:07.01,0:00:07.45,CAP,,0,0,0,,{\pos(540,1420)\an8}Is this machine {\c&H00FFE500&}breaking{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:07.45,0:00:07.80,CAP,,0,0,0,,{\pos(540,1420)\an8}Is this machine breaking {\c&H00FFE500&}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.57,0:00:07.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}laws{\c&H00FFFFFF&} of physics?
+Dialogue: 1,0:00:07.95,0:00:08.05,CAP,,0,0,0,,{\pos(540,1420)\an8}laws {\c&H00FFE500&}of{\c&H00FFFFFF&} physics?
+Dialogue: 1,0:00:08.05,0:00:08.96,CAP,,0,0,0,,{\pos(540,1420)\an8}laws of {\c&H00FFE500&}physics?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.74,0:00:11.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}A{\c&H00FFFFFF&} simple electric heater turns
+Dialogue: 1,0:00:11.95,0:00:12.39,CAP,,0,0,0,,{\pos(540,1420)\an8}A {\c&H00FFE500&}simple{\c&H00FFFFFF&} electric heater turns
+Dialogue: 1,0:00:12.39,0:00:12.89,CAP,,0,0,0,,{\pos(540,1420)\an8}A simple {\c&H00FFE500&}electric{\c&H00FFFFFF&} heater turns
+Dialogue: 1,0:00:12.89,0:00:13.31,CAP,,0,0,0,,{\pos(540,1420)\an8}A simple electric {\c&H00FFE500&}heater{\c&H00FFFFFF&} turns
+Dialogue: 1,0:00:13.31,0:00:13.95,CAP,,0,0,0,,{\pos(540,1420)\an8}A simple electric heater {\c&H00FFE500&}turns{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.71,0:00:13.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}one{\c&H00FFFFFF&} kilowatt-hour into exactly one.
+Dialogue: 1,0:00:13.99,0:00:14.87,CAP,,0,0,0,,{\pos(540,1420)\an8}one {\c&H00FFE500&}kilowatt-hour{\c&H00FFFFFF&} into exactly one.
+Dialogue: 1,0:00:14.87,0:00:15.15,CAP,,0,0,0,,{\pos(540,1420)\an8}one kilowatt-hour {\c&H00FFE500&}into{\c&H00FFFFFF&} exactly one.
+Dialogue: 1,0:00:15.15,0:00:15.78,CAP,,0,0,0,,{\pos(540,1420)\an8}one kilowatt-hour into {\c&H00FFE500&}exactly{\c&H00FFFFFF&} one.
+Dialogue: 1,0:00:15.78,0:00:16.37,CAP,,0,0,0,,{\pos(540,1420)\an8}one kilowatt-hour into exactly {\c&H00FFE500&}one.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.56,0:00:17.07,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Energy{\c&H00FFFFFF&} cannot be created.
+Dialogue: 1,0:00:17.07,0:00:17.51,CAP,,0,0,0,,{\pos(540,1420)\an8}Energy {\c&H00FFE500&}cannot{\c&H00FFFFFF&} be created.
+Dialogue: 1,0:00:17.51,0:00:17.66,CAP,,0,0,0,,{\pos(540,1420)\an8}Energy cannot {\c&H00FFE500&}be{\c&H00FFFFFF&} created.
+Dialogue: 1,0:00:17.66,0:00:18.47,CAP,,0,0,0,,{\pos(540,1420)\an8}Energy cannot be {\c&H00FFE500&}created.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.65,0:00:18.94,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}So{\c&H00FFFFFF&} the other three must
+Dialogue: 1,0:00:18.94,0:00:19.07,CAP,,0,0,0,,{\pos(540,1420)\an8}So {\c&H00FFE500&}the{\c&H00FFFFFF&} other three must
+Dialogue: 1,0:00:19.07,0:00:19.35,CAP,,0,0,0,,{\pos(540,1420)\an8}So the {\c&H00FFE500&}other{\c&H00FFFFFF&} three must
+Dialogue: 1,0:00:19.35,0:00:19.66,CAP,,0,0,0,,{\pos(540,1420)\an8}So the other {\c&H00FFE500&}three{\c&H00FFFFFF&} must
+Dialogue: 1,0:00:19.66,0:00:20.20,CAP,,0,0,0,,{\pos(540,1420)\an8}So the other three {\c&H00FFE500&}must{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.97,0:00:20.19,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}come{\c&H00FFFFFF&} from somewhere else.
+Dialogue: 1,0:00:20.19,0:00:20.35,CAP,,0,0,0,,{\pos(540,1420)\an8}come {\c&H00FFE500&}from{\c&H00FFFFFF&} somewhere else.
+Dialogue: 1,0:00:20.35,0:00:20.79,CAP,,0,0,0,,{\pos(540,1420)\an8}come from {\c&H00FFE500&}somewhere{\c&H00FFFFFF&} else.
+Dialogue: 1,0:00:20.79,0:00:21.44,CAP,,0,0,0,,{\pos(540,1420)\an8}come from somewhere {\c&H00FFE500&}else.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.52,0:00:24.76,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}They{\c&H00FFFFFF&} come from outside.
+Dialogue: 1,0:00:24.76,0:00:25.02,CAP,,0,0,0,,{\pos(540,1420)\an8}They {\c&H00FFE500&}come{\c&H00FFFFFF&} from outside.
+Dialogue: 1,0:00:25.02,0:00:25.20,CAP,,0,0,0,,{\pos(540,1420)\an8}They come {\c&H00FFE500&}from{\c&H00FFFFFF&} outside.
+Dialogue: 1,0:00:25.20,0:00:26.10,CAP,,0,0,0,,{\pos(540,1420)\an8}They come from {\c&H00FFE500&}outside.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.28,0:00:26.65,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Even{\c&H00FFFFFF&} air at zero degrees
+Dialogue: 1,0:00:26.65,0:00:26.86,CAP,,0,0,0,,{\pos(540,1420)\an8}Even {\c&H00FFE500&}air{\c&H00FFFFFF&} at zero degrees
+Dialogue: 1,0:00:26.86,0:00:26.97,CAP,,0,0,0,,{\pos(540,1420)\an8}Even air {\c&H00FFE500&}at{\c&H00FFFFFF&} zero degrees
+Dialogue: 1,0:00:26.97,0:00:27.33,CAP,,0,0,0,,{\pos(540,1420)\an8}Even air at {\c&H00FFE500&}zero{\c&H00FFFFFF&} degrees
+Dialogue: 1,0:00:27.33,0:00:28.09,CAP,,0,0,0,,{\pos(540,1420)\an8}Even air at zero {\c&H00FFE500&}degrees{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.86,0:00:28.18,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}still{\c&H00FFFFFF&} holds heat.
+Dialogue: 1,0:00:28.18,0:00:28.59,CAP,,0,0,0,,{\pos(540,1420)\an8}still {\c&H00FFE500&}holds{\c&H00FFFFFF&} heat.
+Dialogue: 1,0:00:28.59,0:00:29.21,CAP,,0,0,0,,{\pos(540,1420)\an8}still holds {\c&H00FFE500&}heat.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.39,0:00:29.84,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Cool{\c&H00FFFFFF&} almost seventeen hundred cubic
+Dialogue: 1,0:00:29.84,0:00:30.30,CAP,,0,0,0,,{\pos(540,1420)\an8}Cool {\c&H00FFE500&}almost{\c&H00FFFFFF&} seventeen hundred cubic
+Dialogue: 1,0:00:30.30,0:00:30.99,CAP,,0,0,0,,{\pos(540,1420)\an8}Cool almost {\c&H00FFE500&}seventeen{\c&H00FFFFFF&} hundred cubic
+Dialogue: 1,0:00:30.99,0:00:31.40,CAP,,0,0,0,,{\pos(540,1420)\an8}Cool almost seventeen {\c&H00FFE500&}hundred{\c&H00FFFFFF&} cubic
+Dialogue: 1,0:00:31.40,0:00:32.09,CAP,,0,0,0,,{\pos(540,1420)\an8}Cool almost seventeen hundred {\c&H00FFE500&}cubic{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.86,0:00:32.31,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}metres{\c&H00FFFFFF&} of it by five
+Dialogue: 1,0:00:32.31,0:00:32.45,CAP,,0,0,0,,{\pos(540,1420)\an8}metres {\c&H00FFE500&}of{\c&H00FFFFFF&} it by five
+Dialogue: 1,0:00:32.45,0:00:32.56,CAP,,0,0,0,,{\pos(540,1420)\an8}metres of {\c&H00FFE500&}it{\c&H00FFFFFF&} by five
+Dialogue: 1,0:00:32.56,0:00:32.77,CAP,,0,0,0,,{\pos(540,1420)\an8}metres of it {\c&H00FFE500&}by{\c&H00FFFFFF&} five
+Dialogue: 1,0:00:32.77,0:00:33.46,CAP,,0,0,0,,{\pos(540,1420)\an8}metres of it by {\c&H00FFE500&}five{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.22,0:00:34.18,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}degrees,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.16,0:00:34.33,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} you collect three kilowatt-hours.
+Dialogue: 1,0:00:34.33,0:00:34.45,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}you{\c&H00FFFFFF&} collect three kilowatt-hours.
+Dialogue: 1,0:00:34.45,0:00:34.84,CAP,,0,0,0,,{\pos(540,1420)\an8}and you {\c&H00FFE500&}collect{\c&H00FFFFFF&} three kilowatt-hours.
+Dialogue: 1,0:00:34.84,0:00:35.14,CAP,,0,0,0,,{\pos(540,1420)\an8}and you collect {\c&H00FFE500&}three{\c&H00FFFFFF&} kilowatt-hours.
+Dialogue: 1,0:00:35.14,0:00:36.33,CAP,,0,0,0,,{\pos(540,1420)\an8}and you collect three {\c&H00FFE500&}kilowatt-hours.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.62,0:00:39.85,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}But{\c&H00FFFFFF&} heat flows only from
+Dialogue: 1,0:00:39.85,0:00:40.13,CAP,,0,0,0,,{\pos(540,1420)\an8}But {\c&H00FFE500&}heat{\c&H00FFFFFF&} flows only from
+Dialogue: 1,0:00:40.13,0:00:40.56,CAP,,0,0,0,,{\pos(540,1420)\an8}But heat {\c&H00FFE500&}flows{\c&H00FFFFFF&} only from
+Dialogue: 1,0:00:40.56,0:00:40.87,CAP,,0,0,0,,{\pos(540,1420)\an8}But heat flows {\c&H00FFE500&}only{\c&H00FFFFFF&} from
+Dialogue: 1,0:00:40.87,0:00:41.31,CAP,,0,0,0,,{\pos(540,1420)\an8}But heat flows only {\c&H00FFE500&}from{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.08,0:00:41.37,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}warm{\c&H00FFFFFF&} to cold.
+Dialogue: 1,0:00:41.37,0:00:41.47,CAP,,0,0,0,,{\pos(540,1420)\an8}warm {\c&H00FFE500&}to{\c&H00FFFFFF&} cold.
+Dialogue: 1,0:00:41.47,0:00:42.15,CAP,,0,0,0,,{\pos(540,1420)\an8}warm to {\c&H00FFE500&}cold.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.34,0:00:42.67,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}So{\c&H00FFFFFF&} inside the outdoor coil,
+Dialogue: 1,0:00:42.67,0:00:43.07,CAP,,0,0,0,,{\pos(540,1420)\an8}So {\c&H00FFE500&}inside{\c&H00FFFFFF&} the outdoor coil,
+Dialogue: 1,0:00:43.07,0:00:43.19,CAP,,0,0,0,,{\pos(540,1420)\an8}So inside {\c&H00FFE500&}the{\c&H00FFFFFF&} outdoor coil,
+Dialogue: 1,0:00:43.19,0:00:43.70,CAP,,0,0,0,,{\pos(540,1420)\an8}So inside the {\c&H00FFE500&}outdoor{\c&H00FFFFFF&} coil,
+Dialogue: 1,0:00:43.70,0:00:44.41,CAP,,0,0,0,,{\pos(540,1420)\an8}So inside the outdoor {\c&H00FFE500&}coil,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.39,0:00:44.51,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} refrigerant boils at minus
+Dialogue: 1,0:00:44.51,0:00:45.09,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}refrigerant{\c&H00FFFFFF&} boils at minus
+Dialogue: 1,0:00:45.09,0:00:45.53,CAP,,0,0,0,,{\pos(540,1420)\an8}the refrigerant {\c&H00FFE500&}boils{\c&H00FFFFFF&} at minus
+Dialogue: 1,0:00:45.53,0:00:45.64,CAP,,0,0,0,,{\pos(540,1420)\an8}the refrigerant boils {\c&H00FFE500&}at{\c&H00FFFFFF&} minus
+Dialogue: 1,0:00:45.64,0:00:46.36,CAP,,0,0,0,,{\pos(540,1420)\an8}the refrigerant boils at {\c&H00FFE500&}minus{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.14,0:00:46.34,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}eight{\c&H00FFFFFF&} degrees.
+Dialogue: 1,0:00:46.34,0:00:47.26,CAP,,0,0,0,,{\pos(540,1420)\an8}eight {\c&H00FFE500&}degrees.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.44,0:00:47.64,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}It{\c&H00FFFFFF&} is colder than the
+Dialogue: 1,0:00:47.64,0:00:47.78,CAP,,0,0,0,,{\pos(540,1420)\an8}It {\c&H00FFE500&}is{\c&H00FFFFFF&} colder than the
+Dialogue: 1,0:00:47.78,0:00:48.20,CAP,,0,0,0,,{\pos(540,1420)\an8}It is {\c&H00FFE500&}colder{\c&H00FFFFFF&} than the
+Dialogue: 1,0:00:48.20,0:00:48.34,CAP,,0,0,0,,{\pos(540,1420)\an8}It is colder {\c&H00FFE500&}than{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:48.34,0:00:48.69,CAP,,0,0,0,,{\pos(540,1420)\an8}It is colder than {\c&H00FFE500&}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.45,0:00:48.79,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}winter{\c&H00FFFFFF&} air,
+Dialogue: 1,0:00:48.79,0:00:49.34,CAP,,0,0,0,,{\pos(540,1420)\an8}winter {\c&H00FFE500&}air,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:49.39,0:00:49.50,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} heat flows in.
+Dialogue: 1,0:00:49.50,0:00:49.79,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}heat{\c&H00FFFFFF&} flows in.
+Dialogue: 1,0:00:49.79,0:00:50.22,CAP,,0,0,0,,{\pos(540,1420)\an8}and heat {\c&H00FFE500&}flows{\c&H00FFFFFF&} in.
+Dialogue: 1,0:00:50.22,0:00:50.73,CAP,,0,0,0,,{\pos(540,1420)\an8}and heat flows {\c&H00FFE500&}in.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:54.02,0:00:54.36,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Now{\c&H00FFFFFF&} the compressor squeezes the
+Dialogue: 1,0:00:54.36,0:00:54.48,CAP,,0,0,0,,{\pos(540,1420)\an8}Now {\c&H00FFE500&}the{\c&H00FFFFFF&} compressor squeezes the
+Dialogue: 1,0:00:54.48,0:00:55.11,CAP,,0,0,0,,{\pos(540,1420)\an8}Now the {\c&H00FFE500&}compressor{\c&H00FFFFFF&} squeezes the
+Dialogue: 1,0:00:55.11,0:00:55.74,CAP,,0,0,0,,{\pos(540,1420)\an8}Now the compressor {\c&H00FFE500&}squeezes{\c&H00FFFFFF&} the
+Dialogue: 1,0:00:55.74,0:00:56.08,CAP,,0,0,0,,{\pos(540,1420)\an8}Now the compressor squeezes {\c&H00FFE500&}the{\c&H00FFFFFF&}
+Dialogue: 1,0:00:55.84,0:00:56.59,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}vapour,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:56.59,0:00:56.81,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}from{\c&H00FFFFFF&} three point seven to
+Dialogue: 1,0:00:56.81,0:00:57.18,CAP,,0,0,0,,{\pos(540,1420)\an8}from {\c&H00FFE500&}three{\c&H00FFFFFF&} point seven to
+Dialogue: 1,0:00:57.18,0:00:57.59,CAP,,0,0,0,,{\pos(540,1420)\an8}from three {\c&H00FFE500&}point{\c&H00FFFFFF&} seven to
+Dialogue: 1,0:00:57.59,0:00:57.99,CAP,,0,0,0,,{\pos(540,1420)\an8}from three point {\c&H00FFE500&}seven{\c&H00FFFFFF&} to
+Dialogue: 1,0:00:57.99,0:00:58.36,CAP,,0,0,0,,{\pos(540,1420)\an8}from three point seven {\c&H00FFE500&}to{\c&H00FFFFFF&}
+Dialogue: 1,0:00:58.12,0:00:58.64,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}almost{\c&H00FFFFFF&} fourteen bar.
+Dialogue: 1,0:00:58.64,0:00:59.23,CAP,,0,0,0,,{\pos(540,1420)\an8}almost {\c&H00FFE500&}fourteen{\c&H00FFFFFF&} bar.
+Dialogue: 1,0:00:59.23,0:00:59.90,CAP,,0,0,0,,{\pos(540,1420)\an8}almost fourteen {\c&H00FFE500&}bar.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:00.09,0:01:00.32,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}It{\c&H00FFFFFF&} gets hot,
+Dialogue: 1,0:01:00.32,0:01:00.57,CAP,,0,0,0,,{\pos(540,1420)\an8}It {\c&H00FFE500&}gets{\c&H00FFFFFF&} hot,
+Dialogue: 1,0:01:00.57,0:01:01.19,CAP,,0,0,0,,{\pos(540,1420)\an8}It gets {\c&H00FFE500&}hot,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:01.32,0:01:01.53,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}over{\c&H00FFFFFF&} sixty degrees.
+Dialogue: 1,0:01:01.53,0:01:01.97,CAP,,0,0,0,,{\pos(540,1420)\an8}over {\c&H00FFE500&}sixty{\c&H00FFFFFF&} degrees.
+Dialogue: 1,0:01:01.97,0:01:02.90,CAP,,0,0,0,,{\pos(540,1420)\an8}over sixty {\c&H00FFE500&}degrees.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:03.07,0:01:03.40,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}This{\c&H00FFFFFF&} is where the one
+Dialogue: 1,0:01:03.40,0:01:03.54,CAP,,0,0,0,,{\pos(540,1420)\an8}This {\c&H00FFE500&}is{\c&H00FFFFFF&} where the one
+Dialogue: 1,0:01:03.54,0:01:03.70,CAP,,0,0,0,,{\pos(540,1420)\an8}This is {\c&H00FFE500&}where{\c&H00FFFFFF&} the one
+Dialogue: 1,0:01:03.70,0:01:03.82,CAP,,0,0,0,,{\pos(540,1420)\an8}This is where {\c&H00FFE500&}the{\c&H00FFFFFF&} one
+Dialogue: 1,0:01:03.82,0:01:04.43,CAP,,0,0,0,,{\pos(540,1420)\an8}This is where the {\c&H00FFE500&}one{\c&H00FFFFFF&}
+Dialogue: 1,0:01:04.19,0:01:05.06,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}kilowatt-hour{\c&H00FFFFFF&} of electricity is spent.
+Dialogue: 1,0:01:05.06,0:01:05.16,CAP,,0,0,0,,{\pos(540,1420)\an8}kilowatt-hour {\c&H00FFE500&}of{\c&H00FFFFFF&} electricity is spent.
+Dialogue: 1,0:01:05.16,0:01:05.94,CAP,,0,0,0,,{\pos(540,1420)\an8}kilowatt-hour of {\c&H00FFE500&}electricity{\c&H00FFFFFF&} is spent.
+Dialogue: 1,0:01:05.94,0:01:06.07,CAP,,0,0,0,,{\pos(540,1420)\an8}kilowatt-hour of electricity {\c&H00FFE500&}is{\c&H00FFFFFF&} spent.
+Dialogue: 1,0:01:06.07,0:01:06.79,CAP,,0,0,0,,{\pos(540,1420)\an8}kilowatt-hour of electricity is {\c&H00FFE500&}spent.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:10.28,0:01:11.25,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Indoors,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:11.22,0:01:11.32,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} hot gas meets water
+Dialogue: 1,0:01:11.32,0:01:11.64,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}hot{\c&H00FFFFFF&} gas meets water
+Dialogue: 1,0:01:11.64,0:01:12.04,CAP,,0,0,0,,{\pos(540,1420)\an8}the hot {\c&H00FFE500&}gas{\c&H00FFFFFF&} meets water
+Dialogue: 1,0:01:12.04,0:01:12.33,CAP,,0,0,0,,{\pos(540,1420)\an8}the hot gas {\c&H00FFE500&}meets{\c&H00FFFFFF&} water
+Dialogue: 1,0:01:12.33,0:01:13.08,CAP,,0,0,0,,{\pos(540,1420)\an8}the hot gas meets {\c&H00FFE500&}water{\c&H00FFFFFF&}
+Dialogue: 1,0:01:12.85,0:01:12.98,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}at{\c&H00FFFFFF&} thirty-five degrees.
+Dialogue: 1,0:01:12.98,0:01:13.72,CAP,,0,0,0,,{\pos(540,1420)\an8}at {\c&H00FFE500&}thirty-five{\c&H00FFFFFF&} degrees.
+Dialogue: 1,0:01:13.72,0:01:14.67,CAP,,0,0,0,,{\pos(540,1420)\an8}at thirty-five {\c&H00FFE500&}degrees.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:14.86,0:01:15.08,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}It{\c&H00FFFFFF&} condenses and hands over
+Dialogue: 1,0:01:15.08,0:01:15.78,CAP,,0,0,0,,{\pos(540,1420)\an8}It {\c&H00FFE500&}condenses{\c&H00FFFFFF&} and hands over
+Dialogue: 1,0:01:15.78,0:01:15.89,CAP,,0,0,0,,{\pos(540,1420)\an8}It condenses {\c&H00FFE500&}and{\c&H00FFFFFF&} hands over
+Dialogue: 1,0:01:15.89,0:01:16.31,CAP,,0,0,0,,{\pos(540,1420)\an8}It condenses and {\c&H00FFE500&}hands{\c&H00FFFFFF&} over
+Dialogue: 1,0:01:16.31,0:01:16.89,CAP,,0,0,0,,{\pos(540,1420)\an8}It condenses and hands {\c&H00FFE500&}over{\c&H00FFFFFF&}
+Dialogue: 1,0:01:16.65,0:01:16.81,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}its{\c&H00FFFFFF&} heat:
+Dialogue: 1,0:01:16.81,0:01:17.40,CAP,,0,0,0,,{\pos(540,1420)\an8}its {\c&H00FFE500&}heat:{\c&H00FFFFFF&}
+Dialogue: 1,0:01:17.65,0:01:17.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}three{\c&H00FFFFFF&} from outside,
+Dialogue: 1,0:01:17.95,0:01:18.15,CAP,,0,0,0,,{\pos(540,1420)\an8}three {\c&H00FFE500&}from{\c&H00FFFFFF&} outside,
+Dialogue: 1,0:01:18.15,0:01:19.11,CAP,,0,0,0,,{\pos(540,1420)\an8}three from {\c&H00FFE500&}outside,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:19.28,0:01:19.58,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}plus{\c&H00FFFFFF&} one from the compressor.
+Dialogue: 1,0:01:19.58,0:01:19.80,CAP,,0,0,0,,{\pos(540,1420)\an8}plus {\c&H00FFE500&}one{\c&H00FFFFFF&} from the compressor.
+Dialogue: 1,0:01:19.80,0:01:19.99,CAP,,0,0,0,,{\pos(540,1420)\an8}plus one {\c&H00FFE500&}from{\c&H00FFFFFF&} the compressor.
+Dialogue: 1,0:01:19.99,0:01:20.09,CAP,,0,0,0,,{\pos(540,1420)\an8}plus one from {\c&H00FFE500&}the{\c&H00FFFFFF&} compressor.
+Dialogue: 1,0:01:20.09,0:01:21.06,CAP,,0,0,0,,{\pos(540,1420)\an8}plus one from the {\c&H00FFE500&}compressor.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:21.24,0:01:21.50,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Four{\c&H00FFFFFF&} kilowatt-hours.
+Dialogue: 1,0:01:21.50,0:01:22.73,CAP,,0,0,0,,{\pos(540,1420)\an8}Four {\c&H00FFE500&}kilowatt-hours.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:26.22,0:01:26.48,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Then{\c&H00FFFFFF&} a narrow valve drops
+Dialogue: 1,0:01:26.48,0:01:26.53,CAP,,0,0,0,,{\pos(540,1420)\an8}Then {\c&H00FFE500&}a{\c&H00FFFFFF&} narrow valve drops
+Dialogue: 1,0:01:26.53,0:01:27.00,CAP,,0,0,0,,{\pos(540,1420)\an8}Then a {\c&H00FFE500&}narrow{\c&H00FFFFFF&} valve drops
+Dialogue: 1,0:01:27.00,0:01:27.32,CAP,,0,0,0,,{\pos(540,1420)\an8}Then a narrow {\c&H00FFE500&}valve{\c&H00FFFFFF&} drops
+Dialogue: 1,0:01:27.32,0:01:28.03,CAP,,0,0,0,,{\pos(540,1420)\an8}Then a narrow valve {\c&H00FFE500&}drops{\c&H00FFFFFF&}
+Dialogue: 1,0:01:27.79,0:01:27.91,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} pressure.
+Dialogue: 1,0:01:27.91,0:01:28.70,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}pressure.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:28.89,0:01:29.13,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} liquid flashes and cools
+Dialogue: 1,0:01:29.13,0:01:29.46,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}liquid{\c&H00FFFFFF&} flashes and cools
+Dialogue: 1,0:01:29.46,0:01:30.11,CAP,,0,0,0,,{\pos(540,1420)\an8}The liquid {\c&H00FFE500&}flashes{\c&H00FFFFFF&} and cools
+Dialogue: 1,0:01:30.11,0:01:30.24,CAP,,0,0,0,,{\pos(540,1420)\an8}The liquid flashes {\c&H00FFE500&}and{\c&H00FFFFFF&} cools
+Dialogue: 1,0:01:30.24,0:01:30.95,CAP,,0,0,0,,{\pos(540,1420)\an8}The liquid flashes and {\c&H00FFE500&}cools{\c&H00FFFFFF&}
+Dialogue: 1,0:01:30.71,0:01:30.83,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}to{\c&H00FFFFFF&} minus eight degrees,
+Dialogue: 1,0:01:30.83,0:01:31.35,CAP,,0,0,0,,{\pos(540,1420)\an8}to {\c&H00FFE500&}minus{\c&H00FFFFFF&} eight degrees,
+Dialogue: 1,0:01:31.35,0:01:31.52,CAP,,0,0,0,,{\pos(540,1420)\an8}to minus {\c&H00FFE500&}eight{\c&H00FFFFFF&} degrees,
+Dialogue: 1,0:01:31.52,0:01:32.46,CAP,,0,0,0,,{\pos(540,1420)\an8}to minus eight {\c&H00FFE500&}degrees,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:32.57,0:01:32.82,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}ready{\c&H00FFFFFF&} to collect heat again.
+Dialogue: 1,0:01:32.82,0:01:32.92,CAP,,0,0,0,,{\pos(540,1420)\an8}ready {\c&H00FFE500&}to{\c&H00FFFFFF&} collect heat again.
+Dialogue: 1,0:01:32.92,0:01:33.32,CAP,,0,0,0,,{\pos(540,1420)\an8}ready to {\c&H00FFE500&}collect{\c&H00FFFFFF&} heat again.
+Dialogue: 1,0:01:33.32,0:01:33.52,CAP,,0,0,0,,{\pos(540,1420)\an8}ready to collect {\c&H00FFE500&}heat{\c&H00FFFFFF&} again.
+Dialogue: 1,0:01:33.52,0:01:34.16,CAP,,0,0,0,,{\pos(540,1420)\an8}ready to collect heat {\c&H00FFE500&}again.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:37.45,0:01:37.69,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Is{\c&H00FFFFFF&} there a limit?
+Dialogue: 1,0:01:37.69,0:01:37.83,CAP,,0,0,0,,{\pos(540,1420)\an8}Is {\c&H00FFE500&}there{\c&H00FFFFFF&} a limit?
+Dialogue: 1,0:01:37.83,0:01:37.92,CAP,,0,0,0,,{\pos(540,1420)\an8}Is there {\c&H00FFE500&}a{\c&H00FFFFFF&} limit?
+Dialogue: 1,0:01:37.92,0:01:38.56,CAP,,0,0,0,,{\pos(540,1420)\an8}Is there a {\c&H00FFE500&}limit?{\c&H00FFFFFF&}
+Dialogue: 1,0:01:38.74,0:01:39.59,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Yes.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:39.77,0:01:40.02,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}At{\c&H00FFFFFF&} zero degrees outside,
+Dialogue: 1,0:01:40.02,0:01:40.42,CAP,,0,0,0,,{\pos(540,1420)\an8}At {\c&H00FFE500&}zero{\c&H00FFFFFF&} degrees outside,
+Dialogue: 1,0:01:40.42,0:01:40.89,CAP,,0,0,0,,{\pos(540,1420)\an8}At zero {\c&H00FFE500&}degrees{\c&H00FFFFFF&} outside,
+Dialogue: 1,0:01:40.89,0:01:41.83,CAP,,0,0,0,,{\pos(540,1420)\an8}At zero degrees {\c&H00FFE500&}outside,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:42.05,0:01:42.48,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}physics{\c&H00FFFFFF&} allows at most eight
+Dialogue: 1,0:01:42.48,0:01:42.93,CAP,,0,0,0,,{\pos(540,1420)\an8}physics {\c&H00FFE500&}allows{\c&H00FFFFFF&} at most eight
+Dialogue: 1,0:01:42.93,0:01:43.03,CAP,,0,0,0,,{\pos(540,1420)\an8}physics allows {\c&H00FFE500&}at{\c&H00FFFFFF&} most eight
+Dialogue: 1,0:01:43.03,0:01:43.43,CAP,,0,0,0,,{\pos(540,1420)\an8}physics allows at {\c&H00FFE500&}most{\c&H00FFFFFF&} eight
+Dialogue: 1,0:01:43.43,0:01:43.83,CAP,,0,0,0,,{\pos(540,1420)\an8}physics allows at most {\c&H00FFE500&}eight{\c&H00FFFFFF&}
+Dialogue: 1,0:01:43.59,0:01:44.00,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}point{\c&H00FFFFFF&} eight.
+Dialogue: 1,0:01:44.00,0:01:44.52,CAP,,0,0,0,,{\pos(540,1420)\an8}point {\c&H00FFE500&}eight.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:44.70,0:01:44.96,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Our{\c&H00FFFFFF&} model reaches four,
+Dialogue: 1,0:01:44.96,0:01:45.33,CAP,,0,0,0,,{\pos(540,1420)\an8}Our {\c&H00FFE500&}model{\c&H00FFFFFF&} reaches four,
+Dialogue: 1,0:01:45.33,0:01:45.70,CAP,,0,0,0,,{\pos(540,1420)\an8}Our model {\c&H00FFE500&}reaches{\c&H00FFFFFF&} four,
+Dialogue: 1,0:01:45.70,0:01:46.34,CAP,,0,0,0,,{\pos(540,1420)\an8}Our model reaches {\c&H00FFE500&}four,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:46.50,0:01:46.78,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}about{\c&H00FFFFFF&} half.
+Dialogue: 1,0:01:46.78,0:01:47.50,CAP,,0,0,0,,{\pos(540,1420)\an8}about {\c&H00FFE500&}half.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:47.68,0:01:47.93,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}When{\c&H00FFFFFF&} it gets colder outside,
+Dialogue: 1,0:01:47.93,0:01:48.03,CAP,,0,0,0,,{\pos(540,1420)\an8}When {\c&H00FFE500&}it{\c&H00FFFFFF&} gets colder outside,
+Dialogue: 1,0:01:48.03,0:01:48.27,CAP,,0,0,0,,{\pos(540,1420)\an8}When it {\c&H00FFE500&}gets{\c&H00FFFFFF&} colder outside,
+Dialogue: 1,0:01:48.27,0:01:48.70,CAP,,0,0,0,,{\pos(540,1420)\an8}When it gets {\c&H00FFE500&}colder{\c&H00FFFFFF&} outside,
+Dialogue: 1,0:01:48.70,0:01:49.56,CAP,,0,0,0,,{\pos(540,1420)\an8}When it gets colder {\c&H00FFE500&}outside,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:49.64,0:01:49.75,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} lift is bigger,
+Dialogue: 1,0:01:49.75,0:01:50.11,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}lift{\c&H00FFFFFF&} is bigger,
+Dialogue: 1,0:01:50.11,0:01:50.25,CAP,,0,0,0,,{\pos(540,1420)\an8}the lift {\c&H00FFE500&}is{\c&H00FFFFFF&} bigger,
+Dialogue: 1,0:01:50.25,0:01:50.99,CAP,,0,0,0,,{\pos(540,1420)\an8}the lift is {\c&H00FFE500&}bigger,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:51.09,0:01:51.17,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} the number falls.
+Dialogue: 1,0:01:51.17,0:01:51.25,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}the{\c&H00FFFFFF&} number falls.
+Dialogue: 1,0:01:51.25,0:01:51.59,CAP,,0,0,0,,{\pos(540,1420)\an8}and the {\c&H00FFE500&}number{\c&H00FFFFFF&} falls.
+Dialogue: 1,0:01:51.59,0:01:52.39,CAP,,0,0,0,,{\pos(540,1420)\an8}and the number {\c&H00FFE500&}falls.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:55.67,0:01:55.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}So{\c&H00FFFFFF&} a heat pump does
+Dialogue: 1,0:01:55.99,0:01:56.05,CAP,,0,0,0,,{\pos(540,1420)\an8}So {\c&H00FFE500&}a{\c&H00FFFFFF&} heat pump does
+Dialogue: 1,0:01:56.05,0:01:56.39,CAP,,0,0,0,,{\pos(540,1420)\an8}So a {\c&H00FFE500&}heat{\c&H00FFFFFF&} pump does
+Dialogue: 1,0:01:56.39,0:01:56.70,CAP,,0,0,0,,{\pos(540,1420)\an8}So a heat {\c&H00FFE500&}pump{\c&H00FFFFFF&} does
+Dialogue: 1,0:01:56.70,0:01:57.12,CAP,,0,0,0,,{\pos(540,1420)\an8}So a heat pump {\c&H00FFE500&}does{\c&H00FFFFFF&}
+Dialogue: 1,0:01:56.89,0:01:57.18,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}not{\c&H00FFFFFF&} make heat.
+Dialogue: 1,0:01:57.18,0:01:57.40,CAP,,0,0,0,,{\pos(540,1420)\an8}not {\c&H00FFE500&}make{\c&H00FFFFFF&} heat.
+Dialogue: 1,0:01:57.40,0:01:58.04,CAP,,0,0,0,,{\pos(540,1420)\an8}not make {\c&H00FFE500&}heat.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:58.22,0:01:58.44,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}It{\c&H00FFFFFF&} moves it,
+Dialogue: 1,0:01:58.44,0:01:58.84,CAP,,0,0,0,,{\pos(540,1420)\an8}It {\c&H00FFE500&}moves{\c&H00FFFFFF&} it,
+Dialogue: 1,0:01:58.84,0:01:59.22,CAP,,0,0,0,,{\pos(540,1420)\an8}It moves {\c&H00FFE500&}it,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:59.38,0:02:00.06,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}uphill.{\c&H00FFFFFF&}
+Dialogue: 1,0:02:03.35,0:02:03.57,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}If{\c&H00FFFFFF&} you learned something new,
+Dialogue: 1,0:02:03.57,0:02:03.69,CAP,,0,0,0,,{\pos(540,1420)\an8}If {\c&H00FFE500&}you{\c&H00FFFFFF&} learned something new,
+Dialogue: 1,0:02:03.69,0:02:03.92,CAP,,0,0,0,,{\pos(540,1420)\an8}If you {\c&H00FFE500&}learned{\c&H00FFFFFF&} something new,
+Dialogue: 1,0:02:03.92,0:02:04.33,CAP,,0,0,0,,{\pos(540,1420)\an8}If you learned {\c&H00FFE500&}something{\c&H00FFFFFF&} new,
+Dialogue: 1,0:02:04.33,0:02:04.88,CAP,,0,0,0,,{\pos(540,1420)\an8}If you learned something {\c&H00FFE500&}new,{\c&H00FFFFFF&}
+Dialogue: 1,0:02:04.76,0:02:04.80,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}a{\c&H00FFFFFF&} like and a subscribe
+Dialogue: 1,0:02:04.80,0:02:05.16,CAP,,0,0,0,,{\pos(540,1420)\an8}a {\c&H00FFE500&}like{\c&H00FFFFFF&} and a subscribe
+Dialogue: 1,0:02:05.16,0:02:05.27,CAP,,0,0,0,,{\pos(540,1420)\an8}a like {\c&H00FFE500&}and{\c&H00FFFFFF&} a subscribe
+Dialogue: 1,0:02:05.27,0:02:05.35,CAP,,0,0,0,,{\pos(540,1420)\an8}a like and {\c&H00FFE500&}a{\c&H00FFFFFF&} subscribe
+Dialogue: 1,0:02:05.35,0:02:06.23,CAP,,0,0,0,,{\pos(540,1420)\an8}a like and a {\c&H00FFE500&}subscribe{\c&H00FFFFFF&}
+Dialogue: 1,0:02:06.00,0:02:06.32,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}really{\c&H00FFFFFF&} help our small channel.
+Dialogue: 1,0:02:06.32,0:02:06.57,CAP,,0,0,0,,{\pos(540,1420)\an8}really {\c&H00FFE500&}help{\c&H00FFFFFF&} our small channel.
+Dialogue: 1,0:02:06.57,0:02:06.70,CAP,,0,0,0,,{\pos(540,1420)\an8}really help {\c&H00FFE500&}our{\c&H00FFFFFF&} small channel.
+Dialogue: 1,0:02:06.70,0:02:07.05,CAP,,0,0,0,,{\pos(540,1420)\an8}really help our {\c&H00FFE500&}small{\c&H00FFFFFF&} channel.
+Dialogue: 1,0:02:07.05,0:02:07.82,CAP,,0,0,0,,{\pos(540,1420)\an8}really help our small {\c&H00FFE500&}channel.{\c&H00FFFFFF&}
+Dialogue: 1,0:02:08.00,0:02:08.36,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Thank{\c&H00FFFFFF&} you for watching!
+Dialogue: 1,0:02:08.36,0:02:08.47,CAP,,0,0,0,,{\pos(540,1420)\an8}Thank {\c&H00FFE500&}you{\c&H00FFFFFF&} for watching!
+Dialogue: 1,0:02:08.47,0:02:08.64,CAP,,0,0,0,,{\pos(540,1420)\an8}Thank you {\c&H00FFE500&}for{\c&H00FFFFFF&} watching!
+Dialogue: 1,0:02:08.64,0:02:09.37,CAP,,0,0,0,,{\pos(540,1420)\an8}Thank you for {\c&H00FFE500&}watching!{\c&H00FFFFFF&}

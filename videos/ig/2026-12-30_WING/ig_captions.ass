@@ -1,0 +1,287 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: T1,Inter,84,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,1,0,1,0,0,8,60,60,250,1
+Style: T2,Inter,50,&H00D8D8D8&,&H00FFFFFF&,&H00000000&,&H00000000&,0,0,0,0,100,100,0,0,1,0,0,8,60,60,0,1
+Style: T3,Inter,40,&H00A0F500&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,2,0,1,0,0,8,60,60,0,1
+Style: CAP,Inter,64,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H00000000&,-1,0,0,0,100,100,0,0,1,0,0,8,70,70,0,1
+Style: FT,Inter,30,&H00909090&,&H00FFFFFF&,&H00000000&,&H00000000&,0,0,0,0,100,100,1,0,1,0,0,2,60,60,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:02:16.00,T1,,0,0,0,,WHAT DOES A WING REALLY DO?
+Dialogue: 0,0:00:00.00,0:02:16.00,T2,,0,0,0,,{\pos(540,470)\an8}Bernoulli vs Newton: one force
+Dialogue: 0,0:00:00.00,0:02:16.00,T3,,0,0,0,,{\pos(540,560)\an8}REAL NUMBERS · 3D · 1079 N/m
+Dialogue: 0,0:00:00.00,0:02:16.00,FT,,0,0,0,,@campusatlaseurope · AI narration · full calculation in the caption
+Dialogue: 1,0:00:00.60,0:00:00.92,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}This{\c&H00FFFFFF&} small plane weighs one
+Dialogue: 1,0:00:00.92,0:00:01.22,CAP,,0,0,0,,{\pos(540,1420)\an8}This {\c&H00FFE500&}small{\c&H00FFFFFF&} plane weighs one
+Dialogue: 1,0:00:01.22,0:00:01.58,CAP,,0,0,0,,{\pos(540,1420)\an8}This small {\c&H00FFE500&}plane{\c&H00FFFFFF&} weighs one
+Dialogue: 1,0:00:01.58,0:00:01.86,CAP,,0,0,0,,{\pos(540,1420)\an8}This small plane {\c&H00FFE500&}weighs{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:01.86,0:00:02.36,CAP,,0,0,0,,{\pos(540,1420)\an8}This small plane weighs {\c&H00FFE500&}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.12,0:00:02.44,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}point{\c&H00FFFFFF&} one tonnes.
+Dialogue: 1,0:00:02.44,0:00:02.63,CAP,,0,0,0,,{\pos(540,1420)\an8}point {\c&H00FFE500&}one{\c&H00FFFFFF&} tonnes.
+Dialogue: 1,0:00:02.63,0:00:03.44,CAP,,0,0,0,,{\pos(540,1420)\an8}point one {\c&H00FFE500&}tonnes.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.61,0:00:03.85,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} air holds it up
+Dialogue: 1,0:00:03.85,0:00:04.07,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}air{\c&H00FFFFFF&} holds it up
+Dialogue: 1,0:00:04.07,0:00:04.37,CAP,,0,0,0,,{\pos(540,1420)\an8}The air {\c&H00FFE500&}holds{\c&H00FFFFFF&} it up
+Dialogue: 1,0:00:04.37,0:00:04.49,CAP,,0,0,0,,{\pos(540,1420)\an8}The air holds {\c&H00FFE500&}it{\c&H00FFFFFF&} up
+Dialogue: 1,0:00:04.49,0:00:04.92,CAP,,0,0,0,,{\pos(540,1420)\an8}The air holds it {\c&H00FFE500&}up{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.69,0:00:04.86,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}with{\c&H00FFFFFF&} a pressure difference of
+Dialogue: 1,0:00:04.86,0:00:04.93,CAP,,0,0,0,,{\pos(540,1420)\an8}with {\c&H00FFE500&}a{\c&H00FFFFFF&} pressure difference of
+Dialogue: 1,0:00:04.93,0:00:05.39,CAP,,0,0,0,,{\pos(540,1420)\an8}with a {\c&H00FFE500&}pressure{\c&H00FFFFFF&} difference of
+Dialogue: 1,0:00:05.39,0:00:05.84,CAP,,0,0,0,,{\pos(540,1420)\an8}with a pressure {\c&H00FFE500&}difference{\c&H00FFFFFF&} of
+Dialogue: 1,0:00:05.84,0:00:06.22,CAP,,0,0,0,,{\pos(540,1420)\an8}with a pressure difference {\c&H00FFE500&}of{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.98,0:00:06.27,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}less{\c&H00FFFFFF&} than one percent.
+Dialogue: 1,0:00:06.27,0:00:06.46,CAP,,0,0,0,,{\pos(540,1420)\an8}less {\c&H00FFE500&}than{\c&H00FFFFFF&} one percent.
+Dialogue: 1,0:00:06.46,0:00:06.63,CAP,,0,0,0,,{\pos(540,1420)\an8}less than {\c&H00FFE500&}one{\c&H00FFFFFF&} percent.
+Dialogue: 1,0:00:06.63,0:00:07.44,CAP,,0,0,0,,{\pos(540,1420)\an8}less than one {\c&H00FFE500&}percent.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.61,0:00:07.91,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}So{\c&H00FFFFFF&} what does a wing
+Dialogue: 1,0:00:07.91,0:00:08.05,CAP,,0,0,0,,{\pos(540,1420)\an8}So {\c&H00FFE500&}what{\c&H00FFFFFF&} does a wing
+Dialogue: 1,0:00:08.05,0:00:08.19,CAP,,0,0,0,,{\pos(540,1420)\an8}So what {\c&H00FFE500&}does{\c&H00FFFFFF&} a wing
+Dialogue: 1,0:00:08.19,0:00:08.28,CAP,,0,0,0,,{\pos(540,1420)\an8}So what does {\c&H00FFE500&}a{\c&H00FFFFFF&} wing
+Dialogue: 1,0:00:08.28,0:00:08.79,CAP,,0,0,0,,{\pos(540,1420)\an8}So what does a {\c&H00FFE500&}wing{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.55,0:00:08.86,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}really{\c&H00FFFFFF&} do?
+Dialogue: 1,0:00:08.86,0:00:09.45,CAP,,0,0,0,,{\pos(540,1420)\an8}really {\c&H00FFE500&}do?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.72,0:00:11.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} wing has sixteen square
+Dialogue: 1,0:00:11.95,0:00:12.22,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}wing{\c&H00FFFFFF&} has sixteen square
+Dialogue: 1,0:00:12.22,0:00:12.47,CAP,,0,0,0,,{\pos(540,1420)\an8}The wing {\c&H00FFE500&}has{\c&H00FFFFFF&} sixteen square
+Dialogue: 1,0:00:12.47,0:00:13.09,CAP,,0,0,0,,{\pos(540,1420)\an8}The wing has {\c&H00FFE500&}sixteen{\c&H00FFFFFF&} square
+Dialogue: 1,0:00:13.09,0:00:13.72,CAP,,0,0,0,,{\pos(540,1420)\an8}The wing has sixteen {\c&H00FFE500&}square{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.49,0:00:14.26,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}metres.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.43,0:00:15.12,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Each square{\c&H00FFFFFF&} metre carries about sixty-nine
+Dialogue: 1,0:00:15.12,0:00:15.45,CAP,,0,0,0,,{\pos(540,1420)\an8}Each square {\c&H00FFE500&}metre{\c&H00FFFFFF&} carries about sixty-nine
+Dialogue: 1,0:00:15.45,0:00:15.89,CAP,,0,0,0,,{\pos(540,1420)\an8}Each square metre {\c&H00FFE500&}carries{\c&H00FFFFFF&} about sixty-nine
+Dialogue: 1,0:00:15.89,0:00:16.18,CAP,,0,0,0,,{\pos(540,1420)\an8}Each square metre carries {\c&H00FFE500&}about{\c&H00FFFFFF&} sixty-nine
+Dialogue: 1,0:00:16.18,0:00:17.18,CAP,,0,0,0,,{\pos(540,1420)\an8}Each square metre carries about {\c&H00FFE500&}sixty-nine{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.94,0:00:18.03,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}kilograms.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:18.19,0:00:18.45,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}That{\c&H00FFFFFF&} takes six hundred seventy-four
+Dialogue: 1,0:00:18.45,0:00:18.75,CAP,,0,0,0,,{\pos(540,1420)\an8}That {\c&H00FFE500&}takes{\c&H00FFFFFF&} six hundred seventy-four
+Dialogue: 1,0:00:18.75,0:00:19.08,CAP,,0,0,0,,{\pos(540,1420)\an8}That takes {\c&H00FFE500&}six{\c&H00FFFFFF&} hundred seventy-four
+Dialogue: 1,0:00:19.08,0:00:19.43,CAP,,0,0,0,,{\pos(540,1420)\an8}That takes six {\c&H00FFE500&}hundred{\c&H00FFFFFF&} seventy-four
+Dialogue: 1,0:00:19.43,0:00:20.43,CAP,,0,0,0,,{\pos(540,1420)\an8}That takes six hundred {\c&H00FFE500&}seventy-four{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.19,0:00:21.27,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}pascals.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.44,0:00:21.96,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Normal{\c&H00FFFFFF&} air pressure is one
+Dialogue: 1,0:00:21.96,0:00:22.10,CAP,,0,0,0,,{\pos(540,1420)\an8}Normal {\c&H00FFE500&}air{\c&H00FFFFFF&} pressure is one
+Dialogue: 1,0:00:22.10,0:00:22.55,CAP,,0,0,0,,{\pos(540,1420)\an8}Normal air {\c&H00FFE500&}pressure{\c&H00FFFFFF&} is one
+Dialogue: 1,0:00:22.55,0:00:22.73,CAP,,0,0,0,,{\pos(540,1420)\an8}Normal air pressure {\c&H00FFE500&}is{\c&H00FFFFFF&} one
+Dialogue: 1,0:00:22.73,0:00:23.17,CAP,,0,0,0,,{\pos(540,1420)\an8}Normal air pressure is {\c&H00FFE500&}one{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.93,0:00:23.38,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}hundred{\c&H00FFFFFF&} and fifty times bigger.
+Dialogue: 1,0:00:23.38,0:00:23.48,CAP,,0,0,0,,{\pos(540,1420)\an8}hundred {\c&H00FFE500&}and{\c&H00FFFFFF&} fifty times bigger.
+Dialogue: 1,0:00:23.48,0:00:23.91,CAP,,0,0,0,,{\pos(540,1420)\an8}hundred and {\c&H00FFE500&}fifty{\c&H00FFFFFF&} times bigger.
+Dialogue: 1,0:00:23.91,0:00:24.34,CAP,,0,0,0,,{\pos(540,1420)\an8}hundred and fifty {\c&H00FFE500&}times{\c&H00FFFFFF&} bigger.
+Dialogue: 1,0:00:24.34,0:00:25.04,CAP,,0,0,0,,{\pos(540,1420)\an8}hundred and fifty times {\c&H00FFE500&}bigger.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.50,0:00:27.75,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Cut{\c&H00FFFFFF&} the wing open,
+Dialogue: 1,0:00:27.75,0:00:27.88,CAP,,0,0,0,,{\pos(540,1420)\an8}Cut {\c&H00FFE500&}the{\c&H00FFFFFF&} wing open,
+Dialogue: 1,0:00:27.88,0:00:28.14,CAP,,0,0,0,,{\pos(540,1420)\an8}Cut the {\c&H00FFE500&}wing{\c&H00FFFFFF&} open,
+Dialogue: 1,0:00:28.14,0:00:28.75,CAP,,0,0,0,,{\pos(540,1420)\an8}Cut the wing {\c&H00FFE500&}open,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.87,0:00:28.97,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} send air past it
+Dialogue: 1,0:00:28.97,0:00:29.29,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}send{\c&H00FFFFFF&} air past it
+Dialogue: 1,0:00:29.29,0:00:29.44,CAP,,0,0,0,,{\pos(540,1420)\an8}and send {\c&H00FFE500&}air{\c&H00FFFFFF&} past it
+Dialogue: 1,0:00:29.44,0:00:29.80,CAP,,0,0,0,,{\pos(540,1420)\an8}and send air {\c&H00FFE500&}past{\c&H00FFFFFF&} it
+Dialogue: 1,0:00:29.80,0:00:30.14,CAP,,0,0,0,,{\pos(540,1420)\an8}and send air past {\c&H00FFE500&}it{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.90,0:00:30.00,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}at{\c&H00FFFFFF&} sixty metres per second.
+Dialogue: 1,0:00:30.00,0:00:30.54,CAP,,0,0,0,,{\pos(540,1420)\an8}at {\c&H00FFE500&}sixty{\c&H00FFFFFF&} metres per second.
+Dialogue: 1,0:00:30.54,0:00:30.97,CAP,,0,0,0,,{\pos(540,1420)\an8}at sixty {\c&H00FFE500&}metres{\c&H00FFFFFF&} per second.
+Dialogue: 1,0:00:30.97,0:00:31.15,CAP,,0,0,0,,{\pos(540,1420)\an8}at sixty metres {\c&H00FFE500&}per{\c&H00FFFFFF&} second.
+Dialogue: 1,0:00:31.15,0:00:31.92,CAP,,0,0,0,,{\pos(540,1420)\an8}at sixty metres per {\c&H00FFE500&}second.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.09,0:00:32.51,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Above{\c&H00FFFFFF&} the wing,
+Dialogue: 1,0:00:32.51,0:00:32.61,CAP,,0,0,0,,{\pos(540,1420)\an8}Above {\c&H00FFE500&}the{\c&H00FFFFFF&} wing,
+Dialogue: 1,0:00:32.61,0:00:33.21,CAP,,0,0,0,,{\pos(540,1420)\an8}Above the {\c&H00FFE500&}wing,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.19,0:00:33.29,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} air speeds up,
+Dialogue: 1,0:00:33.29,0:00:33.49,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}air{\c&H00FFFFFF&} speeds up,
+Dialogue: 1,0:00:33.49,0:00:33.89,CAP,,0,0,0,,{\pos(540,1420)\an8}the air {\c&H00FFE500&}speeds{\c&H00FFFFFF&} up,
+Dialogue: 1,0:00:33.89,0:00:34.37,CAP,,0,0,0,,{\pos(540,1420)\an8}the air speeds {\c&H00FFE500&}up,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.38,0:00:34.49,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}to{\c&H00FFFFFF&} almost seventy-seven.
+Dialogue: 1,0:00:34.49,0:00:35.00,CAP,,0,0,0,,{\pos(540,1420)\an8}to {\c&H00FFE500&}almost{\c&H00FFFFFF&} seventy-seven.
+Dialogue: 1,0:00:35.00,0:00:36.11,CAP,,0,0,0,,{\pos(540,1420)\an8}to almost {\c&H00FFE500&}seventy-seven.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.28,0:00:36.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Below,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.85,0:00:36.95,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} change is much smaller.
+Dialogue: 1,0:00:36.95,0:00:37.37,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}change{\c&H00FFFFFF&} is much smaller.
+Dialogue: 1,0:00:37.37,0:00:37.48,CAP,,0,0,0,,{\pos(540,1420)\an8}the change {\c&H00FFE500&}is{\c&H00FFFFFF&} much smaller.
+Dialogue: 1,0:00:37.48,0:00:37.81,CAP,,0,0,0,,{\pos(540,1420)\an8}the change is {\c&H00FFE500&}much{\c&H00FFFFFF&} smaller.
+Dialogue: 1,0:00:37.81,0:00:38.67,CAP,,0,0,0,,{\pos(540,1420)\an8}the change is much {\c&H00FFE500&}smaller.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:41.95,0:00:42.37,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Along{\c&H00FFFFFF&} a streamline,
+Dialogue: 1,0:00:42.37,0:00:42.44,CAP,,0,0,0,,{\pos(540,1420)\an8}Along {\c&H00FFE500&}a{\c&H00FFFFFF&} streamline,
+Dialogue: 1,0:00:42.44,0:00:43.44,CAP,,0,0,0,,{\pos(540,1420)\an8}Along a {\c&H00FFE500&}streamline,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:43.60,0:00:44.12,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}faster{\c&H00FFFFFF&} air means lower pressure.
+Dialogue: 1,0:00:44.12,0:00:44.31,CAP,,0,0,0,,{\pos(540,1420)\an8}faster {\c&H00FFE500&}air{\c&H00FFFFFF&} means lower pressure.
+Dialogue: 1,0:00:44.31,0:00:44.62,CAP,,0,0,0,,{\pos(540,1420)\an8}faster air {\c&H00FFE500&}means{\c&H00FFFFFF&} lower pressure.
+Dialogue: 1,0:00:44.62,0:00:45.00,CAP,,0,0,0,,{\pos(540,1420)\an8}faster air means {\c&H00FFE500&}lower{\c&H00FFFFFF&} pressure.
+Dialogue: 1,0:00:45.00,0:00:45.78,CAP,,0,0,0,,{\pos(540,1420)\an8}faster air means lower {\c&H00FFE500&}pressure.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.95,0:00:46.24,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}On{\c&H00FFFFFF&} average,
+Dialogue: 1,0:00:46.24,0:00:47.02,CAP,,0,0,0,,{\pos(540,1420)\an8}On {\c&H00FFE500&}average,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:46.89,0:00:47.00,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} top loses about seven
+Dialogue: 1,0:00:47.00,0:00:47.30,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}top{\c&H00FFFFFF&} loses about seven
+Dialogue: 1,0:00:47.30,0:00:47.66,CAP,,0,0,0,,{\pos(540,1420)\an8}the top {\c&H00FFE500&}loses{\c&H00FFFFFF&} about seven
+Dialogue: 1,0:00:47.66,0:00:47.95,CAP,,0,0,0,,{\pos(540,1420)\an8}the top loses {\c&H00FFE500&}about{\c&H00FFFFFF&} seven
+Dialogue: 1,0:00:47.95,0:00:48.62,CAP,,0,0,0,,{\pos(540,1420)\an8}the top loses about {\c&H00FFE500&}seven{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.38,0:00:48.77,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}hundred{\c&H00FFFFFF&} pascals.
+Dialogue: 1,0:00:48.77,0:00:49.85,CAP,,0,0,0,,{\pos(540,1420)\an8}hundred {\c&H00FFE500&}pascals.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.02,0:00:50.23,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} bottom loses only thirty.
+Dialogue: 1,0:00:50.23,0:00:50.67,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}bottom{\c&H00FFFFFF&} loses only thirty.
+Dialogue: 1,0:00:50.67,0:00:51.08,CAP,,0,0,0,,{\pos(540,1420)\an8}The bottom {\c&H00FFE500&}loses{\c&H00FFFFFF&} only thirty.
+Dialogue: 1,0:00:51.08,0:00:51.37,CAP,,0,0,0,,{\pos(540,1420)\an8}The bottom loses {\c&H00FFE500&}only{\c&H00FFFFFF&} thirty.
+Dialogue: 1,0:00:51.37,0:00:52.08,CAP,,0,0,0,,{\pos(540,1420)\an8}The bottom loses only {\c&H00FFE500&}thirty.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.25,0:00:52.51,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}That{\c&H00FFFFFF&} difference lifts the wing.
+Dialogue: 1,0:00:52.51,0:00:52.92,CAP,,0,0,0,,{\pos(540,1420)\an8}That {\c&H00FFE500&}difference{\c&H00FFFFFF&} lifts the wing.
+Dialogue: 1,0:00:52.92,0:00:53.25,CAP,,0,0,0,,{\pos(540,1420)\an8}That difference {\c&H00FFE500&}lifts{\c&H00FFFFFF&} the wing.
+Dialogue: 1,0:00:53.25,0:00:53.37,CAP,,0,0,0,,{\pos(540,1420)\an8}That difference lifts {\c&H00FFE500&}the{\c&H00FFFFFF&} wing.
+Dialogue: 1,0:00:53.37,0:00:53.95,CAP,,0,0,0,,{\pos(540,1420)\an8}That difference lifts the {\c&H00FFE500&}wing.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:57.22,0:00:57.58,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Maybe{\c&H00FFFFFF&} you learned that both
+Dialogue: 1,0:00:57.58,0:00:57.69,CAP,,0,0,0,,{\pos(540,1420)\an8}Maybe {\c&H00FFE500&}you{\c&H00FFFFFF&} learned that both
+Dialogue: 1,0:00:57.69,0:00:57.95,CAP,,0,0,0,,{\pos(540,1420)\an8}Maybe you {\c&H00FFE500&}learned{\c&H00FFFFFF&} that both
+Dialogue: 1,0:00:57.95,0:00:58.09,CAP,,0,0,0,,{\pos(540,1420)\an8}Maybe you learned {\c&H00FFE500&}that{\c&H00FFFFFF&} both
+Dialogue: 1,0:00:58.09,0:00:58.62,CAP,,0,0,0,,{\pos(540,1420)\an8}Maybe you learned that {\c&H00FFE500&}both{\c&H00FFFFFF&}
+Dialogue: 1,0:00:58.38,0:00:58.85,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}streams{\c&H00FFFFFF&} must meet again at
+Dialogue: 1,0:00:58.85,0:00:59.13,CAP,,0,0,0,,{\pos(540,1420)\an8}streams {\c&H00FFE500&}must{\c&H00FFFFFF&} meet again at
+Dialogue: 1,0:00:59.13,0:00:59.39,CAP,,0,0,0,,{\pos(540,1420)\an8}streams must {\c&H00FFE500&}meet{\c&H00FFFFFF&} again at
+Dialogue: 1,0:00:59.39,0:00:59.67,CAP,,0,0,0,,{\pos(540,1420)\an8}streams must meet {\c&H00FFE500&}again{\c&H00FFFFFF&} at
+Dialogue: 1,0:00:59.67,0:01:00.01,CAP,,0,0,0,,{\pos(540,1420)\an8}streams must meet again {\c&H00FFE500&}at{\c&H00FFFFFF&}
+Dialogue: 1,0:00:59.77,0:00:59.87,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} back.
+Dialogue: 1,0:00:59.87,0:01:00.58,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}back.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:00.76,0:01:00.97,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}They{\c&H00FFFFFF&} do not.
+Dialogue: 1,0:01:00.97,0:01:01.17,CAP,,0,0,0,,{\pos(540,1420)\an8}They {\c&H00FFE500&}do{\c&H00FFFFFF&} not.
+Dialogue: 1,0:01:01.17,0:01:01.83,CAP,,0,0,0,,{\pos(540,1420)\an8}They do {\c&H00FFE500&}not.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:01.99,0:01:02.22,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} air on top arrives
+Dialogue: 1,0:01:02.22,0:01:02.47,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}air{\c&H00FFFFFF&} on top arrives
+Dialogue: 1,0:01:02.47,0:01:02.60,CAP,,0,0,0,,{\pos(540,1420)\an8}The air {\c&H00FFE500&}on{\c&H00FFFFFF&} top arrives
+Dialogue: 1,0:01:02.60,0:01:02.93,CAP,,0,0,0,,{\pos(540,1420)\an8}The air on {\c&H00FFE500&}top{\c&H00FFFFFF&} arrives
+Dialogue: 1,0:01:02.93,0:01:03.62,CAP,,0,0,0,,{\pos(540,1420)\an8}The air on top {\c&H00FFE500&}arrives{\c&H00FFFFFF&}
+Dialogue: 1,0:01:03.39,0:01:04.23,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}first,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:04.16,0:01:04.47,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}about{\c&H00FFFFFF&} three milliseconds earlier.
+Dialogue: 1,0:01:04.47,0:01:04.82,CAP,,0,0,0,,{\pos(540,1420)\an8}about {\c&H00FFE500&}three{\c&H00FFFFFF&} milliseconds earlier.
+Dialogue: 1,0:01:04.82,0:01:05.59,CAP,,0,0,0,,{\pos(540,1420)\an8}about three {\c&H00FFE500&}milliseconds{\c&H00FFFFFF&} earlier.
+Dialogue: 1,0:01:05.59,0:01:06.38,CAP,,0,0,0,,{\pos(540,1420)\an8}about three milliseconds {\c&H00FFE500&}earlier.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:09.67,0:01:09.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Now{\c&H00FFFFFF&} watch the air itself.
+Dialogue: 1,0:01:09.99,0:01:10.28,CAP,,0,0,0,,{\pos(540,1420)\an8}Now {\c&H00FFE500&}watch{\c&H00FFFFFF&} the air itself.
+Dialogue: 1,0:01:10.28,0:01:10.38,CAP,,0,0,0,,{\pos(540,1420)\an8}Now watch {\c&H00FFE500&}the{\c&H00FFFFFF&} air itself.
+Dialogue: 1,0:01:10.38,0:01:10.56,CAP,,0,0,0,,{\pos(540,1420)\an8}Now watch the {\c&H00FFE500&}air{\c&H00FFFFFF&} itself.
+Dialogue: 1,0:01:10.56,0:01:11.33,CAP,,0,0,0,,{\pos(540,1420)\an8}Now watch the air {\c&H00FFE500&}itself.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:11.50,0:01:11.92,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Ahead{\c&H00FFFFFF&} of the wing,
+Dialogue: 1,0:01:11.92,0:01:12.01,CAP,,0,0,0,,{\pos(540,1420)\an8}Ahead {\c&H00FFE500&}of{\c&H00FFFFFF&} the wing,
+Dialogue: 1,0:01:12.01,0:01:12.11,CAP,,0,0,0,,{\pos(540,1420)\an8}Ahead of {\c&H00FFE500&}the{\c&H00FFFFFF&} wing,
+Dialogue: 1,0:01:12.11,0:01:12.76,CAP,,0,0,0,,{\pos(540,1420)\an8}Ahead of the {\c&H00FFE500&}wing,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:12.61,0:01:12.75,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}it{\c&H00FFFFFF&} rises a little.
+Dialogue: 1,0:01:12.75,0:01:13.24,CAP,,0,0,0,,{\pos(540,1420)\an8}it {\c&H00FFE500&}rises{\c&H00FFFFFF&} a little.
+Dialogue: 1,0:01:13.24,0:01:13.31,CAP,,0,0,0,,{\pos(540,1420)\an8}it rises {\c&H00FFE500&}a{\c&H00FFFFFF&} little.
+Dialogue: 1,0:01:13.31,0:01:13.98,CAP,,0,0,0,,{\pos(540,1420)\an8}it rises a {\c&H00FFE500&}little.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:14.15,0:01:14.67,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Behind{\c&H00FFFFFF&} the wing,
+Dialogue: 1,0:01:14.67,0:01:14.77,CAP,,0,0,0,,{\pos(540,1420)\an8}Behind {\c&H00FFE500&}the{\c&H00FFFFFF&} wing,
+Dialogue: 1,0:01:14.77,0:01:15.36,CAP,,0,0,0,,{\pos(540,1420)\an8}Behind the {\c&H00FFE500&}wing,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:15.40,0:01:15.48,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}it{\c&H00FFFFFF&} moves down.
+Dialogue: 1,0:01:15.48,0:01:15.81,CAP,,0,0,0,,{\pos(540,1420)\an8}it {\c&H00FFE500&}moves{\c&H00FFFFFF&} down.
+Dialogue: 1,0:01:15.81,0:01:16.45,CAP,,0,0,0,,{\pos(540,1420)\an8}it moves {\c&H00FFE500&}down.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:16.62,0:01:16.83,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}The{\c&H00FFFFFF&} wing pushes air down,
+Dialogue: 1,0:01:16.83,0:01:17.06,CAP,,0,0,0,,{\pos(540,1420)\an8}The {\c&H00FFE500&}wing{\c&H00FFFFFF&} pushes air down,
+Dialogue: 1,0:01:17.06,0:01:17.51,CAP,,0,0,0,,{\pos(540,1420)\an8}The wing {\c&H00FFE500&}pushes{\c&H00FFFFFF&} air down,
+Dialogue: 1,0:01:17.51,0:01:17.71,CAP,,0,0,0,,{\pos(540,1420)\an8}The wing pushes {\c&H00FFE500&}air{\c&H00FFFFFF&} down,
+Dialogue: 1,0:01:17.71,0:01:18.36,CAP,,0,0,0,,{\pos(540,1420)\an8}The wing pushes air {\c&H00FFE500&}down,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:18.49,0:01:18.56,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} the air pushes the
+Dialogue: 1,0:01:18.56,0:01:18.67,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}the{\c&H00FFFFFF&} air pushes the
+Dialogue: 1,0:01:18.67,0:01:18.89,CAP,,0,0,0,,{\pos(540,1420)\an8}and the {\c&H00FFE500&}air{\c&H00FFFFFF&} pushes the
+Dialogue: 1,0:01:18.89,0:01:19.26,CAP,,0,0,0,,{\pos(540,1420)\an8}and the air {\c&H00FFE500&}pushes{\c&H00FFFFFF&} the
+Dialogue: 1,0:01:19.26,0:01:19.60,CAP,,0,0,0,,{\pos(540,1420)\an8}and the air pushes {\c&H00FFE500&}the{\c&H00FFFFFF&}
+Dialogue: 1,0:01:19.36,0:01:19.61,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}wing{\c&H00FFFFFF&} up.
+Dialogue: 1,0:01:19.61,0:01:20.09,CAP,,0,0,0,,{\pos(540,1420)\an8}wing {\c&H00FFE500&}up.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:20.25,0:01:20.56,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}For{\c&H00FFFFFF&} each metre of wing,
+Dialogue: 1,0:01:20.56,0:01:20.77,CAP,,0,0,0,,{\pos(540,1420)\an8}For {\c&H00FFE500&}each{\c&H00FFFFFF&} metre of wing,
+Dialogue: 1,0:01:20.77,0:01:21.09,CAP,,0,0,0,,{\pos(540,1420)\an8}For each {\c&H00FFE500&}metre{\c&H00FFFFFF&} of wing,
+Dialogue: 1,0:01:21.09,0:01:21.22,CAP,,0,0,0,,{\pos(540,1420)\an8}For each metre {\c&H00FFE500&}of{\c&H00FFFFFF&} wing,
+Dialogue: 1,0:01:21.22,0:01:21.84,CAP,,0,0,0,,{\pos(540,1420)\an8}For each metre of {\c&H00FFE500&}wing,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:21.78,0:01:21.94,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}that{\c&H00FFFFFF&} is one thousand and
+Dialogue: 1,0:01:21.94,0:01:22.05,CAP,,0,0,0,,{\pos(540,1420)\an8}that {\c&H00FFE500&}is{\c&H00FFFFFF&} one thousand and
+Dialogue: 1,0:01:22.05,0:01:22.27,CAP,,0,0,0,,{\pos(540,1420)\an8}that is {\c&H00FFE500&}one{\c&H00FFFFFF&} thousand and
+Dialogue: 1,0:01:22.27,0:01:22.74,CAP,,0,0,0,,{\pos(540,1420)\an8}that is one {\c&H00FFE500&}thousand{\c&H00FFFFFF&} and
+Dialogue: 1,0:01:22.74,0:01:23.09,CAP,,0,0,0,,{\pos(540,1420)\an8}that is one thousand {\c&H00FFE500&}and{\c&H00FFFFFF&}
+Dialogue: 1,0:01:22.86,0:01:23.63,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}seventy-nine{\c&H00FFFFFF&} newtons.
+Dialogue: 1,0:01:23.63,0:01:24.44,CAP,,0,0,0,,{\pos(540,1420)\an8}seventy-nine {\c&H00FFE500&}newtons.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:27.72,0:01:28.08,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Now{\c&H00FFFFFF&} add up the pressure
+Dialogue: 1,0:01:28.08,0:01:28.27,CAP,,0,0,0,,{\pos(540,1420)\an8}Now {\c&H00FFE500&}add{\c&H00FFFFFF&} up the pressure
+Dialogue: 1,0:01:28.27,0:01:28.38,CAP,,0,0,0,,{\pos(540,1420)\an8}Now add {\c&H00FFE500&}up{\c&H00FFFFFF&} the pressure
+Dialogue: 1,0:01:28.38,0:01:28.50,CAP,,0,0,0,,{\pos(540,1420)\an8}Now add up {\c&H00FFE500&}the{\c&H00FFFFFF&} pressure
+Dialogue: 1,0:01:28.50,0:01:29.16,CAP,,0,0,0,,{\pos(540,1420)\an8}Now add up the {\c&H00FFE500&}pressure{\c&H00FFFFFF&}
+Dialogue: 1,0:01:28.93,0:01:29.24,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}around{\c&H00FFFFFF&} the wing.
+Dialogue: 1,0:01:29.24,0:01:29.33,CAP,,0,0,0,,{\pos(540,1420)\an8}around {\c&H00FFE500&}the{\c&H00FFFFFF&} wing.
+Dialogue: 1,0:01:29.33,0:01:29.88,CAP,,0,0,0,,{\pos(540,1420)\an8}around the {\c&H00FFE500&}wing.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:30.06,0:01:30.39,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}One{\c&H00FFFFFF&} thousand and seventy-nine again.
+Dialogue: 1,0:01:30.39,0:01:30.84,CAP,,0,0,0,,{\pos(540,1420)\an8}One {\c&H00FFE500&}thousand{\c&H00FFFFFF&} and seventy-nine again.
+Dialogue: 1,0:01:30.84,0:01:30.96,CAP,,0,0,0,,{\pos(540,1420)\an8}One thousand {\c&H00FFE500&}and{\c&H00FFFFFF&} seventy-nine again.
+Dialogue: 1,0:01:30.96,0:01:31.69,CAP,,0,0,0,,{\pos(540,1420)\an8}One thousand and {\c&H00FFE500&}seventy-nine{\c&H00FFFFFF&} again.
+Dialogue: 1,0:01:31.69,0:01:32.36,CAP,,0,0,0,,{\pos(540,1420)\an8}One thousand and seventy-nine {\c&H00FFE500&}again.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:32.53,0:01:32.84,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Not{\c&H00FFFFFF&} two forces.
+Dialogue: 1,0:01:32.84,0:01:33.04,CAP,,0,0,0,,{\pos(540,1420)\an8}Not {\c&H00FFE500&}two{\c&H00FFFFFF&} forces.
+Dialogue: 1,0:01:33.04,0:01:33.93,CAP,,0,0,0,,{\pos(540,1420)\an8}Not two {\c&H00FFE500&}forces.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:34.09,0:01:34.42,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}One{\c&H00FFFFFF&} force,
+Dialogue: 1,0:01:34.42,0:01:35.22,CAP,,0,0,0,,{\pos(540,1420)\an8}One {\c&H00FFE500&}force,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:35.08,0:01:35.46,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}counted{\c&H00FFFFFF&} in two ways.
+Dialogue: 1,0:01:35.46,0:01:35.57,CAP,,0,0,0,,{\pos(540,1420)\an8}counted {\c&H00FFE500&}in{\c&H00FFFFFF&} two ways.
+Dialogue: 1,0:01:35.57,0:01:35.86,CAP,,0,0,0,,{\pos(540,1420)\an8}counted in {\c&H00FFE500&}two{\c&H00FFFFFF&} ways.
+Dialogue: 1,0:01:35.86,0:01:36.61,CAP,,0,0,0,,{\pos(540,1420)\an8}counted in two {\c&H00FFE500&}ways.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:40.09,0:01:40.46,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Two{\c&H00FFFFFF&} honest limits.
+Dialogue: 1,0:01:40.46,0:01:40.83,CAP,,0,0,0,,{\pos(540,1420)\an8}Two {\c&H00FFE500&}honest{\c&H00FFFFFF&} limits.
+Dialogue: 1,0:01:40.83,0:01:41.62,CAP,,0,0,0,,{\pos(540,1420)\an8}Two honest {\c&H00FFE500&}limits.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:41.79,0:01:42.11,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}This{\c&H00FFFFFF&} is ideal air:
+Dialogue: 1,0:01:42.11,0:01:42.25,CAP,,0,0,0,,{\pos(540,1420)\an8}This {\c&H00FFE500&}is{\c&H00FFFFFF&} ideal air:
+Dialogue: 1,0:01:42.25,0:01:42.77,CAP,,0,0,0,,{\pos(540,1420)\an8}This is {\c&H00FFE500&}ideal{\c&H00FFFFFF&} air:
+Dialogue: 1,0:01:42.77,0:01:43.31,CAP,,0,0,0,,{\pos(540,1420)\an8}This is ideal {\c&H00FFE500&}air:{\c&H00FFFFFF&}
+Dialogue: 1,0:01:43.49,0:01:43.63,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}no{\c&H00FFFFFF&} friction,
+Dialogue: 1,0:01:43.63,0:01:44.43,CAP,,0,0,0,,{\pos(540,1420)\an8}no {\c&H00FFE500&}friction,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:44.61,0:01:44.74,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} no wing tips.
+Dialogue: 1,0:01:44.74,0:01:44.97,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}no{\c&H00FFFFFF&} wing tips.
+Dialogue: 1,0:01:44.97,0:01:45.15,CAP,,0,0,0,,{\pos(540,1420)\an8}and no {\c&H00FFE500&}wing{\c&H00FFFFFF&} tips.
+Dialogue: 1,0:01:45.15,0:01:45.91,CAP,,0,0,0,,{\pos(540,1420)\an8}and no wing {\c&H00FFE500&}tips.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:46.07,0:01:46.29,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}And{\c&H00FFFFFF&} if a real wing
+Dialogue: 1,0:01:46.29,0:01:46.40,CAP,,0,0,0,,{\pos(540,1420)\an8}And {\c&H00FFE500&}if{\c&H00FFFFFF&} a real wing
+Dialogue: 1,0:01:46.40,0:01:46.46,CAP,,0,0,0,,{\pos(540,1420)\an8}And if {\c&H00FFE500&}a{\c&H00FFFFFF&} real wing
+Dialogue: 1,0:01:46.46,0:01:46.78,CAP,,0,0,0,,{\pos(540,1420)\an8}And if a {\c&H00FFE500&}real{\c&H00FFFFFF&} wing
+Dialogue: 1,0:01:46.78,0:01:47.17,CAP,,0,0,0,,{\pos(540,1420)\an8}And if a real {\c&H00FFE500&}wing{\c&H00FFFFFF&}
+Dialogue: 1,0:01:46.94,0:01:47.25,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}tilts{\c&H00FFFFFF&} too far,
+Dialogue: 1,0:01:47.25,0:01:47.52,CAP,,0,0,0,,{\pos(540,1420)\an8}tilts {\c&H00FFE500&}too{\c&H00FFFFFF&} far,
+Dialogue: 1,0:01:47.52,0:01:48.20,CAP,,0,0,0,,{\pos(540,1420)\an8}tilts too {\c&H00FFE500&}far,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:48.30,0:01:48.41,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}the{\c&H00FFFFFF&} flow breaks away,
+Dialogue: 1,0:01:48.41,0:01:48.75,CAP,,0,0,0,,{\pos(540,1420)\an8}the {\c&H00FFE500&}flow{\c&H00FFFFFF&} breaks away,
+Dialogue: 1,0:01:48.75,0:01:49.08,CAP,,0,0,0,,{\pos(540,1420)\an8}the flow {\c&H00FFE500&}breaks{\c&H00FFFFFF&} away,
+Dialogue: 1,0:01:49.08,0:01:49.73,CAP,,0,0,0,,{\pos(540,1420)\an8}the flow breaks {\c&H00FFE500&}away,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:49.81,0:01:49.97,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} lift drops.
+Dialogue: 1,0:01:49.97,0:01:50.20,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}lift{\c&H00FFFFFF&} drops.
+Dialogue: 1,0:01:50.20,0:01:50.99,CAP,,0,0,0,,{\pos(540,1420)\an8}and lift {\c&H00FFE500&}drops.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:51.16,0:01:51.40,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}That{\c&H00FFFFFF&} is a stall.
+Dialogue: 1,0:01:51.40,0:01:51.52,CAP,,0,0,0,,{\pos(540,1420)\an8}That {\c&H00FFE500&}is{\c&H00FFFFFF&} a stall.
+Dialogue: 1,0:01:51.52,0:01:51.59,CAP,,0,0,0,,{\pos(540,1420)\an8}That is {\c&H00FFE500&}a{\c&H00FFFFFF&} stall.
+Dialogue: 1,0:01:51.59,0:01:52.33,CAP,,0,0,0,,{\pos(540,1420)\an8}That is a {\c&H00FFE500&}stall.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:55.22,0:01:55.45,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}A{\c&H00FFFFFF&} wing bends the air
+Dialogue: 1,0:01:55.45,0:01:55.70,CAP,,0,0,0,,{\pos(540,1420)\an8}A {\c&H00FFE500&}wing{\c&H00FFFFFF&} bends the air
+Dialogue: 1,0:01:55.70,0:01:55.98,CAP,,0,0,0,,{\pos(540,1420)\an8}A wing {\c&H00FFE500&}bends{\c&H00FFFFFF&} the air
+Dialogue: 1,0:01:55.98,0:01:56.09,CAP,,0,0,0,,{\pos(540,1420)\an8}A wing bends {\c&H00FFE500&}the{\c&H00FFFFFF&} air
+Dialogue: 1,0:01:56.09,0:01:56.59,CAP,,0,0,0,,{\pos(540,1420)\an8}A wing bends the {\c&H00FFE500&}air{\c&H00FFFFFF&}
+Dialogue: 1,0:01:56.35,0:01:56.99,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}down,{\c&H00FFFFFF&}
+Dialogue: 1,0:01:57.03,0:01:57.10,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}and{\c&H00FFFFFF&} the air holds the
+Dialogue: 1,0:01:57.10,0:01:57.23,CAP,,0,0,0,,{\pos(540,1420)\an8}and {\c&H00FFE500&}the{\c&H00FFFFFF&} air holds the
+Dialogue: 1,0:01:57.23,0:01:57.46,CAP,,0,0,0,,{\pos(540,1420)\an8}and the {\c&H00FFE500&}air{\c&H00FFFFFF&} holds the
+Dialogue: 1,0:01:57.46,0:01:57.79,CAP,,0,0,0,,{\pos(540,1420)\an8}and the air {\c&H00FFE500&}holds{\c&H00FFFFFF&} the
+Dialogue: 1,0:01:57.79,0:01:58.12,CAP,,0,0,0,,{\pos(540,1420)\an8}and the air holds {\c&H00FFE500&}the{\c&H00FFFFFF&}
+Dialogue: 1,0:01:57.89,0:01:58.12,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}wing{\c&H00FFFFFF&} up.
+Dialogue: 1,0:01:58.12,0:01:58.58,CAP,,0,0,0,,{\pos(540,1420)\an8}wing {\c&H00FFE500&}up.{\c&H00FFFFFF&}
+Dialogue: 1,0:01:58.76,0:01:59.05,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Which{\c&H00FFFFFF&} part surprised you?
+Dialogue: 1,0:01:59.05,0:01:59.35,CAP,,0,0,0,,{\pos(540,1420)\an8}Which {\c&H00FFE500&}part{\c&H00FFFFFF&} surprised you?
+Dialogue: 1,0:01:59.35,0:01:59.98,CAP,,0,0,0,,{\pos(540,1420)\an8}Which part {\c&H00FFE500&}surprised{\c&H00FFFFFF&} you?
+Dialogue: 1,0:01:59.98,0:02:00.44,CAP,,0,0,0,,{\pos(540,1420)\an8}Which part surprised {\c&H00FFE500&}you?{\c&H00FFFFFF&}
+Dialogue: 1,0:02:04.71,0:02:04.93,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}If{\c&H00FFFFFF&} you learned something new,
+Dialogue: 1,0:02:04.93,0:02:05.04,CAP,,0,0,0,,{\pos(540,1420)\an8}If {\c&H00FFE500&}you{\c&H00FFFFFF&} learned something new,
+Dialogue: 1,0:02:05.04,0:02:05.33,CAP,,0,0,0,,{\pos(540,1420)\an8}If you {\c&H00FFE500&}learned{\c&H00FFFFFF&} something new,
+Dialogue: 1,0:02:05.33,0:02:05.75,CAP,,0,0,0,,{\pos(540,1420)\an8}If you learned {\c&H00FFE500&}something{\c&H00FFFFFF&} new,
+Dialogue: 1,0:02:05.75,0:02:06.28,CAP,,0,0,0,,{\pos(540,1420)\an8}If you learned something {\c&H00FFE500&}new,{\c&H00FFFFFF&}
+Dialogue: 1,0:02:06.18,0:02:06.54,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}please{\c&H00FFFFFF&} like,
+Dialogue: 1,0:02:06.54,0:02:07.09,CAP,,0,0,0,,{\pos(540,1420)\an8}please {\c&H00FFE500&}like,{\c&H00FFFFFF&}
+Dialogue: 1,0:02:07.25,0:02:08.00,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}subscribe{\c&H00FFFFFF&} and support the channel.
+Dialogue: 1,0:02:08.00,0:02:08.12,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe {\c&H00FFE500&}and{\c&H00FFFFFF&} support the channel.
+Dialogue: 1,0:02:08.12,0:02:08.58,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe and {\c&H00FFE500&}support{\c&H00FFFFFF&} the channel.
+Dialogue: 1,0:02:08.58,0:02:08.68,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe and support {\c&H00FFE500&}the{\c&H00FFFFFF&} channel.
+Dialogue: 1,0:02:08.68,0:02:09.42,CAP,,0,0,0,,{\pos(540,1420)\an8}subscribe and support the {\c&H00FFE500&}channel.{\c&H00FFFFFF&}
+Dialogue: 1,0:02:09.59,0:02:09.96,CAP,,0,0,0,,{\pos(540,1420)\an8}{\c&H00FFE500&}Thank{\c&H00FFFFFF&} you!
+Dialogue: 1,0:02:09.96,0:02:10.41,CAP,,0,0,0,,{\pos(540,1420)\an8}Thank {\c&H00FFE500&}you!{\c&H00FFFFFF&}

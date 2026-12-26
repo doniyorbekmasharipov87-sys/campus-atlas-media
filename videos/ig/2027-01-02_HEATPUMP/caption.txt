@@ -1,0 +1,24 @@
+1 kWh of electricity in, 4 kWh of heat out. Is a heat pump breaking the laws of physics? 🔥❄️
+
+No. It doesn't make heat, it MOVES heat: from cold winter air into your hot water. We modelled a real refrigeration cycle (propane, R290) and follow the refrigerant through a 3D heat pump.
+
+THE NUMBERS
+• Outside air 0 °C, heating water 35 °C
+• Refrigerant boils at −8 °C, colder than the winter air, so it can take heat from it
+• Compressor: 3.69 → 13.69 bar, gas leaves at 63 °C
+• Per kg of refrigerant: 275.8 kJ taken from outside + 90.3 kJ of work = 366.2 kJ into the water
+• COP = 366.2 / 90.3 = 4.05 → 3 kWh from the air + 1 kWh of work = 4 kWh of heat
+• An electric heater: COP = 1, never more
+• Carnot limit at 0 °C: 308.15 K / 35 K = 8.8. Our model reaches about half of it. Colder air → lower COP.
+
+ASSUMPTIONS
+A generic heat pump of our own design (no brand). Only the compressor's work is counted (no fan, pump or defrost losses), so real seasonal values are lower. A textbook cycle calculation with real property data (CoolProp), not a lab measurement. Slow motion and magnified parts are labelled in the video.
+
+SOURCES
+IEA, The Future of Heat Pumps; The Open University (OpenLearn), Heat pumps; CoolProp (Bell et al., 2014); own Python cycle model.
+
+Original 3D animation (Blender Cycles), AI narration, natural sound effects, no music.
+
+Thank you for watching! 🙏 If you learned something new, a like, a follow and a share really help our small team make the next film. Which machine should we open up next? Tell us in the comments 👇
+
+#physics #heatpump #engineering #thermodynamics #energy #science #stem #3danimation #howitworks
