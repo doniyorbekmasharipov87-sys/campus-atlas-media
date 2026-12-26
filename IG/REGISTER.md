@@ -1,0 +1,48 @@
+# IG production register — Instagram Reels (top 30 from IG/IDEAS.md)
+
+Owner order 26 Dec 2026: Instagram only, everyday things, amazing, with a puzzle, free tools. Ideas, scores and sources: `IG/IDEAS.md`. How to make them: `IG/GUIDE.md` (owner rules win over ChatGPT/Gemini advice; conflicts listed in GUIDE §11).
+
+**Already queued / published on Instagram — do not take or remake** (POSTED.md latest entries): DS001 chain fountain (IG 27.12 09:00, Metricool 487368803) · DS007 interleaved books (27.12 13:00, 487368888) · HEATPUMP (27.12 17:00, 487094246) · DS002 zipper (28.12 09:00, 487368930) · DS004 noise-cancelling headphones (28.12 13:00, 487368964) · WING (published 26.12 20:45, 487093884). Also on IG earlier: DS018 freehub, DS025 washer, DS014 shutter, Venturi, square drill, uphill cone, Tusi, curved slot, TIR rod, slinky (full list IG/IDEAS.md §2).
+
+Rules for the Instagram producer runs
+- **One unit per run**: take the first row with status TODO (list order). Claim = set `CLAIMED <Helsinki time> <run/task id>`, commit and `git pull --rebase origin main` + push **before** work. A CLAIMED/IN_PROGRESS row older than 8 h with no new commit may be re-taken.
+- Status flow: **TODO → CLAIMED → IN_PROGRESS → RENDERED → SCHEDULED (Metricool id) | BLOCKED (reason)**.
+- Before claiming, re-check POSTED.md (Instagram AND YouTube) for a duplicate; if the topic is already done, mark the row `BLOCKED (duplicate of …)` and take the next.
+- Work folder `studio/r3d/ig_<IG-ID>/` (scene, README with sources + numbers, `qa/QA.md`, 3 stills, `ig_caption.txt`); final file `videos/ig/<date>_<IG-ID>_<slug>.mp4`.
+- Video: 30–45 s, 9:16 1080×1920, 60 fps every frame rendered, Blender Cycles, Edge TTS en-US-AndrewNeural, natural SFX, **no music**, AI label on, €0.
+- QA from the real MP4: every category ≥ 95 % (accuracy ≥ 24/25, 3D ≥ 24/25, hook ≥ 19/20, motion 15/15, voice 10/10, export 5/5), 0 critical errors; otherwise fix and re-render.
+- Publishing: Instagram Reel only, slots **09:00 / 13:00 / 18:00 Helsinki, max 3 a day**, the first free slot at least 1 h ahead, never on top of an existing post; `isAiGenerated: true`, cover = real hook still. Record the Metricool id here and a row in POSTED.md. **Nothing for YouTube.**
+- If no TODO row is left, the run may take the next TODO idea from IG/IDEAS.md §1 (append it here first), or re-cut a YouTube-only finished file listed in IG/IDEAS.md §3 (existing file only; the never-published car differential `videos/2026-12-22_r3d_car_differential.mp4` is the first such candidate) — never remake a posted topic.
+
+| # | IG-ID | Title | Status | Run / time | Output / Metricool id |
+|---|---|---|---|---|---|
+| 01 | IG-001 | Cold plate, fast melt? Two plates at the same 20 °C — which melts the ice first? | TODO | | |
+| 02 | IG-002 | Fold a sheet 20 times: 10 cm or 100 m tall? | TODO | | |
+| 03 | IG-003 | Which point of a rolling bike wheel is standing still? | TODO | | |
+| 04 | IG-004 | The wheel spins forwards — why does the video show it going backwards? | TODO | | |
+| 05 | IG-005 | Leave the fridge door open — does the kitchen get colder or warmer? | TODO | | |
+| 06 | IG-006 | Broom on your fingertip: heavy end up or down — which is easier? | TODO | | |
+| 07 | IG-007 | Two mirrors, one object — how many copies do you see? | TODO | | |
+| 08 | IG-008 | Right key, wrong key — what's different inside the lock? | TODO | | |
+| 09 | IG-009 | What really holds a suction cup on glass? | TODO | | |
+| 10 | IG-010 | Why is there a bend under every sink? | TODO | | |
+| 11 | IG-011 | Will melting ice overflow a full glass? | TODO | | |
+| 12 | IG-012 | Can you drink through a 20-metre straw? | TODO | | |
+| 13 | IG-013 | An EMPTY lift going down — why does the motor have to work? | TODO | | |
+| 14 | IG-014 | A stopped clock or a slow clock — which is right more often? | TODO | | |
+| 15 | IG-015 | A light ball on a heavy ball: can it bounce higher than it fell? | TODO | | |
+| 16 | IG-016 | Two equal circles — why does one look bigger? | TODO | | |
+| 17 | IG-017 | Wobbly shelf: why does one diagonal make it rigid? | TODO | | |
+| 18 | IG-018 | The kettle clicks off by itself — how does it know? | TODO | | |
+| 19 | IG-019 | Why does a tape measure stand out straight in mid-air? | TODO | | |
+| 20 | IG-020 | Why does a seat belt slide slowly but lock on a hard pull? | TODO | | |
+| 21 | IG-021 | The escalator climbs — why don't the steps tilt? | TODO | | |
+| 22 | IG-022 | 23 people: is a shared birthday more likely than not? | TODO | | |
+| 23 | IG-023 | Why don't train wheels need a differential? | TODO | | |
+| 24 | IG-024 | How does a tiny ball control the ink in a ballpoint pen? | TODO | | |
+| 25 | IG-025 | How does your phone feel your finger through glass? | TODO | | |
+| 26 | IG-026 | €5 off or 20 % off — which coupon wins? | TODO | | |
+| 27 | IG-027 | The lighter weight wins the see-saw — why? | TODO | | |
+| 28 | IG-028 | How does a click pen remember: out, then in? | TODO | | |
+| 29 | IG-029 | One handle: how does a single-lever tap mix hot and cold? | TODO | | |
+| 30 | IG-030 | The pool looks shallow — how deep is it really? / Why does a straw look broken? | TODO | | |
