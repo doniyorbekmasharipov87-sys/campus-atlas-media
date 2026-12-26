@@ -79,9 +79,9 @@ def overlay(t):
     elif t < B[2]:                                                                 # thermometer (before the ice)
         on_a = fade(t, 5.25, 6.6, 0.12); on_b = fade(t, 7.85, 9.6, 0.12)
         if on_a > 0: tag(d, i, "probe", "20.0 °C", LI, 150, -40, on_a, 44)
-        if on_b > 0: tag(d, i, "probe", "20.0 °C", LI, 150, -40, on_b, 44)
-        a = fade(t, 6.1, B[2]); panel(d, (60, 330, 900, 450), a); ctext(d, 346, [("touch: ", GR), ("aluminium feels colder", WH)], fB(46), fade(t, 6.2, B[2]))
-        line(d, 486, [("thermometer: ", GR), ("both 20.0 °C", LI)], fB(44), fade(t, 8.3, B[2]))
+        if on_b > 0: tag(d, i, "probe", "20.0 °C", LI, -190, 40, on_b, 44)
+        a = fade(t, 6.1, B[2]); panel(d, (60, 330, 900, 530), a); ctext(d, 346, [("touch: ", GR), ("aluminium feels colder", WH)], fB(46), fade(t, 6.2, B[2]))
+        ctext(d, 436, [("thermometer: ", GR), ("both 20.0 °C", LI)], fB(50), fade(t, 8.3, B[2]))
     elif t < B[3]:                                                                 # time-lapse
         a = fade(t, B[2] + 0.1, B[3]); panel(d, (60, 330, 900, 450), a); ctext(d, 344, [("model time  ", GR), (mmss(tm), WH)], fB(60), a)
         for n, key in (("aluminium", "al"), ("acrylic", "pl")):
