@@ -1,0 +1,18 @@
+Two plates, both at 20 °C. Which one melts the ice first? 🧊
+
+Answer: the aluminium one, by far. In our model, half of the cube on aluminium is gone after about 1 minute; on plastic only 2 %.
+
+Why: aluminium conducts heat about 1200× better than plastic (k = 237 vs 0.20 W/m·K), so the whole plate pours its warmth into the ice. The model aluminium plate cools to about 6 °C. Plastic only gives heat from a thin spot under the cube.
+
+The same physics fools your finger. Touching them, your skin (≈33 °C) meets ≈20.5 °C on aluminium but ≈28 °C on plastic (contact temperature T = (e₁T₁ + e₂T₂)/(e₁ + e₂), with effusivity e = √(kρc)). "Cold" means heat leaving you fast, not a lower temperature.
+
+Assumptions: discs Ø100 mm × 15 mm on felt mats, room and plates 20 °C, 25 mm ice cube, air h = 10 W/m²K, water-film contact 6000 W/m²K. This is a heat-conduction model, not a measurement; it agrees with the UCSB lecture demo, where the cube on aluminium is more than half melted after about a minute.
+
+Sources: Wikipedia "Thermal effusivity" (skin ≈1000, aluminium ≈23 700 W·s½/m²K) · Engineering ToolBox, thermal conductivity of plastics (acrylic 0.20 W/m·K) · UCSB Physics lecture demonstration 52.10 "Amazing ice melting blocks" · PASCO ice-melting blocks manual.
+
+Original 3D animation (Blender Cycles), AI narration.
+
+Why does a metal bench feel HOTTER in summer? Tell us below 👇
+Thank you for watching! ❤️
+
+#physics #heattransfer #everydayscience #science #campusatlaseurope
