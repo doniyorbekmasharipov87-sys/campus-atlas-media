@@ -787,3 +787,6 @@ Checked PLAYBOOK (newest banner 25 Dec ~08:45: science series → reserve, long 
 
 ## ANIM A03 — FLI model sheet (producer run 26 Dec 2026 00:47) — asset unit, nothing scheduled
 Output: studio/anim/lib/fb_chars.py + ANIM/ref/a03 (4 turnaround + 8 expressions, 1080×1080 Cycles stills, 2 contact sheets). Not a video: no MP4 QA, no Metricool slot (register rule: nothing published before the owner approves). Self-check from the stills: no visible interpenetration, cuff never below the floor, lids/eyes read at sheet size; known issues in studio/anim/a03/README.md. Real render time: 12 stills, 1 048 s, ≈ 87 s/still, 2-core CPU (plus 965 s first pass discarded). Cost €0.
+
+## LONG builder 26 Dec 2026 06:13 run — no work taken (owner reserve order)
+Checked PLAYBOOK (newest banner still 25 Dec ~08:45: science series → reserve, long builder starts no new science work; 27.12 RESONANCE paused at 84/144 s, resume only on the owner's order) and commits since the 00:13 run (only ANIM A03). 30.12 WING scheduled (Metricool 485141054); 02.01 HEATPUMP ready, payload not sent. Nothing rendered, no new plan, nothing scheduled. No Google Doc (economy-mode banner). Spend €0.
