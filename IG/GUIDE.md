@@ -34,6 +34,7 @@ Goal: not "ordinary AI animation" but Reels at the level of professional scienti
 **6. Editing style**: strong visual puzzle in the first 2 s · no needless pauses or long intros · no heavy effects or distracting transitions · slow motion, cutaway and comparison where needed · the answer keeps curiosity to the end · the ending makes the viewer want the next video.
 
 QA: a Reel that breaks any point above loses points in the matching category (3D/material/light, motion/camera, voice, export, hook/story) and cannot pass the ≥ 95 % gate.
+QA integrity (owner 27.12, after the DeepSeek tests): category scores are capped at their maximum (25/25/20/15/10/5), each needs written evidence in qa/QA.md (missing = fail), total ≤ 100. Native proof = every rendered PNG decodes fully, is 1080×1920, frame numbers contiguous, count = 60 × duration; the MP4 is encoded from those frames with no scale/fps filter. Frozen/duplicate frames: compare adjacent frames over the whole timeline.
 
 ## 0. Fixed frame (owner — not negotiable)
 - **Instagram only.** Nothing new is made or scheduled for YouTube (owner 26.12 20:00 and 26.12 order relayed in this task).
