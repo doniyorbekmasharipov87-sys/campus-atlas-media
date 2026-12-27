@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 0.340375,
+   "end": 0.400458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.4125,
+   "end": 0.496625
+  },
+  {
+   "type": "word",
+   "text": "words.",
+   "start": 0.508666,
+   "end": 0.977416
+  },
+  {
+   "type": "word",
+   "text": "In",
+   "start": 1.324041,
+   "end": 1.504332
+  },
+  {
+   "type": "word",
+   "text": "each",
+   "start": 1.516333,
+   "end": 1.684583
+  },
+  {
+   "type": "word",
+   "text": "mirror",
+   "start": 1.696625,
+   "end": 1.937
+  },
+  {
+   "type": "word",
+   "text": "they're",
+   "start": 1.949041,
+   "end": 2.093291
+  },
+  {
+   "type": "word",
+   "text": "flipped,",
+   "start": 2.105291,
+   "end": 2.5379989999999997
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 2.778375,
+   "end": 2.8865410000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.898541,
+   "end": 2.9706659999999996
+  },
+  {
+   "type": "word",
+   "text": "corner",
+   "start": 2.982708,
+   "end": 3.271166
+  },
+  {
+   "type": "word",
+   "text": "copy",
+   "start": 3.283166,
+   "end": 3.619707
+  },
+  {
+   "type": "word",
+   "text": "bounced",
+   "start": 3.63175,
+   "end": 3.95625
+  },
+  {
+   "type": "word",
+   "text": "twice,",
+   "start": 3.96825,
+   "end": 4.473041
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 4.713458,
+   "end": 4.821624
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.833666,
+   "end": 4.917791
+  },
+  {
+   "type": "word",
+   "text": "reads",
+   "start": 4.929791,
+   "end": 5.1461239999999995
+  },
+  {
+   "type": "word",
+   "text": "normally!",
+   "start": 5.158166,
+   "end": 5.578831999999999
+  }
+ ]
+}

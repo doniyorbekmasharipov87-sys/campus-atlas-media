@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Two",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "mirrors,",
+   "start": 0.352416,
+   "end": 0.8692489999999999
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.085583,
+   "end": 1.2899159999999998
+  },
+  {
+   "type": "word",
+   "text": "mug.",
+   "start": 1.301916,
+   "end": 1.602416
+  },
+  {
+   "type": "word",
+   "text": "Close",
+   "start": 1.949041,
+   "end": 2.309624
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.321625,
+   "end": 2.39375
+  },
+  {
+   "type": "word",
+   "text": "mirrors,",
+   "start": 2.40575,
+   "end": 2.934583
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.126916,
+   "end": 3.2230820000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.235083,
+   "end": 3.295166
+  },
+  {
+   "type": "word",
+   "text": "mugs",
+   "start": 3.307208,
+   "end": 3.5596240000000003
+  },
+  {
+   "type": "word",
+   "text": "multiply.",
+   "start": 3.571625,
+   "end": 4.148541
+  },
+  {
+   "type": "word",
+   "text": "At",
+   "start": 4.497125,
+   "end": 4.701458
+  },
+  {
+   "type": "word",
+   "text": "sixty",
+   "start": 4.713458,
+   "end": 5.074041
+  },
+  {
+   "type": "word",
+   "text": "degrees,",
+   "start": 5.086041,
+   "end": 5.626916
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 5.939416,
+   "end": 6.011540999999999
+  },
+  {
+   "type": "word",
+   "text": "many",
+   "start": 6.023541,
+   "end": 6.203832
+  },
+  {
+   "type": "word",
+   "text": "copies",
+   "start": 6.215875,
+   "end": 6.624541
+  },
+  {
+   "type": "word",
+   "text": "will",
+   "start": 6.636541,
+   "end": 6.732707
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 6.744708,
+   "end": 6.852874
+  },
+  {
+   "type": "word",
+   "text": "see?",
+   "start": 6.864916,
+   "end": 7.249541
+  }
+ ]
+}

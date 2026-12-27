@@ -1,0 +1,136 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 0.1,
+   "end": 0.36441599999999996
+  },
+  {
+   "type": "word",
+   "text": "copy",
+   "start": 0.376458,
+   "end": 0.700958
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.713,
+   "end": 0.845208
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 0.857208,
+   "end": 1.061541
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 1.073541,
+   "end": 1.1937490000000002
+  },
+  {
+   "type": "word",
+   "text": "bounced",
+   "start": 1.20575,
+   "end": 1.51825
+  },
+  {
+   "type": "word",
+   "text": "once",
+   "start": 1.530291,
+   "end": 1.722582
+  },
+  {
+   "type": "word",
+   "text": "more,",
+   "start": 1.734625,
+   "end": 2.023083
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 2.371625,
+   "end": 2.5038329999999998
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 2.515875,
+   "end": 2.624041
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.636041,
+   "end": 2.6720819000000002
+  },
+  {
+   "type": "word",
+   "text": "little",
+   "start": 2.684125,
+   "end": 2.936541
+  },
+  {
+   "type": "word",
+   "text": "dimmer.",
+   "start": 2.948541,
+   "end": 3.309124
+  },
+  {
+   "type": "word",
+   "text": "Make",
+   "start": 3.65575,
+   "end": 3.8961249999999996
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.908166,
+   "end": 3.9802910000000002
+  },
+  {
+   "type": "word",
+   "text": "mirrors",
+   "start": 3.992291,
+   "end": 4.292790999999999
+  },
+  {
+   "type": "word",
+   "text": "parallel,",
+   "start": 4.304791,
+   "end": 4.8336239999999995
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.122125,
+   "end": 5.170208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.182208,
+   "end": 5.254333
+  },
+  {
+   "type": "word",
+   "text": "copies",
+   "start": 5.266333,
+   "end": 5.699041
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 5.711041,
+   "end": 5.999499
+  },
+  {
+   "type": "word",
+   "text": "end.",
+   "start": 6.011541,
+   "end": 6.2519160000000005
+  }
+ ]
+}

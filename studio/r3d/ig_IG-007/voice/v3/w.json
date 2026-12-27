@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.36441599999999996
+  },
+  {
+   "type": "word",
+   "text": "sixty",
+   "start": 0.376458,
+   "end": 0.7851239999999999
+  },
+  {
+   "type": "word",
+   "text": "degrees:",
+   "start": 0.797125,
+   "end": 1.313958
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 1.602416,
+   "end": 1.902916
+  },
+  {
+   "type": "word",
+   "text": "copies.",
+   "start": 1.914916,
+   "end": 2.431749
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.778375,
+   "end": 2.958666
+  },
+  {
+   "type": "word",
+   "text": "rule:",
+   "start": 2.970666,
+   "end": 3.259124
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 3.547583,
+   "end": 3.739874
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.751916,
+   "end": 4.004332
+  },
+  {
+   "type": "word",
+   "text": "sixty,",
+   "start": 4.016333,
+   "end": 4.521124
+  },
+  {
+   "type": "word",
+   "text": "divided",
+   "start": 4.701458,
+   "end": 5.098083
+  },
+  {
+   "type": "word",
+   "text": "by",
+   "start": 5.110083,
+   "end": 5.254333000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.266333,
+   "end": 5.362499000000001
+  },
+  {
+   "type": "word",
+   "text": "angle,",
+   "start": 5.3745,
+   "end": 5.7711250000000005
+  },
+  {
+   "type": "word",
+   "text": "minus",
+   "start": 6.023541,
+   "end": 6.287957
+  },
+  {
+   "type": "word",
+   "text": "one.",
+   "start": 6.3,
+   "end": 6.564416
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Forty-five",
+   "start": 0.1,
+   "end": 0.688958
+  },
+  {
+   "type": "word",
+   "text": "degrees:",
+   "start": 0.700958,
+   "end": 1.205749
+  },
+  {
+   "type": "word",
+   "text": "seven.",
+   "start": 1.542291,
+   "end": 1.9028740000000002
+  },
+  {
+   "type": "word",
+   "text": "Thirty",
+   "start": 2.2495,
+   "end": 2.562
+  },
+  {
+   "type": "word",
+   "text": "degrees:",
+   "start": 2.574041,
+   "end": 3.102874
+  },
+  {
+   "type": "word",
+   "text": "eleven.",
+   "start": 3.415375,
+   "end": 3.775958
+  }
+ ]
+}
