@@ -132,7 +132,8 @@ def overlay(t):
         a = fade(t, B[2] + 0.05, B[3]); panel(d, (60, 320, 900, 470), a)
         ctext(d, 334, [("follow ", GR), ("one spot", GOLD)], fB(60), a); ctext(d, 410, [("on the tyre", GR)], fB(34), a)
         sp = spot_pos(X); sp[1] = -0.03
-        tag(d, t, sp, [("spot", GOLD)], GOLD, -170, -110, fade(t, T_FOLLOW + 0.5, T_LANDS), 38)
+        q = project(t, sp)
+        if q is not None and q[1] > 600: tag(d, t, sp, [("spot", GOLD)], GOLD, -170, -110, fade(t, T_FOLLOW + 0.5, T_LANDS) * min(1.0, (q[1] - 600) / 60), 38)
         tag(d, t, (3 * TURN, -0.03, 0.0), [("v = 0", RED), (" for an instant", WH)], RED, 0, -330, fade(t, T_STOPS - 0.1, 29.2), 40)
         line(d, 500, [("lifts ", GR), ("straight up", GOLD), (" · no sliding", GR)], fB(38), fade(t, T_LIFTS, B[3]))
         tag(d, t, spot_pos(5 * TURN / 2)[0:1].tolist() + [-0.03, 2 * R], [("path: cycloid", GOLD)], GOLD, -60, -100, fade(t, 29.9, B[3]), 34, dot=False)
