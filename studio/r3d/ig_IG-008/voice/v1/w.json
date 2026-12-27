@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.1,
+   "end": 0.26825
+  },
+  {
+   "type": "word",
+   "text": "slides",
+   "start": 0.280291,
+   "end": 0.6288320000000001
+  },
+  {
+   "type": "word",
+   "text": "all",
+   "start": 0.640875,
+   "end": 0.773083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.785083,
+   "end": 0.881249
+  },
+  {
+   "type": "word",
+   "text": "way",
+   "start": 0.89325,
+   "end": 1.085541
+  },
+  {
+   "type": "word",
+   "text": "in.",
+   "start": 1.097583,
+   "end": 1.3019159999999999
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.648541,
+   "end": 1.816791
+  },
+  {
+   "type": "word",
+   "text": "pins",
+   "start": 1.828833,
+   "end": 2.129333
+  },
+  {
+   "type": "word",
+   "text": "jump.",
+   "start": 2.141333,
+   "end": 2.441833
+  },
+  {
+   "type": "word",
+   "text": "But",
+   "start": 2.790375,
+   "end": 2.970666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.982708,
+   "end": 3.0548330000000004
+  },
+  {
+   "type": "word",
+   "text": "plug",
+   "start": 3.066833,
+   "end": 3.403374
+  },
+  {
+   "type": "word",
+   "text": "won't",
+   "start": 3.415375,
+   "end": 3.607666
+  },
+  {
+   "type": "word",
+   "text": "turn.",
+   "start": 3.619708,
+   "end": 3.9922910000000003
+  }
+ ]
+}

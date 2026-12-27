@@ -1,0 +1,160 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "hole",
+   "start": 0.352416,
+   "end": 0.5807910000000001
+  },
+  {
+   "type": "word",
+   "text": "holds",
+   "start": 0.592791,
+   "end": 0.8692489999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.88125,
+   "end": 0.929333
+  },
+  {
+   "type": "word",
+   "text": "spring",
+   "start": 0.941333,
+   "end": 1.349999
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.374041,
+   "end": 1.458166
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.470208,
+   "end": 1.686541
+  },
+  {
+   "type": "word",
+   "text": "pins.",
+   "start": 1.698541,
+   "end": 2.155291
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.501916,
+   "end": 2.682207
+  },
+  {
+   "type": "word",
+   "text": "plug",
+   "start": 2.69425,
+   "end": 2.9466659999999996
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 2.958666,
+   "end": 3.331249
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 3.355291,
+   "end": 3.6077069999999996
+  },
+  {
+   "type": "word",
+   "text": "when",
+   "start": 3.619708,
+   "end": 3.787958
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 3.8,
+   "end": 4.028375
+  },
+  {
+   "type": "word",
+   "text": "gap",
+   "start": 4.040375,
+   "end": 4.3408750000000005
+  },
+  {
+   "type": "word",
+   "text": "between",
+   "start": 4.352875,
+   "end": 4.641333
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.653375,
+   "end": 4.725499999999999
+  },
+  {
+   "type": "word",
+   "text": "pins",
+   "start": 4.7375,
+   "end": 5.05
+  },
+  {
+   "type": "word",
+   "text": "sits",
+   "start": 5.062,
+   "end": 5.290375
+  },
+  {
+   "type": "word",
+   "text": "exactly",
+   "start": 5.302416,
+   "end": 5.855291
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 5.867291,
+   "end": 5.951416
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 5.963458,
+   "end": 6.131708
+  },
+  {
+   "type": "word",
+   "text": "line:",
+   "start": 6.14375,
+   "end": 6.468249999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 6.78075,
+   "end": 6.840833
+  },
+  {
+   "type": "word",
+   "text": "shear",
+   "start": 6.852875,
+   "end": 7.141333
+  },
+  {
+   "type": "word",
+   "text": "line.",
+   "start": 7.153375,
+   "end": 7.4298329999999995
+  }
+ ]
+}

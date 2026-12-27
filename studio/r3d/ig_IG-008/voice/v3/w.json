@@ -1,0 +1,148 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "On",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.304333,
+   "end": 0.388458
+  },
+  {
+   "type": "word",
+   "text": "wrong",
+   "start": 0.4005,
+   "end": 0.6408750000000001
+  },
+  {
+   "type": "word",
+   "text": "key,",
+   "start": 0.652875,
+   "end": 1.025458
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.18175,
+   "end": 1.3860830000000002
+  },
+  {
+   "type": "word",
+   "text": "cut",
+   "start": 1.398083,
+   "end": 1.6144159999999999
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 1.626458,
+   "end": 1.698583
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 1.710583,
+   "end": 1.950958
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 1.963,
+   "end": 2.251458
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 2.263458,
+   "end": 2.599999
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 2.612,
+   "end": 2.828333
+  },
+  {
+   "type": "word",
+   "text": "millimetres",
+   "start": 2.840375,
+   "end": 3.4413329999999998
+  },
+  {
+   "type": "word",
+   "text": "too",
+   "start": 3.453375,
+   "end": 3.633666
+  },
+  {
+   "type": "word",
+   "text": "shallow.",
+   "start": 3.645666,
+   "end": 4.150456999999999
+  },
+  {
+   "type": "word",
+   "text": "Its",
+   "start": 4.497125,
+   "end": 4.689416
+  },
+  {
+   "type": "word",
+   "text": "pin",
+   "start": 4.701458,
+   "end": 4.905791
+  },
+  {
+   "type": "word",
+   "text": "pokes",
+   "start": 4.917791,
+   "end": 5.170207
+  },
+  {
+   "type": "word",
+   "text": "across",
+   "start": 5.182208,
+   "end": 5.518749
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.53075,
+   "end": 5.6269160000000005
+  },
+  {
+   "type": "word",
+   "text": "line,",
+   "start": 5.638958,
+   "end": 5.987499
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 6.348083,
+   "end": 6.408166
+  },
+  {
+   "type": "word",
+   "text": "jams",
+   "start": 6.420208,
+   "end": 6.720708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 6.732708,
+   "end": 6.816833
+  },
+  {
+   "type": "word",
+   "text": "plug.",
+   "start": 6.828833,
+   "end": 7.165374
+  }
+ ]
+}

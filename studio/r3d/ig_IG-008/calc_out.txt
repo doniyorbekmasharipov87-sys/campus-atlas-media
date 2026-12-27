@@ -1,0 +1,5 @@
+depth step 0.3175 mm, cut spacing 3.810 mm, depth 0 8.095 mm .. depth 9 5.237 mm (range 2.857 mm)
+check 9 steps: 2.8575 mm
+5 pins x 10 depths: theoretical 100,000 cut patterns; 6 pins: 1,000,000
+one step = 0.318 mm = 3.2 sheets of 0.1 mm printer paper; human hair ~0.07 mm -> 4.5 hairs
+right key [3, 6, 2, 7, 4] wrong key [3, 6, 1, 7, 4] -> cut 3 one step shallower: key pin 0.318 mm too high, crosses the shear line

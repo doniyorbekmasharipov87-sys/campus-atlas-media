@@ -1,0 +1,1 @@
+Each hole holds a spring and two pins. The plug turns only when every gap between the pins sits exactly on this line: the shear line.

@@ -23,7 +23,7 @@ Rules for the Instagram producer runs
 | 05 | IG-005 | Leave the fridge door open — does the kitchen get colder or warmer? | IN_PROGRESS 27.12 18:37 (full native render 2256 fr, ~13.5 s/frame; part 0 committed 20:53) | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 27.12 18:14– | studio/r3d/ig_IG-005/ |
 | 06 | IG-006 | Broom on your fingertip: heavy end up or down — which is easier? | BLOCKED 28.12 00:27 (science: an honest model of a real broom gives only 1.19× more time head-up, 0.98 s vs 1.17 s to 30° — too weak for the "much easier" hook; re-brief as broom vs pencil (3.1×) or stick + weight; see studio/r3d/ig_IG-006/README.md) | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 28.12 00:15–00:27 | studio/r3d/ig_IG-006/calc_out.txt |
 | 07 | IG-007 | Two mirrors, one object — how many copies do you see? | CLAIMED 28.12 00:27 | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 28.12 00:27– | studio/r3d/ig_IG-007/ |
-| 08 | IG-008 | Right key, wrong key — what's different inside the lock? | CLAIMED 28.12 00:54 | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run, 28.12 00:54– | studio/r3d/ig_IG-008/ |
+| 08 | IG-008 | Right key, wrong key — what's different inside the lock? | IN_PROGRESS 28.12 02:20 (full native render 2598 fr, ~10 s/frame) | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run, 28.12 00:54– | studio/r3d/ig_IG-008/ |
 | 09 | IG-009 | What really holds a suction cup on glass? | TODO | | |
 | 10 | IG-010 | Why is there a bend under every sink? | TODO | | |
 | 11 | IG-011 | Will melting ice overflow a full glass? | TODO | | |

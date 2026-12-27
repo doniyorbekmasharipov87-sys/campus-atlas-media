@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26825
+  },
+  {
+   "type": "word",
+   "text": "right",
+   "start": 0.280291,
+   "end": 0.496624
+  },
+  {
+   "type": "word",
+   "text": "key",
+   "start": 0.508666,
+   "end": 0.6529159999999999
+  },
+  {
+   "type": "word",
+   "text": "lifts",
+   "start": 0.664916,
+   "end": 0.989416
+  },
+  {
+   "type": "word",
+   "text": "all",
+   "start": 1.001458,
+   "end": 1.229833
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 1.241833,
+   "end": 1.590374
+  },
+  {
+   "type": "word",
+   "text": "gaps",
+   "start": 1.602416,
+   "end": 1.962999
+  },
+  {
+   "type": "word",
+   "text": "onto",
+   "start": 1.975,
+   "end": 2.167291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.179333,
+   "end": 2.263458
+  },
+  {
+   "type": "word",
+   "text": "line.",
+   "start": 2.2755,
+   "end": 2.563958
+  },
+  {
+   "type": "word",
+   "text": "Click.",
+   "start": 2.910583,
+   "end": 3.319249
+  },
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 3.667791,
+   "end": 3.9202069999999996
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.932208,
+   "end": 4.004333
+  },
+  {
+   "type": "word",
+   "text": "turns.",
+   "start": 4.016333,
+   "end": 4.497083
+  }
+ ]
+}

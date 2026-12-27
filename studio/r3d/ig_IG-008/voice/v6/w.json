@@ -1,0 +1,142 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 0.340375,
+   "end": 0.520666
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 0.532708,
+   "end": 0.676958
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.688958,
+   "end": 0.857208
+  },
+  {
+   "type": "word",
+   "text": "master",
+   "start": 0.86925,
+   "end": 1.2899159999999998
+  },
+  {
+   "type": "word",
+   "text": "key",
+   "start": 1.301916,
+   "end": 1.566332
+  },
+  {
+   "type": "word",
+   "text": "open",
+   "start": 1.578375,
+   "end": 1.842791
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 1.854791,
+   "end": 2.071124
+  },
+  {
+   "type": "word",
+   "text": "door",
+   "start": 2.083166,
+   "end": 2.3235409999999996
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.335583,
+   "end": 2.4317490000000004
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.44375,
+   "end": 2.491833
+  },
+  {
+   "type": "word",
+   "text": "building?",
+   "start": 2.503833,
+   "end": 2.8764160000000003
+  },
+  {
+   "type": "word",
+   "text": "Tell",
+   "start": 3.223083,
+   "end": 3.439416
+  },
+  {
+   "type": "word",
+   "text": "us",
+   "start": 3.451458,
+   "end": 3.535583
+  },
+  {
+   "type": "word",
+   "text": "below.",
+   "start": 3.547583,
+   "end": 3.932208
+  },
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 4.28075,
+   "end": 4.545166
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 4.557208,
+   "end": 4.653374
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 4.665375,
+   "end": 4.8096250000000005
+  },
+  {
+   "type": "word",
+   "text": "watching,",
+   "start": 4.821625,
+   "end": 5.302375
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.410583,
+   "end": 5.482708
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 5.494708,
+   "end": 5.855291
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 5.867291,
+   "end": 5.987499
+  },
+  {
+   "type": "word",
+   "text": "more!",
+   "start": 5.9995,
+   "end": 6.336041
+  }
+ ]
+}
