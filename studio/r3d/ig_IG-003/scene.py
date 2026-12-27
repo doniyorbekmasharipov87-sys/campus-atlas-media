@@ -174,7 +174,17 @@ def build(res, spp):
     nt.links.new(nz.outputs["Fac"], cr.inputs[0])
     cd = nt.nodes.new("ShaderNodeCameraData"); mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs[1].default_value = 6.0; mr.inputs[2].default_value = 20.0
     nt.links.new(cd.outputs["View Distance"], mr.inputs[0]); fm = nt.nodes.new("ShaderNodeMix"); fm.data_type = "RGBA"; fm.inputs[7].default_value = (*hexcol("#E8E8E3"), 1)
-    nt.links.new(cr.outputs[0], fm.inputs[6]); nt.links.new(mr.outputs[0], fm.inputs[0]); nt.links.new(fm.outputs[2], b.inputs["Base Color"])
+    # painted dashed cycle-lane line 0.35 m behind the wheel (1 m dash, 1 m gap, 10 cm wide): shows the speed over the road
+    N = nt.nodes.new; gp = N("ShaderNodeNewGeometry"); sx = N("ShaderNodeSeparateXYZ"); nt.links.new(gp.outputs["Position"], sx.inputs[0])
+    dy = N("ShaderNodeMath"); dy.operation = "SUBTRACT"; dy.inputs[1].default_value = 0.35; nt.links.new(sx.outputs[1], dy.inputs[0])
+    ay = N("ShaderNodeMath"); ay.operation = "ABSOLUTE"; nt.links.new(dy.outputs[0], ay.inputs[0])
+    iy = N("ShaderNodeMath"); iy.operation = "LESS_THAN"; iy.inputs[1].default_value = 0.05; nt.links.new(ay.outputs[0], iy.inputs[0])
+    hx = N("ShaderNodeMath"); hx.operation = "MULTIPLY"; hx.inputs[1].default_value = 0.5; nt.links.new(sx.outputs[0], hx.inputs[0])
+    fx = N("ShaderNodeMath"); fx.operation = "FRACT"; nt.links.new(hx.outputs[0], fx.inputs[0])
+    ix = N("ShaderNodeMath"); ix.operation = "LESS_THAN"; ix.inputs[1].default_value = 0.5; nt.links.new(fx.outputs[0], ix.inputs[0])
+    dm = N("ShaderNodeMath"); dm.operation = "MULTIPLY"; nt.links.new(iy.outputs[0], dm.inputs[0]); nt.links.new(ix.outputs[0], dm.inputs[1])
+    pm = N("ShaderNodeMix"); pm.data_type = "RGBA"; pm.inputs[7].default_value = (*hexcol("#EEEEE8"), 1); nt.links.new(cr.outputs[0], pm.inputs[6]); nt.links.new(dm.outputs[0], pm.inputs[0])
+    nt.links.new(pm.outputs[2], fm.inputs[6]); nt.links.new(mr.outputs[0], fm.inputs[0]); nt.links.new(fm.outputs[2], b.inputs["Base Color"])
     bpy.ops.mesh.primitive_plane_add(size=1, location=(20, 0, 0)); floor = bpy.context.active_object; floor.scale = (200, 200, 1); floor.data.materials.append(fl)
     wheel = build_wheel(M); fork = build_fork(M)
     try: wheel.cycles.motion_steps = 3
