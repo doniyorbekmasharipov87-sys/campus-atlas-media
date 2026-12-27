@@ -819,3 +819,35 @@ Instagram Reel 28.12 13:00 (Metricool 487615744) + Story 13:02 (487615757; same 
 Content: aluminium vs acrylic disc (Ø100 × 15 mm) at 20 °C, 25 mm ice cube on each; axisymmetric finite-difference heat-conduction model (calc.py; air h 10 W/m²K, water-film contact 6000 W/m²K): after 1 min Al 49 % melted vs plastic 2 %, Al plate cools to ≈ 6 °C; k 237 vs 0.20 (≈1200×); finger contact temperature 20.5 °C vs 28.2 °C (effusivity). Sources: Wikipedia Thermal effusivity, Engineering ToolBox plastics, UCSB demo 52.10, PASCO manual. Model, not a measurement — agrees with the UCSB demo.
 QA 97/100, 0 critical (studio/r3d/ig_IG-001/qa/QA.md): accuracy 24 · 3D 24 · hook 19 · motion 15 · voice 10 · export 5 (h264 yuv420p 1080×1920 60/1 CFR, 2664 frames, 44.4 s, AAC 48 kHz; −14.1 LUFS, TP −1.4 dBFS; no freeze/black).
 Render: 2664 frames, Cycles 5.3.1, 540×960 6 spp + OIDN, 2 cores, upscaled to 1080×1920; 00:32:46 → 04:13:21 wall (incl. ≈ 9 min session restart, resumed from saved frames), mean 4.96 s per frame. AI narration (Edge en-US-AndrewNeural), no music. Raw 600-frame blocks in studio/r3d/ig_IG-001/parts/. Spend €0. No Google Doc (economy-mode banner).
+
+
+## Reserve → Instagram, hourly — owner order 27 Dec 2026 06:15 (live chat)
+All 24 finished reserve videos that were never on Instagram (YouTube-only per IG/IDEAS.md §3 + the unscheduled roll-off draft), existing files unchanged (no re-render), each as Reel (isAiGenerated true, new IG caption with question/answer/numbers, "AI narration", thank-you + follow line, ≤ 5 hashtags) + Story 2 min later. Media = raw.githubusercontent.com/main/videos/<file>. Cost €0. These are the older finished files (incl. 16–20 Dec 2D/30 fps ones); no new QA score was given — the owner ordered all reserve videos out.
+
+| Slot (Helsinki) | Topic | File | Reel id | Story id |
+|---|---|---|---|---|
+| 27.12 06:30 | gyroscope precession | 2026-12-21_r3d_gyroscope_precession.mp4 | 487695459 | 487695471 |
+| 27.12 07:30 | coin rotation 3 or 4 | 2026-12-22_r3d_coin_rotation.mp4 | 487696305 | 487696316 |
+| 27.12 08:30 | pendulum double string √2 | 2026-12-18_trapquiz_pendulum.mp4 | 487696329 | 487696342 |
+| 27.12 11:30 | ball bearing vs sleeve | 2026-12-23_r3d_ball_bearing.mp4 | 487696357 | 487696364 |
+| 27.12 15:30 | 64 = 65 hidden gap | 2026-12-20_glow_64_65.mp4 | 487696597 | 487696606 |
+| 27.12 18:30 | 12 gears 10^12 : 1 | 2026-12-20_r3d_gear_train.mp4 | 487696622 | 487696633 |
+| 27.12 20:30 | Monty Hall | 2026-12-19_tq_monty_hall_v2.mp4 | 487696648 | 487696661 |
+| 27.12 21:30 | rolling race | 2026-12-17_roll_race_xmas.mp4 | 487696940 | 487696949 |
+| 27.12 22:30 | flat vs folded steel strip | 2026-12-17_livelab_beam.mp4 | 487696966 | 487696977 |
+| 27.12 23:30 | two dice 7 vs 8 | 2026-12-18_xmas_tq_dice.mp4 | 487696991 | 487697002 |
+| 28.12 06:30 | round trip 40 not 45 | 2026-12-19_pp1_round_trip.mp4 | 487697366 | 487697378 |
+| 28.12 07:30 | pendulum wave | 2026-12-16_pendulum_wave.mp4 | 487697392 | 487697401 |
+| 28.12 08:30 | −20 % then +20 % | 2026-12-17_trapquiz_percent.mp4 | 487697412 | 487697422 |
+| 28.12 10:30 | brachistochrone | 2026-12-16_brachistochrone_v2.mp4 | 487697698 | 487697708 |
+| 28.12 11:30 | idler gear | 2026-12-19_gp1_idler_gear.mp4 | 487697725 | 487697737 |
+| 28.12 12:30 | lights on a cone tree | 2026-12-17_xmas_lights_cone.mp4 | 487697772 | 487697787 |
+| 28.12 14:30 | tautochrone | 2026-12-20_pp2_tautochrone.mp4 | 487698078 | 487698086 |
+| 28.12 15:30 | skater arms in | 2026-12-18_livelab_skater.mp4 | 487698100 | 487698107 |
+| 28.12 16:30 | three-gear ring jams | 2026-12-20_gp2_gear_ring.mp4 | 487698115 | 487698122 |
+| 28.12 17:30 | Möbius strip | 2026-12-16_mobius_v2.mp4 | 487698345 | 487698359 |
+| 28.12 18:30 | Lorenz / butterfly effect | 2026-12-16_lorenz_chaos_v2.mp4 | 487698366 | 487698371 |
+| 28.12 19:30 | gift-box overhang 25/24 | 2026-12-19_ss1_gift_blocks.mp4 | 487698381 | 487698391 |
+| 28.12 20:30 | cardioid ×2 | 2026-12-16_cardioid_glow.mp4 | 487698587 | 487698594 |
+| 28.12 21:30 | skydive first 10 s | 2026-12-17_livelab_skydive_v2.mp4 | 487698609 | 487698620 |
+| 28.12 22:30 | roll-off vs drop | 2026-12-20_df_drop_race_test.mp4 | 487698629 | 487698635 |
