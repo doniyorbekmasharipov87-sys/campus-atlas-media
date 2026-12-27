@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now,",
+   "start": 0.1,
+   "end": 0.46058299999999996
+  },
+  {
+   "type": "word",
+   "text": "what",
+   "start": 0.761041,
+   "end": 0.893249
+  },
+  {
+   "type": "word",
+   "text": "if",
+   "start": 0.905291,
+   "end": 0.989416
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.001458,
+   "end": 1.073583
+  },
+  {
+   "type": "word",
+   "text": "speeds",
+   "start": 1.085583,
+   "end": 1.386083
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 1.398083,
+   "end": 1.494249
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.50625,
+   "end": 1.5543330000000002
+  },
+  {
+   "type": "word",
+   "text": "little?",
+   "start": 1.566333,
+   "end": 1.854791
+  },
+  {
+   "type": "word",
+   "text": "Will",
+   "start": 2.201458,
+   "end": 2.381749
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.39375,
+   "end": 2.4658749999999996
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 2.477875,
+   "end": 2.670166
+  },
+  {
+   "type": "word",
+   "text": "spin",
+   "start": 2.682208,
+   "end": 2.946624
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 2.958666,
+   "end": 3.174999
+  },
+  {
+   "type": "word",
+   "text": "faster,",
+   "start": 3.187,
+   "end": 3.691791
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 3.824041,
+   "end": 3.920207
+  },
+  {
+   "type": "word",
+   "text": "stop?",
+   "start": 3.932208,
+   "end": 4.316833
+  }
+ ]
+}

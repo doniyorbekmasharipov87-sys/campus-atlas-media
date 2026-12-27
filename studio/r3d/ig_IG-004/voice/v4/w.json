@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 0.1,
+   "end": 0.30433299999999996
+  },
+  {
+   "type": "word",
+   "text": "brain",
+   "start": 0.316333,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "matches",
+   "start": 0.604791,
+   "end": 0.977374
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.989416,
+   "end": 1.073541
+  },
+  {
+   "type": "word",
+   "text": "closest",
+   "start": 1.085583,
+   "end": 1.542333
+  },
+  {
+   "type": "word",
+   "text": "spoke,",
+   "start": 1.554333,
+   "end": 1.9269159999999999
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 2.263458,
+   "end": 2.539916
+  },
+  {
+   "type": "word",
+   "text": "degrees",
+   "start": 2.551916,
+   "end": 2.876416
+  },
+  {
+   "type": "word",
+   "text": "behind.",
+   "start": 2.888458,
+   "end": 3.4293329999999997
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 3.775958,
+   "end": 4.004333
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.016333,
+   "end": 4.112499000000001
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 4.1245,
+   "end": 4.304791000000001
+  },
+  {
+   "type": "word",
+   "text": "seems",
+   "start": 4.316833,
+   "end": 4.545208
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 4.557208,
+   "end": 4.617291
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 4.629333,
+   "end": 4.941833
+  },
+  {
+   "type": "word",
+   "text": "backwards.",
+   "start": 4.953833,
+   "end": 5.530749
+  }
+ ]
+}

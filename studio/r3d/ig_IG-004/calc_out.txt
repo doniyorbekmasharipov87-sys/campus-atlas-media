@@ -1,0 +1,20 @@
+tyre 205/55 R16: D = 631.9 mm, circumference = 1.9852 m, 504 turns per km
+   20 km/h 60 fps:  2.799 turns/s, true step   16.79 deg/frame, looks like +16.79 deg/frame = +2.799 turns/s
+   20 km/h 30 fps:  2.799 turns/s, true step   33.58 deg/frame, looks like +33.58 deg/frame = +2.799 turns/s
+   44 km/h 60 fps:  6.157 turns/s, true step   36.94 deg/frame, looks like -35.06 deg/frame = -5.843 turns/s
+   44 km/h 30 fps:  6.157 turns/s, true step   73.88 deg/frame, looks like  +1.88 deg/frame = +0.157 turns/s
+   60 km/h 60 fps:  8.396 turns/s, true step   50.37 deg/frame, looks like -21.63 deg/frame = -3.604 turns/s
+   60 km/h 30 fps:  8.396 turns/s, true step  100.75 deg/frame, looks like +28.75 deg/frame = +2.396 turns/s
+   80 km/h 60 fps: 11.194 turns/s, true step   67.16 deg/frame, looks like  -4.84 deg/frame = -0.806 turns/s
+   80 km/h 30 fps: 11.194 turns/s, true step  134.33 deg/frame, looks like  -9.67 deg/frame = -0.806 turns/s
+   83 km/h 60 fps: 11.614 turns/s, true step   69.68 deg/frame, looks like  -2.32 deg/frame = -0.386 turns/s
+   83 km/h 30 fps: 11.614 turns/s, true step  139.37 deg/frame, looks like  -4.63 deg/frame = -0.386 turns/s
+   86 km/h 60 fps: 12.034 turns/s, true step   72.20 deg/frame, looks like  +0.20 deg/frame = +0.034 turns/s
+   86 km/h 30 fps: 12.034 turns/s, true step  144.40 deg/frame, looks like  +0.40 deg/frame = +0.034 turns/s
+   92 km/h 60 fps: 12.873 turns/s, true step   77.24 deg/frame, looks like  +5.24 deg/frame = +0.873 turns/s
+   92 km/h 30 fps: 12.873 turns/s, true step  154.48 deg/frame, looks like +10.48 deg/frame = +0.873 turns/s
+  100 km/h 60 fps: 13.993 turns/s, true step   83.96 deg/frame, looks like +11.96 deg/frame = +1.993 turns/s
+  100 km/h 30 fps: 13.993 turns/s, true step  167.91 deg/frame, looks like +23.91 deg/frame = +1.993 turns/s
+freeze (5 spokes, 60 fps): 12 turns/s x 1.9852 m = 85.76 km/h; also frozen at 30 fps (2 spokes per frame)
+6 spokes: 10 turns/s -> 71.47 km/h (pinned answer)
+first freeze at 30 fps only (6 turns/s): 42.9 km/h

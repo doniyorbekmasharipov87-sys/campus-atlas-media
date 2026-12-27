@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "car",
+   "start": 0.340375,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "drives",
+   "start": 0.604791,
+   "end": 0.893249
+  },
+  {
+   "type": "word",
+   "text": "forwards.",
+   "start": 0.905291,
+   "end": 1.4581659999999999
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 1.804791,
+   "end": 2.069207
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.08125,
+   "end": 2.2375
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.2495,
+   "end": 2.39375
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 2.40575,
+   "end": 2.513916
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 2.525958,
+   "end": 2.670208
+  },
+  {
+   "type": "word",
+   "text": "spin",
+   "start": 2.682208,
+   "end": 2.946624
+  },
+  {
+   "type": "word",
+   "text": "backwards?",
+   "start": 2.958666,
+   "end": 3.571666
+  }
+ ]
+}

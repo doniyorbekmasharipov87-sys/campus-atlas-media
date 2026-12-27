@@ -1,0 +1,8 @@
+This car drives forwards. So why does its wheel spin backwards?
+Now, what if it speeds up a little? Will the wheel spin back faster, or stop?
+Here's the trick: a camera takes sixty photos every second.
+Between two photos, each spoke swings forward sixty-seven degrees, almost into the next spoke's place.
+Your brain matches the closest spoke, five degrees behind. So the wheel seems to turn backwards.
+At eighty-six kilometres an hour, it turns exactly one spoke per photo. Every photo looks the same. Frozen!
+Faster still, and it creeps forwards. The wheel never reversed. The camera fooled you.
+Your turn: with six spokes, what speed would freeze it? Thank you for watching! Like and follow for more puzzles.

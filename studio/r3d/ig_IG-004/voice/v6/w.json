@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Faster",
+   "start": 0.1,
+   "end": 0.55675
+  },
+  {
+   "type": "word",
+   "text": "still,",
+   "start": 0.56875,
+   "end": 0.89325
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.169708,
+   "end": 1.241833
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.253833,
+   "end": 1.3139159999999999
+  },
+  {
+   "type": "word",
+   "text": "creeps",
+   "start": 1.325958,
+   "end": 1.6024159999999998
+  },
+  {
+   "type": "word",
+   "text": "forwards.",
+   "start": 1.614416,
+   "end": 2.155291
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.501916,
+   "end": 2.670166
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 2.682208,
+   "end": 2.8865410000000002
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 2.898541,
+   "end": 3.150957
+  },
+  {
+   "type": "word",
+   "text": "reversed.",
+   "start": 3.163,
+   "end": 3.7279159999999996
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.076458,
+   "end": 4.256749
+  },
+  {
+   "type": "word",
+   "text": "camera",
+   "start": 4.26875,
+   "end": 4.593249999999999
+  },
+  {
+   "type": "word",
+   "text": "fooled",
+   "start": 4.605291,
+   "end": 4.8456660000000005
+  },
+  {
+   "type": "word",
+   "text": "you.",
+   "start": 4.857708,
+   "end": 5.037999
+  }
+ ]
+}

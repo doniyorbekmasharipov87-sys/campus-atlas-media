@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Here's",
+   "start": 0.1,
+   "end": 0.37645799999999996
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.388458,
+   "end": 0.47258300000000003
+  },
+  {
+   "type": "word",
+   "text": "trick:",
+   "start": 0.484625,
+   "end": 0.833166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.18175,
+   "end": 1.2298330000000002
+  },
+  {
+   "type": "word",
+   "text": "camera",
+   "start": 1.241833,
+   "end": 1.650499
+  },
+  {
+   "type": "word",
+   "text": "takes",
+   "start": 1.6625,
+   "end": 1.926916
+  },
+  {
+   "type": "word",
+   "text": "sixty",
+   "start": 1.938958,
+   "end": 2.299541
+  },
+  {
+   "type": "word",
+   "text": "photos",
+   "start": 2.311541,
+   "end": 2.7202070000000003
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 2.75625,
+   "end": 2.960583
+  },
+  {
+   "type": "word",
+   "text": "second.",
+   "start": 2.972583,
+   "end": 3.417291
+  }
+ ]
+}
