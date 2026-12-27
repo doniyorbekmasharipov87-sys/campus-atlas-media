@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Ten",
+   "start": 0.1,
+   "end": 0.36441599999999996
+  },
+  {
+   "type": "word",
+   "text": "folds:",
+   "start": 0.376458,
+   "end": 0.809166
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 1.133666,
+   "end": 1.386082
+  },
+  {
+   "type": "word",
+   "text": "centimetres.",
+   "start": 1.398083,
+   "end": 2.071166
+  },
+  {
+   "type": "word",
+   "text": "Fourteen:",
+   "start": 2.417791,
+   "end": 3.030791
+  },
+  {
+   "type": "word",
+   "text": "taller",
+   "start": 3.391333,
+   "end": 3.679791
+  },
+  {
+   "type": "word",
+   "text": "than",
+   "start": 3.691833,
+   "end": 3.812041
+  },
+  {
+   "type": "word",
+   "text": "you.",
+   "start": 3.824041,
+   "end": 4.0283739999999995
+  },
+  {
+   "type": "word",
+   "text": "Seventeen:",
+   "start": 4.376916,
+   "end": 5.074040999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 5.422583,
+   "end": 5.446624000000001
+  },
+  {
+   "type": "word",
+   "text": "four-storey",
+   "start": 5.458666,
+   "end": 5.987499
+  },
+  {
+   "type": "word",
+   "text": "house.",
+   "start": 5.9995,
+   "end": 6.432208
+  }
+ ]
+}

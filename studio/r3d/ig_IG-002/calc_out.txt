@@ -1,0 +1,18 @@
+n= 1 layers=             2 height=0.0002 m
+n= 2 layers=             4 height=0.0004 m
+n= 3 layers=             8 height=0.0008 m
+n= 4 layers=            16 height=0.0016 m
+n= 5 layers=            32 height=0.0032 m
+n= 6 layers=            64 height=0.0064 m
+n= 7 layers=           128 height=0.0128 m
+n=10 layers=         1,024 height=0.1024 m
+n=12 layers=         4,096 height=0.4096 m
+n=14 layers=        16,384 height=1.6384 m
+n=17 layers=       131,072 height=13.1072 m
+n=20 layers=     1,048,576 height=104.858 m
+n=41 layers=2,199,023,255,552 height=2.19902e+08 m
+n=42 layers=4,398,046,511,104 height=4.39805e+08 m
+strip for 20 folds: 57570 km ; /Earth circumference 40075 km = 1.44
+strip for 7 folds: 0.878 m ; 12 folds: 879 m
+A4 footprint after 20 folds (mm²): 0.05948066711425781
+storeys at 3.5 m: 30.0 ; Moon 384400 km: 2^41 -> 219902.32555520002 km, 2^42 -> 439804.65111040004 km

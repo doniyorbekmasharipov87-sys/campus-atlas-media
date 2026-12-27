@@ -1,0 +1,1 @@
+Each fold doubles the layers. Five folds: thirty-two layers, about three millimetres.

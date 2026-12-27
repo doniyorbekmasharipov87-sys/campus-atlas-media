@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 0.340375,
+   "end": 0.484625
+  },
+  {
+   "type": "word",
+   "text": "many",
+   "start": 0.496625,
+   "end": 0.676916
+  },
+  {
+   "type": "word",
+   "text": "folds",
+   "start": 0.688958,
+   "end": 1.013458
+  },
+  {
+   "type": "word",
+   "text": "would",
+   "start": 1.0255,
+   "end": 1.121666
+  },
+  {
+   "type": "word",
+   "text": "reach",
+   "start": 1.133666,
+   "end": 1.337999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.35,
+   "end": 1.4100830000000002
+  },
+  {
+   "type": "word",
+   "text": "Moon?",
+   "start": 1.422125,
+   "end": 1.722625
+  },
+  {
+   "type": "word",
+   "text": "Tell",
+   "start": 2.06925,
+   "end": 2.285583
+  },
+  {
+   "type": "word",
+   "text": "us",
+   "start": 2.297583,
+   "end": 2.3817079999999997
+  },
+  {
+   "type": "word",
+   "text": "below.",
+   "start": 2.39375,
+   "end": 2.7783749999999996
+  },
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 3.126916,
+   "end": 3.403374
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 3.415375,
+   "end": 3.4995000000000003
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 3.511541,
+   "end": 3.6317489999999997
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 3.64375,
+   "end": 4.040375
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Twenty",
+   "start": 0.1,
+   "end": 0.40049999999999997
+  },
+  {
+   "type": "word",
+   "text": "folds:",
+   "start": 0.4125,
+   "end": 0.86925
+  },
+  {
+   "type": "word",
+   "text": "over",
+   "start": 1.20575,
+   "end": 1.4220830000000002
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.434125,
+   "end": 1.4701659
+  },
+  {
+   "type": "word",
+   "text": "million",
+   "start": 1.482208,
+   "end": 1.854791
+  },
+  {
+   "type": "word",
+   "text": "layers.",
+   "start": 1.866833,
+   "end": 2.287499
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 2.634125,
+   "end": 2.778375
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 2.790375,
+   "end": 3.102875
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.114916,
+   "end": 3.1990410000000002
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 3.211041,
+   "end": 3.559582
+  },
+  {
+   "type": "word",
+   "text": "metres,",
+   "start": 3.571625,
+   "end": 4.040375
+  },
+  {
+   "type": "word",
+   "text": "like",
+   "start": 4.196625,
+   "end": 4.304791
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.316833,
+   "end": 4.364916
+  },
+  {
+   "type": "word",
+   "text": "thirty-storey",
+   "start": 4.376916,
+   "end": 5.001916
+  },
+  {
+   "type": "word",
+   "text": "tower!",
+   "start": 5.013958,
+   "end": 5.3985829999999995
+  }
+ ]
+}

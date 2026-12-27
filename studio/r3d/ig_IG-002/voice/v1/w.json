@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "fold",
+   "start": 0.364416,
+   "end": 0.6769160000000001
+  },
+  {
+   "type": "word",
+   "text": "doubles",
+   "start": 0.713,
+   "end": 1.001458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.013458,
+   "end": 1.097583
+  },
+  {
+   "type": "word",
+   "text": "layers.",
+   "start": 1.109625,
+   "end": 1.578375
+  },
+  {
+   "type": "word",
+   "text": "Five",
+   "start": 1.925,
+   "end": 2.2615410000000002
+  },
+  {
+   "type": "word",
+   "text": "folds:",
+   "start": 2.273541,
+   "end": 2.670166
+  },
+  {
+   "type": "word",
+   "text": "thirty-two",
+   "start": 2.898541,
+   "end": 3.3312489999999997
+  },
+  {
+   "type": "word",
+   "text": "layers,",
+   "start": 3.34325,
+   "end": 3.7519159999999996
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 3.896166,
+   "end": 4.148582
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 4.160583,
+   "end": 4.424999
+  },
+  {
+   "type": "word",
+   "text": "millimetres.",
+   "start": 4.437,
+   "end": 5.086041
+  }
+ ]
+}

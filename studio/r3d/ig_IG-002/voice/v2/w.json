@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Real",
+   "start": 0.1,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "paper",
+   "start": 0.4245,
+   "end": 0.712958
+  },
+  {
+   "type": "word",
+   "text": "jams",
+   "start": 0.725,
+   "end": 1.073541
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.085583,
+   "end": 1.157708
+  },
+  {
+   "type": "word",
+   "text": "around",
+   "start": 1.169708,
+   "end": 1.434124
+  },
+  {
+   "type": "word",
+   "text": "seven",
+   "start": 1.446166,
+   "end": 1.7346240000000002
+  },
+  {
+   "type": "word",
+   "text": "folds.",
+   "start": 1.746625,
+   "end": 2.2394160000000003
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.586041,
+   "end": 2.8144159999999996
+  },
+  {
+   "type": "word",
+   "text": "let's",
+   "start": 2.826458,
+   "end": 3.018749
+  },
+  {
+   "type": "word",
+   "text": "switch",
+   "start": 3.03075,
+   "end": 3.2711249999999996
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 3.283166,
+   "end": 3.3913320000000002
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 3.403375,
+   "end": 3.4875
+  },
+  {
+   "type": "word",
+   "text": "ideal",
+   "start": 3.4995,
+   "end": 3.9081659999999996
+  },
+  {
+   "type": "word",
+   "text": "model,",
+   "start": 3.920208,
+   "end": 4.256749
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.533166,
+   "end": 4.605290999999999
+  },
+  {
+   "type": "word",
+   "text": "keep",
+   "start": 4.617291,
+   "end": 4.881707
+  },
+  {
+   "type": "word",
+   "text": "doubling.",
+   "start": 4.89375,
+   "end": 5.2663329999999995
+  }
+ ]
+}

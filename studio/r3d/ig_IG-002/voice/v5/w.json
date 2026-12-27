@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "For",
+   "start": 0.1,
+   "end": 0.316333
+  },
+  {
+   "type": "word",
+   "text": "that,",
+   "start": 0.328375,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "you'd",
+   "start": 0.89325,
+   "end": 1.013458
+  },
+  {
+   "type": "word",
+   "text": "need",
+   "start": 1.0255,
+   "end": 1.157708
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.169708,
+   "end": 1.217791
+  },
+  {
+   "type": "word",
+   "text": "strip",
+   "start": 1.229791,
+   "end": 1.530291
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.542291,
+   "end": 1.626416
+  },
+  {
+   "type": "word",
+   "text": "paper",
+   "start": 1.638458,
+   "end": 2.011041
+  },
+  {
+   "type": "word",
+   "text": "fifty-seven",
+   "start": 2.023083,
+   "end": 2.660083
+  },
+  {
+   "type": "word",
+   "text": "thousand",
+   "start": 2.672125,
+   "end": 3.032708
+  },
+  {
+   "type": "word",
+   "text": "kilometres",
+   "start": 3.044708,
+   "end": 3.573541
+  },
+  {
+   "type": "word",
+   "text": "long.",
+   "start": 3.585583,
+   "end": 3.922124
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+Fold a sheet of paper in half 20 times. How tall is it: 10 cm or 100 m? 📄
+
+Answer: about 105 metres, as tall as a 30-storey tower (ideal model).
+
+Why: every fold doubles the layers. A sheet of copy paper is about 0.1 mm thick, so the height is h = 0.1 mm × 2ⁿ.
+5 folds: 32 layers, 3.2 mm · 7 folds: 128 layers, 12.8 mm · 10 folds: 10.2 cm (so "10 cm" needs only 10 folds!) · 14 folds: 1.64 m · 17 folds: 13.1 m · 20 folds: 1,048,576 layers = 104.9 m.
+
+Real paper can't do it. A normal sheet jams at around 7 folds: the stack gets thick and tiny, and each extra fold needs about 4× more paper length. The world record is 12 folds, made with about 1.2 km of tissue paper. Britney Gallivan's formula for folding in one direction, L = πt(2ⁿ + 4)(2ⁿ − 1)/6, says 20 folds of 0.1 mm paper would need a strip of about 57,600 km, roughly 1.4 times around the Earth.
+
+Assumptions: paper 0.1 mm thick (80 g/m² copy paper), ideal folds (no crease bulge, no air between layers); the growing stack is drawn as 2ⁿ A4 sheets at true scale; storeys 3.5 m. The folding is a 3D animation, not a filmed experiment.
+
+Sources: Guinness World Records, "Most times to fold a piece of paper" (12 folds, 1,219 m of tissue) · Live Science, "How many times can you fold a piece of paper in half?" · University of Michigan, "Paper folding" (Gallivan's strip-length formula) · arithmetic h = t·2ⁿ.
+
+Original 3D animation (Blender Cycles), AI narration.
+
+How many folds would reach the Moon? Tell us below 👇
+Thank you for watching! ❤️
+
+#papertrick #maths #everydayscience #physics #campusatlaseurope
