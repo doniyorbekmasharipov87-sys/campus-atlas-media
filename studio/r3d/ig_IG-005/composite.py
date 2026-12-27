@@ -141,7 +141,7 @@ def overlay(t):
     elif k in (2, 3):
         a = fade(t, B[2] + 0.05, B[4])
         if t < T_PUMPS - 0.15:
-            panel(d, (60, 320, 900, 440), a); ctext(d, 338, [("a fridge ", WH), ("doesn't make cold", GOLD)], fB(54), fade(t, max(B[2] + 0.05, T_MAKE - 0.2), B[4]))
+            aa = fade(t, max(B[2] + 0.05, T_MAKE - 0.45), B[4]); panel(d, (60, 320, 900, 440), aa); ctext(d, 338, [("a fridge ", WH), ("doesn't make cold", GOLD)], fB(54), aa)
         elif t < T_COMP - 0.15:
             panel(d, (60, 320, 900, 440), a); ctext(d, 338, [("it ", WH), ("PUMPS HEAT", GOLD)], fB(60), a)
         else:

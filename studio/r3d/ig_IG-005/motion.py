@@ -56,6 +56,12 @@ CAM = [
 
 
 def cam_at(t):
+    if 8.40 < t < 10.00:                  # orbit round the right side on an arc about the fridge (never brushes past the side panel)
+        (_, la, ga, fa), (_, lb, gb, fb) = CAM[3], CAM[4]; k = seg(t, 8.40, 10.00)
+        ra, rb = math.hypot(la[0], la[1]), math.hypot(lb[0], lb[1]); aa, ab = math.atan2(la[1], la[0]), math.atan2(lb[1], lb[0])
+        r = lerp(ra, rb, k) + 0.35 * math.sin(math.pi * k); an = lerp(aa, ab, k)
+        loc = (r * math.cos(an), r * math.sin(an), lerp(la[2], lb[2], k))
+        return (loc, tuple(lerp(x, y, k) for x, y in zip(ga, gb))), lerp(fa, fb, k)
     for (ta, la, ga, fa), (tb, lb, gb, fb) in zip(CAM, CAM[1:]):
         if ta <= t <= tb:
             k = seg(t, ta, tb) if tb - ta > 0.01 else 1.0

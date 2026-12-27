@@ -301,7 +301,7 @@ def build(res, spp):
         M["lamp"].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 6.0 * on; il.energy = 6.0 * on
         bon = seg(t, T_BULB, T_BULB + 0.25); M["bulb"].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 18.0 * bon; bl.energy = 22.0 * bon
         wall.hide_render = not wall_visible(t)
-        po = panel_off(t); rg.location = (0.9 * po, 0.25 * po, 0.35 * po)
+        po = panel_off(t); rg.location = (0.03 * po, 0.0, 2.3 * po)      # cutaway: the side panel lifts straight up out of the shot
         for o in RIGHT: o.hide_render = po > 0.98
         # cold air spill: sinks over the cabinet's front edge, then spreads over the floor (dense air); flow grows as the door opens
         LIFE = 3.0; emit = smooth((a - 28) / 25)
