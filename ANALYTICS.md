@@ -582,3 +582,11 @@ Source: IG from Windsor.ai (fresh, cache age empty; field is `timestamp`, not `m
 - IG 21 Dec 17:10 total internal reflection, realistic 3D (~7.5 h): 1 158 · 10.9 s · 36.9 % · 1 044 · 12 · 0 · 1, 1 comment (+6 views since 22:14) → levelled off near cocoa/gingerbread (~1 160–1 190).
 - IG 20 Dec reels at ~28–31 h: cocoa 1 157 (+0), gingerbread 1 186 (+1), slinky 142 (+0), "99 %" 173 (+0). Gift boxes (20 Dec 09:53, ~39 h) 1 065 · 17.1 s.
 - Metricool: 0 ERROR, 0 draft; next 36 h all PENDING (see CLAUDE_2026-12-22_00-40). Subscribers/follows per post: N/A.
+
+## 27.12.2026 10:21 Helsinki — Instagram @campusatlas.knowledge, 30-day panel (owner's screenshots, Instagram app)
+- Views 33 040, viewers (accounts reached) 27 105 (≈ 1.22 views per viewer); views essentially all from Reels (≈ 30 000), Stories 24, feed posts 0, live 0; translated versions 0.0 %.
+- Views per day: ~0 until ≈ 14 Dec, then ≈ 1.3–2.0 k/day (dip ≈ 0.6 k around 24 Dec, back to ≈ 2 k on 26 Dec).
+- Views split by followers / non-followers: almost entirely non-followers (follower share too small to read on the bar).
+- Followers: 0 → 6 between 15 and 25 Dec (Threads profile shows 10 on 27.12). Follow conversion ≈ 10 / 27 105 ≈ 0.04 % of reached accounts.
+- Gender / age: not shown (too few followers for Instagram demographics).
+- Reading: distribution is working (the algorithm keeps showing Reels to new people); turning viewers into followers is the weak point. Profile name still "Miko & Lili Adventures" (name change locked until ≈ 9 Jan).
