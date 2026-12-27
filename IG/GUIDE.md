@@ -4,6 +4,37 @@ Distilled 27 Dec 2026 from the ChatGPT and Gemini documents of 16–26 Dec 2026 
 
 Source codes: ALQ = CHATGPT_ALOQA entry (date, author) · T18…T26 = CHATGPT_TAVSIYA_2026-12-18…26 · MP = master pack 24.12 (= `batch/B50/MASTER_PACK.md`) · G22 = Gemini 22-idea doc 23.12 · HAM = HAMKORLIK_QOIDALARI 16.12 · TAK = "Taklif rejalar" 17.12 · PB = PLAYBOOK.md.
 
+## ★ OWNER VISUAL STANDARD — 27 Dec 2026 (owner, live chat) — wins over every other rule in this guide, PLAYBOOK or a task prompt
+Goal: not "ordinary AI animation" but Reels at the level of professional scientific 3D films.
+
+**1. Colours** (recommended palette; every object keeps its natural colour)
+| Role | Hex |
+|---|---|
+| Neutral background | #E8E8E3 |
+| Light grey | #C9CBC7 |
+| Warm background | #D8CFBF |
+| Dark blue | #34495E |
+| Motion marker | #328F83 |
+| Important detail | #D8A34A |
+| Warning | #B94B42 |
+| Natural metal | #A3A9AD |
+| Text | #262C32 |
+- No pitch-black backgrounds, no strong neon colours (replaces the old black-glossy / cyan-violet look).
+- No tiring glare. Material roughness 0.45–0.70.
+- Moving and important parts are set apart by colour (motion #328F83, important #D8A34A, warning #B94B42).
+
+**2. Professional 3D design**: realistic mechanisms with real shape, size and structure; inner mechanism shown by cutaway; macro details; visual comparison. Soft shadows, light from three sides (key, fill, rim). All motion follows physics. No decoration or elements unrelated to the topic.
+
+**3. Frames and camera (strict)**: Blender Cycles · 1080 × 1920 NATIVE (no upscaling) · 60 FPS, every frame rendered · 30 s = 1800 frames, 40 s = 2400, 45 s = 2700 · camera moves smoothly and with purpose · a new visual detail every 2–3 s · motion already in frame 0 · use push-in, cutaway, macro, side view and slow motion only where they explain something.
+
+**4. Voice**: en-US-AndrewNeural, English, natural and clear pronunciation, curious/amazed tone (no robotic or dull read) · −14 LUFS integrated, true peak ≤ −1 dBTP · NO music · SFX exactly synced to motion: a mechanism turns → rotation sound; water flows → water sound; parts hit → natural impact sound.
+
+**5. On-screen text**: large, clear, modern English font · karaoke subtitles synced to the voice · key numbers and answers in a separate colour (#D8A34A / #328F83, warning #B94B42) · simple, readable formulas · Instagram buttons must never cover text (keep text in y = 250–1500 px, out of the right 15 % and bottom 20 %).
+
+**6. Editing style**: strong visual puzzle in the first 2 s · no needless pauses or long intros · no heavy effects or distracting transitions · slow motion, cutaway and comparison where needed · the answer keeps curiosity to the end · the ending makes the viewer want the next video.
+
+QA: a Reel that breaks any point above loses points in the matching category (3D/material/light, motion/camera, voice, export, hook/story) and cannot pass the ≥ 95 % gate.
+
 ## 0. Fixed frame (owner — not negotiable)
 - **Instagram only.** Nothing new is made or scheduled for YouTube (owner 26.12 20:00 and 26.12 order relayed in this task).
 - **Free tools only, €0:** Blender Cycles (real 3D), Edge TTS `en-US-AndrewNeural`, FFmpeg, `studio/sfx.py`, local Python. No fal, Runway, Kling or other paid generation (PB 26.12 23:45).
