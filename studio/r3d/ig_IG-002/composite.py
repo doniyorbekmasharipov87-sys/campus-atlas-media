@@ -38,10 +38,15 @@ def panel(d, box, a, out=None):
 def P(i, key):
     if not LB: return None
     return LB[str(min(NF - 1, i))].get(key)
-def tag(d, i, key, txt, col, dx, dy, a, size=34, dot=True):
+def tag(d, i, key, txt, col, dx, dy, a, size=34, dot=True, slot=None):
     p = P(i, key)
     if not p or p[2] <= 0 or a <= 0.004: return
-    x, y, _ = p; f = fB(size); tw = d.textlength(txt, font=f); bx = max(60, min(910 - tw, x + dx - tw / 2)); by = max(590, min(1330, y + dy)); al = int(240 * a)
+    x, y, _ = p; f = fB(size); tw = d.textlength(txt, font=f); al = int(240 * a)
+    if y < 600 or y > 1340:                        # anchor hidden under the top panel / captions: fixed slot, no leader
+        if slot is None: return
+        bx = 84 if slot == "L" else 876 - tw; by = 600; dot = False
+    else:
+        bx = max(60, min(910 - tw, x + dx - tw / 2)); by = max(600, min(1330, y + dy))
     if dot:
         ex = min(max(x, bx), bx + tw); d.line((x, y, ex, by + (size + 14 if by < y else -6)), fill=INK + (al,), width=4)
         d.ellipse((x - 8, y - 8, x + 8, y + 8), fill=col + (al,), outline=INK + (al,), width=3)
@@ -82,13 +87,14 @@ def overlay(t):
         a = fade(t, B[2] + 0.05, B[3]); panel(d, (60, 330, 900, 560), a)
         ctext(d, 344, [("FOLDS  ", GR), (f"{ni}", WH)], fB(92), a)
         ctext(d, 466, [(f"{2 ** ni:,} layers", C1), ("  ·  ", GR), (fmt_h(h), LI)], fB(50), a)
-        tag(d, i, "top", fmt_h(h), LI, 150, -60, fade(t, B[2] + 0.2, B[3]), 34)
-        tag(d, i, "mug", "mug ≈ 10 cm", C1, 150, 70, fade(t, T_MUG - 0.1, 20.2), 32)
-        tag(d, i, "man", "person 1.75 m", C1, -120, -90, fade(t, T_YOU - 0.1, 22.2), 32)
-        tag(d, i, "house", "4 storeys ≈ 13 m", C1, 60, -80, fade(t, T_HOUSE - 0.2, 24.7), 32)
-        tag(d, i, "tower", "30 storeys × 3.5 m ≈ 105 m", C1, 60, -90, fade(t, T_TOWER - 0.6, B[3]), 32)
-        line(d, 604, [("B · ", C2), ("104.9 m", WH), ("  ✓", LI)], fB(60), fade(t, T_105, B[3]))
-        line(d, 700, [("A · 10 cm needs only ", GR), ("10 folds", C1)], fB(40), fade(t, 27.6, B[3]))
+        sl = "L" if 22.1 < t < 24.75 or t < 20.15 else "R"; sr = "R" if sl == "L" else "L"
+        tag(d, i, "top", "stack " + fmt_h(h), LI, 150, -60, fade(t, B[2] + 0.2, B[3]), 32, slot=sl)
+        tag(d, i, "mug", "mug ≈ 10 cm", C1, 150, 70, fade(t, T_MUG - 0.1, 20.2), 32, slot=sr)
+        tag(d, i, "man", "person 1.75 m", C1, -120, -90, fade(t, T_YOU - 0.1, 22.2), 32, slot=sr)
+        tag(d, i, "house", "4 storeys ≈ 13 m", C1, 60, -80, fade(t, T_HOUSE - 0.2, 24.7), 32, slot=sr)
+        tag(d, i, "tower", "tower 30 × 3.5 m = 105 m", C1, 60, -90, fade(t, T_TOWER - 0.6, B[3]), 32, slot=sr)
+        line(d, 690, [("B · ", C2), ("104.9 m", WH), ("  ✓", LI)], fB(60), fade(t, T_105, B[3]))
+        line(d, 800, [("A · 10 cm needs only ", GR), ("10 folds", C1)], fB(40), fade(t, 27.6, B[3]))
     elif t < CTA:                                                                   # strip length + record
         a = fade(t, B[3] + 0.05, CTA); panel(d, (60, 330, 900, 600), a)
         ctext(d, 344, [("strip needed for 20 folds", GR)], fB(44), a)

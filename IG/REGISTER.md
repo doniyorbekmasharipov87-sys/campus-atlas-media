@@ -17,7 +17,7 @@ Rules for the Instagram producer runs
 | # | IG-ID | Title | Status | Run / time | Output / Metricool id |
 |---|---|---|---|---|---|
 | 01 | IG-001 | Cold plate, fast melt? Two plates at the same 20 °C — which melts the ice first? | SCHEDULED 27.12 11:00 (owner 27.12 10:20: newest ready video → 11:00 today; Reel 487876197, Story 11:02 487876207; was 28.12 13:30 487700460/487700404) | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 27.12 00:15–04:25 | videos/ig/2026-12-28_IG-001/IG-001_cold_plate_fast_melt.mp4 · QA 97/100 |
-| 02 | IG-002 | Fold a sheet 20 times: 10 cm or 100 m tall? | IN_PROGRESS 27.12 (render started 06:26, 2460 frames ≈ 7 s each) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run | |
+| 02 | IG-002 | Fold a sheet 20 times: 10 cm or 100 m tall? | RENDERED (scheduling 29.12 08:30) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 27.12 06:14–10:50 | videos/ig/2026-12-29_IG-002/IG-002_fold_paper_20_times.mp4 · QA 97/100 |
 | 03 | IG-003 | Which point of a rolling bike wheel is standing still? | TODO | | |
 | 04 | IG-004 | The wheel spins forwards — why does the video show it going backwards? | TODO | | |
 | 05 | IG-005 | Leave the fridge door open — does the kitchen get colder or warmer? | TODO | | |

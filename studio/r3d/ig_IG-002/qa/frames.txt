@@ -1,0 +1,3 @@
+raw frames: 2460 contiguous: True size: (540, 960)
+exact duplicates of previous frame: 0 []
+near-identical (<0.05 mean diff): 108 [1861, 2137, 2138, 2139, 2140, 2141, 2142, 2143, 2359, 2360, 2361, 2363, 2364, 2365, 2366, 2367, 2368, 2369, 2370, 2371]
