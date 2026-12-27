@@ -20,7 +20,7 @@ Rules for the Instagram producer runs
 | 02 | IG-002 | Fold a sheet 20 times: 10 cm or 100 m tall? | SCHEDULED 29.12 08:30 (Reel 487891411, Story 08:32 487891430) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 27.12 06:14–10:50 | videos/ig/2026-12-29_IG-002/IG-002_fold_paper_20_times.mp4 · QA 97/100 |
 | 03 | IG-003 | Which point of a rolling bike wheel is standing still? | IN_PROGRESS 27.12 13:15 (render started) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 27.12 12:15– | studio/r3d/ig_IG-003/ |
 | 04 | IG-004 | The wheel spins forwards — why does the video show it going backwards? | IN_PROGRESS 27.12 13:26 (full native render 2598 fr, ~15 s/frame) | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 27.12 12:50– | studio/r3d/ig_IG-004/ |
-| 05 | IG-005 | Leave the fridge door open — does the kitchen get colder or warmer? | TODO | | |
+| 05 | IG-005 | Leave the fridge door open — does the kitchen get colder or warmer? | CLAIMED 27.12 18:14 | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 27.12 18:14– | studio/r3d/ig_IG-005/ |
 | 06 | IG-006 | Broom on your fingertip: heavy end up or down — which is easier? | TODO | | |
 | 07 | IG-007 | Two mirrors, one object — how many copies do you see? | TODO | | |
 | 08 | IG-008 | Right key, wrong key — what's different inside the lock? | TODO | | |
