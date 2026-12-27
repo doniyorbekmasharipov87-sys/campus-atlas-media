@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "But",
+   "start": 0.1,
+   "end": 0.26825
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.280291,
+   "end": 0.37645700000000004
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 0.388458,
+   "end": 0.580749
+  },
+  {
+   "type": "word",
+   "text": "also",
+   "start": 0.592791,
+   "end": 0.881249
+  },
+  {
+   "type": "word",
+   "text": "spins.",
+   "start": 0.89325,
+   "end": 1.4701659999999999
+  },
+  {
+   "type": "word",
+   "text": "On",
+   "start": 1.816833,
+   "end": 2.021166
+  },
+  {
+   "type": "word",
+   "text": "top,",
+   "start": 2.033166,
+   "end": 2.369707
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.634125,
+   "end": 2.7182500000000003
+  },
+  {
+   "type": "word",
+   "text": "spin",
+   "start": 2.730291,
+   "end": 2.9706659999999996
+  },
+  {
+   "type": "word",
+   "text": "adds",
+   "start": 2.982708,
+   "end": 3.1870410000000002
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 3.199041,
+   "end": 3.2831659999999996
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.295208,
+   "end": 3.4033740000000003
+  },
+  {
+   "type": "word",
+   "text": "ride:",
+   "start": 3.415375,
+   "end": 3.787958
+  },
+  {
+   "type": "word",
+   "text": "thirty-six.",
+   "start": 4.148541,
+   "end": 4.845666
+  },
+  {
+   "type": "word",
+   "text": "Twice",
+   "start": 5.19425,
+   "end": 5.518750000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.53075,
+   "end": 5.6148750000000005
+  },
+  {
+   "type": "word",
+   "text": "bike's",
+   "start": 5.626916,
+   "end": 5.879332
+  },
+  {
+   "type": "word",
+   "text": "speed!",
+   "start": 5.891333,
+   "end": 6.239874
+  }
+ ]
+}

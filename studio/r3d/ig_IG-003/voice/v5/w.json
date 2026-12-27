@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "That's",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 0.352416,
+   "end": 0.5086660000000001
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.520666,
+   "end": 0.604791
+  },
+  {
+   "type": "word",
+   "text": "photos,",
+   "start": 0.616833,
+   "end": 1.121624
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.277875,
+   "end": 1.374041
+  },
+  {
+   "type": "word",
+   "text": "top",
+   "start": 1.386041,
+   "end": 1.6023740000000002
+  },
+  {
+   "type": "word",
+   "text": "spokes",
+   "start": 1.614416,
+   "end": 1.962957
+  },
+  {
+   "type": "word",
+   "text": "blur,",
+   "start": 1.975,
+   "end": 2.2995
+  },
+  {
+   "type": "word",
+   "text": "while",
+   "start": 2.563958,
+   "end": 2.684166
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.696166,
+   "end": 2.7682909999999996
+  },
+  {
+   "type": "word",
+   "text": "bottom",
+   "start": 2.780291,
+   "end": 3.116832
+  },
+  {
+   "type": "word",
+   "text": "spokes",
+   "start": 3.128833,
+   "end": 3.465374
+  },
+  {
+   "type": "word",
+   "text": "stay",
+   "start": 3.477416,
+   "end": 3.669707
+  },
+  {
+   "type": "word",
+   "text": "sharp.",
+   "start": 3.68175,
+   "end": 4.102416
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.25625
+  },
+  {
+   "type": "word",
+   "text": "rolling",
+   "start": 0.26825,
+   "end": 0.640833
+  },
+  {
+   "type": "word",
+   "text": "bike",
+   "start": 0.652875,
+   "end": 0.88125
+  },
+  {
+   "type": "word",
+   "text": "wheel.",
+   "start": 0.89325,
+   "end": 1.169708
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 1.516333,
+   "end": 1.720666
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.732708,
+   "end": 1.804833
+  },
+  {
+   "type": "word",
+   "text": "these",
+   "start": 1.816833,
+   "end": 1.997124
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 2.009125,
+   "end": 2.2375
+  },
+  {
+   "type": "word",
+   "text": "points",
+   "start": 2.2495,
+   "end": 2.610083
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.622125,
+   "end": 2.70625
+  },
+  {
+   "type": "word",
+   "text": "standing",
+   "start": 2.71825,
+   "end": 3.1148749999999996
+  },
+  {
+   "type": "word",
+   "text": "still.",
+   "start": 3.126916,
+   "end": 3.475457
+  },
+  {
+   "type": "word",
+   "text": "Is",
+   "start": 3.824041,
+   "end": 4.016332
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.028375,
+   "end": 4.088457999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.1005,
+   "end": 4.172625
+  },
+  {
+   "type": "word",
+   "text": "top,",
+   "start": 4.184625,
+   "end": 4.497125
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.845666,
+   "end": 4.917790999999999
+  },
+  {
+   "type": "word",
+   "text": "hub,",
+   "start": 4.929791,
+   "end": 5.254291
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 5.590875,
+   "end": 5.650957999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.663,
+   "end": 5.735125
+  },
+  {
+   "type": "word",
+   "text": "bottom?",
+   "start": 5.747125,
+   "end": 6.083665999999999
+  }
+ ]
+}

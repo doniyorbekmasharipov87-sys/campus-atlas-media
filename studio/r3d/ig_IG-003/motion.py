@@ -125,21 +125,21 @@ def cam_bike(t):
     k = shot(t); X = hub_x_t(t)
     if k == 0:                       # tracking 3/4 front-low view swinging to the side
         u = t / shot_bounds[1]
-        return orbit(lerp(-38, -8, smooth(u)), lerp(9, 6, u), lerp(1.55, 1.75, u), (X + 0.02, 0.0, 0.40)), 35, 8.0
+        return orbit(lerp(-38, -8, smooth(u)), lerp(8, 5, u), lerp(2.15, 2.40, u), (X + 0.04, 0.0, 0.36)), 35, 8.0
     if k == 1:                       # side view, tracking the hub
         u = seg(t, 6.5, 24.3)
-        return orbit(lerp(-6, 4, u), lerp(7, 5, u), lerp(1.80, 1.72, u), (X + 0.06, -0.05, 0.37)), 35, 11.0
+        return orbit(lerp(-3, 3, u), lerp(3, 2, u), lerp(2.45, 2.38, u), (X + 0.10, -0.05, 0.357)), 35, 11.0
     if k == 2:                       # wide tracking -> macro at the landing point (static) -> pull back to show the arch
         xc = 3 * TURN; u1 = seg(t, 24.3, 26.9); u2 = seg(t, 29.0, 30.9)
-        wt = (X, 0.0, 0.30); wl = (X, -1.75, 0.36)
-        mt = (xc, 0.0, 0.11); ml = (xc - 0.06, -0.62, 0.07)
+        wt = (X + 0.06, 0.0, 0.357); wl = (X + 0.06, -2.35, 0.40)
+        mt = (xc, 0.0, 0.045); ml = (xc - 0.06, -0.62, 0.075)
         bt = (xc + 0.62, 0.0, 0.40); bl = (xc + 0.62, -4.6, 0.50)
         L = lambda p, q, w: tuple(lerp(p[i], q[i], w) for i in range(3))
         loc = L(L(wl, ml, u1), bl, u2); tgt = L(L(wt, mt, u1), bt, u2)
         return (loc, tgt), lerp(lerp(35, 42, u1), 35, u2), lerp(lerp(11.0, 9.0, u1), 16.0, u2)
     if k == 3:                       # static 'photographer' view, slow push-in after the click
         u = seg(t, T_CLICK, 35.5)
-        return ((1.00, lerp(-1.85, -1.55, u), 0.36), (1.00, 0.0, 0.345)), 35, 11.0
+        return ((1.00, lerp(-2.45, -2.15, u), 0.40), (1.00, 0.0, 0.357)), 35, 11.0
     return ((0, -2, 0.4), (0, 0, 0.3)), 35, 11.0
 
 

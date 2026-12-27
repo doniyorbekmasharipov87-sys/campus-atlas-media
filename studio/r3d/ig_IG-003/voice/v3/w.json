@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "At",
+   "start": 0.1,
+   "end": 0.280291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.292291,
+   "end": 0.364416
+  },
+  {
+   "type": "word",
+   "text": "bottom,",
+   "start": 0.376458,
+   "end": 0.761083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.965375,
+   "end": 1.061541
+  },
+  {
+   "type": "word",
+   "text": "spin",
+   "start": 1.073541,
+   "end": 1.349999
+  },
+  {
+   "type": "word",
+   "text": "points",
+   "start": 1.362,
+   "end": 1.6865
+  },
+  {
+   "type": "word",
+   "text": "backwards",
+   "start": 1.698541,
+   "end": 2.251416
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.263458,
+   "end": 2.371624
+  },
+  {
+   "type": "word",
+   "text": "cancels",
+   "start": 2.383666,
+   "end": 2.840416
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.852416,
+   "end": 2.936541
+  },
+  {
+   "type": "word",
+   "text": "exactly.",
+   "start": 2.948541,
+   "end": 3.513457
+  },
+  {
+   "type": "word",
+   "text": "Zero.",
+   "start": 3.860083,
+   "end": 4.364874
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.713458,
+   "end": 4.893749000000001
+  },
+  {
+   "type": "word",
+   "text": "bottom",
+   "start": 4.90575,
+   "end": 5.278333
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 5.302416,
+   "end": 5.386541
+  },
+  {
+   "type": "word",
+   "text": "standing",
+   "start": 5.398541,
+   "end": 5.795166
+  },
+  {
+   "type": "word",
+   "text": "still.",
+   "start": 5.807208,
+   "end": 6.143749
+  }
+ ]
+}

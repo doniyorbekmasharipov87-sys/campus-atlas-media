@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Follow",
+   "start": 0.1,
+   "end": 0.508666
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.520666,
+   "end": 0.7009569999999999
+  },
+  {
+   "type": "word",
+   "text": "spot",
+   "start": 0.713,
+   "end": 0.989458
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 1.001458,
+   "end": 1.085583
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.097583,
+   "end": 1.1576659999999999
+  },
+  {
+   "type": "word",
+   "text": "tyre.",
+   "start": 1.169708,
+   "end": 1.578374
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 1.925,
+   "end": 2.1052910000000002
+  },
+  {
+   "type": "word",
+   "text": "lands,",
+   "start": 2.117291,
+   "end": 2.513916
+  },
+  {
+   "type": "word",
+   "text": "stops",
+   "start": 2.814416,
+   "end": 3.150957
+  },
+  {
+   "type": "word",
+   "text": "dead",
+   "start": 3.163,
+   "end": 3.355291
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 3.367291,
+   "end": 3.511541
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 3.523541,
+   "end": 3.619707
+  },
+  {
+   "type": "word",
+   "text": "instant,",
+   "start": 3.63175,
+   "end": 3.992333
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.328833,
+   "end": 4.412958000000001
+  },
+  {
+   "type": "word",
+   "text": "lifts",
+   "start": 4.425,
+   "end": 4.665375
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 4.677416,
+   "end": 4.953874
+  },
+  {
+   "type": "word",
+   "text": "up.",
+   "start": 4.965875,
+   "end": 5.182207999999999
+  },
+  {
+   "type": "word",
+   "text": "No",
+   "start": 5.53075,
+   "end": 5.7711250000000005
+  },
+  {
+   "type": "word",
+   "text": "sliding.",
+   "start": 5.783166,
+   "end": 6.227874
+  }
+ ]
+}

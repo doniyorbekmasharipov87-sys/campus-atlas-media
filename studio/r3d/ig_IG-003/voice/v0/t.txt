@@ -1,0 +1,1 @@
+A rolling bike wheel. One of these three points is standing still. Is it the top, the hub, or the bottom?

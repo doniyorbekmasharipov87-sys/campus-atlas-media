@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "which",
+   "start": 0.364416,
+   "end": 0.5206660000000001
+  },
+  {
+   "type": "word",
+   "text": "part",
+   "start": 0.532708,
+   "end": 0.737041
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 0.749041,
+   "end": 0.809124
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.821166,
+   "end": 0.8692489999999999
+  },
+  {
+   "type": "word",
+   "text": "moving",
+   "start": 0.88125,
+   "end": 1.157708
+  },
+  {
+   "type": "word",
+   "text": "train",
+   "start": 1.169708,
+   "end": 1.518249
+  },
+  {
+   "type": "word",
+   "text": "goes",
+   "start": 1.530291,
+   "end": 1.782707
+  },
+  {
+   "type": "word",
+   "text": "backwards?",
+   "start": 1.794708,
+   "end": 2.395666
+  },
+  {
+   "type": "word",
+   "text": "Tell",
+   "start": 2.742291,
+   "end": 2.958624
+  },
+  {
+   "type": "word",
+   "text": "us",
+   "start": 2.970666,
+   "end": 3.054791
+  },
+  {
+   "type": "word",
+   "text": "below.",
+   "start": 3.066833,
+   "end": 3.4514579999999997
+  },
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 3.8,
+   "end": 4.064416
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 4.076458,
+   "end": 4.172624
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 4.184625,
+   "end": 4.328875
+  },
+  {
+   "type": "word",
+   "text": "watching,",
+   "start": 4.340875,
+   "end": 4.821624999999999
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.929791,
+   "end": 5.001916
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 5.013958,
+   "end": 5.374541
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 5.386541,
+   "end": 5.506749
+  },
+  {
+   "type": "word",
+   "text": "more!",
+   "start": 5.51875,
+   "end": 5.855290999999999
+  }
+ ]
+}

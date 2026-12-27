@@ -1,0 +1,19 @@
+A bike wheel rolls past. One of these three points is standing still: the top, the hub or the bottom? 🚲
+
+Answer: the BOTTOM. The point touching the road is at rest for an instant.
+
+Why: every point of the wheel rides forward with the bike AND spins around the hub. At 18 km/h (5 m/s) the hub moves 18 km/h. At the rim the spin is also 18 km/h: on top it points forward, so the top moves 18 + 18 = 36 km/h, twice the bike's speed. At the bottom it points backwards: 18 − 18 = 0.
+
+• Road wheel 700×25C: outer diameter ≈ 672 mm, one turn = 2.11 m, 142 rpm at 18 km/h
+• A spot on the tyre traces a cycloid: it lands, stops for an instant and lifts straight up. No sliding.
+• That's why in photos the top spokes blur and the bottom spokes stay sharp (1/250 s: top moves 4 cm, bottom almost 0).
+Assumptions: rigid wheel, no slipping, flat road (a real tyre has a small contact patch).
+
+Sources: OpenStax University Physics Vol. 1 §11.1 (Rolling Motion); The Physics Classroom (Rolling); Sheldon Brown, Tire Sizing (700C = 622 mm).
+
+Original 3D animation (Blender Cycles) — AI-generated 3D animation & AI narration.
+
+Now your turn: which part of a moving TRAIN goes backwards? 🚆 Tell us below!
+Thank you for watching! ❤️ Like and follow for a new everyday-science puzzle every day.
+
+#Physics #Bicycle #ScienceExplained #STEM #CampusAtlasEurope
