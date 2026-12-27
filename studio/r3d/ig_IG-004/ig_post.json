@@ -1,0 +1,24 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "The car drives forwards… so why does the wheel spin BACKWARDS on video? 🚗\n\nAnswer: it never does. A camera doesn't film motion — it takes 60 photos a second. At 80 km/h each spoke of this 5-spoke wheel turns 67° between two photos, almost into the next spoke's place. Your brain links the closest spoke, 5° behind, so the wheel seems to roll backwards. Speed up to about 86 km/h and it turns exactly one spoke per photo: every photo looks the same — the wheel freezes. Faster still, it creeps forwards.\n\nThe numbers: tyre 205/55 R16 (Ø 632 mm, circumference 1.985 m). 86 km/h = 12 turns/s × 5 spokes = 60 per second = the frame rate. Works on 30 fps videos too (2 spokes per photo). Assumptions: no slip, nominal tyre size, short shutter.\n\nYour turn: with 6 spokes, at what speed would it freeze? 👇\n\nSources: Wikipedia \"Wagon-wheel effect\" (temporal aliasing); 205/55R16 size data (carwhere.com).\nAI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).\n\nThank you for watching! ❤️ Like and follow @campusatlaseurope for a new science puzzle every day.\n\n#Physics #WagonWheelEffect #Science #Cars #CampusAtlasEurope",
+ "firstCommentText": "Hint: it freezes when the wheel turns exactly one spoke per photo. 60 photos/s ÷ 6 spokes = ? turns per second, and one turn of this tyre = 1.985 m 🚗",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2026-12-28_IG-004/IG-004_wagon_wheel_backwards.mp4"
+ ],
+ "videoCoverMilliseconds": 2000,
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-03T14:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}
