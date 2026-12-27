@@ -100,7 +100,7 @@ def heart(d, cx, cy, s, col):
     d.polygon([(cx + s * math.sin(u) ** 3, cy - s * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 16) for u in np.linspace(0, 2 * math.pi, 80)], fill=col)
 
 
-P_FRONT, P_SPILL, P_COMP, P_BACK, P_TOPBACK = (0.0, -0.36, 1.35), (0.15, -0.75, 0.03), (0.06, 0.215, 0.22), (0.24, 0.37, 1.05), (0.0, 0.40, 1.95)
+P_FRONT, P_SPILL, P_COMP, P_BACK, P_TOPBACK = (0.0, -0.36, 1.08), (0.15, -0.75, 0.03), (0.06, 0.215, 0.22), (0.24, 0.37, 1.05), (0.0, 0.40, 1.95)
 
 
 def label(t):
