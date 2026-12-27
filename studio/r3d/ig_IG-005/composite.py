@@ -155,14 +155,14 @@ def overlay(t):
         tag(d, t, P_BACK, 40, 60, [("heat OUT", RED), (" at the coils", WH)] if t < T_300 - 0.1 else [("+300 W", RED), (" to the room", WH)], fB(34), fade(t, T_COILS - 0.1, B[4]), RED)
         tag(d, t, P_COMP, 40, 70, [("compressor", WH)] if t < T_100 - 0.1 else [("compressor ", WH), ("100 W", TEAL)], fB(34), fade(t, T_COMP - 0.1, B[4]), TEAL)
     elif k == 4:
-        a = fade(t, B[4] + 0.05, B[5])
-        panel(d, (60, 320, 900, 530), a)
-        ctext(d, 338, [("−200", GOLD)] + ([(" + 300", RED)] if t > T_PLUS - 0.1 else []) + ([(" = ", WH), ("+100 W", RED)] if t > T_GAINS - 0.1 else []), fB(56), a)
-        if t < T_B - 0.15: ctext(d, 434, [("the kitchen ", WH), ("GAINS heat", RED)], fB(52), fade(t, T_GAINS - 0.1, B[5]))
-        else: ctext(d, 434, [("B · WARMER ", RED), ("✓", TEAL)], fB(58), fade(t, T_B - 0.15, B[5]))
+        a = fade(t, B[4] + 0.05, B[5]); X = 675                           # panel on the right: the pendant lamp (left) stays visible
+        panel(d, (450, 320, 900, 590), a)
+        ctext(d, 336, [("−200", GOLD)] + ([(" + 300", RED)] if t > T_PLUS - 0.1 else []), fB(58), a, X)
+        ctext(d, 418, [("= ", WH), ("+100 W", RED)], fB(58), fade(t, T_GAINS - 0.1, B[5]), X)
+        if t < T_B - 0.15: ctext(d, 508, [("kitchen ", WH), ("GAINS heat", RED)], fB(40), fade(t, T_GAINS - 0.1, B[5]), X)
+        else: ctext(d, 502, [("B · WARMER ", RED), ("✓", TEAL)], fB(50), fade(t, T_B - 0.15, B[5]), X)
         if t > T_LIGHT - 0.2:
             r = pill(d, 120, 1250, [("= a ", WH), ("100 W bulb", GOLD), (" that never switches off", WH)], fB(34), fade(t, T_LIGHT - 0.2, B[5]))
-        tag(d, t, P_TOPBACK, 60, -120, [("+300 W", RED)], fB(36), fade(t, T_PLUS - 0.1, B[5]), RED)
         tag(d, t, (0.0, -0.36, 1.25), -330, -60, [("−200 W", GOLD)], fB(36), fade(t, T_MINUS, B[5]), GOLD)
     if t >= CTA:
         a = fade(t, CTA, DUR + 1, 0.3)
