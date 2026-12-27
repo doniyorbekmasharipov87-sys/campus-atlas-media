@@ -851,3 +851,5 @@ All 24 finished reserve videos that were never on Instagram (YouTube-only per IG
 | 28.12 20:30 | cardioid ×2 | 2026-12-16_cardioid_glow.mp4 | 487698587 | 487698594 |
 | 28.12 21:30 | skydive first 10 s | 2026-12-17_livelab_skydive_v2.mp4 | 487698609 | 487698620 |
 | 28.12 22:30 | roll-off vs drop | 2026-12-20_df_drop_race_test.mp4 | 487698629 | 487698635 |
+
+27.12 10:21 (owner, live chat: "rejaga yangi tayyor bo'lgan video bo'lsa 11:00 da joyla, qolgan rejalar oldingiday"): IG-001 Cold Plate (the only newly made, finished Reel) moved from 28.12 13:30 to **27.12 11:00** — Reel 487876197 (was 487700460), Story 11:02 487876207 (was 487700404). Content unchanged. All other queued posts unchanged. IG-002 still rendering (not ready).
