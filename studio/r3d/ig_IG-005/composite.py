@@ -80,7 +80,7 @@ def tag(d, t, p3, dx, dy, parts, f, a, col):
     """label pill offset from a 3D point, with a leader line and a dot on the point"""
     if a <= 0.004: return
     q = project(t, p3)
-    if q is None: return
+    if q is None or not (30 < q[0] < 1050 and 300 < q[1] < 1380): return      # anchor must be on screen, else no tag
     x, y = q[0] + dx, max(560, min(1320, q[1] + dy))
     tw = sum(d.textlength(s, font=f) for s, _ in parts); xl = max(40, min(x, 900 - tw))
     cy = y + f.size / 2 + 4; ex = xl - 18 if q[0] < xl else min(xl + tw + 18, q[0])
