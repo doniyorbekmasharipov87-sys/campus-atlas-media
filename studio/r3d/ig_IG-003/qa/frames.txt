@@ -1,0 +1,5 @@
+files 2550 first 0 last 2549 contiguous True
+sizes {(1080, 1920)} decode errors 0
+exact duplicates of previous frame 0 ; near-identical (<0.05 mean abs diff) 22 min/median/max diff 0.022 0.263 25.58
+count == 60 x 42.5: True
+near-identical frame indices (first 40): [1909, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 2121, 2122, 2124, 2125, 2126, 2127, 2128, 2129]
