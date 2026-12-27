@@ -853,3 +853,11 @@ All 24 finished reserve videos that were never on Instagram (YouTube-only per IG
 | 28.12 22:30 | roll-off vs drop | 2026-12-20_df_drop_race_test.mp4 | 487698629 | 487698635 |
 
 27.12 10:21 (owner, live chat: "rejaga yangi tayyor bo'lgan video bo'lsa 11:00 da joyla, qolgan rejalar oldingiday"): IG-001 Cold Plate (the only newly made, finished Reel) moved from 28.12 13:30 to **27.12 11:00** — Reel 487876197 (was 487700460), Story 11:02 487876207 (was 487700404). Content unchanged. All other queued posts unchanged. IG-002 still rendering (not ready).
+
+## IG-002 "Fold a sheet 20 times: 10 cm or 100 m?" — producer run 27 Dec 2026 06:13 (trig_01AKMoadGkds88Xv7QHzeknf) — SCHEDULED
+| Slot (Helsinki) | Network | Content | Metricool id | File |
+|---|---|---|---|---|
+| 2026-12-29 08:30 | Instagram REEL | Fold paper 20×: 0.1 mm × 2²⁰ = 104.9 m (≈ 30-storey tower, ideal model); real paper jams ≈ 7 folds, record 12 (1.2 km tissue, Guinness); Gallivan strip 57 600 km; end question "how many folds to the Moon?" (42); cover 5.6 s; AI label on | 487891411 | videos/ig/2026-12-29_IG-002/IG-002_fold_paper_20_times.mp4 |
+| 2026-12-29 08:32 | Instagram STORY | same 41 s video (≤ 60 s, no teaser needed), no text, AI label on | 487891430 | same |
+QA 97/100, 0 critical (studio/r3d/ig_IG-002/qa/QA.md): accuracy 24 · 3D 24 · hook 19 · motion 15 · voice 10 · export 5 (h264 yuv420p 1080×1920 60/1 CFR, 2460 frames, 41.0 s, AAC 48 kHz; −14.1 LUFS, TP −1.4 dBFS; no freeze/black; raw frames contiguous, 0 duplicates).
+Render: 2460 frames, Cycles 5.3.1, 540×960 6 spp + OIDN, 2 cores, **upscaled** to 1080×1920 (not native); 06:25 → 10:24 wall, ≈ 5.8 s per frame. Slot by the 27.12 07:30 owner rule (08:30/11:30/14:30/17:30/20:30; 27–28.12 full with the queued reserve). AI narration (Edge en-US-AndrewNeural), no music. Raw 600-frame blocks in studio/r3d/ig_IG-002/parts/. Spend €0 (December total unchanged). No Google Doc (economy-mode banner).
