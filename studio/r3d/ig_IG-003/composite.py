@@ -106,7 +106,7 @@ def overlay(t):
     if k == 0:                                                                     # hook
         a = 1.0 if t < 0.02 else fade(t, 0, B[1]); panel(d, (60, 320, 900, 540), a)
         ctext(d, 338, [("ONE POINT ", WH), ("STANDS STILL", GOLD)], fB(60), a); ctext(d, 430, [("which one?", GR)], fB(56), a)
-        for key, p, txt, tt, dx, dy in (("A", (X, Y, 2 * R), "A · TOP", T_TOP, 190, -40), ("B", (X, Y, R), "B · HUB", T_HUB, 200, -30), ("C", (X, Y, 0.0), "C · BOTTOM", T_BOT, 210, -90)):
+        for key, p, txt, tt, dx, dy in (("A", (X, 0.0, 2 * R), "A · TOP", T_TOP, 190, -40), ("B", (X, -0.06, R), "B · HUB", T_HUB, 200, -30), ("C", (X, 0.0, 0.0), "C · BOTTOM", T_BOT, 210, -90)):
             ta = fade(t, T_ONE + 0.15 * "ABC".index(key), B[1]); hi = t >= tt - 0.05
             tag(d, t, p, [(txt, GOLD if hi else WH)], GOLD if hi else GR, dx, dy, ta, 40)
     elif k == 1:                                                                   # speeds
@@ -125,7 +125,7 @@ def overlay(t):
             tag(d, t, (X + AL, Y, 2 * R + 0.02), [("36 km/h", GOLD)], GOLD, 60, -100, fade(t, T_36 - 0.1, B[2]), 44, dot=False)
             line(d, 500, [("top = ", GR), ("2 × the bike's speed", GOLD)], fB(36), fade(t, T_TWICE, T_BACK - 0.4))
         if t < T_ZERO:
-            tag(d, t, (X, Y, 0.02), [("+18", TEAL), ("  −18", BLUE)], BLUE, 0, 70, fade(t, T_SPINS + 0.3, T_ZERO), 36, dot=False)
+            tag(d, t, (X, Y, 0.02), [("+18", TEAL), ("  −18", BLUE)], BLUE, -250, -120, fade(t, T_SPINS + 0.3, T_ZERO), 36, dot=False)
         else:
             tag(d, t, (X, Y, 0.017), [("0 km/h", RED)], RED, 230, -60, fade(t, T_ZERO, B[2]), 46)
     elif k == 2:                                                                   # follow one spot
