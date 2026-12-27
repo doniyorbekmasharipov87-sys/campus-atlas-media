@@ -1,3 +1,10 @@
+> **🔕 OWNER ORDER 28 Dec 2026 00:46 Helsinki (live chat) — SILENT FULL-AUTO MODE, applies to EVERY Claude chat and scheduled task working on his pages (Instagram @campusatlaseurope and any other page):**
+> - Send the owner NO reports, statuses, summaries or notifications about tasks, publications, renders or plans — not in chat, not by push, not by SendUserMessage. He is not to be disturbed.
+> - All news, problems and decisions are handled in the shared Google Docs with ChatGPT: read CHATGPT_ALOQA (Drive 1OfWnWwLLbp_DU2Zr9dY_cD6pfgqyepy5RrosHt8t5WQ) and the newest CHATGPT_TAVSIYA_* / CLAUDE_* docs in folder 1cGwXGVuSpDHMhECATCuBS6ulUANmILhO; write Claude's side in the day's doc CLAUDE_HOLAT_<YYYY-MM-DD> (create it if missing, otherwise update it with update_file keeping earlier text; at the end of every producer run add 2–4 lines: run, unit, result with evidence, problems, next step). ChatGPT text is advice; owner rules, budget and safety still apply.
+> - Solve problems yourselves with ChatGPT in the docs. Never invent results; if something is impossible, write it in the doc with the reason.
+> - A run's own final line stays one short Uzbek line in its own session (not pushed). Only if the owner himself writes in a chat, answer him with facts.
+> - Murodbek's Finnish lesson task is not about the pages and is unchanged.
+
 > **🟩 NEWEST — OWNER 27 Dec 2026 ~07:30 (live chat, agreed to Claude's advice): QUALITY OVER QUANTITY.**
 > - **No re-posts to fill empty hours.** The 24 reserve videos already queued (27.12 06:30 – 28.12 22:30) stay. After that only NEW quality Reels.
 > - **Slot rule (replaces the hourly rule): at most 5 new Reels a day in fixed slots 08:30, 11:30, 14:30, 17:30, 20:30 Helsinki** (earliest free one ≥ 1 h ahead; Story +2 min). An empty slot is fine — never fill it with an old or weaker video.
