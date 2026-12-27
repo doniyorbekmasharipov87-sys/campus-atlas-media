@@ -93,7 +93,7 @@ def overlay(t):
         ctext(d, 434, [("k: Al ", GR), ("237", C1), ("  ·  plastic ", GR), ("0.20", C2), (" W/m·K", GR)], fB(42), fade(t, 19.4, B[4]))
         ctext(d, 494, [("≈ 1200× better", LI)], fB(44), fade(t, 20.6, B[4]))
         for n, key, col in (("aluminium", "al", C1), ("acrylic", "pl", C2)):
-            tag(d, i, key + "_ice", ("Al" if key == "al" else "plastic") + f" avg {avgT(n, tm):.1f} °C", col, 0, -160, fade(t, 22.3, B[4]), 32)
+            tag(d, i, key + "_ice", ("Al" if key == "al" else "plastic") + f" avg {avgT(n, tm):.1f} °C", col, 0, -115, fade(t, 22.3, B[4]), 32)
         line(d, 600, [("aluminium plate cools to ≈ ", WH), ("6 °C", C1)], fB(40), fade(t, 25.3, 26.9))
         tag(d, i, "pl_spot", "cold spot only", C2, 40, 150, fade(t, 27.3, B[4]), 32)
         legend(d, 1236, fade(t, B[3] + 0.3, B[4]))
