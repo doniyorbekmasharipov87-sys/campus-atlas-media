@@ -1,0 +1,13 @@
+v = 5.000 m/s; r = 0.336 m (diameter 672 mm)
+omega = 14.88 rad/s = 142.1 rpm = 2.368 rev/s; one turn = 2.111 m
+top      speed = 10.000 m/s = 36.0 km/h
+hub      speed = 5.000 m/s = 18.0 km/h
+contact  speed = 0.000 m/s = 0.0 km/h
+contact point acceleration (upward, centripetal) = v^2/r = 74.4 m/s^2
+photo 1/60 s: top moves 16.7 cm, hub 8.3 cm
+contact point over 1/60 s: dx = 0.213 mm, dy = 2.58 mm (sharp)
+point 5 cm from the contact point moves at 2.7 km/h
+point 10 cm from the contact point moves at 5.4 km/h
+point 30 cm from the contact point moves at 16.1 km/h
+point 67 cm from the contact point moves at 36.0 km/h
+train 100 km/h, tread r 0.46 m, flange tip 30 mm below the rail: -6.5 km/h (negative = backwards)
