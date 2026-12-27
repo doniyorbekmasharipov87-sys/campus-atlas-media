@@ -1,0 +1,136 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Minus",
+   "start": 0.1,
+   "end": 0.496625
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 0.508666,
+   "end": 0.664916
+  },
+  {
+   "type": "word",
+   "text": "hundred,",
+   "start": 0.676916,
+   "end": 1.061541
+  },
+  {
+   "type": "word",
+   "text": "plus",
+   "start": 1.253833,
+   "end": 1.542291
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 1.554333,
+   "end": 1.722583
+  },
+  {
+   "type": "word",
+   "text": "hundred:",
+   "start": 1.734625,
+   "end": 2.11925
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.43175,
+   "end": 2.5279160000000003
+  },
+  {
+   "type": "word",
+   "text": "kitchen",
+   "start": 2.539916,
+   "end": 2.888457
+  },
+  {
+   "type": "word",
+   "text": "gains",
+   "start": 2.9005,
+   "end": 3.213
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 3.225,
+   "end": 3.36925
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.38125,
+   "end": 3.68175
+  },
+  {
+   "type": "word",
+   "text": "watts.",
+   "start": 3.69375,
+   "end": 4.090375
+  },
+  {
+   "type": "word",
+   "text": "B,",
+   "start": 4.437,
+   "end": 4.6773750000000005
+  },
+  {
+   "type": "word",
+   "text": "warmer!",
+   "start": 4.989916,
+   "end": 5.362499
+  },
+  {
+   "type": "word",
+   "text": "Like",
+   "start": 5.711041,
+   "end": 5.9273739999999995
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 5.939416,
+   "end": 5.987499
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 5.9995,
+   "end": 6.287958000000001
+  },
+  {
+   "type": "word",
+   "text": "bulb",
+   "start": 6.3,
+   "end": 6.528375
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 6.540375,
+   "end": 6.672583
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 6.684625,
+   "end": 6.949040999999999
+  },
+  {
+   "type": "word",
+   "text": "switches",
+   "start": 6.961041,
+   "end": 7.369707
+  },
+  {
+   "type": "word",
+   "text": "off.",
+   "start": 7.38175,
+   "end": 7.69425
+  }
+ ]
+}

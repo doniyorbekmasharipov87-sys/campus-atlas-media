@@ -1,0 +1,7 @@
+W = 100 W, COP = 2.0, Qc = 200 W (front, taken from the room), Qh = 300 W (back, given to the room)
+net to the room = -200 + 300 = +100 W = W (all electricity ends up as heat)
+  COP 2: front -200 W, back +300 W, net +100 W
+  COP 3: front -300 W, back +400 W, net +100 W
+  COP 4: front -400 W, back +500 W, net +100 W
+  COP 6: front -600 W, back +700 W, net +100 W
+one day: 2.4 kWh of heat = 8.64 MJ

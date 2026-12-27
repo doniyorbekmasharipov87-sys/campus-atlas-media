@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "You",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "leave",
+   "start": 0.304333,
+   "end": 0.47258300000000003
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.484625,
+   "end": 0.544708
+  },
+  {
+   "type": "word",
+   "text": "fridge",
+   "start": 0.55675,
+   "end": 0.917333
+  },
+  {
+   "type": "word",
+   "text": "door",
+   "start": 0.929333,
+   "end": 1.169708
+  },
+  {
+   "type": "word",
+   "text": "open",
+   "start": 1.18175,
+   "end": 1.422125
+  },
+  {
+   "type": "word",
+   "text": "all",
+   "start": 1.434125,
+   "end": 1.590375
+  },
+  {
+   "type": "word",
+   "text": "day.",
+   "start": 1.602416,
+   "end": 1.842791
+  },
+  {
+   "type": "word",
+   "text": "Will",
+   "start": 2.189416,
+   "end": 2.369707
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.38175,
+   "end": 2.4658749999999996
+  },
+  {
+   "type": "word",
+   "text": "kitchen",
+   "start": 2.477875,
+   "end": 2.778375
+  },
+  {
+   "type": "word",
+   "text": "get",
+   "start": 2.790375,
+   "end": 2.946625
+  },
+  {
+   "type": "word",
+   "text": "colder,",
+   "start": 2.958666,
+   "end": 3.367332
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 3.595666,
+   "end": 3.727874
+  },
+  {
+   "type": "word",
+   "text": "warmer?",
+   "start": 3.739916,
+   "end": 4.100499
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Say the compressor uses one hundred watts. It pulls two hundred watts of heat from the room in front, and dumps three hundred watts behind.

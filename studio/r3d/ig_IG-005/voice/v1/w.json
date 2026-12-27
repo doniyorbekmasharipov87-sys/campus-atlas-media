@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Cold",
+   "start": 0.1,
+   "end": 0.46058299999999996
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 0.472583,
+   "end": 0.568749
+  },
+  {
+   "type": "word",
+   "text": "spills",
+   "start": 0.58075,
+   "end": 0.917291
+  },
+  {
+   "type": "word",
+   "text": "out",
+   "start": 0.929333,
+   "end": 1.085583
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.097583,
+   "end": 1.1576659999999999
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 1.169708,
+   "end": 1.277874
+  },
+  {
+   "type": "word",
+   "text": "feet,",
+   "start": 1.289916,
+   "end": 1.590416
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 1.950958,
+   "end": 2.071166
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.083166,
+   "end": 2.155291
+  },
+  {
+   "type": "word",
+   "text": "feels",
+   "start": 2.167291,
+   "end": 2.4317070000000003
+  },
+  {
+   "type": "word",
+   "text": "like",
+   "start": 2.44375,
+   "end": 2.575958
+  },
+  {
+   "type": "word",
+   "text": "A,",
+   "start": 2.648083,
+   "end": 2.840374
+  },
+  {
+   "type": "word",
+   "text": "colder.",
+   "start": 2.960583,
+   "end": 3.3812490000000004
+  },
+  {
+   "type": "word",
+   "text": "But",
+   "start": 3.727875,
+   "end": 3.920166
+  },
+  {
+   "type": "word",
+   "text": "look",
+   "start": 3.932208,
+   "end": 4.076458000000001
+  },
+  {
+   "type": "word",
+   "text": "behind",
+   "start": 4.088458,
+   "end": 4.449041
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.461041,
+   "end": 4.509124
+  },
+  {
+   "type": "word",
+   "text": "fridge.",
+   "start": 4.521166,
+   "end": 4.989916
+  }
+ ]
+}

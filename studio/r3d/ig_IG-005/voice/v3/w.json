@@ -1,0 +1,154 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Say",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.364416,
+   "end": 0.448541
+  },
+  {
+   "type": "word",
+   "text": "compressor",
+   "start": 0.460583,
+   "end": 0.929333
+  },
+  {
+   "type": "word",
+   "text": "uses",
+   "start": 0.941333,
+   "end": 1.241833
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.253833,
+   "end": 1.410083
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 1.422125,
+   "end": 1.734625
+  },
+  {
+   "type": "word",
+   "text": "watts.",
+   "start": 1.746625,
+   "end": 2.119208
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 2.465875,
+   "end": 2.634125
+  },
+  {
+   "type": "word",
+   "text": "pulls",
+   "start": 2.646166,
+   "end": 2.934624
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 2.946625,
+   "end": 3.150958
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.163,
+   "end": 3.523583
+  },
+  {
+   "type": "word",
+   "text": "watts",
+   "start": 3.535583,
+   "end": 3.727874
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 3.739916,
+   "end": 3.812041
+  },
+  {
+   "type": "word",
+   "text": "heat",
+   "start": 3.824041,
+   "end": 4.064416
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 4.076458,
+   "end": 4.208666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.220666,
+   "end": 4.328831999999999
+  },
+  {
+   "type": "word",
+   "text": "room",
+   "start": 4.340875,
+   "end": 4.533166
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 4.545208,
+   "end": 4.6173329999999995
+  },
+  {
+   "type": "word",
+   "text": "front,",
+   "start": 4.629333,
+   "end": 4.977874
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.3505,
+   "end": 5.422625
+  },
+  {
+   "type": "word",
+   "text": "dumps",
+   "start": 5.494708,
+   "end": 5.759124
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 5.771166,
+   "end": 5.927416
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 5.939416,
+   "end": 6.263916
+  },
+  {
+   "type": "word",
+   "text": "watts",
+   "start": 6.275958,
+   "end": 6.444208
+  },
+  {
+   "type": "word",
+   "text": "behind.",
+   "start": 6.45625,
+   "end": 7.009125
+  }
+ ]
+}

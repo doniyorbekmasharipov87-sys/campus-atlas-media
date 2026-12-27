@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.25625
+  },
+  {
+   "type": "word",
+   "text": "fridge",
+   "start": 0.26825,
+   "end": 0.628833
+  },
+  {
+   "type": "word",
+   "text": "doesn't",
+   "start": 0.640875,
+   "end": 0.905291
+  },
+  {
+   "type": "word",
+   "text": "make",
+   "start": 0.917291,
+   "end": 1.061541
+  },
+  {
+   "type": "word",
+   "text": "cold.",
+   "start": 1.073541,
+   "end": 1.458166
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 1.804791,
+   "end": 1.973041
+  },
+  {
+   "type": "word",
+   "text": "pumps",
+   "start": 1.985083,
+   "end": 2.2374989999999997
+  },
+  {
+   "type": "word",
+   "text": "heat:",
+   "start": 2.2495,
+   "end": 2.4898749999999996
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.8505,
+   "end": 2.9346249999999996
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.946625,
+   "end": 3.006708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.01875,
+   "end": 3.0908749999999996
+  },
+  {
+   "type": "word",
+   "text": "front,",
+   "start": 3.102875,
+   "end": 3.451416
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.812,
+   "end": 3.908166
+  },
+  {
+   "type": "word",
+   "text": "out",
+   "start": 3.920208,
+   "end": 4.052416
+  },
+  {
+   "type": "word",
+   "text": "through",
+   "start": 4.064416,
+   "end": 4.172581999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.184625,
+   "end": 4.256749999999999
+  },
+  {
+   "type": "word",
+   "text": "coils",
+   "start": 4.26875,
+   "end": 4.665375
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 4.677416,
+   "end": 4.761541
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.773541,
+   "end": 4.845666
+  },
+  {
+   "type": "word",
+   "text": "back.",
+   "start": 4.857708,
+   "end": 5.2423329999999995
+  }
+ ]
+}

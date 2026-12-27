@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 0.340375,
+   "end": 0.484625
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 0.496625,
+   "end": 0.616833
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 0.628833,
+   "end": 0.700958
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 0.713,
+   "end": 0.85725
+  },
+  {
+   "type": "word",
+   "text": "conditioner",
+   "start": 0.86925,
+   "end": 1.35
+  },
+  {
+   "type": "word",
+   "text": "cool",
+   "start": 1.362,
+   "end": 1.5783330000000002
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.590375,
+   "end": 1.6384580000000002
+  },
+  {
+   "type": "word",
+   "text": "room?",
+   "start": 1.6505,
+   "end": 1.902916
+  },
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 2.2495,
+   "end": 2.5259579999999997
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 2.538,
+   "end": 2.6221249999999996
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 2.634125,
+   "end": 2.754333
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 2.766333,
+   "end": 3.1629579999999997
+  },
+  {
+   "type": "word",
+   "text": "Like",
+   "start": 3.511541,
+   "end": 3.812041
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.824041,
+   "end": 3.896166
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 3.908166,
+   "end": 4.280749
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 4.292791,
+   "end": 4.400957
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 4.413,
+   "end": 4.581250000000001
+  },
+  {
+   "type": "word",
+   "text": "puzzles.",
+   "start": 4.59325,
+   "end": 5.086041
+  }
+ ]
+}
