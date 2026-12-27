@@ -1,0 +1,7 @@
+handle 1.2 m, d 24 mm, 0.299 kg; head 0.4 kg; broom total 0.699 kg, length 1.40 m
+head DOWN: head CoM 0.130 m above the finger, broom CoM d = 0.416 m, I_p = 0.2380 kg m^2, effective length I/(M d) = 0.818 m, tau = sqrt(I/(M g d)) = 0.289 s
+           released at 2 deg: 5 deg 0.453 s, 10 deg 0.662 s, 20 deg 0.865 s, 30 deg 0.984 s; after 0.25 s: 2.8 deg, after 0.5 s: 5.8 deg
+head UP  : head CoM 1.270 m above the finger, broom CoM d = 0.984 m, I_p = 0.7928 kg m^2, effective length I/(M d) = 1.154 m, tau = sqrt(I/(M g d)) = 0.343 s
+           released at 2 deg: 5 deg 0.537 s, 10 deg 0.786 s, 20 deg 1.027 s, 30 deg 1.168 s; after 0.25 s: 2.6 deg, after 0.5 s: 4.5 deg
+ratio of times to 30 deg: 1.19
+pencil 17.5 cm uniform rod: tau = 0.109 s, 2 -> 30 deg in 0.371 s
