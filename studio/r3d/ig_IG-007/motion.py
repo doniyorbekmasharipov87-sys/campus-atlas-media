@@ -81,23 +81,23 @@ def cam(t):
     k = shot(t)
     if k == 0:                       # slow arc round the wedge, slight push-in
         u = seg(t, 0.0, 12.75)
-        return orbit(lerp(-9, 5, u), lerp(23, 20, u), lerp(0.86, 0.80, u), HERO_T), 24, 11.0
+        return orbit(lerp(-5, 2, u), lerp(23, 20, u), lerp(0.90, 0.84, u), HERO_T), lerp(22, 21, u), 11.0
     if k == 1:                       # push in towards the corner copy (behind the hinge) and the left mirror copy
         u = seg(t, 12.75, 14.3); w = seg(t, 15.6, 17.0)
-        a = orbit(5, 20, 0.80, HERO_T); b = orbit(lerp(-12, 20, w), 19, 0.62, (lerp(-0.08, 0.02, w), 0.14, 0.085))
-        return tuple(tuple(lerp(a[i][j], b[i][j], u) for j in range(3)) for i in range(2)), lerp(24, 30, u), 11.0
+        a = orbit(2, 20, 0.84, HERO_T); b = orbit(lerp(-12, 20, w), 19, 0.62, (lerp(-0.08, 0.02, w), 0.14, 0.085))
+        return tuple(tuple(lerp(a[i][j], b[i][j], u) for j in range(3)) for i in range(2)), lerp(21, 30, u), 11.0
     if k == 2:                       # pull back, high view so every copy round the hinge is visible
         u = seg(t, 18.60, 20.0); v = seg(t, 20.0, 29.6)
-        a = orbit(20, 19, 0.62, (0.02, 0.14, 0.085)); b = orbit(lerp(0, 4, v), lerp(25, 29, v), lerp(0.92, 0.88, v), (0.0, -0.02, 0.15))
-        return tuple(tuple(lerp(a[i][j], b[i][j], u) for j in range(3)) for i in range(2)), lerp(30, 24, u), 11.0
+        a = orbit(20, 19, 0.62, (0.02, 0.14, 0.085)); b = orbit(lerp(-1, 1, v), lerp(25, 29, v), lerp(0.92, 0.90, v), (0.0, -0.01, 0.15))
+        return tuple(tuple(lerp(a[i][j], b[i][j], u) for j in range(3)) for i in range(2)), lerp(30, 20, u), 11.0
     if k == 3:                       # into the 30 degree kaleidoscope
         u = seg(t, 29.6, 33.3)
-        return orbit(lerp(4, 2, u), lerp(29, 33, u), lerp(0.88, 0.72, u), (0.0, -0.02, lerp(0.15, 0.11, u))), 24, 11.0
+        return orbit(lerp(1, 0, u), lerp(29, 33, u), lerp(0.90, 0.76, u), (0.0, -0.01, lerp(0.15, 0.11, u))), lerp(20, 22, u), 11.0
     if k == 4:                       # parallel mirrors: look over the right mirror into the left one
         u = seg(t, 33.3, 36.2)
         return ((lerp(0.150, 0.145, u), lerp(-0.27, -0.26, u), lerp(0.50, 0.49, u)), (-0.60, lerp(-0.21, -0.205, u), lerp(0.02, 0.0, u))), 24, 11.0
     u = seg(t, 36.2, DUR)            # answer: 60 degrees, five copies
-    return orbit(lerp(-6, 4, u), lerp(26, 24, u), lerp(0.94, 0.90, u), (0.0, -0.03, 0.15)), 24, 11.0
+    return orbit(lerp(-3, 2, u), lerp(26, 24, u), lerp(0.94, 0.90, u), (0.0, -0.03, 0.15)), 21, 11.0
 
 
 if __name__ == "__main__":
