@@ -21,7 +21,7 @@ Rules for the Instagram producer runs
 | 03 | IG-003 | Which point of a rolling bike wheel is standing still? | SCHEDULED 29.12 11:30 (Reel 488409293, Story 11:32 488409318) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 27.12 12:15–18:20 | videos/ig/2026-12-29_IG-003/IG-003_rolling_wheel_still_point.mp4 · QA 97/100 · native 1080×1920 |
 | 04 | IG-004 | The wheel spins forwards — why does the video show it going backwards? | IN_PROGRESS 27.12 13:26 (full native render 2598 fr, ~15 s/frame) | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 27.12 12:50– | studio/r3d/ig_IG-004/ |
 | 05 | IG-005 | Leave the fridge door open — does the kitchen get colder or warmer? | IN_PROGRESS 27.12 18:37 (full native render 2256 fr, ~13.5 s/frame; part 0 committed 20:53) | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 27.12 18:14– | studio/r3d/ig_IG-005/ |
-| 06 | IG-006 | Broom on your fingertip: heavy end up or down — which is easier? | TODO | | |
+| 06 | IG-006 | Broom on your fingertip: heavy end up or down — which is easier? | CLAIMED 28.12 00:15 | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 28.12 00:15– | studio/r3d/ig_IG-006/ |
 | 07 | IG-007 | Two mirrors, one object — how many copies do you see? | TODO | | |
 | 08 | IG-008 | Right key, wrong key — what's different inside the lock? | TODO | | |
 | 09 | IG-009 | What really holds a suction cup on glass? | TODO | | |
