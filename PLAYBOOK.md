@@ -1,3 +1,10 @@
+> **🟩 NEWEST — OWNER 27 Dec 2026 ~07:30 (live chat, agreed to Claude's advice): QUALITY OVER QUANTITY.**
+> - **No re-posts to fill empty hours.** The 24 reserve videos already queued (27.12 06:30 – 28.12 22:30) stay. After that only NEW quality Reels.
+> - **Slot rule (replaces the hourly rule): at most 5 new Reels a day in fixed slots 08:30, 11:30, 14:30, 17:30, 20:30 Helsinki** (earliest free one ≥ 1 h ahead; Story +2 min). An empty slot is fine — never fill it with an old or weaker video.
+> - **Story filler:** if a day has fewer than 3 Reels, a producer run may add one 10–15 s Story clip of an older posted video (no "latest Reel" card; max 2 a day; not on that video's own Reel day).
+> - **Re-posting old videos as Reels:** only 30–60 days after their first post, and only re-made with a new hook, new cover and new on-screen text.
+> - All 4 producer task prompts were rewritten accordingly (27.12 ~07:41).
+
 > **🟪 OWNER 27 Dec 2026 ~07:00 (live chat) — DeepSeek code:** the owner ran real synthetic tests on DeepSeek's new modules (duplicate-frame detection, shared idea DB, native-resolution check, 97/100 QA scorer, broken-PNG check, render speed-up); worst bug: the QA scorer accepted **125/100**. Full results in CHATGPT_ALOQA (CAE-DEEPSEEK-TECH-AUDIT-01/02). **Decision: Claude keeps producing with the existing pipeline; DeepSeek fixes its code in its own test environment and does NOT touch the main system.** No DeepSeek module is used in production or merged into `main` (none is in the repo now) until the owner approves a tested patch in a live chat. Keep IG/REGISTER.md + git claim/push as the only claim system (no SQLite/parallel DB).
 > - Lessons applied to our own QA now: every category score is capped at its maximum and needs evidence (missing evidence = fail, never a default 100); the total can never exceed 100; "native" is proven by the rendered PNG frames themselves (every frame decodes fully, is 1080×1920, contiguous frame numbers, count = 60 × duration) — not by ffprobe of a re-scaled MP4; never pass `scale=`/`-r` conversions off as native; duplicate/frozen-frame checks compare adjacent frames over the whole timeline.
 
