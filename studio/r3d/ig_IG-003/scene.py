@@ -131,6 +131,11 @@ def build_train(M):
     tw = lathe("twheel", WP, 192, M["steel"])
     ax = cyl(0.080, (0, -0.085, 0), (0, 0.95, 0), M["steel_d"], 48, "taxle")
     tw = join([tw, ax], "twheel")
+    # axle box (bearing housing, does not turn): housing, end cover, 6 bolt heads
+    bx = [cyl(0.125, (0, -0.10, 0), (0, -0.24, 0), M["box"], 48, "abox"), cyl(0.10, (0, -0.24, 0), (0, -0.262, 0), M["box"], 48, "acover")]
+    for k in range(6):
+        a = 2 * math.pi * k / 6; bx.append(cyl(0.012, (0.078 * math.sin(a), -0.262, 0.078 * math.cos(a)), (0.078 * math.sin(a), -0.274, 0.078 * math.cos(a)), M["steel_d"], 6, "bolt"))
+    abox = join(bx, "axlebox")
     # rail profile (y across, z up), head top at z = -0.46 -> wheel tread touches at the head centre (y = 0.0)
     RP = [(-0.075, 0), (0.075, 0), (0.075, 0.011), (0.012, 0.030), (0.008, 0.124), (0.034, 0.135), (0.036, 0.168), (0.030, 0.172), (-0.030, 0.172), (-0.036, 0.168),
           (-0.034, 0.135), (-0.008, 0.124), (-0.012, 0.030), (-0.075, 0.011)]
@@ -144,7 +149,7 @@ def build_train(M):
         bpy.ops.mesh.primitive_cube_add(size=1, location=(k * 0.6, 0.30, -0.632 - 0.11)); o = bpy.context.active_object; o.scale = (0.26, 2.6, 0.22); o.data.materials.append(M["sleeper"]); sl.append(o)
     sleepers = join(sl, "sleepers")
     bpy.ops.mesh.primitive_plane_add(size=1, location=(10, 0, -0.80)); g = bpy.context.active_object; g.scale = (120, 60, 1); g.data.materials.append(M["ballast"])
-    return tw, [rail, sleepers, g]
+    return tw, abox, [rail, sleepers, g]
 
 
 SPP = [3]
@@ -167,6 +172,7 @@ def build(res, spp):
              arrow_r=mat("arrow_r", "#B94B42", 0.0, 0.55), trail=mat("trail", "#D8A34A", 0.0, 0.5),
              steel=mat("steel", "#A3A9AD", 1.0, 0.50, bump=0.05, bscale=1500), steel_d=mat("steel_d", "#7F868B", 1.0, 0.55),
              rail=mat("rail", "#8C8F8E", 1.0, 0.55, bump=0.08, bscale=400), sleeper=mat("sleeper", "#C9CBC7", 0.0, 0.7, bump=0.2, bscale=60),
+             box=mat("box", "#34495E", 0.0, 0.55),
              ballast=mat("ballast", "#A7A39A", 0.0, 0.7, bump=0.6, bscale=60, bdist=0.004))
     # floor: light concrete road, subtle colour variation so the motion reads
     fl = M["floor"]; nt = fl.node_tree; b = nt.nodes["Principled BSDF"]; nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 3.0; nz.inputs["Detail"].default_value = 6
@@ -201,7 +207,7 @@ def build(res, spp):
     # cycloid trail of the gold spot (tube, rebuilt per frame)
     cu = bpy.data.curves.new("trail", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = 0.0020; cu.bevel_resolution = 3
     trail = link(bpy.data.objects.new("trail", cu)); trail.data.materials.append(M["trail"])
-    tw, track = build_train(M)
+    tw, abox, track = build_train(M)
     # lights follow the action (key, fill, rim)
     def alight(energy, size, col):
         o = rk.area_light(sc, (0, -1, 1), energy, size, (0, 0, 0)); o.data.color = col; o.data.shape = "DISK"; return o
@@ -209,7 +215,7 @@ def build(res, spp):
     cam = rk.camera(sc, (0, -2, 0.4), (0, 0, 0.3), 50); cam.rotation_mode = "QUATERNION"; cam.data.sensor_fit = "VERTICAL"; cam.data.sensor_height = 24.0
     cam.data.clip_start = 0.01; cam.data.clip_end = 2000; cam.data.dof.use_dof = True
     bike = [wheel, fork, floor, trail, zero] + [o for p in ARW.values() for o in p]
-    trainset = [tw] + track
+    trainset = [tw, abox] + track
 
     def place_lights(c, scale=1.0):
         c = V(c)
@@ -250,7 +256,7 @@ def build(res, spp):
             st = []
             for dt in (-ex[0], 0, ex[0]):
                 X = train_x(t + dt); st.append(((X, 0, 0), (0, X / 0.46, 0)))
-            key_states([(tw, st)], f)
+            key_states([(tw, st), (abox, [(l_, None) for l_, _ in st])], f)
             (loc, tgt), lens, Nf = cam_train(t); place_lights((train_x(t), 0, -0.3), 1.3)
         else:
             st_w, st_f = [], []

@@ -145,7 +145,7 @@ def cam_bike(t):
 
 def cam_train(t):
     u = seg(t, 35.5, DUR); X = train_x(t)
-    return orbit(lerp(-20, -9, u), lerp(3, 5, u), lerp(2.9, 2.6, u), (X + 0.10, 0.0, -0.25)), 35, 14.0
+    return orbit(lerp(-22, -12, u), lerp(4, 6, u), lerp(3.75, 3.55, u), (X + 0.05, 0.0, 0.10)), 35, 14.0
 
 
 if __name__ == "__main__":
