@@ -1,0 +1,20 @@
+You leave the fridge door open all day. Does the kitchen get colder or warmer? 🧊🔥
+
+Answer: WARMER. An open fridge works like a heater.
+
+Why: a fridge doesn't make cold, it pumps heat. It pulls heat out of the air at the front and dumps it, plus the energy of its own motor, out of the coils at the back. With the door open, both ends are in the same kitchen.
+
+• Example fridge: compressor uses 100 W, COP 2 → it takes 200 W of heat from the room at the front and releases 300 W at the back (heat out = heat in + work, 300 = 200 + 100).
+• Net for the kitchen: −200 + 300 = +100 W, like a 100 W light bulb that never switches off. Over a day that's 2.4 kWh of heat.
+• Any COP gives the same net: all the electricity ends up as heat in the room.
+• Why "colder" is tempting: cold, dense air spills out low, so your feet feel a chill near the fridge.
+Assumptions: closed kitchen, door left open, compressor running nonstop; the dots in the animation are a model of the flows, not a measurement.
+
+Sources: OpenStax College Physics §15.5 (Heat Pumps and Refrigerators: Qh = Qc + W; real refrigerators COP 2–6) · University of Illinois Physics Van, "Open Refrigerator" · energy conservation.
+
+Original 3D animation (Blender Cycles) — AI-generated 3D animation & AI narration.
+
+Your turn: so how does an air conditioner cool a room? ❄️ Tell us below!
+Thank you for watching! ❤️ Like and follow for a new everyday-science puzzle every day.
+
+#Physics #Thermodynamics #EverydayScience #Kitchen #CampusAtlasEurope
