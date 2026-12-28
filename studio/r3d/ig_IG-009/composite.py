@@ -233,7 +233,7 @@ def overlay(t):
         if ch[0]["start"] - 0.05 <= t <= ch[-1]["end"] + 0.12:
             txt = " ".join(w["text"] for w in ch); f = fB(56); tw = d.textlength(txt, font=f)
             while tw > 820: f = fB(f.size - 2); tw = d.textlength(txt, font=f)
-            x = 480 - tw / 2; y = 668 if shot(t) == 0 else 1398
+            x = 480 - tw / 2; y = 1448 if shot(t) == 0 else 1398
             d.rounded_rectangle([x - 24, y - 10, x + tw + 24, y + 78], radius=24, fill=INK + (218,))
             for w in ch: d.text((x, y), w["text"], font=f, fill=GOLD if w["start"] <= t <= w["end"] + 0.08 else WH); x += d.textlength(w["text"] + " ", font=f)
             break
