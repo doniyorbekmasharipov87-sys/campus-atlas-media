@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Outside,",
+   "start": 0.1,
+   "end": 0.652875
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.857208,
+   "end": 0.929333
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 0.941333,
+   "end": 1.097583
+  },
+  {
+   "type": "word",
+   "text": "presses",
+   "start": 1.109625,
+   "end": 1.458166
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 1.470208,
+   "end": 1.554333
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.566333,
+   "end": 1.638458
+  },
+  {
+   "type": "word",
+   "text": "cup:",
+   "start": 1.6505,
+   "end": 1.951
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 2.203375,
+   "end": 2.4557909999999996
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 2.467791,
+   "end": 2.732207
+  },
+  {
+   "type": "word",
+   "text": "tonnes",
+   "start": 2.74425,
+   "end": 3.032708
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 3.044708,
+   "end": 3.188958
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 3.237,
+   "end": 3.441333
+  },
+  {
+   "type": "word",
+   "text": "square",
+   "start": 3.453375,
+   "end": 3.753875
+  },
+  {
+   "type": "word",
+   "text": "metre.",
+   "start": 3.765875,
+   "end": 4.114416
+  },
+  {
+   "type": "word",
+   "text": "That",
+   "start": 4.461041,
+   "end": 4.6773739999999995
+  },
+  {
+   "type": "word",
+   "text": "push",
+   "start": 4.689416,
+   "end": 4.977874
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 5.025958,
+   "end": 5.110083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.122125,
+   "end": 5.20625
+  },
+  {
+   "type": "word",
+   "text": "grip.",
+   "start": 5.21825,
+   "end": 5.578833
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "On",
+   "start": 0.1,
+   "end": 0.30433299999999996
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 0.316333,
+   "end": 0.46058299999999996
+  },
+  {
+   "type": "word",
+   "text": "six-centimetre",
+   "start": 0.472583,
+   "end": 1.169708
+  },
+  {
+   "type": "word",
+   "text": "cup,",
+   "start": 1.18175,
+   "end": 1.446166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.746625,
+   "end": 1.7826659
+  },
+  {
+   "type": "word",
+   "text": "perfect",
+   "start": 1.794708,
+   "end": 2.227416
+  },
+  {
+   "type": "word",
+   "text": "vacuum",
+   "start": 2.239416,
+   "end": 2.6360409999999996
+  },
+  {
+   "type": "word",
+   "text": "would",
+   "start": 2.708166,
+   "end": 2.8403739999999997
+  },
+  {
+   "type": "word",
+   "text": "mean",
+   "start": 2.852416,
+   "end": 3.0807909999999996
+  },
+  {
+   "type": "word",
+   "text": "286",
+   "start": 3.092791,
+   "end": 4.294708
+  },
+  {
+   "type": "word",
+   "text": "newtons:",
+   "start": 4.30675,
+   "end": 4.751458
+  },
+  {
+   "type": "word",
+   "text": "29",
+   "start": 4.94375,
+   "end": 5.472581999999999
+  },
+  {
+   "type": "word",
+   "text": "kilos.",
+   "start": 5.484625,
+   "end": 5.941375000000001
+  },
+  {
+   "type": "word",
+   "text": "Real",
+   "start": 6.288,
+   "end": 6.552416
+  },
+  {
+   "type": "word",
+   "text": "cups",
+   "start": 6.564416,
+   "end": 6.804791
+  },
+  {
+   "type": "word",
+   "text": "leak,",
+   "start": 6.816833,
+   "end": 7.081249
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 7.40575,
+   "end": 7.5019160000000005
+  },
+  {
+   "type": "word",
+   "text": "they",
+   "start": 7.513958,
+   "end": 7.610124
+  },
+  {
+   "type": "word",
+   "text": "hold",
+   "start": 7.622125,
+   "end": 7.886540999999999
+  },
+  {
+   "type": "word",
+   "text": "less.",
+   "start": 7.898541,
+   "end": 8.331249
+  }
+ ]
+}

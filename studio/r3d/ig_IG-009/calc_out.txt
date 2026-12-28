@@ -1,0 +1,8 @@
+A = 28.27 cm^2
+perfect vacuum: F = 286.5 N = 29.2 kg-force
+air pressure = 10.33 tonnes-force per m^2 = 1.033 kg-force per cm^2
+model: cavity h 2.0 -> 4.0 mm (V x2, Boyle) -> p_in = 50.7 kPa, grip 143.2 N = 14.6 kg-force
+200 g weight: 1.96 N; in the jar the cup lets go when outside pressure < 51.4 kPa
+paper check, r = 19 mm cup ideal: 113 N (paper: ~113 N; measured max ~9 kg)
+fall 70 mm: 0.119 s = 7.2 frames at 60 fps
+Moon: essentially no atmosphere -> no outside push -> a suction cup cannot hold (NASA Moon fact sheet: surface pressure ~3e-15 bar)

@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Press",
+   "start": 0.1,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "it,",
+   "start": 0.4245,
+   "end": 0.532666
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 0.857208,
+   "end": 0.905291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.917291,
+   "end": 1.0014159999999999
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 1.013458,
+   "end": 1.205749
+  },
+  {
+   "type": "word",
+   "text": "underneath",
+   "start": 1.217791,
+   "end": 1.650499
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 1.710583,
+   "end": 1.818749
+  },
+  {
+   "type": "word",
+   "text": "squeezed",
+   "start": 1.83075,
+   "end": 2.2394160000000003
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 2.251458,
+   "end": 2.479833
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Let",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "go:",
+   "start": 0.340375,
+   "end": 0.628833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.965375,
+   "end": 1.0375
+  },
+  {
+   "type": "word",
+   "text": "rubber",
+   "start": 1.0495,
+   "end": 1.277875
+  },
+  {
+   "type": "word",
+   "text": "springs",
+   "start": 1.289916,
+   "end": 1.614416
+  },
+  {
+   "type": "word",
+   "text": "back,",
+   "start": 1.626458,
+   "end": 1.987041
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 2.2875,
+   "end": 2.419708
+  },
+  {
+   "type": "word",
+   "text": "no",
+   "start": 2.43175,
+   "end": 2.612041
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 2.624041,
+   "end": 2.744249
+  },
+  {
+   "type": "word",
+   "text": "gets",
+   "start": 2.75625,
+   "end": 2.948541
+  },
+  {
+   "type": "word",
+   "text": "in.",
+   "start": 2.960583,
+   "end": 3.1769160000000003
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 3.523541,
+   "end": 3.691791
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 3.703833,
+   "end": 3.848083
+  },
+  {
+   "type": "word",
+   "text": "left",
+   "start": 3.860083,
+   "end": 4.088458
+  },
+  {
+   "type": "word",
+   "text": "inside",
+   "start": 4.1005,
+   "end": 4.485125
+  },
+  {
+   "type": "word",
+   "text": "thins",
+   "start": 4.497125,
+   "end": 4.761540999999999
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 4.773541,
+   "end": 5.025957
+  }
+ ]
+}

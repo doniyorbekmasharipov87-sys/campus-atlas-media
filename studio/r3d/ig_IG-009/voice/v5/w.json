@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "pump",
+   "start": 0.352416,
+   "end": 0.5567489999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.56875,
+   "end": 0.640875
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 0.652875,
+   "end": 0.833166
+  },
+  {
+   "type": "word",
+   "text": "out",
+   "start": 0.845208,
+   "end": 0.9413739999999999
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 0.953375,
+   "end": 1.013458
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.0255,
+   "end": 1.0735830000000002
+  },
+  {
+   "type": "word",
+   "text": "jar",
+   "start": 1.085583,
+   "end": 1.313958
+  },
+  {
+   "type": "word",
+   "text": "around",
+   "start": 1.325958,
+   "end": 1.638458
+  },
+  {
+   "type": "word",
+   "text": "it.",
+   "start": 1.6505,
+   "end": 1.79475
+  },
+  {
+   "type": "word",
+   "text": "Nothing",
+   "start": 2.141333,
+   "end": 2.513916
+  },
+  {
+   "type": "word",
+   "text": "pushes,",
+   "start": 2.525958,
+   "end": 2.9346240000000003
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 3.199041,
+   "end": 3.343291
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.355291,
+   "end": 3.427416
+  },
+  {
+   "type": "word",
+   "text": "drops.",
+   "start": 3.439416,
+   "end": 3.956249
+  }
+ ]
+}
