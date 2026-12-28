@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Watch:",
+   "start": 0.1,
+   "end": 0.544708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.664916,
+   "end": 0.749041
+  },
+  {
+   "type": "word",
+   "text": "tap",
+   "start": 0.761041,
+   "end": 0.989416
+  },
+  {
+   "type": "word",
+   "text": "stops,",
+   "start": 1.001458,
+   "end": 1.4341659999999998
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 1.6745,
+   "end": 1.7947080000000002
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 1.80675,
+   "end": 2.083208
+  },
+  {
+   "type": "word",
+   "text": "stays",
+   "start": 2.095208,
+   "end": 2.383666
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.395666,
+   "end": 2.455749
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.467791,
+   "end": 2.539916
+  },
+  {
+   "type": "word",
+   "text": "bend.",
+   "start": 2.551916,
+   "end": 2.876416
+  }
+ ]
+}

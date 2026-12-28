@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Without",
+   "start": 0.1,
+   "end": 0.46058299999999996
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.472583,
+   "end": 0.556708
+  },
+  {
+   "type": "word",
+   "text": "bend,",
+   "start": 0.56875,
+   "end": 0.905291
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 1.073541,
+   "end": 1.217791
+  },
+  {
+   "type": "word",
+   "text": "smell",
+   "start": 1.229791,
+   "end": 1.542291
+  },
+  {
+   "type": "word",
+   "text": "would",
+   "start": 1.554333,
+   "end": 1.674541
+  },
+  {
+   "type": "word",
+   "text": "rise",
+   "start": 1.686541,
+   "end": 2.023082
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 2.035083,
+   "end": 2.371624
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 2.383666,
+   "end": 2.5038739999999997
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 2.515875,
+   "end": 2.6480829999999997
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 2.660083,
+   "end": 2.804333
+  },
+  {
+   "type": "word",
+   "text": "room.",
+   "start": 2.816333,
+   "end": 3.044708
+  }
+ ]
+}

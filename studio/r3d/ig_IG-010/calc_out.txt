@@ -1,0 +1,4 @@
+crown weir z = 0.4825 m, dip z = 0.4125 m, trap seal depth = 7.0 cm (code: 2-4 in = 5.1-10.2 cm, IPC 1002.4)
+water column length 0.226 m; U-tube slosh period T = 2*pi*sqrt(L/2g) = 0.67 s
+water held in the seal ~ 0.22 L (cross-section 9.62 cm2 x 23 cm)
+inches: 2 in = 5.08 cm, 4 in = 10.16 cm

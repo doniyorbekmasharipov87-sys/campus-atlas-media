@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Is",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.304333,
+   "end": 0.376458
+  },
+  {
+   "type": "word",
+   "text": "there",
+   "start": 0.388458,
+   "end": 0.5206660000000001
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 0.532708,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "catch",
+   "start": 0.604791,
+   "end": 0.8572069999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.86925,
+   "end": 0.9654159999999999
+  },
+  {
+   "type": "word",
+   "text": "rings",
+   "start": 0.977416,
+   "end": 1.193749
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 1.20575,
+   "end": 1.2658330000000002
+  },
+  {
+   "type": "word",
+   "text": "drop?",
+   "start": 1.277875,
+   "end": 1.638458
+  },
+  {
+   "type": "word",
+   "text": "Or",
+   "start": 1.985083,
+   "end": 2.129333
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 2.141333,
+   "end": 2.201416
+  },
+  {
+   "type": "word",
+   "text": "stop",
+   "start": 2.213458,
+   "end": 2.4658740000000003
+  },
+  {
+   "type": "word",
+   "text": "something",
+   "start": 2.477875,
+   "end": 2.766333
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 2.778375,
+   "end": 2.8625
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 2.8745,
+   "end": 3.102875
+  },
+  {
+   "type": "word",
+   "text": "see?",
+   "start": 3.114916,
+   "end": 3.451457
+  }
+ ]
+}

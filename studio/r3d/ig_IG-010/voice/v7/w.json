@@ -1,0 +1,142 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "But",
+   "start": 0.1,
+   "end": 0.25625
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.26825,
+   "end": 0.328333
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.340375,
+   "end": 0.400458
+  },
+  {
+   "type": "word",
+   "text": "drain",
+   "start": 0.4125,
+   "end": 0.797125
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 0.809125,
+   "end": 0.88125
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 0.89325,
+   "end": 1.1216249999999999
+  },
+  {
+   "type": "word",
+   "text": "use,",
+   "start": 1.133666,
+   "end": 1.458166
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.6625,
+   "end": 1.734625
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 1.746625,
+   "end": 2.0711250000000003
+  },
+  {
+   "type": "word",
+   "text": "slowly",
+   "start": 2.083166,
+   "end": 2.455749
+  },
+  {
+   "type": "word",
+   "text": "evaporates,",
+   "start": 2.467791,
+   "end": 3.152874
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.417291,
+   "end": 3.501416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.513458,
+   "end": 3.573541
+  },
+  {
+   "type": "word",
+   "text": "smell",
+   "start": 3.585583,
+   "end": 3.862041
+  },
+  {
+   "type": "word",
+   "text": "comes",
+   "start": 3.874041,
+   "end": 4.114416
+  },
+  {
+   "type": "word",
+   "text": "back.",
+   "start": 4.126458,
+   "end": 4.4870410000000005
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.833666,
+   "end": 4.989916
+  },
+  {
+   "type": "word",
+   "text": "fix?",
+   "start": 5.001916,
+   "end": 5.458665999999999
+  },
+  {
+   "type": "word",
+   "text": "Just",
+   "start": 5.807208,
+   "end": 6.071624
+  },
+  {
+   "type": "word",
+   "text": "pour",
+   "start": 6.083666,
+   "end": 6.239916
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 6.251916,
+   "end": 6.348082
+  },
+  {
+   "type": "word",
+   "text": "some",
+   "start": 6.360083,
+   "end": 6.516333
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 6.528375,
+   "end": 6.888958
+  }
+ ]
+}

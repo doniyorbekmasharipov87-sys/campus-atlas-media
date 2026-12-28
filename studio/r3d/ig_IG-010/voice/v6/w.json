@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.340375,
+   "end": 0.43654099999999996
+  },
+  {
+   "type": "word",
+   "text": "answer",
+   "start": 0.448541,
+   "end": 0.821124
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.86925,
+   "end": 1.001458
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.013458,
+   "end": 1.265874
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 1.578375,
+   "end": 1.674541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.686541,
+   "end": 1.7466240000000002
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 1.758666,
+   "end": 2.047124
+  },
+  {
+   "type": "word",
+   "text": "seal.",
+   "start": 2.059125,
+   "end": 2.395666
+  },
+  {
+   "type": "word",
+   "text": "Catching",
+   "start": 2.742291,
+   "end": 3.1869989999999997
+  },
+  {
+   "type": "word",
+   "text": "rings",
+   "start": 3.199041,
+   "end": 3.4874989999999997
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.511541,
+   "end": 3.619707
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 3.63175,
+   "end": 3.848083
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.860083,
+   "end": 3.8961239
+  },
+  {
+   "type": "word",
+   "text": "bonus.",
+   "start": 3.908166,
+   "end": 4.449041
+  }
+ ]
+}

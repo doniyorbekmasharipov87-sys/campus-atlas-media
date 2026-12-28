@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Why",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.352416,
+   "end": 0.44858200000000004
+  },
+  {
+   "type": "word",
+   "text": "there",
+   "start": 0.460583,
+   "end": 0.5807910000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.592791,
+   "end": 0.652874
+  },
+  {
+   "type": "word",
+   "text": "bend",
+   "start": 0.664916,
+   "end": 0.881249
+  },
+  {
+   "type": "word",
+   "text": "under",
+   "start": 0.89325,
+   "end": 1.097583
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 1.109625,
+   "end": 1.289916
+  },
+  {
+   "type": "word",
+   "text": "sink?",
+   "start": 1.301916,
+   "end": 1.698541
+  }
+ ]
+}

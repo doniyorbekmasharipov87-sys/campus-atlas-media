@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "That",
+   "start": 0.1,
+   "end": 0.316333
+  },
+  {
+   "type": "word",
+   "text": "leftover",
+   "start": 0.328375,
+   "end": 0.761083
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 0.773083,
+   "end": 1.061541
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 1.073541,
+   "end": 1.205749
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.217791,
+   "end": 1.2778740000000002
+  },
+  {
+   "type": "word",
+   "text": "plug,",
+   "start": 1.289916,
+   "end": 1.698582
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 2.011041,
+   "end": 2.2394160000000003
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 2.251458,
+   "end": 2.311541
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 2.323541,
+   "end": 2.611999
+  },
+  {
+   "type": "word",
+   "text": "centimetres",
+   "start": 2.624041,
+   "end": 3.1889570000000003
+  },
+  {
+   "type": "word",
+   "text": "deep.",
+   "start": 3.200958,
+   "end": 3.501458
+  }
+ ]
+}

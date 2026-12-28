@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Behind",
+   "start": 0.1,
+   "end": 0.508666
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.520666,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.604791,
+   "end": 0.676916
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.688958,
+   "end": 0.773083
+  },
+  {
+   "type": "word",
+   "text": "sewer",
+   "start": 0.785083,
+   "end": 1.121624
+  },
+  {
+   "type": "word",
+   "text": "pipe,",
+   "start": 1.133666,
+   "end": 1.446166
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 1.746625,
+   "end": 1.890875
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.902875,
+   "end": 1.975
+  },
+  {
+   "type": "word",
+   "text": "smelly",
+   "start": 1.987,
+   "end": 2.323541
+  },
+  {
+   "type": "word",
+   "text": "sewer",
+   "start": 2.335583,
+   "end": 2.684124
+  },
+  {
+   "type": "word",
+   "text": "air.",
+   "start": 2.696166,
+   "end": 2.9605819999999996
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 3.307208,
+   "end": 3.499499
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 3.511541,
+   "end": 3.691832
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 3.703833,
+   "end": 4.0163329999999995
+  },
+  {
+   "type": "word",
+   "text": "get",
+   "start": 4.028375,
+   "end": 4.172625
+  },
+  {
+   "type": "word",
+   "text": "through",
+   "start": 4.184625,
+   "end": 4.3048329999999995
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.316833,
+   "end": 4.400958
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 4.413,
+   "end": 4.8096250000000005
+  }
+ ]
+}
