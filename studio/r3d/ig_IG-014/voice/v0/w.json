@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.238875
+  },
+  {
+   "type": "word",
+   "text": "stopped",
+   "start": 0.250458,
+   "end": 0.5166660000000001
+  },
+  {
+   "type": "word",
+   "text": "clock,",
+   "start": 0.52825,
+   "end": 0.887041
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 1.1185,
+   "end": 1.176375
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.187958,
+   "end": 1.257416
+  },
+  {
+   "type": "word",
+   "text": "slow",
+   "start": 1.269,
+   "end": 1.523625
+  },
+  {
+   "type": "word",
+   "text": "clock:",
+   "start": 1.535166,
+   "end": 1.870832
+  },
+  {
+   "type": "word",
+   "text": "which",
+   "start": 2.218041,
+   "end": 2.356916
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.3685,
+   "end": 2.495833
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.507416,
+   "end": 2.599999
+  },
+  {
+   "type": "word",
+   "text": "right",
+   "start": 2.611583,
+   "end": 2.785208
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 2.79675,
+   "end": 2.981916
+  },
+  {
+   "type": "word",
+   "text": "often?",
+   "start": 2.9935,
+   "end": 3.352291
+  }
+ ]
+}

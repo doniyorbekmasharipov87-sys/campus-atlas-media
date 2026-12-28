@@ -1,0 +1,11 @@
+"""IG-014 numbers: stopped clock vs a clock losing 10 min a day (12-hour analogue dial)."""
+DIAL = 12 * 60                     # min: the dial repeats every 12 h (hour hand 1 turn / 12 h)
+loss = 10                          # min lost per day (clock B)
+print("stopped clock: right", 24 * 60 // DIAL, "times a day ->", 2 * 365, "times a year (365 d)")
+d = DIAL / loss; print("slow clock: right again after", d, "days ->", round(365 / d, 2), "times a year (about 5)")
+print("lag after 1 day", loss, "min; after 30 days", 30 * loss / 60, "h; max lag (6 h) after", 360 / loss, "days")
+print("Carroll 1898: clock losing 1 min/day ->", DIAL / 1, "days =", round(DIAL / 365, 2), "years ('once in two years')")
+z = dict(cannon=12, minute_wheel=36, minute_pinion=10, hour_wheel=40)
+r = z["minute_wheel"] / z["cannon"] * z["hour_wheel"] / z["minute_pinion"]; print("motion work (model teeth) 36/12 x 40/10 =", r, ": 1")
+m1 = 0.8e-3; a = m1 * (12 + 36) / 2; m2 = 2 * a / (10 + 40); print(f"centre distance {a*1e3:.1f} mm, module 2 {m2*1e3:.3f} mm")
+print("follow-up: a clock running backwards at the right rate shows c - t; right when 2t = c (mod 12 h) -> every 6 h -> 4 times a day")

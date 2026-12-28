@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Clock",
+   "start": 0.1,
+   "end": 0.49350000000000005
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.562958,
+   "end": 0.620833
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 0.632416,
+   "end": 0.759749
+  },
+  {
+   "type": "word",
+   "text": "stopped.",
+   "start": 0.771291,
+   "end": 1.153249
+  },
+  {
+   "type": "word",
+   "text": "Clock",
+   "start": 1.485166,
+   "end": 1.751374
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 1.762958,
+   "end": 1.867124
+  },
+  {
+   "type": "word",
+   "text": "still",
+   "start": 1.878708,
+   "end": 2.179624
+  },
+  {
+   "type": "word",
+   "text": "runs,",
+   "start": 2.191208,
+   "end": 2.573166
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 2.793041,
+   "end": 2.9203740000000002
+  },
+  {
+   "type": "word",
+   "text": "loses",
+   "start": 2.931958,
+   "end": 3.2676239999999996
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 3.279166,
+   "end": 3.487499
+  },
+  {
+   "type": "word",
+   "text": "minutes",
+   "start": 3.499083,
+   "end": 3.742124
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.753708,
+   "end": 3.7999989
+  },
+  {
+   "type": "word",
+   "text": "day.",
+   "start": 3.811583,
+   "end": 4.0662080000000005
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "slow",
+   "start": 0.273625,
+   "end": 0.505125
+  },
+  {
+   "type": "word",
+   "text": "clock",
+   "start": 0.516666,
+   "end": 0.829166
+  },
+  {
+   "type": "word",
+   "text": "falls",
+   "start": 0.84075,
+   "end": 1.0606659999999999
+  },
+  {
+   "type": "word",
+   "text": "behind:",
+   "start": 1.072208,
+   "end": 1.593041
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 1.951833,
+   "end": 2.160166
+  },
+  {
+   "type": "word",
+   "text": "minutes",
+   "start": 2.17175,
+   "end": 2.437958
+  },
+  {
+   "type": "word",
+   "text": "after",
+   "start": 2.449541,
+   "end": 2.750457
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.762041,
+   "end": 2.935666
+  },
+  {
+   "type": "word",
+   "text": "day,",
+   "start": 2.947208,
+   "end": 3.178708
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 3.42175,
+   "end": 3.711083
+  },
+  {
+   "type": "word",
+   "text": "hours",
+   "start": 3.722666,
+   "end": 4.046749
+  },
+  {
+   "type": "word",
+   "text": "after",
+   "start": 4.058333,
+   "end": 4.324541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.336125,
+   "end": 4.370833
+  },
+  {
+   "type": "word",
+   "text": "month.",
+   "start": 4.382416,
+   "end": 4.752791
+  }
+ ]
+}

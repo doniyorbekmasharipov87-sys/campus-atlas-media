@@ -1,0 +1,1 @@
+Clock A has stopped. Clock B still runs, but loses ten minutes a day.

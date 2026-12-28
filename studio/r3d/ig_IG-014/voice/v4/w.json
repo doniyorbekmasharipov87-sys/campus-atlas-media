@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Inside,",
+   "start": 0.1,
+   "end": 0.667125
+  },
+  {
+   "type": "word",
+   "text": "gears",
+   "start": 0.92175,
+   "end": 1.187958
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 1.199541,
+   "end": 1.442582
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.454166,
+   "end": 1.5467490000000002
+  },
+  {
+   "type": "word",
+   "text": "hour",
+   "start": 1.558333,
+   "end": 1.8361239999999999
+  },
+  {
+   "type": "word",
+   "text": "hand",
+   "start": 1.847666,
+   "end": 2.125457
+  },
+  {
+   "type": "word",
+   "text": "once",
+   "start": 2.137041,
+   "end": 2.299082
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 2.310666,
+   "end": 2.461124
+  },
+  {
+   "type": "word",
+   "text": "twelve",
+   "start": 2.472666,
+   "end": 2.808332
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 2.819916,
+   "end": 3.132416
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 3.144,
+   "end": 3.2018750000000002
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.213416,
+   "end": 3.271291
+  },
+  {
+   "type": "word",
+   "text": "minute",
+   "start": 3.282875,
+   "end": 3.525916
+  },
+  {
+   "type": "word",
+   "text": "hand:",
+   "start": 3.5375,
+   "end": 3.942583
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.231958,
+   "end": 4.324541
+  },
+  {
+   "type": "word",
+   "text": "dial",
+   "start": 4.336125,
+   "end": 4.625458
+  },
+  {
+   "type": "word",
+   "text": "repeats",
+   "start": 4.637041,
+   "end": 4.995832
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 5.1,
+   "end": 5.331499999999999
+  },
+  {
+   "type": "word",
+   "text": "twelve",
+   "start": 5.343041,
+   "end": 5.620832
+  },
+  {
+   "type": "word",
+   "text": "hours.",
+   "start": 5.632416,
+   "end": 6.049082
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "stopped",
+   "start": 0.273625,
+   "end": 0.52825
+  },
+  {
+   "type": "word",
+   "text": "clock",
+   "start": 0.539833,
+   "end": 0.817624
+  },
+  {
+   "type": "word",
+   "text": "wins:",
+   "start": 0.829166,
+   "end": 1.164832
+  },
+  {
+   "type": "word",
+   "text": "seven",
+   "start": 1.477333,
+   "end": 1.720374
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 1.731958,
+   "end": 2.044458
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.056,
+   "end": 2.137
+  },
+  {
+   "type": "word",
+   "text": "thirty",
+   "start": 2.148625,
+   "end": 2.461125
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 2.472666,
+   "end": 2.7735819999999998
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.785166,
+   "end": 2.819874
+  },
+  {
+   "type": "word",
+   "text": "year,",
+   "start": 2.8315,
+   "end": 3.167166
+  },
+  {
+   "type": "word",
+   "text": "against",
+   "start": 3.444916,
+   "end": 3.722707
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 3.73425,
+   "end": 3.954166
+  },
+  {
+   "type": "word",
+   "text": "five.",
+   "start": 3.96575,
+   "end": 4.4171249999999995
+  }
+ ]
+}

@@ -29,7 +29,7 @@ Rules for the Instagram producer runs
 | 11 | IG-011 | Will melting ice overflow a full glass? | IN_PROGRESS 28.12 19:25 (native render 2606 fr; frames 0–777 done; 778– re-rendering from 19:21 after QA found the teal/gold split 4 mm below the real water line; 120-frame trial OK) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 28.12 12:15– | studio/r3d/ig_IG-011/ |
 | 12 | IG-012 | Can you drink through a 20-metre straw? | IN_PROGRESS 28.12 13:20 (native full render 2434 fr started 13:18, ~12–27 s/frame; stills checked) | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 28.12 12:52– | studio/r3d/ig_IG-012/ |
 | 13 | IG-013 | An EMPTY lift going down — why does the motor have to work? | IN_PROGRESS 28.12 18:46 (native full render 2643 fr started 18:46, ~9 s/frame; 14 native stills + overlays checked) | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 28.12 18:14– | studio/r3d/ig_IG-013/ |
-| 14 | IG-014 | A stopped clock or a slow clock — which is right more often? | CLAIMED 29.12 00:17 | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 29.12 00:17– | studio/r3d/ig_IG-014/ |
+| 14 | IG-014 | A stopped clock or a slow clock — which is right more often? | IN_PROGRESS 29.12 01:20 (native full render 2693 fr = 44.88 s started 01:20, ~6 s/frame; 15 native stills + overlays checked) | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 29.12 00:17– | studio/r3d/ig_IG-014/ |
 | 15 | IG-015 | A light ball on a heavy ball: can it bounce higher than it fell? | TODO | | |
 | 16 | IG-016 | Two equal circles — why does one look bigger? | TODO | | |
 | 17 | IG-017 | Wobbly shelf: why does one diagonal make it rigid? | TODO | | |

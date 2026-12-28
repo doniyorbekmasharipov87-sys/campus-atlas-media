@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.319916
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 0.3315,
+   "end": 0.44725000000000004
+  },
+  {
+   "type": "word",
+   "text": "right",
+   "start": 0.458791,
+   "end": 0.667124
+  },
+  {
+   "type": "word",
+   "text": "again",
+   "start": 0.678708,
+   "end": 0.9217489999999999
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 0.944916,
+   "end": 1.187957
+  },
+  {
+   "type": "word",
+   "text": "when",
+   "start": 1.199541,
+   "end": 1.338416
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 1.35,
+   "end": 1.46575
+  },
+  {
+   "type": "word",
+   "text": "twelve",
+   "start": 1.477333,
+   "end": 1.755124
+  },
+  {
+   "type": "word",
+   "text": "hours",
+   "start": 1.766666,
+   "end": 2.032874
+  },
+  {
+   "type": "word",
+   "text": "behind:",
+   "start": 2.044458,
+   "end": 2.576874
+  },
+  {
+   "type": "word",
+   "text": "seven",
+   "start": 2.935666,
+   "end": 3.1902909999999998
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.201833,
+   "end": 3.5374990000000004
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.549083,
+   "end": 3.630083
+  },
+  {
+   "type": "word",
+   "text": "twenty",
+   "start": 3.641666,
+   "end": 3.8962909999999997
+  },
+  {
+   "type": "word",
+   "text": "minutes.",
+   "start": 3.907875,
+   "end": 4.324541
+  },
+  {
+   "type": "word",
+   "text": "That's",
+   "start": 4.6565,
+   "end": 4.888
+  },
+  {
+   "type": "word",
+   "text": "seventy-two",
+   "start": 4.899541,
+   "end": 5.350916
+  },
+  {
+   "type": "word",
+   "text": "days.",
+   "start": 5.3625,
+   "end": 5.79075
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Real",
+   "start": 0.1,
+   "end": 0.40091600000000005
+  },
+  {
+   "type": "word",
+   "text": "time",
+   "start": 0.4125,
+   "end": 0.632416
+  },
+  {
+   "type": "word",
+   "text": "sweeps",
+   "start": 0.644,
+   "end": 0.933333
+  },
+  {
+   "type": "word",
+   "text": "past",
+   "start": 0.944916,
+   "end": 1.234249
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.245833,
+   "end": 1.315291
+  },
+  {
+   "type": "word",
+   "text": "stopped",
+   "start": 1.326833,
+   "end": 1.627749
+  },
+  {
+   "type": "word",
+   "text": "hands",
+   "start": 1.639333,
+   "end": 1.928666
+  },
+  {
+   "type": "word",
+   "text": "twice",
+   "start": 1.940291,
+   "end": 2.229624
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.241208,
+   "end": 2.2874988999999997
+  },
+  {
+   "type": "word",
+   "text": "day.",
+   "start": 2.299083,
+   "end": 2.542124
+  },
+  {
+   "type": "word",
+   "text": "Right,",
+   "start": 2.874083,
+   "end": 3.186583
+  },
+  {
+   "type": "word",
+   "text": "twice",
+   "start": 3.337041,
+   "end": 3.603249
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.614833,
+   "end": 3.6611238999999998
+  },
+  {
+   "type": "word",
+   "text": "day!",
+   "start": 3.672666,
+   "end": 3.892582
+  }
+ ]
+}

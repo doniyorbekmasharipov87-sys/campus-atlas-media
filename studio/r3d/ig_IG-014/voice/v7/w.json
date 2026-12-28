@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Lewis",
+   "start": 0.1,
+   "end": 0.45879100000000006
+  },
+  {
+   "type": "word",
+   "text": "Carroll",
+   "start": 0.470375,
+   "end": 0.84075
+  },
+  {
+   "type": "word",
+   "text": "asked",
+   "start": 0.852333,
+   "end": 1.118541
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 1.130083,
+   "end": 1.3037079999999999
+  },
+  {
+   "type": "word",
+   "text": "in 1898",
+   "start": 1.315291,
+   "end": 2.5421240000000003
+  },
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 2.874083,
+   "end": 3.0824160000000003
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 3.094,
+   "end": 3.429666
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 3.719,
+   "end": 3.846333
+  },
+  {
+   "type": "word",
+   "text": "often",
+   "start": 3.857875,
+   "end": 4.181958
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 4.1935,
+   "end": 4.320833
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.332416,
+   "end": 4.390291
+  },
+  {
+   "type": "word",
+   "text": "backwards",
+   "start": 4.401833,
+   "end": 4.795333
+  },
+  {
+   "type": "word",
+   "text": "clock",
+   "start": 4.806958,
+   "end": 5.073166
+  },
+  {
+   "type": "word",
+   "text": "right",
+   "start": 5.084708,
+   "end": 5.339333
+  }
+ ]
+}

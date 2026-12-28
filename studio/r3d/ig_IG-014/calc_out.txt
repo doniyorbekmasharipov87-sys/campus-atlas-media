@@ -1,0 +1,7 @@
+stopped clock: right 2 times a day -> 730 times a year (365 d)
+slow clock: right again after 72.0 days -> 5.07 times a year (about 5)
+lag after 1 day 10 min; after 30 days 5.0 h; max lag (6 h) after 36.0 days
+Carroll 1898: clock losing 1 min/day -> 720.0 days = 1.97 years ('once in two years')
+motion work (model teeth) 36/12 x 40/10 = 12.0 : 1
+centre distance 19.2 mm, module 2 0.768 mm
+follow-up: a clock running backwards at the right rate shows c - t; right when 2t = c (mod 12 h) -> every 6 h -> 4 times a day
