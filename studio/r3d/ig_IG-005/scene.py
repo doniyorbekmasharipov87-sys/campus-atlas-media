@@ -12,6 +12,7 @@ import numpy as np
 import bpy, bmesh
 import realkit as rk
 from motion import *
+import flows as FL
 from mathutils import Vector as V, Matrix
 
 
@@ -221,7 +222,7 @@ def build(res, spp):
     for i in range(14):
         x = -0.225 + i * 0.45 / 13; tube(f"wire{i}", [(x, YC + 0.006, ZC0 - 0.02), (x, YC + 0.006, ZC1 + 0.02)], 0.0013, M["steelw"])
     for z in (ZC0 - 0.03, ZC1 + 0.03):
-        F.append(box("bracket", -0.25, 0.25, FY1 + 0.004, YC + 0.008, z - 0.008, z + 0.008, M["steelw"]))
+        F.append(box("bracket", -0.228, 0.228, FY1 + 0.004, YC + 0.008, z - 0.008, z + 0.008, M["steelw"]))
     lathe("compressor", [(0.0, 0.06), (0.075, 0.06), (0.088, 0.08), (0.090, 0.17), (0.080, 0.215), (0.055, 0.238), (0.0, 0.245)], 48, M["comp"], (0.0, 0.215, 0))
     F.append(box("comp_base", -0.13, 0.13, 0.12, 0.31, 0.04, 0.06, M["steelw"], 0.003))
     for x, y in ((-0.10, 0.14), (0.10, 0.14), (-0.10, 0.29), (0.10, 0.29)):
@@ -299,50 +300,27 @@ def build(res, spp):
         a = door_angle(t); hinge.rotation_euler = (0, 0, -math.radians(a))
         on = smooth((a - 32) / 12)
         M["lamp"].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 6.0 * on; il.energy = 6.0 * on
-        bon = seg(t, T_BULB, T_BULB + 0.25); M["bulb"].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 18.0 * bon; bl.energy = 22.0 * bon
+        bon = seg(t, T_BULB, T_BULB + 0.25); M["bulb"].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 40.0 * bon; bl.energy = 40.0 * bon
         wall.hide_render = not wall_visible(t)
         po = panel_off(t); rg.location = (0.03 * po, 0.0, 2.3 * po)      # cutaway: the side panel lifts straight up out of the shot
         for o in RIGHT: o.hide_render = po > 0.98
-        # cold air spill: sinks over the cabinet's front edge, then spreads over the floor (dense air); flow grows as the door opens
-        LIFE = 3.0; emit = smooth((a - 28) / 25)
-        for i, o in enumerate(COLD):
-            u = ((t + 0.6) / LIFE + cR["ph"][i]) % 1.0; born = t + 0.6 - u * LIFE
-            if born < -0.6 or i > int(len(COLD) * (0.35 + 0.65 * emit)): put(o, (0, 0, 0), 0); continue
-            x0, z0 = cR["x"][i], cR["z"][i]
-            if u < 0.30:
-                k = u / 0.30; p = (x0, FY0 + 0.02 - 0.12 * k, z0 + (0.025 - z0) * k * k)
-            else:
-                k = (u - 0.30) / 0.70; dd = cR["d"][i] * (1 - (1 - k) ** 2); ang = cR["ang"][i]
-                p = (x0 + dd * math.sin(ang), FY0 - 0.10 - dd * math.cos(ang), 0.025 + 0.02 * k)
-            s = cR["s"][i] * min(1, u / 0.06) * min(1, (1 - u) / 0.25)
-            put(o, p, s)
-        # room heat drawn into the open cabinet towards the cold plate (gold)
-        LIFE = 2.4
-        for i, o in enumerate(HIN):
-            u = ((t - T_IN) / LIFE + hR["ph"][i]) % 1.0; born = t - u * LIFE
-            if born < T_IN: put(o, (0, 0, 0), 0); continue
-            p0 = V(hR["p0"][i]); p1 = V((hR["tx"][i], 0.255, hR["tz"][i])); mid = V((p0.x * 0.4 + p1.x * 0.6, -0.30, (p0.z + p1.z) / 2 + 0.05))
-            k = smooth(u) * 0.3 + u * 0.7; p = (p0 * (1 - k) + mid * k) * (1 - k) + (mid * (1 - k) + p1 * k) * k
-            put(o, p, 0.0095 * min(1, u / 0.12) * min(1, (1 - u) / 0.12))
-        # heat released at the back (red): rises from the condenser coil
-        LIFE = 2.6
-        for i, o in enumerate(HOUT):
-            u = ((t - T_OUT) / LIFE + oR["ph"][i]) % 1.0; born = t - u * LIFE
-            if born < T_OUT: put(o, (0, 0, 0), 0); continue
-            z = oR["z"][i] + 0.55 * u * LIFE * 0.45; p = (oR["x"][i] + 0.02 * math.sin(oR["w"][i] + 4 * u), YC + 0.02 + 0.10 * u, z)
-            put(o, p, 0.0095 * min(1, u / 0.10) * min(1, (1 - u) / 0.20))
+        # flow dots from flows.py (cold spill / room heat in / warm air out), checked for clearance by clip_check.py
+        for o, q in zip(COLD, FL.cold(t)): put(o, q[0], q[1]) if q else put(o, (0, 0, 0), 0)
+        for o, q in zip(HIN, FL.gold(t)): put(o, q[0], q[1]) if q else put(o, (0, 0, 0), 0)
+        for o, q in zip(HOUT, FL.red(t, YC)): put(o, q[0], q[1]) if q else put(o, (0, 0, 0), 0)
         # refrigerant beads circulating in the loop (hidden inside the insulated wall)
         sp = 0.36
         for i, o in enumerate(REF):
             if t < T_LOOP: put(o, (0, 0, 0), 0); continue
             s_ = (i / len(REF) * LTOT + (t - T_LOOP) * sp) % LTOT; j = int(np.searchsorted(sl_np, s_) - 1); j = max(0, min(j, len(lp) - 2))
             k = (s_ - sl_np[j]) / max(1e-9, sl_np[j + 1] - sl_np[j]); p = V(lp[j]) * (1 - k) + V(lp[j + 1]) * k
-            if 0.278 < p.y < 0.333 and p.z > 0.33: put(o, (0, 0, 0), 0); continue
+            if 0.266 < p.y < 0.341 and p.z > 0.33: put(o, (0, 0, 0), 0); continue        # inside plate / insulated wall
             if s_ >= s_comp and s_ < s_coil0 + 0.0001: mm = M["ref_h"]
             elif s_ >= s_coil0: mm = M["ref_h"] if (s_ - s_coil0) < 0.45 * (LTOT - s_coil0) else M["ref_w"]
             else: mm = M["ref_c"]
             if j < 6 and s_ < s_comp and idx_c[j] == "w": mm = M["ref_w"]
-            o.material_slots[0].material = mm; put(o, p, 0.0085)
+            if s_ >= s_coil0 - 0.02: p = p + V((0, -0.007, 0))     # on the condenser the bead rides on the front of the tube, clear of the wires
+            o.material_slots[0].material = mm; put(o, p, 0.005 if s_ >= s_coil0 - 0.02 else 0.0055)
         (loc, tgt), lens = cam_at(t)
         cam.data.lens = lens; cam.location = loc; cam.rotation_quaternion = aim(loc, tgt)
         sc.cycles.samples = SPP[0]; sc.frame_set(f)
