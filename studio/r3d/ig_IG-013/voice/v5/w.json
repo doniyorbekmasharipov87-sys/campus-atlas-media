@@ -1,0 +1,154 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.328375
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.340375,
+   "end": 0.37641589999999997
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 0.388458,
+   "end": 0.6769160000000001
+  },
+  {
+   "type": "word",
+   "text": "car,",
+   "start": 0.688958,
+   "end": 1.049541
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 1.289916,
+   "end": 1.4101240000000002
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.422125,
+   "end": 1.482208
+  },
+  {
+   "type": "word",
+   "text": "thousand",
+   "start": 1.49425,
+   "end": 1.914916
+  },
+  {
+   "type": "word",
+   "text": "kilos",
+   "start": 1.926916,
+   "end": 2.2754570000000003
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.2875,
+   "end": 2.371625
+  },
+  {
+   "type": "word",
+   "text": "load.",
+   "start": 2.383666,
+   "end": 2.732207
+  },
+  {
+   "type": "word",
+   "text": "It's",
+   "start": 3.078833,
+   "end": 3.307208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.31925,
+   "end": 3.391375
+  },
+  {
+   "type": "word",
+   "text": "heavier",
+   "start": 3.403375,
+   "end": 3.739916
+  },
+  {
+   "type": "word",
+   "text": "side",
+   "start": 3.751916,
+   "end": 4.028374
+  },
+  {
+   "type": "word",
+   "text": "now.",
+   "start": 4.040375,
+   "end": 4.292791
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.641333,
+   "end": 4.797583
+  },
+  {
+   "type": "word",
+   "text": "motor",
+   "start": 4.809625,
+   "end": 5.110125
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 5.122125,
+   "end": 5.326458
+  },
+  {
+   "type": "word",
+   "text": "brakes,",
+   "start": 5.338458,
+   "end": 5.795208000000001
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.927416,
+   "end": 6.023582
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 6.035583,
+   "end": 6.167791
+  },
+  {
+   "type": "word",
+   "text": "even",
+   "start": 6.179791,
+   "end": 6.3961239999999995
+  },
+  {
+   "type": "word",
+   "text": "feed",
+   "start": 6.408166,
+   "end": 6.660582
+  },
+  {
+   "type": "word",
+   "text": "power",
+   "start": 6.672583,
+   "end": 6.985083
+  },
+  {
+   "type": "word",
+   "text": "back.",
+   "start": 6.997125,
+   "end": 7.345666
+  }
+ ]
+}

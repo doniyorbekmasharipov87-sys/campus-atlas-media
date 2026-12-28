@@ -1,0 +1,5 @@
+counterweight = 1000 + 50% x 1000 = 1500 kg
+empty    : car side 1000 kg vs cw 1500 kg -> unbalance -500 kg, |m g v| = 4.91 kW | going DOWN: motor DRIVES (lifts the counterweight) | going UP: motor BRAKES (can regenerate)
+half load: car side 1500 kg vs cw 1500 kg -> unbalance +0 kg, |m g v| = 0.00 kW | going DOWN: balanced: motor only overcomes friction | going UP: balanced
+full     : car side 2000 kg vs cw 1500 kg -> unbalance +500 kg, |m g v| = 4.91 kW | going DOWN: motor BRAKES (can regenerate) | going UP: motor DRIVES (lifts the car side)
+5 kW ~ 2.5 electric kettles of 2 kW (not shown)

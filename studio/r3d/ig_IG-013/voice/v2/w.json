@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Follow",
+   "start": 0.1,
+   "end": 0.472583
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.484625,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "ropes.",
+   "start": 0.604791,
+   "end": 1.037499
+  },
+  {
+   "type": "word",
+   "text": "Over",
+   "start": 1.384125,
+   "end": 1.672583
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.684625,
+   "end": 1.76875
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.78075,
+   "end": 1.997083
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.009125,
+   "end": 2.08125
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.09325,
+   "end": 2.165375
+  },
+  {
+   "type": "word",
+   "text": "top,",
+   "start": 2.177416,
+   "end": 2.501916
+  },
+  {
+   "type": "word",
+   "text": "they",
+   "start": 2.754333,
+   "end": 2.862499
+  },
+  {
+   "type": "word",
+   "text": "carry",
+   "start": 2.8745,
+   "end": 3.199
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.211041,
+   "end": 3.271124
+  },
+  {
+   "type": "word",
+   "text": "second",
+   "start": 3.283166,
+   "end": 3.679791
+  },
+  {
+   "type": "word",
+   "text": "weight:",
+   "start": 3.691833,
+   "end": 3.932208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.232708,
+   "end": 4.316833
+  },
+  {
+   "type": "word",
+   "text": "counterweight.",
+   "start": 4.328833,
+   "end": 4.881708000000001
+  }
+ ]
+}

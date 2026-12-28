@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.352416,
+   "end": 0.436541
+  },
+  {
+   "type": "word",
+   "text": "answer",
+   "start": 0.448541,
+   "end": 0.821124
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.845208,
+   "end": 0.989458
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.001458,
+   "end": 1.2779159999999998
+  },
+  {
+   "type": "word",
+   "text": "empty",
+   "start": 1.530291,
+   "end": 1.758666
+  },
+  {
+   "type": "word",
+   "text": "going",
+   "start": 1.770666,
+   "end": 2.023082
+  },
+  {
+   "type": "word",
+   "text": "down",
+   "start": 2.035083,
+   "end": 2.2754580000000004
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.2875,
+   "end": 2.44375
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 2.45575,
+   "end": 2.5519160000000003
+  },
+  {
+   "type": "word",
+   "text": "hard",
+   "start": 2.563958,
+   "end": 2.888458
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 2.9005,
+   "end": 3.0086660000000003
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 3.020666,
+   "end": 3.2730819999999996
+  },
+  {
+   "type": "word",
+   "text": "going",
+   "start": 3.285083,
+   "end": 3.561541
+  },
+  {
+   "type": "word",
+   "text": "up.",
+   "start": 3.573541,
+   "end": 3.765832
+  }
+ ]
+}

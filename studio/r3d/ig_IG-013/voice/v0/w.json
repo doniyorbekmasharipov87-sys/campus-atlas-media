@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "An",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "empty",
+   "start": 0.304333,
+   "end": 0.5086660000000001
+  },
+  {
+   "type": "word",
+   "text": "lift",
+   "start": 0.520666,
+   "end": 0.7971239999999999
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.809125,
+   "end": 0.89325
+  },
+  {
+   "type": "word",
+   "text": "going",
+   "start": 0.905291,
+   "end": 1.1577069999999998
+  },
+  {
+   "type": "word",
+   "text": "down.",
+   "start": 1.169708,
+   "end": 1.518249
+  },
+  {
+   "type": "word",
+   "text": "Does",
+   "start": 1.864916,
+   "end": 2.057207
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.06925,
+   "end": 2.129333
+  },
+  {
+   "type": "word",
+   "text": "motor",
+   "start": 2.141333,
+   "end": 2.3817079999999997
+  },
+  {
+   "type": "word",
+   "text": "have",
+   "start": 2.39375,
+   "end": 2.538
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 2.55,
+   "end": 2.634125
+  },
+  {
+   "type": "word",
+   "text": "work?",
+   "start": 2.646166,
+   "end": 2.946666
+  }
+ ]
+}

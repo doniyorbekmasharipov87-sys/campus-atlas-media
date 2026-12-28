@@ -1,0 +1,1 @@
+So the answer is B: empty going down is as hard as full going up.

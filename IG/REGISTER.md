@@ -28,7 +28,7 @@ Rules for the Instagram producer runs
 | 10 | IG-010 | Why is there a bend under every sink? | SCHEDULED 28.12 20:30 (Reel 490136441, Story 20:32 490136481; earliest free fixed slot ≥ 1 h ahead) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 28.12 06:51–16:55 | videos/ig/2026-12-28_IG-010/IG-010_sink_bend_water_seal.mp4 · QA 97/100 · native 1080×1920 60 fps |
 | 11 | IG-011 | Will melting ice overflow a full glass? | IN_PROGRESS 28.12 13:57 (full native render 2606 fr restarted 13:18 after ice-grain fix, ~17 s/frame; 120-frame native trial OK: adjacent-frame diff 0.17–0.24, overlays checked) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 28.12 12:15– | studio/r3d/ig_IG-011/ |
 | 12 | IG-012 | Can you drink through a 20-metre straw? | IN_PROGRESS 28.12 13:20 (native full render 2434 fr started 13:18, ~12–27 s/frame; stills checked) | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 28.12 12:52– | studio/r3d/ig_IG-012/ |
-| 13 | IG-013 | An EMPTY lift going down — why does the motor have to work? | CLAIMED 28.12 18:14 | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 28.12 18:14– | studio/r3d/ig_IG-013/ |
+| 13 | IG-013 | An EMPTY lift going down — why does the motor have to work? | IN_PROGRESS 28.12 18:35 (scene + voice done, 120-frame native trial running) | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 28.12 18:14– | studio/r3d/ig_IG-013/ |
 | 14 | IG-014 | A stopped clock or a slow clock — which is right more often? | TODO | | |
 | 15 | IG-015 | A light ball on a heavy ball: can it bounce higher than it fell? | TODO | | |
 | 16 | IG-016 | Two equal circles — why does one look bigger? | TODO | | |

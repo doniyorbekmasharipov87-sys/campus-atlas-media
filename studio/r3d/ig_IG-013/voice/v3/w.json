@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26825
+  },
+  {
+   "type": "word",
+   "text": "car:",
+   "start": 0.280291,
+   "end": 0.6649160000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.989416,
+   "end": 1.0254569
+  },
+  {
+   "type": "word",
+   "text": "thousand",
+   "start": 1.0375,
+   "end": 1.470208
+  },
+  {
+   "type": "word",
+   "text": "kilos.",
+   "start": 1.482208,
+   "end": 1.950958
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.297583,
+   "end": 2.453833
+  },
+  {
+   "type": "word",
+   "text": "counterweight:",
+   "start": 2.465875,
+   "end": 3.0067500000000003
+  },
+  {
+   "type": "word",
+   "text": "fifteen",
+   "start": 3.379333,
+   "end": 3.775958
+  },
+  {
+   "type": "word",
+   "text": "hundred.",
+   "start": 3.788,
+   "end": 4.124541
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 4.473083,
+   "end": 4.629333
+  },
+  {
+   "type": "word",
+   "text": "car,",
+   "start": 4.641333,
+   "end": 5.013916
+  },
+  {
+   "type": "word",
+   "text": "plus",
+   "start": 5.302416,
+   "end": 5.530791
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 5.542791,
+   "end": 5.687041000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 5.699041,
+   "end": 5.759124
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 5.771166,
+   "end": 6.011541
+  },
+  {
+   "type": "word",
+   "text": "load.",
+   "start": 6.023541,
+   "end": 6.372082
+  }
+ ]
+}
