@@ -138,7 +138,10 @@ def cam_at(t):
     ks = KEYS[blk]
     for a, b in zip(ks, ks[1:]):
         if t <= b[0] or b is ks[-1]:
-            u = seg(t, a[0], b[0]); v = [lerp(p, q, u) for p, q in zip(a[1:], b[1:])]; break
+            u = seg(t, a[0], b[0])
+            if blk == len(HARD) and t > (a[0] + b[0]) / 2:          # CTA: keep the max camera speed to the end (no frozen last second)
+                u = 0.5 + 1.5 * (t - (a[0] + b[0]) / 2) / (b[0] - a[0])
+            v = [lerp(p, q, u) for p, q in zip(a[1:], b[1:])]; break
     phi, dist, tx, tz, dz = v; p = math.radians(phi)
     return ((tx + dist * math.sin(p), -dist * math.cos(p), tz + dz), (tx, 0.0, tz)), 35, 8.0
 

@@ -108,11 +108,11 @@ def flow_dots(d, t, a):
         if 0.03 < x < XR + 0.01 and z > max(L[0], L[1]) + 0.003: continue
         if x > XR + 0.01 and (levels(t)[2] < 0.05): continue
         p = P(t, x, z)
-        if p: d.ellipse([p[0] - r - 2, p[1] - r - 2, p[0] + r + 2, p[1] + r + 2], fill=(250, 250, 245, int(220 * a))); d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=TEAL_D + (int(255 * a),))
+        if p and p[1] > 545: d.ellipse([p[0] - r - 2, p[1] - r - 2, p[0] + r + 2, p[1] + r + 2], fill=(250, 250, 245, int(220 * a))); d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=TEAL_D + (int(255 * a),))
 
 
 def puff(d, p, s, a):
-    if not p or a <= 0.004: return
+    if not p or a <= 0.004 or p[1] < 560: return
     for dx, dy, k in ((-0.55, 0.1, 0.8), (0.5, -0.1, 0.75), (0.0, -0.45, 0.85), (0.0, 0.25, 1.0)):
         rr = s * k; d.ellipse([p[0] + dx * s - rr, p[1] + dy * s - rr, p[0] + dx * s + rr, p[1] + dy * s + rr], fill=AIR + (int(165 * a),))
 
