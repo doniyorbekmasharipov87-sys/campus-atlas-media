@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.25625
+  },
+  {
+   "type": "word",
+   "text": "floating",
+   "start": 0.26825,
+   "end": 0.640833
+  },
+  {
+   "type": "word",
+   "text": "cube",
+   "start": 0.652875,
+   "end": 0.965375
+  },
+  {
+   "type": "word",
+   "text": "pushes",
+   "start": 0.977416,
+   "end": 1.2779159999999998
+  },
+  {
+   "type": "word",
+   "text": "aside",
+   "start": 1.289916,
+   "end": 1.638457
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 1.6505,
+   "end": 1.782708
+  },
+  {
+   "type": "word",
+   "text": "own",
+   "start": 1.80675,
+   "end": 2.0471250000000003
+  },
+  {
+   "type": "word",
+   "text": "weight",
+   "start": 2.059125,
+   "end": 2.239416
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.251458,
+   "end": 2.347624
+  },
+  {
+   "type": "word",
+   "text": "water:",
+   "start": 2.359625,
+   "end": 2.74425
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.05675,
+   "end": 3.080791
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.092791,
+   "end": 3.417291
+  },
+  {
+   "type": "word",
+   "text": "grams",
+   "start": 3.429333,
+   "end": 3.765874
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 3.777875,
+   "end": 3.862
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 3.874041,
+   "end": 4.1985410000000005
+  },
+  {
+   "type": "word",
+   "text": "moves",
+   "start": 4.210583,
+   "end": 4.426915999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.450958,
+   "end": 4.4869989
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 4.499041,
+   "end": 4.847582
+  },
+  {
+   "type": "word",
+   "text": "millilitres.",
+   "start": 4.859625,
+   "end": 5.5687500000000005
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+ice 109.1 mL, under water 100.0 mL (91.7 %), above 9.1 mL (8.3 %)
+meltwater 100.0 mL -> level change 0.0 mL = 0
+ice lighter than water by 8.3 %
+in sea water: displaces 97.5 mL, melts to 100.0 mL fresh -> +2.5 mL (2.6 % of displaced)

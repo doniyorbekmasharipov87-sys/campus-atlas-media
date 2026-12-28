@@ -1,0 +1,142 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.35241599999999995
+  },
+  {
+   "type": "word",
+   "text": "glass",
+   "start": 0.364416,
+   "end": 0.7129570000000001
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.725,
+   "end": 0.86925
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 0.88125,
+   "end": 1.157708
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 1.169708,
+   "end": 1.241833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.253833,
+   "end": 1.361999
+  },
+  {
+   "type": "word",
+   "text": "brim,",
+   "start": 1.374041,
+   "end": 1.7346240000000002
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 1.975,
+   "end": 2.107208
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 2.11925,
+   "end": 2.335583
+  },
+  {
+   "type": "word",
+   "text": "floating",
+   "start": 2.347583,
+   "end": 2.696124
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.708166,
+   "end": 2.7922909999999996
+  },
+  {
+   "type": "word",
+   "text": "it.",
+   "start": 2.804333,
+   "end": 2.948583
+  },
+  {
+   "type": "word",
+   "text": "When",
+   "start": 3.295208,
+   "end": 3.463458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.4755,
+   "end": 3.5596249999999996
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 3.571625,
+   "end": 3.836041
+  },
+  {
+   "type": "word",
+   "text": "melts,",
+   "start": 3.848083,
+   "end": 4.220666
+  },
+  {
+   "type": "word",
+   "text": "will",
+   "start": 4.437,
+   "end": 4.5331660000000005
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.545208,
+   "end": 4.677416
+  },
+  {
+   "type": "word",
+   "text": "overflow,",
+   "start": 4.713458,
+   "end": 5.278374
+  },
+  {
+   "type": "word",
+   "text": "stay",
+   "start": 5.578833,
+   "end": 5.831249000000001
+  },
+  {
+   "type": "word",
+   "text": "level,",
+   "start": 5.84325,
+   "end": 6.107666
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 6.432208,
+   "end": 6.492291
+  },
+  {
+   "type": "word",
+   "text": "drop?",
+   "start": 6.528375,
+   "end": 6.949040999999999
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "let",
+   "start": 0.352416,
+   "end": 0.472624
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.484625,
+   "end": 0.55675
+  },
+  {
+   "type": "word",
+   "text": "melt.",
+   "start": 0.56875,
+   "end": 0.833166
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 1.179791,
+   "end": 1.324041
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 1.336041,
+   "end": 1.6244990000000001
+  },
+  {
+   "type": "word",
+   "text": "grams",
+   "start": 1.636541,
+   "end": 1.937041
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.949041,
+   "end": 2.033166
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 2.045208,
+   "end": 2.369708
+  },
+  {
+   "type": "word",
+   "text": "becomes",
+   "start": 2.38175,
+   "end": 2.754333
+  },
+  {
+   "type": "word",
+   "text": "exactly",
+   "start": 2.766333,
+   "end": 3.3312489999999997
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.34325,
+   "end": 3.391333
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.403375,
+   "end": 3.8240410000000002
+  },
+  {
+   "type": "word",
+   "text": "millilitres",
+   "start": 3.836041,
+   "end": 4.400957
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 4.413,
+   "end": 4.485125
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 4.497125,
+   "end": 4.917790999999999
+  }
+ ]
+}

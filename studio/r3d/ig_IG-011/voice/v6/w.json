@@ -1,0 +1,148 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 0.352416,
+   "end": 0.484624
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 0.496625,
+   "end": 0.640875
+  },
+  {
+   "type": "word",
+   "text": "melting",
+   "start": 0.652875,
+   "end": 0.977375
+  },
+  {
+   "type": "word",
+   "text": "sea",
+   "start": 0.989416,
+   "end": 1.217791
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 1.229791,
+   "end": 1.422082
+  },
+  {
+   "type": "word",
+   "text": "still",
+   "start": 1.434125,
+   "end": 1.7105830000000002
+  },
+  {
+   "type": "word",
+   "text": "raise",
+   "start": 1.722583,
+   "end": 1.962958
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.975,
+   "end": 2.107208
+  },
+  {
+   "type": "word",
+   "text": "ocean,",
+   "start": 2.11925,
+   "end": 2.467791
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 2.684125,
+   "end": 2.888458
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.9005,
+   "end": 2.9365409000000002
+  },
+  {
+   "type": "word",
+   "text": "little?",
+   "start": 2.948541,
+   "end": 3.261041
+  },
+  {
+   "type": "word",
+   "text": "Tell",
+   "start": 3.607708,
+   "end": 3.8240410000000002
+  },
+  {
+   "type": "word",
+   "text": "us",
+   "start": 3.836041,
+   "end": 3.920166
+  },
+  {
+   "type": "word",
+   "text": "below.",
+   "start": 3.932208,
+   "end": 4.316833
+  },
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 4.665375,
+   "end": 4.929791
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 4.941833,
+   "end": 5.037999
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 5.05,
+   "end": 5.19425
+  },
+  {
+   "type": "word",
+   "text": "watching,",
+   "start": 5.20625,
+   "end": 5.686999999999999
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.795208,
+   "end": 5.8673329999999995
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 5.879333,
+   "end": 6.239916
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 6.251916,
+   "end": 6.3721239999999995
+  },
+  {
+   "type": "word",
+   "text": "more!",
+   "start": 6.384125,
+   "end": 6.720666
+  }
+ ]
+}

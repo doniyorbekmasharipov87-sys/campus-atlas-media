@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.1,
+   "end": 0.280291
+  },
+  {
+   "type": "word",
+   "text": "fills",
+   "start": 0.292291,
+   "end": 0.580749
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.592791,
+   "end": 0.664916
+  },
+  {
+   "type": "word",
+   "text": "hole",
+   "start": 0.676916,
+   "end": 0.917291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.929333,
+   "end": 1.025499
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 1.0375,
+   "end": 1.325958
+  },
+  {
+   "type": "word",
+   "text": "was",
+   "start": 1.338,
+   "end": 1.48225
+  },
+  {
+   "type": "word",
+   "text": "making,",
+   "start": 1.49425,
+   "end": 1.975
+  },
+  {
+   "type": "word",
+   "text": "perfectly.",
+   "start": 2.011041,
+   "end": 2.5519160000000003
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.898541,
+   "end": 3.078832
+  },
+  {
+   "type": "word",
+   "text": "level",
+   "start": 3.090875,
+   "end": 3.343291
+  },
+  {
+   "type": "word",
+   "text": "doesn't",
+   "start": 3.355291,
+   "end": 3.6077069999999996
+  },
+  {
+   "type": "word",
+   "text": "move:",
+   "start": 3.619708,
+   "end": 3.944208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.232708,
+   "end": 4.316833
+  },
+  {
+   "type": "word",
+   "text": "answer",
+   "start": 4.328833,
+   "end": 4.677374
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 4.689416,
+   "end": 4.8096239999999995
+  },
+  {
+   "type": "word",
+   "text": "B.",
+   "start": 4.821625,
+   "end": 5.074041
+  }
+ ]
+}

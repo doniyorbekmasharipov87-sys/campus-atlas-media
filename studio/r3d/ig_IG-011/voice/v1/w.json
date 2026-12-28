@@ -1,0 +1,136 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Cut",
+   "start": 0.1,
+   "end": 0.280291
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.292291,
+   "end": 0.37641600000000003
+  },
+  {
+   "type": "word",
+   "text": "open:",
+   "start": 0.388458,
+   "end": 0.712958
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 1.073541,
+   "end": 1.325957
+  },
+  {
+   "type": "word",
+   "text": "expands",
+   "start": 1.338,
+   "end": 1.7105830000000002
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 1.722583,
+   "end": 1.999041
+  },
+  {
+   "type": "word",
+   "text": "nine",
+   "start": 2.011041,
+   "end": 2.287499
+  },
+  {
+   "type": "word",
+   "text": "percent",
+   "start": 2.2995,
+   "end": 2.7081660000000003
+  },
+  {
+   "type": "word",
+   "text": "when",
+   "start": 2.720208,
+   "end": 2.816374
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.828375,
+   "end": 2.9005
+  },
+  {
+   "type": "word",
+   "text": "freezes,",
+   "start": 2.9125,
+   "end": 3.4533750000000003
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 3.70575,
+   "end": 3.862
+  },
+  {
+   "type": "word",
+   "text": "ice",
+   "start": 3.874041,
+   "end": 4.066332
+  },
+  {
+   "type": "word",
+   "text": "floats,",
+   "start": 4.078375,
+   "end": 4.511083
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 4.61925,
+   "end": 4.751458
+  },
+  {
+   "type": "word",
+   "text": "most",
+   "start": 4.763458,
+   "end": 5.099999
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 5.112,
+   "end": 5.196125
+  },
+  {
+   "type": "word",
+   "text": "each",
+   "start": 5.232208,
+   "end": 5.424499
+  },
+  {
+   "type": "word",
+   "text": "cube",
+   "start": 5.436541,
+   "end": 5.749041
+  },
+  {
+   "type": "word",
+   "text": "below",
+   "start": 5.761041,
+   "end": 5.989415999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 6.001458,
+   "end": 6.073583
+  },
+  {
+   "type": "word",
+   "text": "surface.",
+   "start": 6.085583,
+   "end": 6.638458
+  }
+ ]
+}
