@@ -34,7 +34,7 @@ NFLOOR, FH = 10, 3.0
 ZTOP = (NFLOOR - 1) * FH            # floor 10 level = 27.0
 CARX, CARW, CARD, CABH = -0.32, 1.10, 1.40, 2.30
 HITCH = 2.75                         # rope hitch above the car floor
-CWX, CWH, CWW, CWD = 0.85, 2.40, 0.22, 0.80
+CWX, CWH, CWW, CWD = 0.85, 2.40, 0.56, 0.24
 ZSUM = ZTOP + 0.60                   # car floor z + counterweight bottom z = const (1:1 roping)
 SLAB = 30.60                         # machine-room floor (bottom)
 TSX, TSZ, TSR = 0.0, 31.75, 0.32     # traction sheave (rope centre-line radius)
@@ -133,8 +133,8 @@ def cam_at(t):
     if k == "cross":      # car and counterweight meet half-way, then follow the (heavier) counterweight going up
         mid = (zc + 1.3 + zw + 1.2) / 2; span = abs((zc + 1.3) - (zw + 1.2))
         f = seg(t, T_CROSS + 1.2, T_CROSS + 4.5); tz = lerp(mid, zw + 1.25, f)
-        d = lerp(min(12.0, max(7.4, 1.25 * span + 4.0)), 5.2, f)
-        return _orbit(lerp(0.2, 0.62, f), tz, lerp(-10, 10, u), d, lerp(2, 5, f)), 35, 8
+        d = lerp(min(12.0, max(7.4, 1.25 * span + 4.0)), 4.6, f)
+        return _orbit(lerp(0.2, 0.72, f), tz, lerp(lerp(-10, 6, u), 2, f), d, lerp(2, 6, f)), 35, 8
     if k == "motor":      # machine room: the motor drives (lifts the heavier counterweight side)
         return _orbit(0.22, 31.45, lerp(-30, -18, u), lerp(3.8, 3.3, u), lerp(5, 1, u)), 35, 8
     if k == "car2":       # full car with test weights, from above-front

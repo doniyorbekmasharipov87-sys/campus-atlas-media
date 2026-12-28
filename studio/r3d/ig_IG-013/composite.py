@@ -160,7 +160,7 @@ def overlay(t):
         ctext(d, 334, [("car ", WH), ("1000 kg", WH), ("  ·  counterweight ", WH), ("1500 kg", GOLD)], fB(42), a)
         ctext(d, 418, [("= car + ", WH), ("½ full load", GOLD), (" (1000 kg)", GR)], fB(44), fade(t, T_HALF - 0.15, VOICE[4]))
         mass_tag(d, t, CARX, zc + 1.2, [("CAR ", WH), ("1000 kg", WH), (" · empty", GR)], fade(t, T_CAR3 - 0.1, VOICE[4]), None, -20)
-        mass_tag(d, t, CWX, zw + CWH / 2, [("1500 kg", GOLD)], fade(t, T_CW3 - 0.1, VOICE[4]), GOLD, -40)
+        mass_tag(d, t, CWX, zw + 0.7, [("1500 kg", GOLD)], fade(t, T_CW3 - 0.1, VOICE[4]), GOLD, -40)
     elif t < R2_CUT:
         a = fade(t, VOICE[4], R2_CUT); panel(d, (60, 318, 900, 520), a)
         if k == "cross":
@@ -168,7 +168,7 @@ def overlay(t):
             ctext(d, 418, [("heavier side ", WH), ("UP", RED)], fB(56), fade(t, T_UP4 - 0.3, R2_CUT))
             p = project(t, (CWX, -0.75, zw + CWH + 0.25))
             if p: arrow(d, (p[0] - 70, p[1] + 330), (p[0] - 70, p[1] - 40), RED, fade(t, T_UP4 - 0.3, R2_CUT), 14)
-            mass_tag(d, t, CWX, zw + CWH / 2, [("+500 kg ", RED), ("must go up", WH)], fade(t, VOICE[4] + 0.6, R2_CUT), RED, -150)
+            mass_tag(d, t, CWX, zw + 0.7, [("+500 kg ", RED), ("must go up", WH)], fade(t, VOICE[4] + 0.6, R2_CUT), RED, -150)
         else:
             ctext(d, 334, [("the motor lifts ", WH), ("500 kg", RED)], fB(54), a)
             ctext(d, 418, [("≈ ", WH), ("5 kW", GOLD), (" at 1 m/s", WH)], fB(56), fade(t, T_KW - 0.5, R2_CUT))
@@ -178,7 +178,7 @@ def overlay(t):
         if k == "car2":
             ctext(d, 334, [("FULL", GOLD), (" car: +1000 kg", WH)], fB(56), a)
             ctext(d, 418, [("car side ", WH), ("2000", RED), (" > 1500 kg", WH)], fB(50), fade(t, T_HEAVY5 - 0.2, VOICE[6]))
-            mass_tag(d, t, CARX, zc + 0.55, [("1000 kg load", GOLD)], fade(t, T_FULL5 - 0.1, VOICE[6]), GOLD)
+            mass_tag(d, t, CARX, zc + 1.0, [("1000 kg load", GOLD)], fade(t, T_FULL5 - 0.1, VOICE[6]), GOLD)
         else:
             ctext(d, 334, [("the motor only ", WH), ("BRAKES", TEAL)], fB(54), a)
             ctext(d, 418, [("and can ", WH), ("feed power back", TEAL)], fB(50), fade(t, T_FEED5 - 0.3, VOICE[6]))
@@ -192,9 +192,9 @@ def overlay(t):
         ctext(d, 334, [("Answer: ", WH), ("B", GOLD)], fB(64), fade(t, T_B6 - 0.15, CTA) if t > VOICE[6] + 0.05 else a)
         rows = [("empty ↓", "DRIVES", RED, T_EMPTY6), ("full ↑", "DRIVES", RED, T_FULL6), ("empty ↑", "brakes", TEAL, T_FULL6 + 0.5), ("full ↓", "brakes", TEAL, T_FULL6 + 0.5)]
         for i, (s1, s2, c2, ta) in enumerate(rows):
-            x = 140 + (i // 2) * 380; y = 440 + (i % 2) * 74
-            aa = fade(t, ta - 0.15, CTA); f = fB(42)
-            if aa > 0: d.text((x, y), s1, font=f, fill=WH + (int(255 * aa),)); d.text((x + 165, y), s2, font=f, fill=c2 + (int(255 * aa),))
+            x = 110 + (i // 2) * 400; y = 440 + (i % 2) * 74
+            aa = fade(t, ta - 0.15, CTA); f = fB(40)
+            if aa > 0: d.text((x, y), s1, font=f, fill=WH + (int(255 * aa),)); d.text((x + 185, y), s2, font=f, fill=c2 + (int(255 * aa),))
         ctext(d, 624, [("same 500 kg difference → ≈ 5 kW", GR)], fB(34), fade(t, T_FULL6, CTA))
     if t >= CTA:
         a = fade(t, CTA, DUR + 1, 0.3)

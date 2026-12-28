@@ -116,10 +116,10 @@ SPP = [2]
 
 def build(res, spp):
     SPP[0] = spp
-    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = True; sc.cycles.denoising_quality = "BALANCED"
-    sc.cycles.max_bounces = 4; sc.cycles.glossy_bounces = 2; sc.cycles.diffuse_bounces = 2; sc.cycles.transmission_bounces = 1; sc.cycles.transparent_max_bounces = 2
+    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; sc.cycles.denoising_quality = "FAST"; sc.cycles.denoising_prefilter = "FAST"
+    sc.cycles.max_bounces = 3; sc.cycles.glossy_bounces = 2; sc.cycles.diffuse_bounces = 1; sc.cycles.transmission_bounces = 1; sc.cycles.transparent_max_bounces = 2
     sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False; sc.cycles.seed = 0
-    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.05
+    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.08
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Base Contrast"
     bg = sc.world.node_tree.nodes["Background"]; bg.inputs[0].default_value = (*hexcol("#E8E8E3"), 1); bg.inputs[1].default_value = 0.9
     M = dict(concrete=mat("concrete", "#C9CBC7", 0.0, 0.68, bump=0.25, bscale=40, bdist=0.004), slab=mat("slab", "#D8CFBF", 0.0, 0.66, bump=0.1, bscale=60),
@@ -133,16 +133,16 @@ def build(res, spp):
     # ---------------- shaft (static)
     Z0, Z1 = -1.4, SLAB + 0.25
     box("back", (0.05, 1.05, (Z0 + 34) / 2), (2.8, 0.2, 34 - Z0), M["concrete"])
-    box("wallL", (-1.24, 0.0, (Z0 + SLAB) / 2), (0.2, 1.9, SLAB - Z0), M["concrete"]); box("wallR", (1.34, 0.0, (Z0 + SLAB) / 2), (0.2, 1.9, SLAB - Z0), M["concrete"])
+    box("wallL", (-1.74, 0.0, (Z0 + SLAB) / 2), (1.2, 1.9, SLAB - Z0), M["concrete"]); box("wallR", (1.84, 0.0, (Z0 + SLAB) / 2), (1.2, 1.9, SLAB - Z0), M["concrete"])
     box("pit", (0.05, 0.0, Z0 - 0.1), (2.6, 1.9, 0.2), M["concrete"])
     for k in range(NFLOOR):
         z = k * FH
-        box(f"slabL{k}", (-1.9, 0.0, z - 0.12), (1.1, 1.9, 0.24), M["slab"]); box(f"slabR{k}", (2.0, 0.0, z - 0.12), (1.1, 1.9, 0.24), M["slab"])
-        text_obj(f"num{k}", str(k + 1), (0.52, 0.947, z + 1.55), 0.32, M["numm"])
+        box(f"slabL{k}", (-1.74, -0.955, z - 0.12), (1.2, 0.012, 0.24), M["slab"]); box(f"slabR{k}", (1.84, -0.955, z - 0.12), (1.2, 0.012, 0.24), M["slab"])   # floor slabs drawn on the cut face of the walls
+        text_obj(f"num{k}", str(k + 1), (CWX, 0.947, z + 1.55), 0.32, M["numm"])
         for zb in (z + 0.6, z + 2.1):                                                               # rail brackets
-            box(f"brL{k}{zb}", (-0.99, 0.875, zb), (0.10, 0.10, 0.12), M["steel"]); box(f"brR{k}{zb}", (0.33, 0.875, zb), (0.10, 0.10, 0.12), M["steel"])
+            box(f"brL{k}{zb}", (-0.99, 0.875, zb), (0.10, 0.10, 0.12), M["steel"]); box(f"brR{k}{zb}", (0.33, 0.875, zb), (0.10, 0.10, 0.12), M["steel"]); box(f"brW{k}{zb}", (CWX - CWW / 2 - 0.05, 0.5, zb), (0.06, 0.9, 0.08), M["steel"]); box(f"brW2{k}{zb}", (CWX + CWW / 2 + 0.05, 0.5, zb), (0.06, 0.9, 0.08), M["steel"])
     rails = [tee_rail("railCL", -0.95, 0.0, Z0, SLAB, M["rail"], "+x"), tee_rail("railCR", 0.31, 0.0, Z0, SLAB, M["rail"], "-x"),
-             tee_rail("railWF", CWX, -0.47, Z0, SLAB, M["rail"], "+y"), tee_rail("railWB", CWX, 0.47, Z0, SLAB, M["rail"], "-y")]
+             tee_rail("railWF", CWX - CWW / 2 - 0.05, 0.0, Z0, SLAB, M["rail"], "+x"), tee_rail("railWB", CWX + CWW / 2 + 0.05, 0.0, Z0, SLAB, M["rail"], "-x")]
     for r_ in rails[:2]: box(r_.name + "arm", (r_.location.x, 0.42, 0), (0.05, 0.8, 0.05), M["steel"]).hide_render = True
     box("buffer", (CARX, 0.0, Z0 + 0.35), (0.22, 0.22, 0.5), M["brake"], 0.01)
     # ---------------- machine room
@@ -204,11 +204,11 @@ def build(res, spp):
     TW = join(wparts, "testweights")
     # ---------------- counterweight: frame + 14 filler plates
     cwp = [box("cwbot", (CWX, 0, 0.08), (CWW + 0.04, CWD + 0.04, 0.16), M["paint"], 0.005), box("cwtop", (CWX, 0, CWH - 0.09), (CWW + 0.04, CWD + 0.04, 0.18), M["paint"], 0.005)]
-    for y_ in (-CWD / 2 + 0.03, CWD / 2 - 0.03): cwp.append(box("cwup", (CWX, y_, CWH / 2), (CWW + 0.04, 0.06, CWH), M["paint"], 0.005))
+    for x_ in (CWX - CWW / 2 + 0.01, CWX + CWW / 2 - 0.01): cwp.append(box("cwup", (x_, 0, CWH / 2), (0.07, CWD + 0.035, CWH), M["paint"], 0.005))
     npl = 14; ph = (CWH - 0.36) / npl
-    for i in range(npl): cwp.append(box("pl", (CWX, 0, 0.16 + ph * (i + 0.5)), (CWW - 0.01, CWD - 0.13, ph - 0.008), M["plate"], 0.006))
-    for y_ in (-CWD / 2 + 0.02, CWD / 2 - 0.02):
-        for z_ in (0.02, CWH - 0.02): cwp.append(box("cwshoe", (CWX, y_ + (-0.03 if y_ < 0 else 0.03), z_), (0.12, 0.06, 0.10), M["steel"], 0.005))
+    for i in range(npl): cwp.append(box("pl", (CWX, 0, 0.16 + ph * (i + 0.5)), (CWW - 0.10, CWD - 0.02, ph - 0.008), M["plate"], 0.006))
+    for x_ in (CWX - CWW / 2 - 0.035, CWX + CWW / 2 + 0.035):
+        for z_ in (0.02, CWH - 0.02): cwp.append(box("cwshoe", (x_, 0, z_), (0.05, 0.12, 0.10), M["steel"], 0.005))
     for y_ in ROPE_Y: cwp.append(cyl("cwrod", (CWX, y_, CWH + 0.06), 0.012, 0.14, M["steel"], "z", 12))
     CW = join(cwp, "counterweight")
     # ---------------- ropes (meshes rebuilt per frame: car rope, wrap arcs, span, deflector, cw rope)
