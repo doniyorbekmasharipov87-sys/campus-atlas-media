@@ -1,3 +1,3 @@
-frames: 2256 expected (37.6 s x 60), files contiguous 0-2255, missing/broken: []
-sizes: {(1080, 1920)} (all decoded fully with PIL load())
-exact duplicates of previous frame: 0; near-identical (<0.05 mean diff on 270x480 luma): 0
+frames: 2256 files, expected 2256 (37.6 s x 60), contiguous 0-2255, missing/broken: []
+sizes: {(1080, 1920)} (every PNG fully decoded with PIL load())
+adjacent-frame check over the whole timeline: exact duplicates 0; near-identical (<0.05 mean luma diff at 270x480) 0; smallest mean diff 0.085

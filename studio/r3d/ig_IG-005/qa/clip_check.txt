@@ -1,0 +1,3 @@
+violations (dot stream, part): count of dot-frames: none
+frames with any violation: 0
+smallest clearances (m): [('0.0086', ('red', 'brackets_hi')), ('0.0092', ('red', 'coil')), ('0.0151', ('cold', 'floor')), ('0.0173', ('cold', 'frame_r')), ('0.0188', ('cold', 'bottom')), ('0.0195', ('cold', 'right')), ('0.0210', ('cold', 'shelf0.56')), ('0.0241', ('gold', 'coldplate'))]
