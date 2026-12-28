@@ -227,7 +227,7 @@ def build(res, spp):
             bL.location.x = (-0.05 + 0.045) / 2; bL.scale.x = 0.095
             bR.location = ((0.045 + 0.112) / 2, 0.05, (0.30 + l2) / 2); bR.scale = (0.067, 0.1 - 0.0004, l2 - 0.30)
             if dep > 0.01 and front < 0.999:
-                x0 = lerp(0.105, XSTK - 0.03, front); zt = WEIR + 0.0015 + 0.009 * dep
+                x0 = lerp(0.1125, XSTK - 0.03, front); zt = WEIR + 0.0015 + 0.009 * dep
                 bA.location = ((x0 + XSTK) / 2, 0.05, (WEIR - 0.01 + zt) / 2); bA.scale = (XSTK - x0, 0.1 - 0.0004, zt - (WEIR - 0.01)); oA.hide_render = False
             else: oA.hide_render = True
             bL.location.y = bR.location.y = bA.location.y = 0.0502
