@@ -128,8 +128,8 @@ def frame_cam(cx, cz, ppm, px=(470, 900), phi=0.0, el=0.0, lens=50.0, tgt_y=CLK_
 def cam_at(t):
     fs = 11.0
     if t < T2:       # both clocks, slow push-in + small arc
-        u = t / T2; ppm = lerp(1340, 1410, smooth(u)); cz = (ZA + ZB) / 2
-        (lt, ln) = frame_cam(0.0, cz, ppm, (400, 960), phi=lerp(-9, -4, u), el=lerp(4, 2, u)); fs = 16
+        u = t / T2; ppm = lerp(1440, 1560, ramp(t, -0.6, T2 + 0.4, 0.5)); cz = (ZA + ZB) / 2
+        (lt, ln) = frame_cam(0.0, cz, ppm, (400, 990), phi=lerp(-15, -4, ramp(t, -0.6, T2 + 0.4, 0.5)), el=lerp(5, 2, u)); fs = 16
     elif t < T3:     # clock A close
         u = (t - T2) / (T3 - T2); (lt, ln) = frame_cam(0.0, ZA, lerp(2650, 2850, u), (470, 880), phi=lerp(7, 4, u), el=lerp(3, 1, u)); fs = 14
     elif t < T4:     # clock B close
@@ -141,7 +141,7 @@ def cam_at(t):
         u = (t - T5) / (T6 - T5); (lt, ln) = frame_cam(0.0, ZB, lerp(2700, 2950, u), (470, 880), phi=lerp(3, 6, u), el=lerp(0, 2, u)); fs = 14
     else:            # both clocks: pull back, slow continuous arc through the ending
         u = (t - T6) / (DUR - T6); cz = (ZA + ZB) / 2
-        (lt, ln) = frame_cam(0.0, cz, lerp(1480, 1400, smooth(min(1, (t - T6) / 3.0))) - 30 * max(0, (t - T6 - 3.0)) / max(1, DUR - T6 - 3.0), (400, 960), phi=lerp(6, -8, u), el=lerp(3, 5, u)); fs = 16
+        (lt, ln) = frame_cam(0.0, cz, lerp(1640, 1540, smooth(min(1, (t - T6) / 3.0))) - 40 * max(0, (t - T6 - 3.0)) / max(1, DUR - T6 - 3.0), (400, 990), phi=lerp(6, -8, u), el=lerp(3, 5, u)); fs = 16
     return lt, ln, fs
 
 

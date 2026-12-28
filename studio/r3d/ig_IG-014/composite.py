@@ -97,12 +97,12 @@ def fmt_lag(m):
 
 
 def label(t):
-    if t < T2: return "3D MODEL · real time"
+    if t < T2: return ""
     if t < T3: return "TIME-LAPSE · teal hands = true time"
     if t < T4: return "TIME-LAPSE · the same moment (12:00) every day"
     if t < T5: return "CUTAWAY · dial and second hand removed · fast-forward"
     if t < T6: return "TIME-LAPSE · the same moment (12:00) every day"
-    if t < CTA: return "back to real time"
+    if t < CTA: return ""
     return ""
 
 
@@ -126,9 +126,9 @@ def overlay(t):
         f = fB(26); tw = d.textlength(lab, font=f); d.rounded_rectangle([60, 250, 60 + tw + 36, 296], radius=23, fill=INK + (205,)); d.text((78, 259), lab, font=f, fill=TEAL)
     two = t < T2 or t >= T6
     if t < T2:
-        panel(d, (60, 312, 900, 486), 1.0 if t < T2 - 0.2 else fade(t, 0, T2))
-        ctext(d, 324, [("STOPPED", RED), (" or ", WH), ("SLOW", GOLD), ("?", WH)], fB(66), 1.0 if t < T2 - 0.2 else fade(t, 0, T2))
-        ctext(d, 408, [("Which is right more often?", WH)], fB(50), 1.0 if t < T2 - 0.2 else fade(t, 0, T2))
+        panel(d, (60, 252, 900, 418), 1.0 if t < T2 - 0.2 else fade(t, 0, T2))
+        ctext(d, 262, [("STOPPED", RED), (" or ", WH), ("SLOW", GOLD), ("?", WH)], fB(66), 1.0 if t < T2 - 0.2 else fade(t, 0, T2))
+        ctext(d, 344, [("Which is right more often?", WH)], fB(50), 1.0 if t < T2 - 0.2 else fade(t, 0, T2))
         pa, pb = project(t, dial_pt("A", R_CASE + 0.02, math.pi / 2, 0)), project(t, dial_pt("B", R_CASE + 0.02, math.pi / 2, 0))
         aa = 1.0 if t < 0.02 else fade(t, 0, T2)
         if pa: pill(d, pa[0] + 4, pa[1] - 74, [("A", GOLD)], fB(64), aa); pill(d, pa[0] + 4, pa[1] + 14, [("STOPPED", RED)], fB(38), aa)
@@ -170,8 +170,8 @@ def overlay(t):
         if pb_: pill(d, pb_[0] - 250, pb_[1] - 120, [("hour wheel · 40", GOLD)], fB(36), ga)
         if pa_: pill(d, pa_[0] + 10, pa_[1] + 90, [("minute wheel · 36/10", WH)], fB(36), ga)
     elif t < CTA:
-        a = fade(t, T6, CTA); panel(d, (60, 312, 900, 420), fade(t, T_WINS - 0.15, CTA))
-        ctext(d, 322, [("STOPPED", RED), (" clock wins", WH)], fB(56), fade(t, T_WINS - 0.15, CTA))
+        a = fade(t, T6, CTA); panel(d, (60, 252, 900, 360), fade(t, T_WINS - 0.15, CTA))
+        ctext(d, 262, [("STOPPED", RED), (" clock wins", WH)], fB(56), fade(t, T_WINS - 0.15, CTA))
         pa, pb = project(t, dial_pt("A", R_CASE + 0.02, math.pi / 2, 0)), project(t, dial_pt("B", R_CASE + 0.02, math.pi / 2, 0))
         if pa: pill(d, pa[0] + 4, pa[1] - 74, [("A", GOLD)], fB(64), a); pill(d, pa[0] + 4, pa[1] + 14, [("730×", GOLD)], fB(54), fade(t, T_730 - 0.15, CTA)); pill(d, pa[0] + 4, pa[1] + 96, [("a year", WH)], fB(34), fade(t, T_730 - 0.15, CTA))
         if pb: pill(d, pb[0] + 4, pb[1] - 74, [("B", GOLD)], fB(64), a); pill(d, pb[0] + 4, pb[1] + 14, [("≈5×", GOLD)], fB(54), fade(t, T_FIVE - 0.15, CTA)); pill(d, pb[0] + 4, pb[1] + 96, [("a year", WH)], fB(34), fade(t, T_FIVE - 0.15, CTA))
