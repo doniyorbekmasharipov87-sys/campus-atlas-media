@@ -1,0 +1,2 @@
+frames 2643, bad 0 [], extra 0, all 1080x1920 PNG
+adjacent diff mean 1.33, min 0.280 at 1255, frames < 0.15: 0 []
