@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 0.1,
+   "end": 0.36441599999999996
+  },
+  {
+   "type": "word",
+   "text": "metre",
+   "start": 0.376458,
+   "end": 0.6408739999999999
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 0.652875,
+   "end": 0.737
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 0.749041,
+   "end": 1.049541
+  },
+  {
+   "type": "word",
+   "text": "needs",
+   "start": 1.061541,
+   "end": 1.2658740000000002
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 1.277875,
+   "end": 1.542291
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 1.554333,
+   "end": 1.818749
+  },
+  {
+   "type": "word",
+   "text": "kilopascals",
+   "start": 1.83075,
+   "end": 2.5398750000000003
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.551916,
+   "end": 2.6360409999999996
+  },
+  {
+   "type": "word",
+   "text": "push.",
+   "start": 2.648083,
+   "end": 3.104833
+  },
+  {
+   "type": "word",
+   "text": "Ten",
+   "start": 3.451458,
+   "end": 3.727916
+  },
+  {
+   "type": "word",
+   "text": "metres",
+   "start": 3.739916,
+   "end": 4.0764569999999996
+  },
+  {
+   "type": "word",
+   "text": "needs",
+   "start": 4.088458,
+   "end": 4.364916
+  },
+  {
+   "type": "word",
+   "text": "ninety-eight.",
+   "start": 4.376916,
+   "end": 4.989915999999999
+  }
+ ]
+}

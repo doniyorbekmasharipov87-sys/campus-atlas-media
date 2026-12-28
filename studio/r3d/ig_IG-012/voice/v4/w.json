@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "At",
+   "start": 0.1,
+   "end": 0.30433299999999996
+  },
+  {
+   "type": "word",
+   "text": "room",
+   "start": 0.316333,
+   "end": 0.49662399999999995
+  },
+  {
+   "type": "word",
+   "text": "temperature,",
+   "start": 0.508666,
+   "end": 1.0134569999999998
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.265875,
+   "end": 1.35
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 1.362,
+   "end": 1.698541
+  },
+  {
+   "type": "word",
+   "text": "even",
+   "start": 1.710583,
+   "end": 1.950958
+  },
+  {
+   "type": "word",
+   "text": "boils",
+   "start": 1.963,
+   "end": 2.347625
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.359625,
+   "end": 2.407708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.419708,
+   "end": 2.479791
+  },
+  {
+   "type": "word",
+   "text": "vacuum,",
+   "start": 2.491833,
+   "end": 2.9124990000000004
+  },
+  {
+   "type": "word",
+   "text": "near",
+   "start": 3.237,
+   "end": 3.39325
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 3.405291,
+   "end": 3.633666
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 3.645666,
+   "end": 3.9221239999999997
+  },
+  {
+   "type": "word",
+   "text": "one.",
+   "start": 3.934125,
+   "end": 4.1625
+  }
+ ]
+}

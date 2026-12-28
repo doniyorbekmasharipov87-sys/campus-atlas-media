@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.340375
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.352416,
+   "end": 0.44858200000000004
+  },
+  {
+   "type": "word",
+   "text": "answer",
+   "start": 0.460583,
+   "end": 0.7971239999999999
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.809125,
+   "end": 0.929333
+  },
+  {
+   "type": "word",
+   "text": "B.",
+   "start": 0.941333,
+   "end": 1.205749
+  },
+  {
+   "type": "word",
+   "text": "No",
+   "start": 1.552416,
+   "end": 1.8288739999999999
+  },
+  {
+   "type": "word",
+   "text": "lungs",
+   "start": 1.840875,
+   "end": 2.297625
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.309625,
+   "end": 2.429833
+  },
+  {
+   "type": "word",
+   "text": "no",
+   "start": 2.441833,
+   "end": 2.622124
+  },
+  {
+   "type": "word",
+   "text": "pump",
+   "start": 2.634125,
+   "end": 2.8865410000000002
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.898541,
+   "end": 2.958624
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.970666,
+   "end": 3.0427910000000002
+  },
+  {
+   "type": "word",
+   "text": "top",
+   "start": 3.054791,
+   "end": 3.3432489999999997
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 3.355291,
+   "end": 3.4754989999999997
+  },
+  {
+   "type": "word",
+   "text": "lift",
+   "start": 3.4875,
+   "end": 3.679791
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.691833,
+   "end": 3.751916
+  },
+  {
+   "type": "word",
+   "text": "higher.",
+   "start": 3.763958,
+   "end": 4.172624
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+ 1 m of water needs    9.8 kPa of push
+ 5 m of water needs   49.0 kPa of push
+10 m of water needs   98.1 kPa of push
+20 m of water needs  196.1 kPa of push
+perfect vacuum, rho 1000: h_max = 10.33 m
+20 C water, vapour above the column: h_max = 10.11 m
+20 m straw: needs 196.1 kPa, air gives 101.3 kPa -> short by 94.8 kPa

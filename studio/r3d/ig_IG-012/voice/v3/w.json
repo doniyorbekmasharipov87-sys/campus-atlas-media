@@ -1,0 +1,136 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "But",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "air",
+   "start": 0.304333,
+   "end": 0.436541
+  },
+  {
+   "type": "word",
+   "text": "pushes",
+   "start": 0.448541,
+   "end": 0.7490410000000001
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 0.761041,
+   "end": 0.905291
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 0.941333,
+   "end": 1.217791
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.229791,
+   "end": 1.2778740000000002
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 1.289916,
+   "end": 1.614416
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.626458,
+   "end": 1.770708
+  },
+  {
+   "type": "word",
+   "text": "one.",
+   "start": 1.782708,
+   "end": 2.0351239999999997
+  },
+  {
+   "type": "word",
+   "text": "Even",
+   "start": 2.38175,
+   "end": 2.6702079999999997
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.682208,
+   "end": 2.7302910000000002
+  },
+  {
+   "type": "word",
+   "text": "perfect",
+   "start": 2.742291,
+   "end": 3.1749989999999997
+  },
+  {
+   "type": "word",
+   "text": "vacuum",
+   "start": 3.187,
+   "end": 3.5956659999999996
+  },
+  {
+   "type": "word",
+   "text": "pump",
+   "start": 3.607708,
+   "end": 3.8240410000000002
+  },
+  {
+   "type": "word",
+   "text": "stops",
+   "start": 3.836041,
+   "end": 4.160541
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.172583,
+   "end": 4.256708000000001
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 4.26875,
+   "end": 4.701458
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 4.7255,
+   "end": 4.833666
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 4.845666,
+   "end": 5.098082
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 5.110083,
+   "end": 5.374499
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 5.386541,
+   "end": 5.590874
+  },
+  {
+   "type": "word",
+   "text": "metres.",
+   "start": 5.602875,
+   "end": 6.083625
+  }
+ ]
+}

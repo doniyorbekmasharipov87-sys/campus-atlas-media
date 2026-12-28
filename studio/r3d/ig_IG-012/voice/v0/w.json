@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Could",
+   "start": 0.1,
+   "end": 0.29229099999999997
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 0.304333,
+   "end": 0.364416
+  },
+  {
+   "type": "word",
+   "text": "drink",
+   "start": 0.376458,
+   "end": 0.5807910000000001
+  },
+  {
+   "type": "word",
+   "text": "through",
+   "start": 0.592791,
+   "end": 0.724999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.737,
+   "end": 0.797083
+  },
+  {
+   "type": "word",
+   "text": "straw",
+   "start": 0.809125,
+   "end": 1.1096249999999999
+  },
+  {
+   "type": "word",
+   "text": "twenty",
+   "start": 1.121625,
+   "end": 1.3980830000000002
+  },
+  {
+   "type": "word",
+   "text": "metres",
+   "start": 1.410083,
+   "end": 1.686541
+  },
+  {
+   "type": "word",
+   "text": "tall?",
+   "start": 1.698541,
+   "end": 2.011041
+  },
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 2.357708,
+   "end": 2.7783740000000003
+  },
+  {
+   "type": "word",
+   "text": "yes,",
+   "start": 3.199041,
+   "end": 3.571624
+  },
+  {
+   "type": "word",
+   "text": "suck",
+   "start": 3.812,
+   "end": 4.0163329999999995
+  },
+  {
+   "type": "word",
+   "text": "harder.",
+   "start": 4.028375,
+   "end": 4.388958
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 4.7375,
+   "end": 5.05
+  },
+  {
+   "type": "word",
+   "text": "no,",
+   "start": 5.470666,
+   "end": 5.7471239999999995
+  },
+  {
+   "type": "word",
+   "text": "never.",
+   "start": 6.288,
+   "end": 6.6005
+  }
+ ]
+}

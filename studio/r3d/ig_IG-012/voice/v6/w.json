@@ -1,0 +1,130 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Then",
+   "start": 0.1,
+   "end": 0.316333
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 0.328375,
+   "end": 0.42454099999999995
+  },
+  {
+   "type": "word",
+   "text": "do",
+   "start": 0.436541,
+   "end": 0.5086660000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.520666,
+   "end": 0.592791
+  },
+  {
+   "type": "word",
+   "text": "tallest",
+   "start": 0.604791,
+   "end": 1.0014159999999999
+  },
+  {
+   "type": "word",
+   "text": "trees",
+   "start": 1.013458,
+   "end": 1.253833
+  },
+  {
+   "type": "word",
+   "text": "lift",
+   "start": 1.265875,
+   "end": 1.50625
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 1.51825,
+   "end": 1.81875
+  },
+  {
+   "type": "word",
+   "text": "over",
+   "start": 1.83075,
+   "end": 2.0711250000000003
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.083166,
+   "end": 2.1192069
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 2.13125,
+   "end": 2.43175
+  },
+  {
+   "type": "word",
+   "text": "metres?",
+   "start": 2.44375,
+   "end": 2.936541
+  },
+  {
+   "type": "word",
+   "text": "Tell",
+   "start": 3.283166,
+   "end": 3.499499
+  },
+  {
+   "type": "word",
+   "text": "us",
+   "start": 3.511541,
+   "end": 3.5956659999999996
+  },
+  {
+   "type": "word",
+   "text": "below.",
+   "start": 3.607708,
+   "end": 3.9923330000000004
+  },
+  {
+   "type": "word",
+   "text": "Thank",
+   "start": 4.340875,
+   "end": 4.653375
+  },
+  {
+   "type": "word",
+   "text": "you,",
+   "start": 4.665375,
+   "end": 4.869708
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.134125,
+   "end": 5.242291
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 5.254333,
+   "end": 5.602874
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 5.614916,
+   "end": 5.735124
+  },
+  {
+   "type": "word",
+   "text": "more!",
+   "start": 5.747125,
+   "end": 6.071624999999999
+  }
+ ]
+}
