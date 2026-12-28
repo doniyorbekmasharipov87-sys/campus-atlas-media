@@ -1,0 +1,4 @@
+PNG files: 2598 | numbers 0 - 2597 contiguous: True
+decode failures: 0 | sizes: {(1080, 1920)} | expected 60 x 43.3 = 2598
+Adjacent-frame check (whole timeline): md5 of all 2598 native PNGs -> 0 identical files (every frame a separate render).
+Coarse luma check at 216x384: median diff 0.333; 292 pairs < 0.05 = slow push-in / still holds (hook 0-4.4 s, macro hold, plug rest); full-res check of e.g. f10/f11, f260/f261: ~150-160k changed pixels per pair, max diff 37-43 -> real slow motion, not frozen.

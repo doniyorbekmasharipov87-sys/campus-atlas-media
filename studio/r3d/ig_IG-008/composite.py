@@ -176,7 +176,7 @@ def overlay(t):
                 ring(d, q, 20, TEAL, ga, 4)
                 if q and ga > 0.01: ctext(d, q[1] - 78, [("✓", TEAL)], fB(40), ga, q[0])
         if t > T_TURNS - 0.3:
-            q = project(t, plugpt(t, (PLUG_L + 2.2, -2.6, 11.5))); tag(d, t, q, [("cam turns → bolt moves", GOLD)], GOLD, -300, 160, fade(t, T_TURNS - 0.3, B[5]), 34)
+            q = project(t, plugpt(t, (PLUG_L + 2.2, 0.0, 5.0))); tag(d, t, q, [("cam turns → bolt moves", GOLD)], GOLD, -260, 150, fade(t, T_TURNS - 0.3, B[5]), 34)
     elif k == 5:                                                                   # how many keys
         a = fade(t, B[5] + 0.05, B[6]); panel(d, (60, 320, 900, 560), a, GOLD)
         ctext(d, 334, [("10", GOLD), (" depths ", WH), ("×", GR), (" 5", GOLD), (" pins", WH)], fB(52), fade(t, T_TEN - 0.1, B[6]))
