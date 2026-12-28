@@ -68,7 +68,8 @@ def outer_bound(z, h, g=0.0, off=0.0):
 smooth = lambda u: (lambda v: v * v * (3 - 2 * v))(max(0.0, min(1.0, u)))
 seg = lambda t, a, b: smooth((t - a) / (b - a))
 lerp = lambda a, b, k: a + (b - a) * k
-SB = [0.0, 6.35, 14.80, 20.85, 29.70, 34.40, DUR]
+SB = [0.0, 6.35, 14.80, 20.85, 29.70, 33.70, DUR]
+T_END = 34.40                    # end-shot camera/swing reference (the shot itself starts at SB[5] = 33.70, 0.3 s after the weight lands)
 CUTS = SB[1:-1]
 SHOTS = [(SB[0], SB[1], "3D MODEL · 6 cm CUP"), (SB[1], SB[2], "CUTAWAY · TURNED: GLASS BELOW"), (SB[2], SB[3], "CUTAWAY · AIR MOLECULES (DOTS)"),
          (SB[3], SB[4], "FRONT VIEW"), (SB[4], SB[5], "VACUUM JAR · MODEL"), (SB[5], DUR, "")]
@@ -192,7 +193,7 @@ def pivot(h=H_STUCK):
 def swing(t):
     """pendulum angle (deg) of the weight about the pivot, in the plane of the glass; L ~ 30 mm -> T ~ 0.35 s, light damping"""
     if t < SB[1]: return 2.6 * math.exp(-t / 5.0) * math.sin(2 * math.pi * t / 0.36 + 0.9)
-    if t >= SB[5]: return 1.2 * math.exp(-(t - SB[5]) / 6.0) * math.sin(2 * math.pi * (t - SB[5]) / 0.36 + 0.4)
+    if t >= SB[5]: return 1.2 * math.exp(-(t - T_END) / 6.0) * math.sin(2 * math.pi * (t - T_END) / 0.36 + 0.4)
     return 0.0
 
 
@@ -252,11 +253,15 @@ def cam(t):
         return orbit(lerp(-90, -86, u), 0.0, lerp(250, 228, u), (0.0, -21.5, lerp(-4.0, 0.0, u))), 50, 16.0
     if k == 3:                                                     # front view: the sealed circle, then 3/4
         u = seg(t, SB[3], SB[3] + 4.0); v = seg(t, 26.6, SB[4])
-        return orbit(lerp(lerp(-6, 2, u), -34, v), lerp(lerp(6, 3, u), 12, v), lerp(lerp(450, 420, u), 560, v), (0.0, -10.0, lerp(-5.0, -10.0, v))), 50, 14.0
+        bw = seg(t, SB[3] + 4.0, 26.6); bump = 4.0 * bw * (1 - bw)               # gentle push-in and back while the numbers land (no static camera)
+        return orbit(lerp(lerp(-6, 2, u), -34, v) + 4.0 * bump, lerp(lerp(6, 3, u), 12, v) + 1.5 * bump, lerp(lerp(450, 420, u), 560, v) - 16.0 * bump, (0.0, -10.0, lerp(-5.0, -10.0, v))), 50, 14.0
     if k == 4:                                                     # vacuum jar
         u = seg(t, SB[4], SB[5])
         return orbit(lerp(-16, -9, u), lerp(9, 6, u), lerp(900, 850, u), (JX + 20.0, -20.0, lerp(-50.0, -58.0, u))), 50, 16.0
-    u = seg(t, SB[5], DUR)                                         # loop back toward the opening angle
+    if t < T_END:                                                  # short lead-in push (ends with zero speed where the loop move starts)
+        u0 = seg(t, SB[5], T_END)
+        return orbit(lerp(-14, -20, u0), lerp(5, 6, u0), lerp(575, 600, u0), (-4.0, -14.0, -9.0)), 50, 14.0
+    u = seg(t, T_END, DUR)                                         # loop back toward the opening angle
     return orbit(lerp(-20, -30, u), lerp(6, 10, u), lerp(600, 640, u), (-4.0, -14.0, -9.0)), 50, 14.0
 
 
