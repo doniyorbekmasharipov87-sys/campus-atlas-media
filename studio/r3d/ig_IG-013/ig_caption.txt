@@ -1,0 +1,16 @@
+An EMPTY lift is going down. Does the motor have to work? 🤔 A: no, gravity does it · B: yes, it works hard
+
+Answer: B. Follow the ropes over the wheel at the top: they carry a second weight, the counterweight. It is made as heavy as the car plus 40–50 % of the rated load. In our model: car 1000 kg, rated load 1000 kg, counterweight 1000 + 50 % = 1500 kg.
+
+▶ Empty car going DOWN = the heavier counterweight going UP: the motor lifts the 500 kg difference. At 1 m/s that is P = m·g·v = 500 × 9.81 × 1 ≈ 5 kW.
+▶ Full car (1000 kg of test weights) going DOWN: now the car side is heavier (2000 vs 1500 kg). The motor only brakes, and a regenerative drive can feed power back.
+So the hard trips are empty ↓ and full ↑; empty ↑ and full ↓ are the easy ones.
+
+Assumptions: ideal model, no friction, rope mass and drive losses left out; car mass, speed 1.0 m/s and the 50 % balance are model values (real lifts vary).
+Sources: TK Elevator "Counterweights" (car + 40–50 % of rated load) · Otis ReGen drive (power is generated travelling up light and down heavy) · ASME, energy-efficient elevator technologies.
+
+Your turn: when does a lift need almost no power at all? Answer in the comments 👇
+Original 3D animation (Blender Cycles) · AI-generated 3D animation & AI narration.
+Thank you for watching! ❤️ Like and follow @campusatlaseurope for more everyday puzzles.
+
+#Elevator #Physics #Engineering #EverydayScience #CampusAtlasEurope
