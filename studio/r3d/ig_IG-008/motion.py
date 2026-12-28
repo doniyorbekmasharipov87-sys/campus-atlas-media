@@ -155,7 +155,7 @@ def cam(t):
     k = shot(t)
     if k == 0:                                         # hook: two keys, slow push-in + drift
         u = t / SB[1]; c = KEYS_AT
-        return orbit(lerp(-14, -4, smooth(u)), lerp(10, 4, u), lerp(250, 222, smooth(u)), (c[0] + 0.5, c[1], c[2] - 2.0)), 50, 11.0
+        return orbit(lerp(-14, -4, smooth(u)), lerp(10, 4, u), lerp(272, 244, smooth(u)), (c[0] + 0.5, c[1], c[2] + 5.0)), 50, 11.0
     if k == 1:                                         # cutaway, 3/4 front, follows the key in, settles
         u = seg(t, SB[1], SB[2])
         return orbit(lerp(-32, -20, u), lerp(16, 11, u), lerp(190, 165, u), (lerp(2.0, 9.0, u), 0.0, lerp(3.0, 4.5, u))), 50, 16.0
