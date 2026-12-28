@@ -1,0 +1,18 @@
+These two keys differ by a third of a millimetre. Will the wrong one open the lock? 🔑
+
+Answer: NO, not even a little.
+
+Why: inside the lock every hole holds a spring and TWO pins. The plug can only turn when every gap between the pins sits exactly on one line, the shear line. The right key lifts all five gaps onto it. On the wrong key one cut is just 0.3 mm too shallow, so that pin pokes across the line and jams the plug.
+
+• One maker's spec: 10 cut depths, 0.32 mm apart (about 3 sheets of paper), cuts 3.81 mm apart
+• 10 depths on 5 pins: 10⁵ = 100,000 possible keys (theoretical; makers rule some patterns out)
+• Model: a training cutaway of a 5-pin tumbler cylinder; key 3-6-2-7-4 vs 3-6-1-7-4
+
+Sources: Allegion/Schlage Small Format Cores Service Manual (key depths and spacing); Wikipedia, Pin tumbler lock.
+
+Original 3D animation (Blender Cycles) — AI-generated 3D animation & AI narration.
+
+Now your turn: how can ONE master key open every door in a building? 🏢 Tell us below!
+Thank you for watching! ❤️ Like and follow for a new everyday-science puzzle every day.
+
+#Physics #Engineering #HowItWorks #ScienceExplained #CampusAtlasEurope
