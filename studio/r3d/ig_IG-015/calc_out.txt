@@ -6,3 +6,4 @@ limit M >> m: 3v -> 9x; three balls (each much lighter): 7v -> 49x
 FIBA bounce: 1.8 m (bottom) -> 1.2-1.4 m (top), d ~0.243 m -> e_floor = 0.766
 ITF rebound: 254 cm -> 135-147 cm -> e = 0.745 (used for ball-ball, assumption)
 time to fall 1 m: 0.452 s; tennis ball 7 m flight up: 1.195 s
+pingpong 5.97 v -> 35.6 x

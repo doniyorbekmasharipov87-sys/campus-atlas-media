@@ -1,0 +1,17 @@
+Drop a tennis ball stacked on a basketball from 1 m. How high does the tennis ball fly? 🎾🏀
+
+Answer: with perfect (lossless) balls, about 7 m — seven times the drop!
+• The basketball hits the floor first and bounces up at speed v, while the tennis ball is still falling at v → they meet at 2v.
+• The much heavier ball throws the tennis ball back at 2v + its own v ≈ 3v. With real masses (600 g vs 58 g): 2.65 v.
+• Height grows with speed squared: 2.65² ≈ 7 → 1 m down, 7 m up. The basketball keeps only 0.65 v → 0.42 m.
+• Real balls lose energy in each bounce: our estimate is ≈ 3.3 m — still more than 3× the drop.
+
+Assumptions: 1-D model, small gap between the balls (floor first, then ball–ball), no air drag; heights from where the balls collide; real value estimated from the FIBA and ITF bounce tests.
+Sources: HyperPhysics "Double Ball Drop" (Georgia State Univ.); FIBA Basketball Equipment rules (567–650 g, 1.8 m → 1.2–1.4 m bounce); ITF Technical Booklet 2023 (56.0–59.4 g, 254 cm → 135–147 cm).
+
+AI-generated 3D animation & AI narration (Blender Cycles model, Edge AI voice).
+
+Your turn: put a third, lighter ball on top — how high could it go? 👇
+Thank you so much for watching! If you enjoyed it, please like and follow for more everyday puzzles 💛
+
+#physics #science #puzzle #basketball #campusatlaseurope
