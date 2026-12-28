@@ -263,8 +263,8 @@ def build(res, spp):
             o.location = c + V(off) * scale; rk.look_at(o, c)
         for o, e in ((KEY, 60), (FILL, 20), (RIM, 44)): o.data.energy = e * max(1.0, scale / 2.2) ** 2
 
-    def aim(loc, tgt):
-        d_ = V(tgt) - V(loc); zc_ = -d_.normalized(); xc = V((0, 0, 1)).cross(zc_).normalized(); yc = zc_.cross(xc)
+    def aim(loc, tgt, up=(0, 0, 1)):
+        d_ = V(tgt) - V(loc); zc_ = -d_.normalized(); xc = V(up).cross(zc_).normalized(); yc = zc_.cross(xc)
         return Matrix((xc, yc, zc_)).transposed().to_quaternion()
 
     def keyit(o, f, locs=None, rots=None):
@@ -306,11 +306,11 @@ def build(res, spp):
             ndl.location = (GX, GY - 5.2, GZ)
             place_lights(((JX + 10) * MM, -20 * MM, (JZ - 40) * MM), 4.5)
         (loc, tgt), lens, Nf = cam(t)
-        cst = [cam(t + dt)[0] for dt in (-ex, 0, ex)]
+        cst = [cam(t + dt)[0] for dt in (-ex, 0, ex)]; up = cam_up(t)
         camo.animation_data_clear(); camo.data.lens = lens
         for df, (l_, t_) in zip((-1, 0, 1), cst):
             l_ = tuple(c * MM for c in l_); t_ = tuple(c * MM for c in t_)
-            camo.location = l_; camo.rotation_quaternion = aim(l_, t_); camo.keyframe_insert("location", frame=f + df); camo.keyframe_insert("rotation_quaternion", frame=f + df)
+            camo.location = l_; camo.rotation_quaternion = aim(l_, t_, up); camo.keyframe_insert("location", frame=f + df); camo.keyframe_insert("rotation_quaternion", frame=f + df)
         camo.data.dof.focus_distance = (V(tgt) - V(loc)).length * MM; camo.data.dof.aperture_fstop = Nf
         sc.cycles.samples = SPP[0]
         sc.frame_set(f)

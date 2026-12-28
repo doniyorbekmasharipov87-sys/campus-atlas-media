@@ -70,7 +70,7 @@ seg = lambda t, a, b: smooth((t - a) / (b - a))
 lerp = lambda a, b, k: a + (b - a) * k
 SB = [0.0, 6.35, 14.80, 20.85, 29.70, 34.40, DUR]
 CUTS = SB[1:-1]
-SHOTS = [(SB[0], SB[1], "3D MODEL · 6 cm CUP"), (SB[1], SB[2], "CUTAWAY · SIDE VIEW"), (SB[2], SB[3], "CUTAWAY · AIR MOLECULES"),
+SHOTS = [(SB[0], SB[1], "3D MODEL · 6 cm CUP"), (SB[1], SB[2], "CUTAWAY · TURNED: GLASS BELOW"), (SB[2], SB[3], "CUTAWAY · AIR MOLECULES (DOTS)"),
          (SB[3], SB[4], "FRONT VIEW"), (SB[4], SB[5], "VACUUM JAR · MODEL"), (SB[5], DUR, "")]
 
 
@@ -103,11 +103,12 @@ def sec_state(t):
 RNG = np.random.default_rng(9)
 N_IN = 16                        # inside the free cup (same density as outside)
 N_KEEP = 4                       # left after the squeeze: V_press / V_free = 2/9 of 16 ~ 3.6
-OUT_BOX = (-62.0, 62.0, 52.0)    # z range and max d of the outside region in the section
+OUT_BOX = (-62.0, 62.0, 105.0)    # z range and max d of the outside region in the section
 AREA_IN_FREE = 2 / 3 * H_FREE * 2 * RS
 DENS = N_IN / AREA_IN_FREE
 N_OUT = int(DENS * (OUT_BOX[1] - OUT_BOX[0]) * OUT_BOX[2] * 0.93)
 inside_par = RNG.random((N_IN, 2)); inside_ph = RNG.random((N_IN, 4)) * 6.28
+inside_par[:N_KEEP, 0] = 0.14 + 0.22 * inside_par[:N_KEEP, 0]       # the molecules that stay sit on the camera side of the section
 out_par = RNG.random((N_OUT, 2)); out_ph = RNG.random((N_OUT, 4)) * 6.28
 ESC = list(range(N_KEEP, N_IN))  # these escape during the squeeze
 esc_t0 = {i: lerp(T_LIFT1 - 0.05, T_SQ1 - 0.75, k / (len(ESC) - 1)) for k, i in enumerate(ESC)}
@@ -242,22 +243,26 @@ def cam(t):
     k = shot(t)
     if k == 0:                                                     # hook: 3/4 front, slow push-in
         u = t / SB[1]
-        return orbit(lerp(-30, -22, smooth(u)), lerp(10, 7, u), lerp(470, 430, smooth(u)), (-4.0, -14.0, -9.0)), 50, 14.0
+        return orbit(lerp(-30, -22, smooth(u)), lerp(10, 7, u), lerp(640, 600, smooth(u)), (-4.0, -14.0, -9.0)), 50, 14.0
     if k == 1:                                                     # cutaway side view of the section
         u = seg(t, SB[1], SB[2])
-        v = seg(t, 12.9, SB[2])
-        return orbit(lerp(-86, -88, u), 3.0, lerp(lerp(128, 112, u), 150, v), (0.0, lerp(-10.0, -11.0, u), lerp(14.0, 10.0, v))), 50, 16.0
+        return orbit(-90.0, 0.0, lerp(160, 146, u), (0.0, -15.5, lerp(-15.0, -18.0, u))), 50, 16.0
     if k == 2:                                                     # wider: outside air hammering the cup
         u = seg(t, SB[2], SB[3])
-        return orbit(lerp(-88, -84, u), lerp(3, 6, u), lerp(300, 270, u), (0.0, -26.0, 0.0)), 50, 16.0
+        return orbit(lerp(-90, -86, u), 0.0, lerp(250, 228, u), (0.0, -21.5, lerp(-4.0, 0.0, u))), 50, 16.0
     if k == 3:                                                     # front view: the sealed circle, then 3/4
         u = seg(t, SB[3], SB[3] + 4.0); v = seg(t, 26.6, SB[4])
-        return orbit(lerp(lerp(-6, 2, u), -38, v), lerp(lerp(6, 3, u), 14, v), lerp(lerp(300, 260, u), 330, v), (0.0, -10.0, lerp(-8.0, -30.0, v))), 50, 14.0
+        return orbit(lerp(lerp(-6, 2, u), -34, v), lerp(lerp(6, 3, u), 12, v), lerp(lerp(450, 420, u), 560, v), (0.0, -10.0, lerp(-5.0, -10.0, v))), 50, 14.0
     if k == 4:                                                     # vacuum jar
         u = seg(t, SB[4], SB[5])
-        return orbit(lerp(-16, -9, u), lerp(9, 6, u), lerp(800, 750, u), (JX + 14.0, -20.0, lerp(-50.0, -58.0, u))), 50, 16.0
+        return orbit(lerp(-16, -9, u), lerp(9, 6, u), lerp(900, 850, u), (JX + 20.0, -20.0, lerp(-50.0, -58.0, u))), 50, 16.0
     u = seg(t, SB[5], DUR)                                         # loop back toward the opening angle
-    return orbit(lerp(-20, -30, u), lerp(6, 10, u), lerp(430, 470, u), (-4.0, -14.0, -9.0)), 50, 14.0
+    return orbit(lerp(-20, -30, u), lerp(6, 10, u), lerp(600, 640, u), (-4.0, -14.0, -9.0)), 50, 14.0
+
+
+def cam_up(t):
+    """camera up vector: the cutaway shots are turned 90 deg (glass at the bottom of the frame, cup dome rising up)"""
+    return (0.0, -1.0, 0.0) if shot(t) in (1, 2) else (0.0, 0.0, 1.0)
 
 
 if __name__ == "__main__":
