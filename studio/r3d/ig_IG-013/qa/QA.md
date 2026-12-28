@@ -1,7 +1,7 @@
 # IG-013 QA — "An EMPTY lift going down — why does the motor have to work?"
 
 File: `videos/ig/2026-12-29_IG-013_empty_lift_going_down.mp4` (41 707 939 B, sha256 07d5020ec2c01fd671c89ec2cdcacad4efbf10aa211a6339fb925e36fe3a11b5).
-Checked 29 Dec 2026 01:50–02:05 Helsinki from the real MP4 and the raw Cycles frames (18:13 producer run, trig_01AKMoadGkds88Xv7QHzeknf).
+Checked 29 Dec 2026 01:45–01:54 Helsinki from the real MP4 and the raw Cycles frames (18:13 producer run, trig_01AKMoadGkds88Xv7QHzeknf).
 
 ## Export evidence (ffprobe / ffmpeg on the MP4)
 - Video: h264 High, yuv420p, bt709, **1080×1920**, r_frame_rate = avg_frame_rate = **60/1** (CFR), nb_frames 2643, counted (`-count_frames`) **2643** = 44.05 s × 60.

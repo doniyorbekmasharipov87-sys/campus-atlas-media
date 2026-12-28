@@ -1,0 +1,22 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2026-12-29_IG-013_empty_lift_going_down.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2026-12-29T13:02:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "shortener": false,
+ "descendants": [],
+ "instagramData": {
+  "type": "STORY",
+  "isAiGenerated": true
+ }
+}
