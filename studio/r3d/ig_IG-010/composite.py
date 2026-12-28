@@ -117,9 +117,9 @@ def puff(d, p, s, a):
         rr = s * k; d.ellipse([p[0] + dx * s - rr, p[1] + dy * s - rr, p[0] + dx * s + rr, p[1] + dy * s + rr], fill=AIR + (int(165 * a),))
 
 
-AIR_IN = [(XSTK, 0.16), (XSTK, ZARM), (XR + 0.035, ZARM), (XR + 0.01, WEIR + 0.012)]
-AIR_STRAIGHT = [(XSTK, 0.16), (XSTK, ZARM), (0.04, ZARM), (0.0, 0.54), (0.0, 0.73), (0.0, 0.80), (-0.02, 0.98)]
-AIR_OPEN = [(XSTK, 0.16), (XSTK, ZARM), (XR + 0.035, ZARM), (XR, 0.47), (XR - 0.004, 0.425), (0.075, 0.4062), (0.045, 0.4062), (0.015, 0.4062), (0.0, 0.425), (0.0, 0.73), (0.0, 0.80), (0.02, 0.98)]
+AIR_IN = [(XSTK, 0.30), (XSTK, ZARM), (XR + 0.035, ZARM), (XR + 0.01, WEIR + 0.012)]
+AIR_STRAIGHT = [(XSTK, 0.36), (XSTK, ZARM), (0.04, ZARM), (0.0, 0.54), (0.0, 0.73), (0.0, 0.80), (-0.02, 0.98)]
+AIR_OPEN = [(XSTK - 0.03, ZARM), (XR + 0.035, ZARM), (XR, 0.47), (XR - 0.004, 0.425), (0.075, 0.4062), (0.045, 0.4062), (0.015, 0.4062), (0.0, 0.425), (0.0, 0.73), (0.0, 0.80), (0.02, 0.98)]
 
 
 def poly_at(pts, s):
@@ -159,7 +159,7 @@ def bracket(d, t, a, top=WEIR, bot=DIP, text="7 cm"):
     if not p0 or not p1: return
     c = GOLD + (int(255 * a),); d.line([p0, p1], fill=INK + (int(200 * a),), width=12); d.line([p0, p1], fill=c, width=6)
     for p in (p0, p1): d.line([(p[0] - 14, p[1]), (p[0] + 14, p[1])], fill=c, width=6)
-    f = fB(40); tw = d.textlength(text, font=f); pill(d, p0[0] - tw - 60, (p0[1] + p1[1]) / 2 - 28, [(text, GOLD)], f, a)
+    f = fB(40); tw = d.textlength(text, font=f); pill(d, max(80, p0[0] - tw - 60), (p0[1] + p1[1]) / 2 - 28, [(text, GOLD)], f, a)
 
 
 def label(t):
@@ -210,20 +210,20 @@ def overlay(t):
         a = fade(t, 13.0, 18.1); panel(d, (60, 318, 900, 520), a)
         ctext(d, 334, [("sewer air", RED), (" from the pipe", WH)], fB(54), a)
         ctext(d, 418, [("can't get ", WH), ("THROUGH", TEAL)], fB(56), fade(t, T_CANT - 0.15, 18.1))
-        air(d, t, AIR_IN, 13.3, fade(t, 13.3, 18.1), blocked=True)
+        air(d, t, AIR_IN, 13.2, fade(t, 13.2, 18.1), blocked=True, size=18, speed=0.2)
         if t > T_CANT - 0.1:
             p = P(t, XR + 0.012, WEIR + 0.03); aa = fade(t, T_CANT - 0.1, 18.1)
-            if p: pill(d, p[0] + 40, p[1] - 130, [("✕ ", RED), ("blocked", WH)], fB(40), aa)
+            if p: pill(d, p[0] + 40, p[1] - 130, [("BLOCKED", RED)], fB(40), aa)
         bracket(d, t, 0.55 * fade(t, 13.0, 18.1), text="7 cm")
     elif t < 21.6:
         a = fade(t, 18.1, 21.6); panel(d, (60, 318, 900, 520), a)
         ctext(d, 334, [("no bend:", WH)], fB(56), a); ctext(d, 418, [("smell rises ", WH), ("UP", RED)], fB(60), fade(t, T_RISE - 0.15, 21.6))
-        air(d, t, AIR_STRAIGHT, 18.25, fade(t, 18.2, 21.6), speed=0.30)
+        air(d, t, AIR_STRAIGHT, 18.2, fade(t, 18.2, 21.6), speed=0.45, size=18)
     elif t < 26.4:
         a = fade(t, 21.6, 26.4); panel(d, (60, 318, 900, 520), a)
         ctext(d, 334, [("Answer: ", WH), ("B", GOLD)], fB(64), fade(t, T_B - 0.15, 26.4) if t > 21.7 else a)
         ctext(d, 424, [("a ", WH), ("WATER SEAL", TEAL)], fB(58), fade(t, T_SEAL - 0.15, 26.4))
-        air(d, t, AIR_IN, 21.7, 0.8 * fade(t, 21.7, 26.4), blocked=True, speed=0.2)
+        air(d, t, AIR_IN, 21.7, 0.8 * fade(t, 21.7, 26.4), blocked=True, speed=0.25, size=18)
         if t > T_BONUS - 0.1:
             rs = ring_state(t); p = P(t, rs[0], rs[1]) if rs else None
             if p: pill(d, p[0] - 330, p[1] + 60, [("ring caught: ", WH), ("bonus", GOLD)], fB(38), fade(t, T_BONUS - 0.1, 26.4))
@@ -241,9 +241,7 @@ def overlay(t):
             if depth > 0: bracket(d, t, fade(t, 26.5, TAP2_ON + 0.5), top=top, bot=DIP, text=f"{depth:.0f} cm" if depth >= 0.95 else "<1 cm")
             else: pill(d, 70, 1150, [("seal: ", WH), ("OPEN", RED)], fB(44), fade(t, EVAP1 - 0.9, TAP2_ON + 0.5))
         if seal_open(t) or (L and TAP2_ON <= t < TAP2_ON + 0.7):
-            t0 = 29.55; air(d, t, AIR_OPEN, t0, fade(t, t0, TAP2_ON + 0.7), speed=0.22, size=13)
-        else:
-            air(d, t, AIR_IN, 26.5, fade(t, 26.5, 29.6), blocked=True, speed=0.2)
+            t0 = 29.35; air(d, t, AIR_OPEN, t0, fade(t, t0, TAP2_ON + 0.7), speed=0.22, size=14)
     if t >= CTA:
         a = fade(t, CTA, DUR + 1, 0.3)
         d.rounded_rectangle((90, 318, 870, 900), 40, fill=INK + (int(228 * a),), outline=GOLD + (int(220 * a),), width=3)
@@ -306,7 +304,7 @@ def audio():
     for g0 in (T_STOP + 0.35, TAP2_OFF + 0.35):
         gg = sfx.water(0.9) * np.exp(-np.linspace(0, 3, int(0.9 * sr))); i = int(g0 * sr); buf[i:i + len(gg)] += gg * 0.22
     # soft air hiss while the sewer-air puffs move (illustration)
-    air_e = env(tt, lambda x: 1.0 if (13.3 <= x < 15.8 or 18.25 <= x < 21.4 or 29.55 <= x < TAP2_ON + 0.5) else 0.0); air_e = np.convolve(air_e, np.ones(9600) / 9600, mode="same")
+    air_e = env(tt, lambda x: 1.0 if (13.2 <= x < 15.8 or 18.2 <= x < 21.0 or 29.35 <= x < TAP2_ON + 0.5) else 0.0); air_e = np.convolve(air_e, np.ones(9600) / 9600, mode="same")
     ah = band(rng.normal(0, 1, n), sr, 200, 2500); ah /= np.max(np.abs(ah)); buf += ah * air_e * 0.07
     # cta: quiet room
     buf /= max(1e-9, np.max(np.abs(buf))) / 0.8; wavfile.write(f"{D}/sfx.wav", sr, (buf * 32767).astype(np.int16))
