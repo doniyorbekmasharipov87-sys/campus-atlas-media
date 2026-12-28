@@ -1,0 +1,18 @@
+A glass full to the brim, with ice floating in it. When the ice melts, will it overflow? 🧊💧
+
+Answer: B — the level stays exactly the same. Not one drop spills.
+
+Why: a floating cube pushes aside exactly its own WEIGHT of water (Archimedes).
+• 100 g of ice moves 100 mL of water out of the way.
+• But the cube itself is 109 mL (ice is 0.917 g/mL — water expands about 9 % when it freezes), so 9 mL sticks up above the water.
+• When it melts, 100 g of ice becomes exactly 100 mL of water — it fills the "hole" the ice was making, perfectly. Level change: 0.
+Assumptions: fresh water, ice and water at the same temperature, no evaporation. In a real glass the level can shift by a hair as the water warms or cools. The cutaway and the time-lapse are a 3D model.
+
+Sources: University of Illinois Physics Van, "Ice Cube Floating in a Glass of Water" · University of Reading, "Melting of floating ice and sea level" (2015) · Noerdlinger & Brower, Geophys. J. Int. 170 (2007).
+
+Original 3D animation (Blender Cycles) — AI-generated 3D animation & AI narration.
+
+Your turn: so why does melting SEA ice still raise the ocean, just a little? 🌊 Tell us below!
+Thank you for watching! ❤️ Like and follow for a new everyday-science puzzle every day.
+
+#Physics #Archimedes #EverydayScience #IceCube #CampusAtlasEurope

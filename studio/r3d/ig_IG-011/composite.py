@@ -109,7 +109,7 @@ def overlay(t):
         ctext(d, 318, [("FULL GLASS ", WH), ("+ ICE", BLUE)], fB(62), a)
         ctext(d, 410, [("melts → will it ", GR), ("OVERFLOW", RED), ("?", GR)], fB(50), a)
         for j, (lt, txt, col, ts) in enumerate((("A", "overflows", RED, T_OVER), ("B", "stays level", TEAL, T_STAY), ("C", "drops", BLUE, T_DROP))):
-            pill(d, 230 + 250 * j if j != 1 else 480, 560, [(lt + " · ", GR), (txt, WH)], col, fade(t, 0.9 + 0.3 * j, B[1] - 0.05), 36)
+            pill(d, (190, 480, 770)[j], 560, [(lt + " · ", GR), (txt, WH)], col, fade(t, 0.9 + 0.3 * j, B[1] - 0.05), 33)
         yw = waterline(d, t, fade(t, 1.4, B[1] - 0.05), label=False)
         if yw: pill(d, 640, yw - 66, [("brim-full", TEAL)], TEAL, fade(t, 1.4, B[1] - 0.05), 28, center=False)
     elif k in (1, 2, 3):

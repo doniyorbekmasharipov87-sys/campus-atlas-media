@@ -130,10 +130,11 @@ def build(res, spp):
     ICE = bpy.data.materials.new("ice"); ICE.use_nodes = True; nt = ICE.node_tree; b = nt.nodes["Principled BSDF"]
     b.inputs["Transmission Weight"].default_value = 1.0; b.inputs["IOR"].default_value = 1.31; b.inputs["Base Color"].default_value = (0.93, 0.97, 1.0, 1)
     nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 70; nz.inputs["Detail"].default_value = 4
-    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs[3].default_value = 0.06; mr.inputs[4].default_value = 0.30; nt.links.new(nz.outputs["Fac"], mr.inputs[0]); nt.links.new(mr.outputs[0], b.inputs["Roughness"])
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs[3].default_value = 0.10; mr.inputs[4].default_value = 0.24; nt.links.new(nz.outputs["Fac"], mr.inputs[0]); nt.links.new(mr.outputs[0], b.inputs["Roughness"])
     bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.05; bp.inputs["Distance"].default_value = 0.0002; nt.links.new(nz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
-    vs = nt.nodes.new("ShaderNodeVolumeScatter"); vs.inputs["Density"].default_value = 22.0; vs.inputs["Anisotropy"].default_value = 0.5
-    nt.links.new(vs.outputs[0], nt.nodes["Material Output"].inputs["Volume"])
+    # faint cool absorption inside the ice (no scattering -> no sampling grain at 2 spp)
+    va = nt.nodes.new("ShaderNodeVolumeAbsorption"); va.inputs["Color"].default_value = (0.80, 0.90, 0.97, 1); va.inputs["Density"].default_value = 6.0
+    nt.links.new(va.outputs[0], nt.nodes["Material Output"].inputs["Volume"])
     # ice in the cutaway: frosted white-blue, cut face coloured by height (teal below the water line, gold above), weight HL keyed per frame
     IC = bpy.data.materials.new("ice_cut"); IC.use_nodes = True; nt = IC.node_tree; b = nt.nodes["Principled BSDF"]
     b.inputs["Roughness"].default_value = 0.45; b.inputs["Transmission Weight"].default_value = 0.25; b.inputs["IOR"].default_value = 1.31
