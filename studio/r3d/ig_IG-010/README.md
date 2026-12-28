@@ -25,7 +25,7 @@ Hook (frame 0 already moving: tap running, water flowing through the cut-away tr
 ## Sources (opened 28 Dec 2026)
 - ICC Building Safety Journal, "An overview of plumbing trap requirements under the International Plumbing Code" (seal 2–4 in; traps protect occupants from sewer gases; traps subject to evaporation need seal protection) — https://www.iccsafe.org/building-safety-journal/bsj-technical/an-overview-of-plumbing-trap-requirements-under-the-international-plumbing-code/
 - County of Brant, Wastewater odours ("The trap provides a seal to keep out sewer gas"; "If your basement floor drain is rarely used, water evaporates from the trap over time … allowing sewer gas (and smell) into your house"; "pour water into the drain") — https://www.brant.ca/water-wastewater-and-stormwater/wastewater/odours/
-- Toilet follow-up (pinned comment): a toilet's trap is moulded into the bowl (water in the bowl = its seal) — same County of Brant page context ("All drains to a sewer system have a 'P' shaped trap").
+- Toilet follow-up (pinned comment): the trap is part of the toilet itself ("Unitary bowl, waterway and trap for a toilet", US patent 4145776A) — https://patents.google.com/patent/US4145776A/en
 - Idea brief: ChatGPT CAE-RSV-TRAP (CHATGPT_ALOQA 21.12) — avoid hazardous-gas claims and installation advice (none given).
 
 ## Files / order

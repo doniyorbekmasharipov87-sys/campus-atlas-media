@@ -1,0 +1,16 @@
+Why is there a BEND under every sink? 🚰 To catch dropped rings… or to stop something you can't see?
+
+Answer: B. When the tap stops, water stays in the bend. That leftover water is a plug that seals the drain: sewer air from the pipe behind it can't get through, so the smell never reaches your room. Without the bend it would rise straight up. Catching a lost ring is just a bonus.
+
+The numbers: plumbing code (IPC §1002.4) asks for a water seal of 2–4 in (5–10 cm) in every fixture trap; the trap in this 3D model holds a 7 cm seal (1 ½-inch chrome P-trap).
+Why do unused drains start to smell? The water slowly evaporates and the seal opens — pour in some water to fix it.
+Model notes: cutaway 3D model; sewer air shown as an illustration; evaporation shown as a time-lapse (no duration claimed).
+
+Your turn: where is the bend in a toilet? 👇
+
+Sources: ICC Building Safety Journal — plumbing trap requirements under the IPC; County of Brant — wastewater odours.
+AI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).
+
+Thank you for watching! ❤️ Like and follow @campusatlaseurope for a new everyday science puzzle every day.
+
+#Plumbing #EverydayScience #Physics #HowItWorks #CampusAtlasEurope

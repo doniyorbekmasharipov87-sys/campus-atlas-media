@@ -100,7 +100,7 @@ def flow_dots(d, t, a):
     """teal motion markers moving with the water along the drain line (0.45 m/s in the trap)"""
     if a <= 0.004: return
     L = levels(t); r = 7
-    for k in range(40):
+    for k in range(int(PLEN / 0.032)):
         s = (k * 0.032 + t * 0.45) % PLEN
         x, z = along(s)
         if z > 0.69: continue
@@ -172,7 +172,7 @@ def label(t):
     return ""
 
 
-NOTES = [(0.0, 9.2, "3D model · 1 ½-inch chrome P-trap · sewer air shown as an illustration"),
+NOTES = [(6.0, 9.2, "3D model · 1 ½-inch chrome P-trap · sewer air shown as an illustration"),
          (9.2, 18.1, "plumbing code: trap seal 2–4 in (5–10 cm) · IPC §1002.4 · this model: 7 cm"),
          (18.1, 21.6, "illustration: a drain without a trap lets sewer air straight in"),
          (21.6, 26.4, "the trap also catches heavy things like rings — a bonus, not its job"),
@@ -261,7 +261,7 @@ def overlay(t):
         if ch[0]["start"] - 0.05 <= t <= ch[-1]["end"] + 0.12:
             txt = " ".join(w["text"] for w in ch); f = fB(56); tw = d.textlength(txt, font=f)
             while tw > 820: f = fB(f.size - 2); tw = d.textlength(txt, font=f)
-            x = 480 - tw / 2; y = 1340
+            x = 480 - tw / 2; y = 1412 if t < 9.2 else 1340
             d.rounded_rectangle([x - 24, y - 10, x + tw + 24, y + 78], radius=24, fill=INK + (218,))
             for w in ch: d.text((x, y), w["text"], font=f, fill=GOLD if w["start"] <= t <= w["end"] + 0.08 else WH); x += d.textlength(w["text"] + " ", font=f)
             break
