@@ -208,7 +208,7 @@ def overlay(t):
         cq = jp_(t, -10.0, 6.0, 8.0)
         tag(d, cq, [("inside ≈ 51 kPa", GOLD)], GOLD, -250, -170, fade(t, T_PUMP + 0.2, T_DROP + 0.05), 34, ylo=520)
         if t > T_DROP - 0.05:
-            tag(d, cq, [("outside < inside + 200 g", RED)], RED, -150, -170, fade(t, T_DROP - 0.05, B[5]), 32, dot=False, ylo=520)
+            tag(d, cq, [("below 51.4 kPa: grip < 200 g", RED)], RED, -150, -170, fade(t, T_DROP - 0.05, B[5]), 32, dot=False, ylo=520)
     if t >= SB[5]:                                                                 # answer, Moon question, thank-you
         a = fade(t, SB[5], DUR + 1, 0.3)
         if t < T_MOON - 0.1:
