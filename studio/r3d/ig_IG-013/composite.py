@@ -167,8 +167,8 @@ def overlay(t):
         if k == "cross":
             ctext(d, 334, [("empty car ", WH), ("DOWN", TEAL), (" =", WH)], fB(54), a)
             ctext(d, 418, [("heavier side ", WH), ("UP", RED)], fB(56), fade(t, T_UP4 - 0.3, R2_CUT))
-            p = project(t, (CWX, -0.75, zw + CWH + 0.25))
-            if p: arrow(d, (p[0] - 70, p[1] + 330), (p[0] - 70, p[1] - 40), RED, fade(t, T_UP4 - 0.3, R2_CUT), 14)
+            p = project(t, (CWX + CWW / 2 + 0.12, -0.75, zw + CWH / 2))
+            if p: xa = min(860, p[0]); arrow(d, (xa, 1180), (xa, 640), RED, fade(t, T_UP4 - 0.3, R2_CUT), 16)
             mass_tag(d, t, CWX, zw + 0.7, [("+500 kg ", RED), ("must go up", WH)], fade(t, VOICE[4] + 0.6, R2_CUT), RED, -150)
         else:
             ctext(d, 334, [("the motor lifts ", WH), ("500 kg", RED)], fB(54), a)
