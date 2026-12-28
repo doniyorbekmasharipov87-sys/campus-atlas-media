@@ -172,10 +172,10 @@ def label(t):
     return ""
 
 
-NOTES = [(6.0, 9.2, "3D model · 1 ½-inch chrome P-trap · sewer air shown as an illustration"),
-         (9.2, 18.1, "plumbing code: trap seal 2–4 in (5–10 cm) · IPC §1002.4 · this model: 7 cm"),
+NOTES = [(9.2, 13.0, "plumbing code: trap seal 2–4 in (5–10 cm) · IPC §1002.4 · this 3D model: 7 cm"),
+         (13.0, 18.1, "sewer air shown as an illustration · 3D model of a 1 ½-inch chrome P-trap"),
          (18.1, 21.6, "illustration: a drain without a trap lets sewer air straight in"),
-         (21.6, 26.4, "the trap also catches heavy things like rings — a bonus, not its job"),
+         (21.6, 26.4, "a trap can also catch a dropped ring — a bonus, not its job"),
          (26.4, CTA, "rarely used drains lose their seal by evaporation (County of Brant, wastewater odours)")]
 
 
