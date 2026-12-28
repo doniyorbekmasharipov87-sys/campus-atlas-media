@@ -80,11 +80,11 @@ def cam(t):
     """((loc, target), lens mm, f-stop)"""
     k = shot(t)
     if k == 0:                       # slow arc round the wedge, slight push-in
-        u = seg(t, 0.0, 12.75)
-        return orbit(lerp(-5, 2, u), lerp(23, 20, u), lerp(0.90, 0.84, u), HERO_T), lerp(22, 21, u), 11.0
+        u = seg(t, 0.0, 12.75); dr = 1.5 * smooth((t - 10.75) / 2.0) if t > 10.75 else 0.0   # never a still camera at the shot end
+        return orbit(lerp(-5, 2, u) + dr, lerp(23, 20, u), lerp(0.90, 0.84, u), HERO_T), lerp(22, 21, u), 11.0
     if k == 1:                       # push in towards the corner copy (behind the hinge) and the left mirror copy
-        u = seg(t, 12.75, 14.3); w = seg(t, 15.6, 17.0)
-        a = orbit(2, 20, 0.84, HERO_T); b = orbit(lerp(-12, 20, w), 19, 0.62, (lerp(-0.08, 0.02, w), 0.14, 0.085))
+        u = seg(t, 12.75, 14.6); w = seg(t, 13.9, 18.6)      # push-in and a slow continuous arc (no still holds)
+        a = orbit(2 + 1.5 * smooth((12.75 - 10.75) / 2.0), 20, 0.84, HERO_T); b = orbit(lerp(-12, 20, w), 19, 0.62, (lerp(-0.08, 0.02, w), 0.14, 0.085))
         return tuple(tuple(lerp(a[i][j], b[i][j], u) for j in range(3)) for i in range(2)), lerp(21, 30, u), 11.0
     if k == 2:                       # pull back, high view so every copy round the hinge is visible
         u = seg(t, 18.60, 20.0); v = seg(t, 20.0, 29.6)
