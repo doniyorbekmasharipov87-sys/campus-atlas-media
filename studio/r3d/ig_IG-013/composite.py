@@ -184,19 +184,16 @@ def overlay(t):
             ctext(d, 334, [("the motor only ", WH), ("BRAKES", TEAL)], fB(54), a)
             ctext(d, 418, [("and can ", WH), ("feed power back", TEAL)], fB(50), fade(t, T_FEED5 - 0.3, VOICE[6]))
             meter(d, t, a)
-            c = project(t, (TSX, 0.17, TSZ + 0.18))
-            if c:
-                rr = 80 + 6 * math.sin(t * 6); aa = fade(t, T_BRK5 - 0.3, VOICE[6] - 0.1)
-                d.ellipse([c[0] - rr, c[1] - rr, c[0] + rr, c[1] + rr], outline=TEAL + (int(255 * aa),), width=7)
     elif t < CTA:
-        a = fade(t, VOICE[6] - 0.1, CTA); panel(d, (60, 318, 900, 760), a)
-        ctext(d, 334, [("Answer: ", WH), ("B", GOLD)], fB(64), fade(t, T_B6 - 0.15, CTA) if t > VOICE[6] + 0.05 else a)
+        a = fade(t, VOICE[6] - 0.1, CTA); panel(d, (60, 950, 900, 1316), a)          # lower panel: the full car (with its load) stays visible above it
+        ctext(d, 962, [("Answer: ", WH), ("B", GOLD)] if t > T_B6 - 0.15 else [("Answer: ", WH)], fB(60), a)
         rows = [("empty ↓", "DRIVES", RED, T_EMPTY6), ("full ↑", "DRIVES", RED, T_FULL6), ("empty ↑", "brakes", TEAL, T_FULL6 + 0.5), ("full ↓", "brakes", TEAL, T_FULL6 + 0.5)]
         for i, (s1, s2, c2, ta) in enumerate(rows):
-            x = 110 + (i // 2) * 400; y = 440 + (i % 2) * 74
+            x = 110 + (i // 2) * 400; y = 1046 + (i % 2) * 64
             aa = fade(t, ta - 0.15, CTA); f = fB(40)
             if aa > 0: d.text((x, y), s1, font=f, fill=WH + (int(255 * aa),)); d.text((x + 185, y), s2, font=f, fill=c2 + (int(255 * aa),))
-        ctext(d, 624, [("same 500 kg difference → ≈ 5 kW", GR)], fB(34), fade(t, T_FULL6, CTA))
+        ctext(d, 1184, [("same 500 kg difference → ≈ 5 kW", GR)], fB(34), fade(t, T_FULL6, CTA))
+        mass_tag(d, t, CARX, zc + 2.0, [("FULL car ↓", GOLD)], fade(t, VOICE[6], CTA), GOLD, 300)
     if t >= CTA:
         a = fade(t, CTA, DUR + 1, 0.3)
         d.rounded_rectangle((90, 318, 870, 900), 40, fill=INK + (int(228 * a),), outline=GOLD + (int(220 * a),), width=3)

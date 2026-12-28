@@ -142,7 +142,6 @@ def cam_at(t):
     if k == "brake":      # machine again: brake highlighted, motor brakes
         return _orbit(0.22, 31.48, lerp(-40, -28, u), lerp(3.4, 3.0, u), lerp(6, 2, u)), 35, 8
     if k == "answer":     # wide on the descending full car and the rising counterweight
-        mid = (zc + 1.3 + zw + 1.2) / 2; span = abs((zc + 1.3) - (zw + 1.2))
-        return _orbit(0.2, lerp(zc + 1.5, mid, 0.35), lerp(-12, -2, u), max(7.0, 0.9 * span + 5.5), 3), 35, 8
+        return _orbit(0.0, zc - 0.2, lerp(-12, -2, u), 10.0, 10), 35, 8          # tracks the full car; it stays in the upper half above the answer panel
     # cta: keep moving to the last frame
     return _orbit(-0.2, zc + 1.4, -16 + 30 * u, 6.2 - 0.8 * u, 6 + 4 * u), 35, 8
