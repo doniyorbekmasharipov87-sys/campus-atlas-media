@@ -128,7 +128,8 @@ NOTES = [(0.0, VOICE[2] - 0.1, "3D model · traction lift with counterweight · 
 
 def mass_tag(d, t, x, z, parts, a, out=None, dx=0):
     p = project(t, (x, -0.75, z))
-    if p and 260 < p[1] < 1480: pill(d, p[0] + dx, p[1] - 30, parts, fB(40), a, out, center=True)
+    if p and -400 < p[1] < 2300:                       # keep the tag clear of the top panel and of the captions / notes (y 1320-1500)
+        pill(d, p[0] + dx, min(1240, max(560, p[1] - 30)), parts, fB(40), a, out, center=True)
 
 
 def overlay(t):
