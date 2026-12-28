@@ -1,0 +1,27 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "descendants": [],
+ "text": "No glue, no magnets — so what holds a suction cup on glass? Does it suck… or does air push? 🤔\n\nAnswer: nothing sucks. Air pushes! Pressing the cup squeezes air out, the rubber springs back and seals, and the little air left inside is spread thin. The air outside keeps pressing on the cup — that push is the grip.\n\nThe numbers: sea-level air pressure ≈ 101 kPa ≈ 10 tonnes on every square metre. A 6 cm cup seals a circle of 28.3 cm², so a perfect vacuum inside would mean 101 kPa × 28.3 cm² ≈ 286 N (≈ 29 kg). Real cups keep some air and slowly leak, so they hold less (in our model about half the air stays: ≈ 143 N). Pump the air out of a jar around it and it drops (model: at ≈ 51 kPa outside, with a 200 g weight).\nAssumptions: ideal seal, smooth rigid glass, cavity volume ∝ its depth; dots = air molecules, not to scale.\n\nSources: Tiwari & Persson, Physics of suction cups in air and in water (Soft Matter 2019, arXiv 1905.09042) · Purdue Physics Demo 2A-01 · Univ. of Sydney \"Suction Cups\" · standard atmosphere 101.325 kPa.\n\nAI-generated 3D animation (Blender Cycles) & AI narration.\nWould a suction cup work on the Moon? Tell us below! 👇\nThank you for watching — like and follow for a new puzzle every day! 💛\n\n#physics #airpressure #everydayscience #sciencepuzzle #CampusAtlasEurope",
+ "firstCommentText": "Hint for the Moon question: on Earth the air outside does all the pushing. How much air is there on the Moon? 🌕",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-04_IG-009/IG-009_suction_cup_air_pushes.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-04T11:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "videoCoverMilliseconds": 1200,
+ "shortener": false,
+ "hasNotReadNotes": false,
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}

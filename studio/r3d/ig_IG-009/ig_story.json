@@ -1,0 +1,23 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "descendants": [],
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-04_IG-009/IG-009_suction_cup_air_pushes.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-04T11:02:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "shortener": false,
+ "hasNotReadNotes": false,
+ "instagramData": {
+  "type": "STORY",
+  "isAiGenerated": true
+ }
+}
