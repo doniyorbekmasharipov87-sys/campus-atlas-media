@@ -1,0 +1,21 @@
+Two mirrors, one mug. At 60°, how many copies do you see? 🪞
+
+Answer: 5 copies.
+
+The rule for two hinged mirrors: copies = 360° ÷ angle − 1
+• 90° → 3 (one in each mirror, one in the corner)
+• 60° → 5
+• 45° → 7
+• 30° → 11
+• parallel → endless, each copy a little dimmer
+Look at the word on the mug: one bounce flips it, two bounces turn it back, so the corner copy reads normally!
+Assumptions: flat mirrors, the mug on the middle line, angles where 360 ÷ angle is an even whole number.
+
+Sources: CU Boulder Physics Lecture Demos, "Hinged Mirror, Multiple Images"; Alloprof, "Plane Mirrors".
+
+Original 3D animation (Blender Cycles) — AI-generated 3D animation & AI narration.
+
+Now your turn: why does the mirror tunnel in a lift curve away? 🛗 Tell us below!
+Thank you for watching! ❤️ Like and follow for a new everyday-science puzzle every day.
+
+#Physics #Mirrors #Optics #ScienceExplained #CampusAtlasEurope
