@@ -139,7 +139,7 @@ def build(res, spp):
     IC = bpy.data.materials.new("ice_cut"); IC.use_nodes = True; nt = IC.node_tree; b = nt.nodes["Principled BSDF"]
     b.inputs["Roughness"].default_value = 0.45; b.inputs["Transmission Weight"].default_value = 0.25; b.inputs["IOR"].default_value = 1.31
     geo = nt.nodes.new("ShaderNodeNewGeometry"); sp = nt.nodes.new("ShaderNodeSeparateXYZ"); nt.links.new(geo.outputs["Position"], sp.inputs[0])
-    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = ZW; nt.links.new(sp.outputs[2], gt.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = ZW + 0.004; nt.links.new(sp.outputs[2], gt.inputs[0])
     mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.inputs[6].default_value = (*hexcol("#328F83"), 1); mx.inputs[7].default_value = (*hexcol("#D8A34A"), 1)
     nt.links.new(gt.outputs[0], mx.inputs[0])
     hl = nt.nodes.new("ShaderNodeValue"); hl.name = "HL"; hl.outputs[0].default_value = 0.0
