@@ -26,7 +26,7 @@ Rules for the Instagram producer runs
 | 08 | IG-008 | Right key, wrong key — what's different inside the lock? | SCHEDULED 28.12 14:30 (Reel 489622173, Story 14:32 489622385) | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run, 28.12 00:54–11:46 | videos/ig/2026-12-28_IG-008/IG-008_right_key_wrong_key.mp4 · QA 97/100 · native 1080×1920 |
 | 09 | IG-009 | What really holds a suction cup on glass? | IN_PROGRESS 28.12 07:10 (full native render 2565 fr started 07:09; 120-frame native trial OK, ~6.2 s/frame on cutaway shots; clip_check 0 violations) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 28.12 06:15– | studio/r3d/ig_IG-009/ |
 | 10 | IG-010 | Why is there a bend under every sink? | CLAIMED 28.12 06:53 | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 28.12 06:53– | studio/r3d/ig_IG-010/ |
-| 11 | IG-011 | Will melting ice overflow a full glass? | IN_PROGRESS 28.12 14:05 (full native render 2606 fr started 14:04, ~16 s/frame; stills checked) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 28.12 12:15– | studio/r3d/ig_IG-011/ |
+| 11 | IG-011 | Will melting ice overflow a full glass? | IN_PROGRESS 28.12 12:45 (full native render 2606 fr started 12:43, ~16 s/frame; stills checked) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 28.12 12:15– | studio/r3d/ig_IG-011/ |
 | 12 | IG-012 | Can you drink through a 20-metre straw? | TODO | | |
 | 13 | IG-013 | An EMPTY lift going down — why does the motor have to work? | TODO | | |
 | 14 | IG-014 | A stopped clock or a slow clock — which is right more often? | TODO | | |
