@@ -1,0 +1,8 @@
+impact speed v = 4.43 m/s from 1.0 m; M/m = 10.34
+perfect (elastic) balls: tennis ball 2.65 v -> rises 7.01 m; basketball +0.65 v -> 0.42 m
+real-ball estimate: tennis ball 1.81 v -> rises 3.28 m; basketball +0.49 v -> 0.24 m
+energy check (elastic): before 6.455 J, after 6.455 J; share carried by the tennis ball 62 %
+limit M >> m: 3v -> 9x; three balls (each much lighter): 7v -> 49x
+FIBA bounce: 1.8 m (bottom) -> 1.2-1.4 m (top), d ~0.243 m -> e_floor = 0.766
+ITF rebound: 254 cm -> 135-147 cm -> e = 0.745 (used for ball-ball, assumption)
+time to fall 1 m: 0.452 s; tennis ball 7 m flight up: 1.195 s

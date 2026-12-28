@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Real",
+   "start": 0.1,
+   "end": 0.40091600000000005
+  },
+  {
+   "type": "word",
+   "text": "balls",
+   "start": 0.4125,
+   "end": 0.713416
+  },
+  {
+   "type": "word",
+   "text": "lose",
+   "start": 0.725,
+   "end": 0.979625
+  },
+  {
+   "type": "word",
+   "text": "energy,",
+   "start": 0.991208,
+   "end": 1.3731659999999999
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 1.6625,
+   "end": 1.77825
+  },
+  {
+   "type": "word",
+   "text": "still",
+   "start": 1.789833,
+   "end": 2.032874
+  },
+  {
+   "type": "word",
+   "text": "fly",
+   "start": 2.044458,
+   "end": 2.299083
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 2.310666,
+   "end": 2.5537069999999997
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 2.565291,
+   "end": 2.8430820000000003
+  },
+  {
+   "type": "word",
+   "text": "metres:",
+   "start": 2.854625,
+   "end": 3.329166
+  },
+  {
+   "type": "word",
+   "text": "triple",
+   "start": 3.595375,
+   "end": 3.85
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.861583,
+   "end": 3.919458
+  },
+  {
+   "type": "word",
+   "text": "drop.",
+   "start": 3.931,
+   "end": 4.278208
+  }
+ ]
+}

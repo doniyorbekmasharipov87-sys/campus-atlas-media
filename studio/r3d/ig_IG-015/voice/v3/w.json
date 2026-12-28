@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "But",
+   "start": 0.1,
+   "end": 0.250458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.262041,
+   "end": 0.34304100000000004
+  },
+  {
+   "type": "word",
+   "text": "tennis",
+   "start": 0.354625,
+   "end": 0.643958
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 0.655541,
+   "end": 0.921749
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.933333,
+   "end": 1.025916
+  },
+  {
+   "type": "word",
+   "text": "still",
+   "start": 1.0375,
+   "end": 1.292125
+  },
+  {
+   "type": "word",
+   "text": "falling",
+   "start": 1.303708,
+   "end": 1.6624990000000002
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.674083,
+   "end": 1.743541
+  },
+  {
+   "type": "word",
+   "text": "v.",
+   "start": 1.755083,
+   "end": 2.0212909999999997
+  },
+  {
+   "type": "word",
+   "text": "They",
+   "start": 2.35325,
+   "end": 2.515291
+  },
+  {
+   "type": "word",
+   "text": "meet",
+   "start": 2.526833,
+   "end": 2.700458
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.712041,
+   "end": 2.781499
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 2.793041,
+   "end": 3.001374
+  },
+  {
+   "type": "word",
+   "text": "v.",
+   "start": 3.012958,
+   "end": 3.244458
+  }
+ ]
+}

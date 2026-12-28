@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 0.1,
+   "end": 0.29675
+  },
+  {
+   "type": "word",
+   "text": "turn:",
+   "start": 0.308333,
+   "end": 0.6324160000000001
+  },
+  {
+   "type": "word",
+   "text": "put",
+   "start": 0.968041,
+   "end": 1.095374
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.106958,
+   "end": 1.1532489000000001
+  },
+  {
+   "type": "word",
+   "text": "third,",
+   "start": 1.164833,
+   "end": 1.535208
+  },
+  {
+   "type": "word",
+   "text": "lighter",
+   "start": 1.870833,
+   "end": 2.113874
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 2.125458,
+   "end": 2.356958
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 2.3685,
+   "end": 2.461083
+  },
+  {
+   "type": "word",
+   "text": "top.",
+   "start": 2.472666,
+   "end": 2.831457
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 3.163416,
+   "end": 3.3254569999999997
+  },
+  {
+   "type": "word",
+   "text": "high",
+   "start": 3.337041,
+   "end": 3.499082
+  },
+  {
+   "type": "word",
+   "text": "could",
+   "start": 3.510666,
+   "end": 3.649541
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.661125,
+   "end": 3.742125
+  },
+  {
+   "type": "word",
+   "text": "go?",
+   "start": 3.753708,
+   "end": 4.031499
+  }
+ ]
+}

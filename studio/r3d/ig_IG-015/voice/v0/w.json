@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Drop",
+   "start": 0.1,
+   "end": 0.366208
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.377791,
+   "end": 0.435666
+  },
+  {
+   "type": "word",
+   "text": "tennis",
+   "start": 0.447208,
+   "end": 0.736541
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 0.748166,
+   "end": 0.979666
+  },
+  {
+   "type": "word",
+   "text": "stacked",
+   "start": 0.991208,
+   "end": 1.292124
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 1.303708,
+   "end": 1.373166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.384708,
+   "end": 1.4309989
+  },
+  {
+   "type": "word",
+   "text": "basketball.",
+   "start": 1.442583,
+   "end": 2.055999
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 2.387958,
+   "end": 2.5615829999999997
+  },
+  {
+   "type": "word",
+   "text": "high",
+   "start": 2.573166,
+   "end": 2.723624
+  },
+  {
+   "type": "word",
+   "text": "will",
+   "start": 2.735166,
+   "end": 2.827749
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.839333,
+   "end": 2.908791
+  },
+  {
+   "type": "word",
+   "text": "tennis",
+   "start": 2.920375,
+   "end": 3.175
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 3.186583,
+   "end": 3.3949160000000003
+  },
+  {
+   "type": "word",
+   "text": "fly?",
+   "start": 3.4065,
+   "end": 3.776875
+  }
+ ]
+}

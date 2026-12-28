@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.238875
+  },
+  {
+   "type": "word",
+   "text": "heavy",
+   "start": 0.250458,
+   "end": 0.505083
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 0.516666,
+   "end": 0.736582
+  },
+  {
+   "type": "word",
+   "text": "flings",
+   "start": 0.748166,
+   "end": 1.025957
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.0375,
+   "end": 1.1185
+  },
+  {
+   "type": "word",
+   "text": "back:",
+   "start": 1.130083,
+   "end": 1.465749
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.812958,
+   "end": 1.998124
+  },
+  {
+   "type": "word",
+   "text": "v,",
+   "start": 2.009708,
+   "end": 2.2759159999999996
+  },
+  {
+   "type": "word",
+   "text": "plus",
+   "start": 2.565291,
+   "end": 2.7620410000000004
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 2.773625,
+   "end": 2.900958
+  },
+  {
+   "type": "word",
+   "text": "own",
+   "start": 2.9125,
+   "end": 3.086125
+  },
+  {
+   "type": "word",
+   "text": "v.",
+   "start": 3.097666,
+   "end": 3.363874
+  },
+  {
+   "type": "word",
+   "text": "Almost",
+   "start": 3.695833,
+   "end": 4.112499
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 4.124083,
+   "end": 4.297708
+  },
+  {
+   "type": "word",
+   "text": "v!",
+   "start": 4.30925,
+   "end": 4.540749999999999
+  }
+ ]
+}

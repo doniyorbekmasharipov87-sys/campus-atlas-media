@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.35462499999999997
+  },
+  {
+   "type": "word",
+   "text": "slow",
+   "start": 0.366208,
+   "end": 0.632416
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.644,
+   "end": 0.713458
+  },
+  {
+   "type": "word",
+   "text": "down.",
+   "start": 0.725,
+   "end": 1.049083
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.381,
+   "end": 1.531458
+  },
+  {
+   "type": "word",
+   "text": "basketball",
+   "start": 1.543041,
+   "end": 2.098582
+  },
+  {
+   "type": "word",
+   "text": "hits",
+   "start": 2.110166,
+   "end": 2.295332
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.306958,
+   "end": 2.3995409999999997
+  },
+  {
+   "type": "word",
+   "text": "floor",
+   "start": 2.411125,
+   "end": 2.6889160000000003
+  },
+  {
+   "type": "word",
+   "text": "first,",
+   "start": 2.700458,
+   "end": 3.151833
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.37175,
+   "end": 3.429625
+  },
+  {
+   "type": "word",
+   "text": "bounces",
+   "start": 3.441208,
+   "end": 3.857874
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 3.869458,
+   "end": 4.158791
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 4.170375,
+   "end": 4.286125
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 4.297666,
+   "end": 4.3555410000000006
+  },
+  {
+   "type": "word",
+   "text": "speed",
+   "start": 4.367125,
+   "end": 4.679625
+  },
+  {
+   "type": "word",
+   "text": "v.",
+   "start": 4.691208,
+   "end": 4.911123999999999
+  }
+ ]
+}

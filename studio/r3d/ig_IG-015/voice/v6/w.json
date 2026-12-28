@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "And",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.273625,
+   "end": 0.343083
+  },
+  {
+   "type": "word",
+   "text": "basketball?",
+   "start": 0.354625,
+   "end": 0.9449160000000001
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 1.276833,
+   "end": 1.450458
+  },
+  {
+   "type": "word",
+   "text": "gave",
+   "start": 1.462041,
+   "end": 1.624082
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 1.635666,
+   "end": 1.751416
+  },
+  {
+   "type": "word",
+   "text": "energy",
+   "start": 1.762958,
+   "end": 2.052291
+  },
+  {
+   "type": "word",
+   "text": "away,",
+   "start": 2.063875,
+   "end": 2.43425
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 2.619458,
+   "end": 2.7352079999999996
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.74675,
+   "end": 2.839333
+  },
+  {
+   "type": "word",
+   "text": "barely",
+   "start": 2.850916,
+   "end": 3.128707
+  },
+  {
+   "type": "word",
+   "text": "bounces.",
+   "start": 3.140291,
+   "end": 3.672707
+  }
+ ]
+}

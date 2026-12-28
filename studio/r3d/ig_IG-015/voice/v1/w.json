@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Lower,",
+   "start": 0.1,
+   "end": 0.5050830000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.829166,
+   "end": 0.898624
+  },
+  {
+   "type": "word",
+   "text": "same,",
+   "start": 0.910166,
+   "end": 1.303666
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 1.616208,
+   "end": 1.674083
+  },
+  {
+   "type": "word",
+   "text": "much",
+   "start": 1.685666,
+   "end": 1.859291
+  },
+  {
+   "type": "word",
+   "text": "higher?",
+   "start": 1.870833,
+   "end": 2.206499
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 2.538416,
+   "end": 2.7120409999999997
+  },
+  {
+   "type": "word",
+   "text": "perfect",
+   "start": 2.723625,
+   "end": 3.117125
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 3.128708,
+   "end": 3.313874
+  },
+  {
+   "type": "word",
+   "text": "alone",
+   "start": 3.325458,
+   "end": 3.6495409999999997
+  },
+  {
+   "type": "word",
+   "text": "comes",
+   "start": 3.661125,
+   "end": 3.927333
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 3.938875,
+   "end": 4.158791
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 4.170375,
+   "end": 4.239833
+  },
+  {
+   "type": "word",
+   "text": "where",
+   "start": 4.251375,
+   "end": 4.401833000000001
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.413416,
+   "end": 4.471291
+  },
+  {
+   "type": "word",
+   "text": "started.",
+   "start": 4.482875,
+   "end": 4.864833
+  }
+ ]
+}

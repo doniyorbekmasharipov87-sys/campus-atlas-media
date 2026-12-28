@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Height",
+   "start": 0.1,
+   "end": 0.34304100000000004
+  },
+  {
+   "type": "word",
+   "text": "grows",
+   "start": 0.354625,
+   "end": 0.6092500000000001
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 0.620833,
+   "end": 0.748166
+  },
+  {
+   "type": "word",
+   "text": "speed",
+   "start": 0.759708,
+   "end": 1.025916
+  },
+  {
+   "type": "word",
+   "text": "squared:",
+   "start": 1.0375,
+   "end": 1.4425830000000002
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.77825,
+   "end": 1.951875
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 1.963416,
+   "end": 2.218041
+  },
+  {
+   "type": "word",
+   "text": "six",
+   "start": 2.229625,
+   "end": 2.472666
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 2.48425,
+   "end": 2.7388749999999997
+  },
+  {
+   "type": "word",
+   "text": "squared",
+   "start": 2.750458,
+   "end": 3.062958
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.097666,
+   "end": 3.201832
+  },
+  {
+   "type": "word",
+   "text": "seven.",
+   "start": 3.213416,
+   "end": 3.630082
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 3.962041,
+   "end": 4.181957000000001
+  },
+  {
+   "type": "word",
+   "text": "metre",
+   "start": 4.1935,
+   "end": 4.413416
+  },
+  {
+   "type": "word",
+   "text": "down,",
+   "start": 4.425,
+   "end": 4.725916
+  },
+  {
+   "type": "word",
+   "text": "seven",
+   "start": 5.038416,
+   "end": 5.293041
+  },
+  {
+   "type": "word",
+   "text": "up!",
+   "start": 5.304625,
+   "end": 5.47825
+  }
+ ]
+}

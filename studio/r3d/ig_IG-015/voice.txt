@@ -1,0 +1,10 @@
+Drop a tennis ball stacked on a basketball. How high will the tennis ball fly?
+Lower, the same, or much higher? A perfect ball alone comes back to where it started.
+Now slow it down. The basketball hits the floor first, and bounces back up at speed v.
+But the tennis ball is still falling at v. They meet at two v.
+The heavy ball flings it back: two v, plus its own v. Almost three v!
+Height grows with speed squared: two point six five squared is seven. One metre down, seven up!
+And the basketball? It gave its energy away, so it barely bounces.
+Real balls lose energy, but still fly about three metres: triple the drop.
+Your turn: put a third, lighter ball on top. How high could it go?
+Thank you for watching! Like and follow for more everyday puzzles.
