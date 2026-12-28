@@ -25,7 +25,7 @@ Rules for the Instagram producer runs
 | 07 | IG-007 | Two mirrors, one object — how many copies do you see? | CLAIMED 28.12 00:27 | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 28.12 00:27– | studio/r3d/ig_IG-007/ |
 | 08 | IG-008 | Right key, wrong key — what's different inside the lock? | IN_PROGRESS 28.12 01:31 (full native render 2598 fr, ~15 s/frame; trial 120 fr OK) | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run, 28.12 00:54– | studio/r3d/ig_IG-008/ |
 | 09 | IG-009 | What really holds a suction cup on glass? | CLAIMED 28.12 06:15 | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 28.12 06:15– | studio/r3d/ig_IG-009/ |
-| 10 | IG-010 | Why is there a bend under every sink? | TODO | | |
+| 10 | IG-010 | Why is there a bend under every sink? | CLAIMED 28.12 06:53 | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 28.12 06:53– | studio/r3d/ig_IG-010/ |
 | 11 | IG-011 | Will melting ice overflow a full glass? | TODO | | |
 | 12 | IG-012 | Can you drink through a 20-metre straw? | TODO | | |
 | 13 | IG-013 | An EMPTY lift going down — why does the motor have to work? | TODO | | |
