@@ -95,8 +95,8 @@ SPR_R, SPR_Y = 0.0158, -0.0374
 HUB_LUG, DISC_LUG = math.radians(150), math.radians(190)   # clock angles (spool / disc frame) of the spring ends
 LAG_MAX = math.radians(11); LAG_FREE = 0.45 * LAG_MAX     # pin slot clearance before the pawl moves
 # vehicle sensor (ball in a cone cup + lever with an up-turned finger), in the disc plane, under the disc
-BALL_R, CONE = 0.0048, math.radians(35)
-BALL0 = (0.0060, -0.0222)                     # ball centre at rest
+BALL_R, CONE = 0.0048, math.radians(24)
+BALL0 = (0.0040, -0.0228)                     # ball centre at rest
 LEV_PIV, LEV_L, LEV_TH, FINGER = (0.0130, -0.0187), 0.0160, 0.0014, 0.0006
 LEV_Y = (-0.0433, -0.0417); FINGER_Y = (-0.0433, -0.0388); BALL_Y = -0.0425
 COVER = dict(x=(-0.046, 0.048), z=(-0.052, 0.056), y=(-0.052, 0.034))
@@ -156,7 +156,7 @@ def beta_allowed(th, beta):
 
 # ---------------- vehicle sensor kinematics
 def ball_pos(u, trav=None):
-    d = (BALL_TRAVEL if trav is None else trav) * u; return (BALL0[0] - d * math.cos(CONE), BALL0[1] + d * math.sin(CONE))
+    d = (BALL_TRAVEL if trav is None else trav) * u; return (BALL0[0] + d * math.cos(CONE), BALL0[1] + d * math.sin(CONE))   # forward = +x
 
 
 def lever(u, trav=None):
@@ -240,8 +240,11 @@ def build_tables():
         elif t < T5:
             p, acc = glide12(t)
         elif t < T6:
-            slow = 1.0; th = th_click - W5 * (T_CLICK - t) if t < T_CLICK else th_click
-            lag = LAG_MAX * smooth((t - (T_LAGS - 0.15)) / (T_FLIPS + 0.50 - (T_LAGS - 0.15)))
+            # the spool accelerates from rest (alpha), the heavy disc follows with a quarter of it until the pin reaches the end of
+            # its slot (lag = LAG_MAX), then it is dragged along; the lag swings the pawl out; the spool stops at the ring face
+            slow = 1.0; ta = T5 + 0.10; al = 0.0533; kap = 0.25; tc = min(max(t, ta), T_CLICK)
+            th = th_click - 0.5 * al * ((T_CLICK - ta) ** 2 - (tc - ta) ** 2)
+            lag = min(LAG_MAX, 0.5 * al * (1 - kap) * (tc - ta) ** 2)
             beta = BETA_MAX * smooth((lag - LAG_FREE) / (LAG_MAX - LAG_FREE)); locked = t >= T_CLICK; acc = A_YANK / G
         elif t < T7:
             gl = lambda d: (0.5 * 0.3 * d * d if d < 0.4 else 0.024 + 0.12 * (d - 0.4))         # 0 -> 0.12 m/s in 0.4 s
@@ -259,38 +262,41 @@ def build_tables():
                 if d < tL: p = p_s + 0.5 * A_RULE * d * d; acc = A_RULE / G; lag = LAG_MAX; beta = BETA_MAX * smooth(d / 0.006)
                 else: p = pL; locked = True; beta = BETA_MAX; lag = LAG_MAX * 0.6; acc = A_RULE / G
         elif t < T8:
-            slow = 2.0; ball = smooth((t - (T_ROLLS - 0.40)) / (T_TRIPS - 0.22 - (T_ROLLS - 0.40)))
+            slow = 2.0
         else:
             slow = 0.0; p = 0.53 - 0.010 * (t - T8)
         if th is None and p is not None: th = spool_angle_of(p)
         if p is None and th is not None: p = payout_of_angle(th)
         S["pay"][i] = np.nan if p is None else p; S["th"][i] = np.nan if th is None else th
         S["lag"][i] = lag; S["beta"][i] = beta; S["ball"][i] = ball; S["acc"][i] = acc; S["locked"][i] = locked; S["slow"][i] = slow
-    # E5: spool turns +c at W7; the disc is caught by the lever finger (next disc tooth flank at the finger after T_ENG),
-    # the lag builds while the spool turns on, the pawl swings out (after the slot clearance) and the spool locks at a face
+    # E5: the strap turns the spool slowly (W_A) while the ball rolls and the lever finger rises into a GAP of the disc's outer teeth;
+    # the next tooth flank meets the finger (catch) -> the disc stops; the occupant load then pulls the spool on faster (W_B), the lag
+    # builds, the pawl swings out after the slot clearance and the spool locks at the next ring face.
     idx = [i for i in range(n) if T7 <= ts[i] < T8]
-    # pick a disc-tooth catch angle and a ring face whose gap gives a clean lock (lag LAG_MAX + 1..7 deg), in the spool frame
-    lc = LEV_TIP_C; best = None
-    for kd in range(0, 60):
-        th_ds = kd * DPITCH - lc                       # spool (= disc) angle when a disc tooth flank reaches the finger
-        th_l = next_face_angle(th_ds + LAG_MAX + math.radians(0.5), BETA_MAX)
-        g = th_l - th_ds
-        if math.radians(12.0) <= g <= math.radians(16.0) and th_ds > 0.3: best = (th_ds, th_l); break
-    th_ds, th_l = best
-    shift = th_ds - W7 * (T_ENG + 0.10 - T7)          # spool angle = W7 (t - T7) + shift
-    ev["veh"] = (T7 + (th_l - shift) / W7 if False else None)
-    p_b = 0.50; th_b = spool_angle_of(p_b)
+    ball_t = lambda t: smooth((t - (T_ROLLS - 0.10)) / (T_TRIPS - 0.05 - (T_ROLLS - 0.10)))
+    tt = np.arange(T7, T8, 0.001); t_cross = next(x for x in tt if lever_tip_r(ball_t(x)) < DISC_TR)
+    W_A = math.radians(10.0)
+    q_cross = math.radians(2.0)                        # disc-frame angle above the flank when the finger enters the tooth zone
+    # spool (= disc) angle at t_cross: LEV_TIP_C - th = k*DPITCH + q_cross
+    best = None
+    for kd in range(30, 90):
+        th_ds_ = LEV_TIP_C - kd * DPITCH; th_l_ = next_face_angle(th_ds_ + LAG_MAX + math.radians(0.5), BETA_MAX)
+        if best is None or th_l_ - th_ds_ < best[1] - best[0]: best = (th_ds_, th_l_)
+    th_ds, th_l = best; th_cross = th_ds - q_cross; t_catch = t_cross + q_cross / W_A
+    W_B = (th_l - th_ds) / 0.42
+    thf = lambda t: th_cross + W_A * (t - t_cross) if t < t_catch else th_ds + W_B * (t - t_catch)
+    p_b = 0.50; th0 = thf(T7)
     for i in idx:
-        t = ts[i]; thw = W7 * (t - T7) + shift
+        t = ts[i]; thw = thf(t)
         if thw >= th_l: thw = th_l; S["locked"][i] = True
-        thd = min(thw, th_ds) if t >= T_ENG else thw
-        lag = thw - thd; S["disc_stop"][i] = lag > 1e-6
+        thd = min(thw, th_ds)
+        lag = thw - thd; S["disc_stop"][i] = lag > 1e-6; S["ball"][i] = ball_t(t)
         S["th"][i] = thw; S["lag"][i] = lag; S["beta"][i] = BETA_MAX * smooth((lag - LAG_FREE) / (LAG_MAX - LAG_FREE))
-        S["pay"][i] = p_b + (thw - W7 * 0 - shift) * coil_r(p_b)
-    tl = [ts[i] for i in idx if S["locked"][i]]; ev["veh"] = (tl[0] if tl else None, math.degrees(th_l - th_ds))
+        S["pay"][i] = p_b + (thw - th0) * coil_r(p_b)
+    tl = [ts[i] for i in idx if S["locked"][i]]; ev["veh"] = (tl[0] if tl else None, math.degrees(th_l - th_ds), t_cross, t_catch, math.degrees(W_B))
     S["veh"] = (th_ds, th_l)
     for i, t in enumerate(ts):
-        if t >= T8: S["ball"][i] = 1 - smooth((t - T8 - 0.3) / 1.2)
+        if t >= T8: S["ball"][i] = 0.0
         if not S["locked"][i]: S["beta"][i] = beta_allowed(S["th"][i], S["beta"][i])
     ev["clock"] = (T_CLICK,)
     return ts, S, ev

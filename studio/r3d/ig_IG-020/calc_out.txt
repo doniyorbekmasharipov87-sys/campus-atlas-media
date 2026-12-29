@@ -1,0 +1,16 @@
+Rules quoted (UN Regulation No. 16 = EU Decision 2018/629, 07 series suppl. 2):
+  6.2.5.3.1.2 type 4: must NOT lock below 0.8 g strap acceleration (4N: 1.0 g)
+  6.2.5.3.2  multiple sensitivity incl. strap: must lock at >= 3.0 g strap acceleration
+  6.2.5.3.3  strap movement before locking <= 50 mm
+  6.2.5.3.1.1 vehicle-sensitive: locked by 0.45 g vehicle deceleration (type 4; 4N 0.85 g)
+  US FMVSS 209 S4.3(j): lock before 25 mm at 0.7 g; webbing-sensitive must not lock before 51 mm at <= 0.3 g
+0.8 g = 7.85 m/s^2, 3 g = 29.4 m/s^2, 0.45 g = 4.41 m/s^2
+model trigger (disc lag starts) 1.2 g, inside the 0.8..3.0 g window (illustrative)
+geometry: webbing 48 mm x 1.1 mm, spool core r 10 mm, roll r 25.1 mm (payout 0.03 m) .. 19.9 mm (0.70 m)
+ring 20 teeth (pitch 18 deg), disc 24 teeth; pawl tip r 16.2 -> 20.2 mm vs tooth tip r 18.6 mm
+hook yank 6 g from 0.06 m/s: lock after 6.0 mm of webbing, 13.3 ms (pawl swing 6 ms + turn to next face)
+rules demo 3.5 g from rest: lock after 2.9 mm, 13.0 ms (both << 50 mm)
+worst case for this model: one tooth pitch at r 27 mm = 8.5 mm + swing travel
+gentle pull 0.06 m/s^2 = 0.0061 g; rules glide 0.12 m/s at 0 g (constant speed = zero acceleration)
+vehicle sensor: ball r 4.8 mm in a 24 deg cone, rolls 2.6 mm, lever finger r 15.1 -> 10.9 mm vs disc tooth tip 11.7 mm
+  (a ball in a cone of slope a starts to climb when deceleration > g*tan(a): tan(24) = 0.45 g in this model geometry; real sensors are tuned to the 0.45 g limit)

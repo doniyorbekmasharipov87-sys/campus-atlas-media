@@ -182,7 +182,7 @@ def helix_arc(r0, c0, c1, y, rc, wire, turns, n=360):
 def build(res, spp):
     sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; sc.cycles.denoising_quality = "FAST"; sc.cycles.denoising_prefilter = "FAST"
     sc.cycles.max_bounces = 4; sc.cycles.glossy_bounces = 2; sc.cycles.diffuse_bounces = 2; sc.cycles.transmission_bounces = 1; sc.cycles.transparent_max_bounces = 2
-    sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False; sc.cycles.seed = 0
+    sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False; sc.cycles.seed = 0; sc.cycles.blur_glossy = 1.0
     sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.05
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Base Contrast"
     bg = sc.world.node_tree.nodes["Background"]; bg.inputs[0].default_value = (*hexcol("#E8E8E3"), 1); bg.inputs[1].default_value = 0.8
@@ -346,7 +346,7 @@ def build(res, spp):
         c0, c1 = th + HUB_LUG + math.radians(4.5), th - lag + DISC_LUG - math.radians(4.5)
         pts_ = helix_arc(0.0084, c0, c1, -0.0424, 0.0009, 0.0003, 6)
         tube(pts_, 0.00028)
-        bx_, bz_ = ball_pos(u); ball.location = (bx_, ybc, bz_); ball.rotation_euler = (0, -BALL_TRAVEL * u / BALL_R * 1.0, 0)
+        bx_, bz_ = ball_pos(u); ball.location = (bx_, ybc, bz_); ball.rotation_euler = (0, BALL_TRAVEL * u / BALL_R, 0)
         a_, _, _ = lever(u); lev.rotation_euler = (0, -(a_ - math.pi), 0)
         for o in cvl: o.hide_render = not cover_on(t)
         (loc, tgt), lens, fs = cam_at(t)
