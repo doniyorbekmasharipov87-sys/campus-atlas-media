@@ -77,7 +77,7 @@ def ring(d, c, r, col, a, w=6):
     if a > 0.004 and c: d.ellipse([c[0] - r, c[1] - r, c[0] + r, c[1] + r], outline=col + (int(255 * a),), width=w)
 
 
-def hline(d, t, z, col, a, x0=-0.62, x1=0.40, txt=None, f=None, dash=True, yy=None):
+def hline(d, t, z, col, a, x0=-0.62, x1=0.40, txt=None, f=None, dash=True, yy=None, ty=0.0):
     """horizontal height line on the wall plane (projected), with an optional label at its right end"""
     if a <= 0.004: return
     yy = WALL_Y - 0.03 if yy is None else yy; p0, p1 = project(t, (x0, yy, z)), project(t, (x1, yy, z))
@@ -87,7 +87,7 @@ def hline(d, t, z, col, a, x0=-0.62, x1=0.40, txt=None, f=None, dash=True, yy=No
         u0, u1 = k / n, (k + (0.62 if dash else 1.0)) / n
         q0 = (p0[0] + (p1[0] - p0[0]) * u0, p0[1] + (p1[1] - p0[1]) * u0); q1 = (p0[0] + (p1[0] - p0[0]) * u1, p0[1] + (p1[1] - p0[1]) * u1)
         d.line([q0, q1], fill=INK + (int(150 * a),), width=10); d.line([q0, q1], fill=col + (int(255 * a),), width=5)
-    if txt: pill(d, p1[0] + 24, p1[1] - (f.size + 8) / 2, txt, f, a)
+    if txt: pill(d, p1[0] + 24, p1[1] - (f.size + 8) / 2 + ty, txt, f, a)
     return p0, p1
 
 
@@ -185,13 +185,13 @@ def overlay(t):
         a = fade(t, S7, S8); panel(d, (60, 312, 900, 400), a)
         ctext(d, 322, [("1 m", WH), (" drop → ", WH), ("7.0 m", TEAL), (" up", WH)], fB(52), a)
         zc = ZT_C - RT                         # tennis-ball bottom when it leaves the basketball
-        hline(d, t, zc + 1.0, WH, a, x0=-0.55, x1=0.25, txt=[("1 m drop", WH)], f=fB(34))
+        hline(d, t, zc + 1.0, (52, 73, 94), a, x0=-0.55, x1=0.25, txt=[("1 m drop", WH)], f=fB(34), ty=-48)
         hline(d, t, zc + (Z_APEX - ZT_C), TEAL, fade(t, S7 + 0.3, S8), x0=-0.55, x1=0.25, txt=[("perfect: ", WH), ("7.0 m", TEAL)], f=fB(38))
         hline(d, t, zc + 3.28, GOLD, fade(t, T_THREE - 0.2, S8), x0=-0.55, x1=0.25, txt=[("real: ", WH), ("≈ 3.3 m", GOLD)], f=fB(38))
         hline(d, t, zc, GR, a * 0.8, x0=-0.55, x1=0.25)
         pt = pc(t, "t")
         if pt: ring(d, pt, 22, GOLD, a, 5)
-        if t > T_TRIPLE - 0.2: pill(d, 480, 1110, [("real balls: still ", WH), ("> 3×", GOLD), (" the drop", WH)], fB(44), fade(t, T_TRIPLE - 0.2, S8), center=True)
+        if t > T_TRIPLE - 0.2: pill(d, 480, 900, [("real balls: still ", WH), ("> 3×", GOLD), (" the drop", WH)], fB(44), fade(t, T_TRIPLE - 0.2, S8), center=True)
     if k == 6:
         a = fade(t, CTA, DUR + 1, 0.3)
         d.rounded_rectangle((70, 312, 890, 820), 40, fill=INK + (int(228 * a),), outline=GOLD + (int(220 * a),), width=3)
