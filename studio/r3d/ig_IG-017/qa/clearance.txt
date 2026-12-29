@@ -1,0 +1,4 @@
+max tilt deg 3.18
+board end gap to post inner face at rest mm 6.0 ; post face shift over 0.0405 m board height mm 2.25
+glide: post corner drop mm 1.11 vs glide height mm 8.0
+strap plane vs board back edge mm: board back y 0.21 strap front y 0.2101
