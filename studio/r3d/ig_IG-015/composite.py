@@ -211,7 +211,7 @@ def overlay(t):
         if ch[0]["start"] - 0.05 <= t <= ch[-1]["end"] + 0.12:
             txt = " ".join(w["text"] for w in ch); f = fB(54); tw = d.textlength(txt, font=f)
             while tw > 820: f = fB(f.size - 2); tw = d.textlength(txt, font=f)
-            x = 480 - tw / 2; y = 1340
+            x = 480 - tw / 2; y = 1404 if k == 0 else 1340
             d.rounded_rectangle([x - 24, y - 10, x + tw + 24, y + 76], radius=24, fill=INK + (218,))
             for w in ch: d.text((x, y), w["text"], font=f, fill=GOLD if w["start"] <= t <= w["end"] + 0.08 else WH); x += d.textlength(w["text"] + " ", font=f)
             break
