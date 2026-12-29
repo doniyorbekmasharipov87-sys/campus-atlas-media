@@ -111,7 +111,7 @@ def speed(t):
 def gauge(d, t, y, g_val, lag_deg, a, hot=False):
     if a <= 0.004: return
     panel(d, (110, y, 850, y + 150), a, RED if hot else None)
-    ctext(d, y + 14, [("belt accel ", GR), (f"{g_val:.2f} g" if g_val < 0.1 else f"{g_val:.1f} g", RED if hot else TEAL), ("   speed ", GR), (f"{speed(t) * 100:.0f} cm/s", WH) if not hot else ("model 6 g yank", WH)], fB(40), a)
+    ctext(d, y + 14, [("belt accel ", GR), (f"{g_val:.2f} g" if g_val < 0.1 else f"{g_val:.1f} g", RED if hot else TEAL), *((("   speed ", GR), (f"{speed(t) * 100:.0f} cm/s", WH)) if not hot else (("  · model yank", GR),))], fB(40), a)
     ctext(d, y + 82, [("disc lag ", GR), (f"{lag_deg:.0f}°", GOLD if lag_deg > 0.5 else TEAL)], fB(46), a)
 
 
