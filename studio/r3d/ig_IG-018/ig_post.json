@@ -1,0 +1,27 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "Your kettle clicks off the moment it boils — but its switch never touches the water. How does it know? 🫖\n\nAnswer: C, the steam. A hidden tube runs from the top of the kettle, down through the handle, to a small disc under the floor. The disc is made of two metals bonded together. Heat 10 cm strips by 40 °C: brass grows 76 µm, steel only 48 µm (α = 19 vs 12 × 10⁻⁶ per °C). Bonded, they have to bend — and a domed disc doesn't bend slowly, it snaps inside out. While the water only heats, little steam reaches it. When it boils, hot steam rushes down the tube, the disc snaps, a rod pushes the contacts apart: power off.\n\nAssumptions: simplified 3D model of a steam-type kettle control; growth shown ×200 and bend ×3; a real 2 × 0.25 mm strip heated by 40 °C bends about 4 mm at the tip of 10 cm (Timoshenko bimetal formula).\nSources: Ingenia (Royal Academy of Engineering) \"How do kettles know when to switch off?\" 2019; Explain that Stuff \"How electric kettles work\"; OpenStax University Physics Vol. 2 Table 1.2; Philips kettle support.\nAI-generated 3D animation & AI narration (Blender Cycles, Edge TTS voice).\n\nYour turn: why might a kettle with its lid left open keep on boiling? 🤔 Tell us in the comments!\nThank you so much for watching — if you enjoyed it, a like and a follow mean a lot and bring you a new everyday puzzle every day. 💛\n\n#Kettle #Bimetal #EverydayScience #Engineering #CampusAtlasEurope",
+ "firstCommentText": "Hint for the lid question: the switch only trips when steam reaches the tube's opening near the top. Where does the steam go when the lid is open? 🫖",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-04_IG-018/IG-018_kettle_steam_switch.mp4"
+ ],
+ "videoCoverMilliseconds": 1800,
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-04T13:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ },
+ "shortener": false,
+ "hasNotReadNotes": false,
+ "descendants": []
+}
