@@ -136,15 +136,13 @@ def overlay(t):
             if b > 0.01: heart(d, 470, 690, 26 * (1 + 0.08 * math.sin((t - CTA) * 6)), (196, 92, 120, int(255 * b)))
             ctext(d, 730, [("Like & follow for more puzzles", GR)], fB(30), fade(t, T_LIKE - 0.05, DUR + 1, 0.3))
     # ---- small notes (model / honesty)
-    notes = [(0.0, VOICE[2], "top-down orthographic camera: no perspective, equal sizes everywhere"),
-             (T_SIDE, T_BACK, "side view, orthographic: cookies and ruler at the same scale"),
-             (T_BACK + 1.4, T_NAME, "not everyone sees the illusion equally strongly"),
-             (T_PLATES + 0.2, T_MOON, "related: the Delboeuf illusion (plate rim around food)")]
-    note = next((n for a_, b_, n in notes if a_ <= t < b_), None)
-    if note:
-        f = fI(26); tw = d.textlength(note, font=f)
+    notes = [(T_SIDE, T_BACK, "side view, orthographic: cookies and ruler at the same scale", 1330),
+             (T_BACK + 1.4, T_NAME, "not everyone sees the illusion equally strongly", 372)]
+    nt = next(((n, y) for a_, b_, n, y in notes if a_ <= t < b_), None)
+    if nt:
+        note, ny = nt; f = fI(28); tw = d.textlength(note, font=f)
         while tw > 840: f = fI(f.size - 1); tw = d.textlength(note, font=f)
-        d.rounded_rectangle([470 - tw / 2 - 16, 1360, 470 + tw / 2 + 16, 1398], radius=18, fill=INK + (150,)); ctext(d, 1364, [(note, GR)], f, 0.95)
+        d.rounded_rectangle([470 - tw / 2 - 16, ny - 4, 470 + tw / 2 + 16, ny + 36], radius=18, fill=INK + (170,)); ctext(d, ny, [(note, GR)], f, 0.95)
     # ---- karaoke captions
     for ch in CHUNKS:
         if ch[0]["start"] - 0.05 <= t <= ch[-1]["end"] + 0.12:
