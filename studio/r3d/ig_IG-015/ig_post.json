@@ -1,0 +1,24 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "Drop a tennis ball stacked on a basketball from 1 m. How high does the tennis ball fly? 🎾🏀\n\nAnswer: with perfect (lossless) balls, about 7 m — seven times the drop!\n• The basketball hits the floor first and bounces up at speed v, while the tennis ball is still falling at v → they meet at 2v.\n• The much heavier ball throws the tennis ball back at 2v + its own v ≈ 3v. With real masses (600 g vs 58 g): 2.65 v.\n• Height grows with speed squared: 2.65² ≈ 7 → 1 m down, 7 m up. The basketball keeps only 0.65 v → 0.42 m.\n• Real balls lose energy in each bounce: our estimate is ≈ 3.3 m — still more than 3× the drop.\n\nAssumptions: 1-D model, small gap between the balls (floor first, then ball–ball), no air drag; heights from where the balls collide; real value estimated from the FIBA and ITF bounce tests.\nSources: HyperPhysics \"Double Ball Drop\" (Georgia State Univ.); FIBA Basketball Equipment rules (567–650 g, 1.8 m → 1.2–1.4 m bounce); ITF Technical Booklet 2023 (56.0–59.4 g, 254 cm → 135–147 cm).\n\nAI-generated 3D animation & AI narration (Blender Cycles model, Edge AI voice).\n\nYour turn: put a third, lighter ball on top — how high could it go? 👇\nThank you so much for watching! If you enjoyed it, please like and follow for more everyday puzzles 💛\n\n#physics #science #puzzle #basketball #campusatlaseurope",
+ "firstCommentText": "Hint: now the tennis ball plays the heavy ball and flies up at 2.65 v. A tiny ball on top meets it falling at v… so 2 × 2.65 v + v = ? Square it for the height 📈",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2026-12-31_IG-015/IG-015_tennis_ball_on_basketball.mp4"
+ ],
+ "videoCoverMilliseconds": 1500,
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2026-12-31T13:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}
