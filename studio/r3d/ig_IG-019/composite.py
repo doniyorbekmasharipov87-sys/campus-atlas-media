@@ -132,8 +132,7 @@ def overlay(t):
         tag(d, t, tip(t, "A"), -120, -190, [("STANDS", TEAL)], fB(48), fade(t, T_STAND - 0.1, T1 + 0.3), TEAL)
         tag(d, t, tip(t, "B"), 170, -420, [("FLOPS", RED)], fB(48), fade(t, T_FLOPS - 0.1, T1 + 0.3), RED, ymax=1170)
     elif t < T2:
-        a = fade(t, T1, T2); panel(d, (60, 312, 900, 420), a)
-        ctext(d, 322, [("Why does one ", WH), ("STAND", TEAL), ("?", WH)], fB(56), a)
+        a = fade(t, T1, T2); pill(d, 478, 900, [("Why does one ", WH), ("STAND", TEAL), ("?", WH)], fB(46), a, out=TEAL)
         for k, (tt, txt) in enumerate(((T_A, "harder steel"), (T_B, "a spring in the case"), (T_C, "its shape"))):
             pill(d, 478, 1000 + k * 96, [("ABC"[k] + " · ", GOLD), (txt, WH)], fB(40), fade(t, tt - 0.1, T2))
     elif t < T3:
@@ -141,9 +140,8 @@ def overlay(t):
         trace(d, section_line(t, BENCH_Z[0], 0.0), fa, RED); trace(d, section_line(t, BENCH_Z[1], DEPTH), fc, TEAL)
         pf = project(t, (BENCH_X, BENCH_Y + BW / 2, BENCH_Z[0])); pc = project(t, (BENCH_X, BENCH_Y + BW / 2, BENCH_Z[1]))
         if pf: tag(d, t, (BENCH_X, BENCH_Y + BW / 2, BENCH_Z[0]), 40, 60, [("FLAT", RED)], fB(48), fa, RED)
-        if pc: tag(d, t, (BENCH_X, BENCH_Y + BW / 2, BENCH_Z[1]), 40, -150, [("CURVED", TEAL)], fB(48), fc, TEAL)
-        a = fade(t, T2, T3); panel(d, (60, 312, 900, 420), a)
-        ctext(d, 322, [("slice across: ", WH), ("the SHAPE", GOLD)], fB(54), a)
+        if pc: tag(d, t, (BENCH_X, BENCH_Y + BW / 2, BENCH_Z[1]), -120, 150, [("CURVED", TEAL)], fB(48), fc, TEAL)
+        a = fade(t, T2, T3); pill(d, 480, 760, [("slice across: ", WH), ("the SHAPE", GOLD)], fB(50), a, center=True)
     elif t < T4:
         trace(d, section_line(t, BENCH_Z[0], 0.0), fade(t, T3, T4), RED, 5)
         a = fade(t, T3, T4); panel(d, (60, 312, 900, 420), a)
