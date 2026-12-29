@@ -1,0 +1,8 @@
+stream|codec_name=h264|profile=High|width=1080|height=1920|pix_fmt=yuv420p|r_frame_rate=60/1|avg_frame_rate=60/1|nb_frames=2693
+stream|codec_name=aac|profile=LC|sample_rate=48000|channels=2|r_frame_rate=0/0|avg_frame_rate=0/0|nb_frames=2105
+format|duration=44.883333|size=20946713
+    I:         -14.2 LUFS
+    LRA:         2.3 LU
+    Peak:       -1.5 dBFS
+freezedetect -60dB d=1: 0 events
+1e023063ac183c64af18d5502087a8c634670e4d91f0344525bcc3ddaa60ccef  /home/claude/campus-atlas-media/videos/ig/2026-12-30_IG-014/IG-014_stopped_or_slow_clock.mp4

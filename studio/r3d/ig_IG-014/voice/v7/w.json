@@ -26,7 +26,7 @@
   },
   {
    "type": "word",
-   "text": "in 1898",
+   "text": "in 1898.",
    "start": 1.315291,
    "end": 2.5421240000000003
   },
@@ -38,7 +38,7 @@
   },
   {
    "type": "word",
-   "text": "turn",
+   "text": "turn:",
    "start": 3.094,
    "end": 3.429666
   },
@@ -80,7 +80,7 @@
   },
   {
    "type": "word",
-   "text": "right",
+   "text": "right?",
    "start": 5.084708,
    "end": 5.339333
   }
