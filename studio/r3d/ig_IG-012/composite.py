@@ -120,7 +120,7 @@ def overlay(t):
         q = project(t, (0.030, 0.0, ZW + 0.03))
         if q: pill(d, q[0] + 30, q[1] - 40, [("air pushes", TEAL)], TEAL, fade(t, T_PUSH - 0.2, B[2]), 30, center=False)
         q2 = project(t, (0.0, 0.0, ZW + 0.075))
-        if q2: pill(d, q2[0] - 330, q2[1], [("less air inside", BLUE)], BLUE, fade(t, T_SUCK + 0.2, B[2]), 30, center=False)
+        if q2: pill(d, q2[0] - 330, 540, [("less air inside", BLUE)], BLUE, fade(t, T_SUCK + 0.2, B[2]), 30, center=False)
         gauge(d, t, fade(t, B[1] + 0.3, B[2]))
     elif k in (2, 3):
         a = fade(t, B[2] + 0.05, B[4]); panel(d, (60, 320, 900, 480), a)
@@ -134,9 +134,9 @@ def overlay(t):
             ctext(d, 410, [("even a perfect vacuum: max ", GR), ("10.3 m", GOLD)], fB(34), fade(t, T_PERF - 0.2, B[4]))
         if t > T_STOP - 0.15:
             q = project(t, (R_SO + 0.004, 0.0, ZW + H_MAX))
-            if q: pill(d, q[0] + 50, q[1] - 26, [("10.33 m · air limit", GOLD)], GOLD, fade(t, T_STOP - 0.15, B[4]), 30, center=False)
+            if q and 520 < q[1] < 1300: pill(d, q[0] + 50, q[1] - 26, [("10.33 m · air limit", GOLD)], GOLD, fade(t, T_STOP - 0.15, B[4]), 30, center=False)
             q2 = project(t, (R_SO, 0.0, ZW + H_MAX + 0.30))
-            if q2 and k == 3: pill(d, q2[0] + 50, q2[1] - 20, [("vacuum above: ", GR), ("empty", WH)], BLUE, fade(t, T_STOP + 0.5, B[4]), 30, center=False)
+            if q2 and k == 3 and 520 < q2[1] < 1300: pill(d, q2[0] + 50, q2[1] - 20, [("vacuum above: ", GR), ("empty", WH)], BLUE, fade(t, T_STOP + 0.5, B[4]), 30, center=False)
         gauge(d, t, fade(t, B[2] + 0.2, B[4]))
     elif k == 4:
         pill(d, 60, 250, [("MACRO", WH)], BLUE, fade(t, B[4], B[5]), 28, center=False)
@@ -144,7 +144,7 @@ def overlay(t):
         ctext(d, 336, [("20 °C: it ", GR), ("BOILS", RED), (" in the vacuum", GR)], fB(50), fade(t, T_ROOM - 0.2, B[5]))
         ctext(d, 410, [("vapour pushes back → ", GR), ("≈ 10.1 m", GOLD)], fB(36), fade(t, T_101B - 0.3, B[5]))
         q = project(t, (R_SO + 0.002, 0.0, ZW + H_MAX))
-        if q: pill(d, q[0] + 40, q[1] - 60, [("10.33 m", GOLD)], GOLD, fade(t, B[4] + 0.3, B[5]), 28, center=False)
+        if q and 330 < q[1] < 1300: pill(d, q[0] + 40, q[1] - 60, [("10.33 m", GOLD)], GOLD, fade(t, B[4] + 0.3, B[5]), 28, center=False)
         gauge(d, t, fade(t, B[4] + 0.2, B[5]))
     elif k == 5:
         a = fade(t, B[5] + 0.05, B[6]); panel(d, (60, 320, 900, 480), a)

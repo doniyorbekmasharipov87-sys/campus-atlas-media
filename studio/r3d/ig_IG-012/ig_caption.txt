@@ -1,0 +1,14 @@
+Could you drink through a straw 20 metres tall? 🥤 A: yes, just suck harder. B: no, never.
+
+Answer: B. You never pull a drink up. Sucking lowers the pressure inside the straw, and the AIR outside pushes the drink up. Each metre of water needs about 9.8 kPa of push: 10 m needs 98.1 kPa, 20 m would need 196 kPa. Sea-level air pushes with only 101.3 kPa, so even a perfect vacuum pump at the top stops the water at 10.33 m. At 20 °C the water starts to boil in the vacuum and it settles near 10.1 m.
+
+Assumptions: standard sea-level air (101.325 kPa), fresh water (1000 kg/m³; 998.2 kg/m³ and vapour pressure 2.34 kPa at 20 °C), a perfect vacuum at the top. Real mouths can't make a perfect vacuum, so real people stop far lower. The rising speed in the animation is illustrative. Simulation, please don't try it at height.
+
+Sources: LibreTexts "Extra-Long Straws"; Scientific American / Science Buddies "A Really Long Straw"; LibreTexts vapour-pressure table; Koch et al. 2004, Nature 428:851.
+
+Then how do the tallest trees lift water over 100 metres? Tell us below 👇
+
+AI-generated 3D animation & AI narration (Blender Cycles, Edge TTS).
+Thank you for watching! If you enjoyed this puzzle, please like and follow for a new one every day 💙
+
+#physics #science #airpressure #puzzle #campusatlaseurope
