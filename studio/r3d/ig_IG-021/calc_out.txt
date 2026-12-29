@@ -1,0 +1,7 @@
+step pitch along the chain (= flat tread depth): 40 cm (KONE planning guide: 3 flat steps = 1200 mm)
+rise per step at 30 deg: 40 cm x sin 30 = 20.0 cm; horizontal advance 34.6 cm
+at 35 deg (EN 115-1 limit for <= 6 m rise, <= 0.5 m/s): 22.9 cm; at 60 deg it would be 34.6 cm
+trailer wheel offset V = [0.3 0. ] m -> vertical gap of the two wheel lines: slope -17.3 cm, flat 0.0 cm
+speed 0.5 m/s -> one step passes every 0.80 s; a chain roller seats on the sprocket every 0.267 s
+model: rise 3.0 m, transition radii lower 1.5 m / upper 1.5 m (EN 115-1 min 1.0 m at <= 0.5 m/s), turnaround pitch radius 0.5093 m (24 teeth x 133.3 mm)
+steps 55, loop 22.00 m; flat run before the top comb 1.22 m = 3.0 steps (min 2 = 0.8 m)

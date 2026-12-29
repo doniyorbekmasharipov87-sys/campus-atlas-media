@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 0.1,
+   "end": 0.345541
+  },
+  {
+   "type": "word",
+   "text": "step",
+   "start": 0.356708,
+   "end": 0.624583
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.680375,
+   "end": 0.7919999999999999
+  },
+  {
+   "type": "word",
+   "text": "forty",
+   "start": 0.803125,
+   "end": 1.082125
+  },
+  {
+   "type": "word",
+   "text": "centimetres",
+   "start": 1.093291,
+   "end": 1.6289989999999999
+  },
+  {
+   "type": "word",
+   "text": "long,",
+   "start": 1.640166,
+   "end": 1.974999
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 2.309833,
+   "end": 2.421458
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.432583,
+   "end": 2.510708
+  },
+  {
+   "type": "word",
+   "text": "thirty",
+   "start": 2.521875,
+   "end": 2.8567080000000002
+  },
+  {
+   "type": "word",
+   "text": "degrees",
+   "start": 2.867875,
+   "end": 3.2361660000000003
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.247333,
+   "end": 3.303124
+  },
+  {
+   "type": "word",
+   "text": "climbs",
+   "start": 3.314291,
+   "end": 3.660291
+  },
+  {
+   "type": "word",
+   "text": "twenty",
+   "start": 3.671416,
+   "end": 3.939291
+  },
+  {
+   "type": "word",
+   "text": "centimetres.",
+   "start": 3.950458,
+   "end": 4.541958
+  }
+ ]
+}

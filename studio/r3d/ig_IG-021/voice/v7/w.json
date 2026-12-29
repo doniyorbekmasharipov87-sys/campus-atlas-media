@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Under",
+   "start": 0.1,
+   "end": 0.345541
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.356708,
+   "end": 0.42366600000000004
+  },
+  {
+   "type": "word",
+   "text": "floor,",
+   "start": 0.434833,
+   "end": 0.825458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.0375,
+   "end": 1.126791
+  },
+  {
+   "type": "word",
+   "text": "steps",
+   "start": 1.137958,
+   "end": 1.4169580000000002
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 1.428125,
+   "end": 1.673666
+  },
+  {
+   "type": "word",
+   "text": "over",
+   "start": 1.684833,
+   "end": 2.008499
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.064291,
+   "end": 2.175916
+  },
+  {
+   "type": "word",
+   "text": "ride",
+   "start": 2.187041,
+   "end": 2.443749
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 2.454916,
+   "end": 2.678124
+  },
+  {
+   "type": "word",
+   "text": "upside",
+   "start": 2.689291,
+   "end": 3.012957
+  },
+  {
+   "type": "word",
+   "text": "down.",
+   "start": 3.024125,
+   "end": 3.3254580000000002
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer",
+   "start": 0.1,
+   "end": 0.434833
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 0.446,
+   "end": 0.60225
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 0.88125,
+   "end": 1.082125
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.093291,
+   "end": 1.216041
+  },
+  {
+   "type": "word",
+   "text": "tracks.",
+   "start": 1.22725,
+   "end": 1.740625
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.058916,
+   "end": 2.282124
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.293291,
+   "end": 2.449541
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 2.460708,
+   "end": 2.695083
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 2.70625,
+   "end": 2.784375
+  },
+  {
+   "type": "word",
+   "text": "escalator",
+   "start": 2.795541,
+   "end": 3.208499
+  },
+  {
+   "type": "word",
+   "text": "climb",
+   "start": 3.219625,
+   "end": 3.4875000000000003
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 3.498666,
+   "end": 3.576791
+  },
+  {
+   "type": "word",
+   "text": "sixty",
+   "start": 3.587958,
+   "end": 3.900458
+  },
+  {
+   "type": "word",
+   "text": "degrees?",
+   "start": 3.911625,
+   "end": 4.402708
+  }
+ ]
+}

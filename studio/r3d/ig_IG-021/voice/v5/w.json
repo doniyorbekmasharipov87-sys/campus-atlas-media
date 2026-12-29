@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "At",
+   "start": 0.1,
+   "end": 0.245083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.25625,
+   "end": 0.31204099999999996
+  },
+  {
+   "type": "word",
+   "text": "top,",
+   "start": 0.323208,
+   "end": 0.6357079999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.870083,
+   "end": 0.937041
+  },
+  {
+   "type": "word",
+   "text": "tracks",
+   "start": 0.948208,
+   "end": 1.249541
+  },
+  {
+   "type": "word",
+   "text": "change",
+   "start": 1.260708,
+   "end": 1.495083
+  },
+  {
+   "type": "word",
+   "text": "their",
+   "start": 1.50625,
+   "end": 1.6178750000000002
+  },
+  {
+   "type": "word",
+   "text": "spacing,",
+   "start": 1.629,
+   "end": 2.142375
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.376791,
+   "end": 2.421416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.432583,
+   "end": 2.4883740000000003
+  },
+  {
+   "type": "word",
+   "text": "steps",
+   "start": 2.499541,
+   "end": 2.812041
+  },
+  {
+   "type": "word",
+   "text": "slide",
+   "start": 2.823208,
+   "end": 3.135708
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 3.146875,
+   "end": 3.3254580000000002
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.336625,
+   "end": 3.3924160000000003
+  },
+  {
+   "type": "word",
+   "text": "flat",
+   "start": 3.403583,
+   "end": 3.660291
+  },
+  {
+   "type": "word",
+   "text": "floor.",
+   "start": 3.671416,
+   "end": 4.028541
+  }
+ ]
+}

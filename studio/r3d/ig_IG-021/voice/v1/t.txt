@@ -1,0 +1,1 @@
+A: a motor tilts each step. B: two wheel pairs on two tracks. C: gravity.

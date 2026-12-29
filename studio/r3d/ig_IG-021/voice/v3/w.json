@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "One",
+   "start": 0.1,
+   "end": 0.356708
+  },
+  {
+   "type": "word",
+   "text": "pair",
+   "start": 0.367875,
+   "end": 0.579916
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.591083,
+   "end": 0.702708
+  },
+  {
+   "type": "word",
+   "text": "pulled",
+   "start": 0.713833,
+   "end": 0.9705410000000001
+  },
+  {
+   "type": "word",
+   "text": "by",
+   "start": 0.981708,
+   "end": 1.093333
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.104458,
+   "end": 1.171416
+  },
+  {
+   "type": "word",
+   "text": "chain,",
+   "start": 1.182583,
+   "end": 1.5508739999999999
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 1.707125,
+   "end": 1.796416
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.807583,
+   "end": 1.9303329999999999
+  },
+  {
+   "type": "word",
+   "text": "track.",
+   "start": 1.9415,
+   "end": 2.332125
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.650458,
+   "end": 2.840208
+  },
+  {
+   "type": "word",
+   "text": "other",
+   "start": 2.851333,
+   "end": 3.063374
+  },
+  {
+   "type": "word",
+   "text": "rolls",
+   "start": 3.074541,
+   "end": 3.342416
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 3.353583,
+   "end": 3.4428739999999998
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.454,
+   "end": 3.498625
+  },
+  {
+   "type": "word",
+   "text": "second",
+   "start": 3.509833,
+   "end": 3.8334989999999998
+  },
+  {
+   "type": "word",
+   "text": "track.",
+   "start": 3.844625,
+   "end": 4.190625
+  }
+ ]
+}

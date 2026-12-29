@@ -1,0 +1,2 @@
+deepest neighbour overlap 1.0 mm at (9.53, 12, 11, 32) (600 times x 55 steps x 2 directions)
+highest step point under the landing floor plates: 0.0 mm above tread level (<= 0 = clear)

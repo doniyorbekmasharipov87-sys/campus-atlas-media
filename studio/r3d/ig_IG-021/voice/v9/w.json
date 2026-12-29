@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Thanks",
+   "start": 0.1,
+   "end": 0.390166
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 0.401333,
+   "end": 0.512958
+  },
+  {
+   "type": "word",
+   "text": "watching!",
+   "start": 0.524125,
+   "end": 0.8701249999999999
+  },
+  {
+   "type": "word",
+   "text": "Like",
+   "start": 1.188375,
+   "end": 1.4785409999999999
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.48975,
+   "end": 1.556708
+  },
+  {
+   "type": "word",
+   "text": "follow",
+   "start": 1.567875,
+   "end": 1.9249999999999998
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 1.936166,
+   "end": 2.036624
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 2.04775,
+   "end": 2.2597910000000003
+  },
+  {
+   "type": "word",
+   "text": "everyday",
+   "start": 2.271,
+   "end": 2.572333
+  },
+  {
+   "type": "word",
+   "text": "puzzles.",
+   "start": 2.5835,
+   "end": 3.074583
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.334375
+  },
+  {
+   "type": "word",
+   "text": "escalator",
+   "start": 0.345541,
+   "end": 0.769666
+  },
+  {
+   "type": "word",
+   "text": "climbs",
+   "start": 0.780791,
+   "end": 1.171416
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.182583,
+   "end": 1.2830409999999999
+  },
+  {
+   "type": "word",
+   "text": "thirty",
+   "start": 1.294208,
+   "end": 1.550916
+  },
+  {
+   "type": "word",
+   "text": "degrees.",
+   "start": 1.562041,
+   "end": 2.086582
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.404916,
+   "end": 2.639291
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.650458,
+   "end": 2.795541
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.806708,
+   "end": 2.929458
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 2.940625,
+   "end": 3.108041
+  },
+  {
+   "type": "word",
+   "text": "step",
+   "start": 3.119208,
+   "end": 3.3647489999999998
+  },
+  {
+   "type": "word",
+   "text": "stay",
+   "start": 3.375875,
+   "end": 3.543291
+  },
+  {
+   "type": "word",
+   "text": "level?",
+   "start": 3.554458,
+   "end": 3.866958
+  }
+ ]
+}

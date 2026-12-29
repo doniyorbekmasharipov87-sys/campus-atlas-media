@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "On",
+   "start": 0.1,
+   "end": 0.278583
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.28975,
+   "end": 0.345541
+  },
+  {
+   "type": "word",
+   "text": "slope,",
+   "start": 0.356708,
+   "end": 0.702708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.91475,
+   "end": 1.0152079999999999
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.026333,
+   "end": 1.2049159999999999
+  },
+  {
+   "type": "word",
+   "text": "tracks",
+   "start": 1.216083,
+   "end": 1.5620829999999999
+  },
+  {
+   "type": "word",
+   "text": "run",
+   "start": 1.573208,
+   "end": 1.729458
+  },
+  {
+   "type": "word",
+   "text": "parallel,",
+   "start": 1.740625,
+   "end": 2.242875
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 2.466083,
+   "end": 2.544208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.555375,
+   "end": 2.6223330000000002
+  },
+  {
+   "type": "word",
+   "text": "step",
+   "start": 2.6335,
+   "end": 2.8902080000000003
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 2.901333,
+   "end": 3.1245410000000002
+  },
+  {
+   "type": "word",
+   "text": "turn.",
+   "start": 3.135708,
+   "end": 3.4593740000000004
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 3.777666,
+   "end": 3.945082
+  },
+  {
+   "type": "word",
+   "text": "stays",
+   "start": 3.95625,
+   "end": 4.26875
+  },
+  {
+   "type": "word",
+   "text": "level.",
+   "start": 4.279916,
+   "end": 4.570082
+  }
+ ]
+}

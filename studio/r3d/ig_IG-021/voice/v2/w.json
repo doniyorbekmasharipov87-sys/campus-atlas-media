@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Take",
+   "start": 0.1,
+   "end": 0.323208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.334375,
+   "end": 0.401333
+  },
+  {
+   "type": "word",
+   "text": "side",
+   "start": 0.4125,
+   "end": 0.669208
+  },
+  {
+   "type": "word",
+   "text": "panel",
+   "start": 0.680375,
+   "end": 0.9482499999999999
+  },
+  {
+   "type": "word",
+   "text": "off.",
+   "start": 0.959375,
+   "end": 1.2830409999999999
+  },
+  {
+   "type": "word",
+   "text": "Every",
+   "start": 1.601333,
+   "end": 1.8914989999999998
+  },
+  {
+   "type": "word",
+   "text": "step",
+   "start": 1.902666,
+   "end": 2.170541
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 2.181708,
+   "end": 2.326791
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 2.337958,
+   "end": 2.549999
+  },
+  {
+   "type": "word",
+   "text": "pairs",
+   "start": 2.561166,
+   "end": 2.829041
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.840166,
+   "end": 2.918291
+  },
+  {
+   "type": "word",
+   "text": "wheels.",
+   "start": 2.929458,
+   "end": 3.308916
+  }
+ ]
+}
