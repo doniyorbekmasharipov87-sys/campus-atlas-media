@@ -77,10 +77,10 @@ def ring(d, c, r, col, a, w=6):
     if a > 0.004 and c: d.ellipse([c[0] - r, c[1] - r, c[0] + r, c[1] + r], outline=col + (int(255 * a),), width=w)
 
 
-def hline(d, t, z, col, a, x0=-0.62, x1=0.40, txt=None, f=None, dash=True):
+def hline(d, t, z, col, a, x0=-0.62, x1=0.40, txt=None, f=None, dash=True, yy=None):
     """horizontal height line on the wall plane (projected), with an optional label at its right end"""
     if a <= 0.004: return
-    p0, p1 = project(t, (x0, WALL_Y - 0.03, z)), project(t, (x1, WALL_Y - 0.03, z))
+    yy = WALL_Y - 0.03 if yy is None else yy; p0, p1 = project(t, (x0, yy, z)), project(t, (x1, yy, z))
     if not p0 or not p1: return
     n = 26 if dash else 1
     for k in range(n):
@@ -180,7 +180,7 @@ def overlay(t):
         ctext(d, 322, [("basketball: ", WH), ("0.65 v", GOLD), (" → ", WH), ("0.42 m", GOLD)], fB(48), a)
         ctext(d, 398, [("energy now: tennis ", WH), ("62 %", TEAL), (" · basket ", WH), ("38 %", GOLD)], fB(40), fade(t, T_ENERGY - 0.2, S7))
         zap = RB + 0.41
-        hline(d, t, zap - RB, GOLD, fade(t, T_BARELY - 0.3, S7), x0=-0.30, x1=0.20, txt=[("0.42 m", GOLD)], f=fB(38))
+        hline(d, t, zap - RB, GOLD, fade(t, T_BARELY - 0.3, S7), x0=-0.34, x1=0.20, txt=[("0.42 m", GOLD)], f=fB(38), yy=0.0)
     elif k == 5:
         a = fade(t, S7, S8); panel(d, (60, 312, 900, 400), a)
         ctext(d, 322, [("1 m", WH), (" drop → ", WH), ("7.0 m", TEAL), (" up", WH)], fB(52), a)
