@@ -1,0 +1,8 @@
+Twenty-three people in a room. Do two of them share a birthday?
+A: more likely than not. B: no way, you'd need about a hundred and eighty.
+The trick: don't count people, count pairs. Twenty-three people make two hundred and fifty-three pairs.
+Now add birthdays one at a time. Each new person has to dodge every birthday already taken.
+So the chance of a match climbs fast, and at twenty-three people it crosses one half.
+Fifty point seven percent! With thirty people, seventy-one. With fifty, ninety-seven.
+Answer: A. But for someone to match YOUR birthday, you'd need two hundred and fifty-three others. Why so many?
+Thanks for watching! Like and follow for more puzzles.

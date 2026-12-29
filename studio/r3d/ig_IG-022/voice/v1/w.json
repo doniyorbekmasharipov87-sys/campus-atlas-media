@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.481958
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 0.991208,
+   "end": 1.118541
+  },
+  {
+   "type": "word",
+   "text": "likely",
+   "start": 1.130083,
+   "end": 1.430999
+  },
+  {
+   "type": "word",
+   "text": "than",
+   "start": 1.442583,
+   "end": 1.581458
+  },
+  {
+   "type": "word",
+   "text": "not.",
+   "start": 1.593041,
+   "end": 1.893957
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 2.225916,
+   "end": 2.538416
+  },
+  {
+   "type": "word",
+   "text": "no",
+   "start": 2.97825,
+   "end": 3.105583
+  },
+  {
+   "type": "word",
+   "text": "way,",
+   "start": 3.117125,
+   "end": 3.3949160000000003
+  },
+  {
+   "type": "word",
+   "text": "you'd",
+   "start": 3.556958,
+   "end": 3.684291
+  },
+  {
+   "type": "word",
+   "text": "need",
+   "start": 3.695833,
+   "end": 3.857874
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 3.869458,
+   "end": 4.054624
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.066208,
+   "end": 4.100916
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 4.1125,
+   "end": 4.459708
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.529166,
+   "end": 4.633332
+  },
+  {
+   "type": "word",
+   "text": "eighty.",
+   "start": 4.644916,
+   "end": 4.922707
+  }
+ ]
+}

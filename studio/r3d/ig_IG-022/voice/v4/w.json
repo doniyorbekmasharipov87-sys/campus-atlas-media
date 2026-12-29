@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.30833299999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.319916,
+   "end": 0.377791
+  },
+  {
+   "type": "word",
+   "text": "chance",
+   "start": 0.389333,
+   "end": 0.667124
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 0.678708,
+   "end": 0.736583
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.748166,
+   "end": 0.806041
+  },
+  {
+   "type": "word",
+   "text": "match",
+   "start": 0.817583,
+   "end": 1.118499
+  },
+  {
+   "type": "word",
+   "text": "climbs",
+   "start": 1.130083,
+   "end": 1.442583
+  },
+  {
+   "type": "word",
+   "text": "fast,",
+   "start": 1.454166,
+   "end": 1.870832
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.102333,
+   "end": 2.1833329999999997
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.194916,
+   "end": 2.287499
+  },
+  {
+   "type": "word",
+   "text": "twenty-three",
+   "start": 2.299083,
+   "end": 2.819916
+  },
+  {
+   "type": "word",
+   "text": "people",
+   "start": 2.8315,
+   "end": 3.1787080000000003
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.190291,
+   "end": 3.2481660000000003
+  },
+  {
+   "type": "word",
+   "text": "crosses",
+   "start": 3.259708,
+   "end": 3.676374
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 3.687958,
+   "end": 3.838416
+  },
+  {
+   "type": "word",
+   "text": "half.",
+   "start": 3.85,
+   "end": 4.185666
+  }
+ ]
+}

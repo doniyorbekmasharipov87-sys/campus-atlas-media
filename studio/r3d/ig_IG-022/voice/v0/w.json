@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Twenty-three",
+   "start": 0.1,
+   "end": 0.60925
+  },
+  {
+   "type": "word",
+   "text": "people",
+   "start": 0.620833,
+   "end": 0.9680409999999999
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.979625,
+   "end": 1.049083
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.060666,
+   "end": 1.095374
+  },
+  {
+   "type": "word",
+   "text": "room.",
+   "start": 1.106958,
+   "end": 1.373166
+  },
+  {
+   "type": "word",
+   "text": "Do",
+   "start": 1.705083,
+   "end": 1.843958
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.855541,
+   "end": 2.005999
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.017583,
+   "end": 2.0754580000000002
+  },
+  {
+   "type": "word",
+   "text": "them",
+   "start": 2.087041,
+   "end": 2.1912070000000003
+  },
+  {
+   "type": "word",
+   "text": "share",
+   "start": 2.202791,
+   "end": 2.422707
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.43425,
+   "end": 2.4805409
+  },
+  {
+   "type": "word",
+   "text": "birthday?",
+   "start": 2.492125,
+   "end": 2.908791
+  }
+ ]
+}

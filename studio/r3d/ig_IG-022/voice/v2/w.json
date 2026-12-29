@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "trick:",
+   "start": 0.273625,
+   "end": 0.609291
+  },
+  {
+   "type": "word",
+   "text": "don't",
+   "start": 0.979625,
+   "end": 1.164791
+  },
+  {
+   "type": "word",
+   "text": "count",
+   "start": 1.176375,
+   "end": 1.396291
+  },
+  {
+   "type": "word",
+   "text": "people,",
+   "start": 1.407875,
+   "end": 1.789833
+  },
+  {
+   "type": "word",
+   "text": "count",
+   "start": 1.894,
+   "end": 2.1139159999999997
+  },
+  {
+   "type": "word",
+   "text": "pairs.",
+   "start": 2.125458,
+   "end": 2.518958
+  },
+  {
+   "type": "word",
+   "text": "Twenty-three",
+   "start": 2.850916,
+   "end": 3.348582
+  },
+  {
+   "type": "word",
+   "text": "people",
+   "start": 3.360166,
+   "end": 3.684249
+  },
+  {
+   "type": "word",
+   "text": "make",
+   "start": 3.695833,
+   "end": 3.880999
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 3.892583,
+   "end": 4.077749
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 4.089333,
+   "end": 4.413416
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.425,
+   "end": 4.482875
+  },
+  {
+   "type": "word",
+   "text": "fifty-three",
+   "start": 4.494458,
+   "end": 5.0152909999999995
+  },
+  {
+   "type": "word",
+   "text": "pairs.",
+   "start": 5.026833,
+   "end": 5.501374
+  }
+ ]
+}

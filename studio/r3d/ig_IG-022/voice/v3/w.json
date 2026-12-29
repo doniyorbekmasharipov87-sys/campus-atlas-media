@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.366208
+  },
+  {
+   "type": "word",
+   "text": "add",
+   "start": 0.377791,
+   "end": 0.458791
+  },
+  {
+   "type": "word",
+   "text": "birthdays",
+   "start": 0.470375,
+   "end": 0.863875
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.875458,
+   "end": 0.991208
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.002791,
+   "end": 1.0606659999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.072208,
+   "end": 1.1184989
+  },
+  {
+   "type": "word",
+   "text": "time.",
+   "start": 1.130083,
+   "end": 1.477291
+  },
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 1.80925,
+   "end": 2.0754580000000002
+  },
+  {
+   "type": "word",
+   "text": "new",
+   "start": 2.087041,
+   "end": 2.202791
+  },
+  {
+   "type": "word",
+   "text": "person",
+   "start": 2.214333,
+   "end": 2.573124
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 2.584708,
+   "end": 2.746749
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 2.758333,
+   "end": 2.839333
+  },
+  {
+   "type": "word",
+   "text": "dodge",
+   "start": 2.850916,
+   "end": 3.198124
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 3.279166,
+   "end": 3.499082
+  },
+  {
+   "type": "word",
+   "text": "birthday",
+   "start": 3.510666,
+   "end": 3.962041
+  },
+  {
+   "type": "word",
+   "text": "already",
+   "start": 3.973625,
+   "end": 4.297708
+  },
+  {
+   "type": "word",
+   "text": "taken.",
+   "start": 4.30925,
+   "end": 4.691208
+  }
+ ]
+}

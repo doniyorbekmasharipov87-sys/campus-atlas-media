@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Fifty",
+   "start": 0.1,
+   "end": 0.45879100000000006
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 0.470375,
+   "end": 0.736583
+  },
+  {
+   "type": "word",
+   "text": "seven",
+   "start": 0.748166,
+   "end": 1.014374
+  },
+  {
+   "type": "word",
+   "text": "percent!",
+   "start": 1.025916,
+   "end": 1.488874
+  },
+  {
+   "type": "word",
+   "text": "With",
+   "start": 1.820833,
+   "end": 2.029166
+  },
+  {
+   "type": "word",
+   "text": "thirty",
+   "start": 2.04075,
+   "end": 2.318541
+  },
+  {
+   "type": "word",
+   "text": "people,",
+   "start": 2.330083,
+   "end": 2.735166
+  },
+  {
+   "type": "word",
+   "text": "seventy-one.",
+   "start": 3.012958,
+   "end": 3.556958
+  },
+  {
+   "type": "word",
+   "text": "With",
+   "start": 3.892583,
+   "end": 4.089333
+  },
+  {
+   "type": "word",
+   "text": "fifty,",
+   "start": 4.100916,
+   "end": 4.494416
+  },
+  {
+   "type": "word",
+   "text": "ninety-seven.",
+   "start": 4.85325,
+   "end": 5.501416
+  }
+ ]
+}

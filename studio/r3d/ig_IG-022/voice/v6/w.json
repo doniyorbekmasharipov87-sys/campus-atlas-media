@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer:",
+   "start": 0.1,
+   "end": 0.562958
+  },
+  {
+   "type": "word",
+   "text": "A.",
+   "start": 0.910166,
+   "end": 1.0490410000000001
+  },
+  {
+   "type": "word",
+   "text": "But",
+   "start": 1.373166,
+   "end": 1.5120410000000002
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 1.523625,
+   "end": 1.627791
+  },
+  {
+   "type": "word",
+   "text": "someone",
+   "start": 1.639333,
+   "end": 1.9171239999999998
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 1.928708,
+   "end": 1.986583
+  },
+  {
+   "type": "word",
+   "text": "match",
+   "start": 1.998166,
+   "end": 2.264374
+  },
+  {
+   "type": "word",
+   "text": "YOUR",
+   "start": 2.275916,
+   "end": 2.368499
+  },
+  {
+   "type": "word",
+   "text": "birthday,",
+   "start": 2.380083,
+   "end": 2.877749
+  },
+  {
+   "type": "word",
+   "text": "you'd",
+   "start": 2.958791,
+   "end": 3.0861240000000003
+  },
+  {
+   "type": "word",
+   "text": "need",
+   "start": 3.097666,
+   "end": 3.282832
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 3.294458,
+   "end": 3.514374
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 3.525916,
+   "end": 3.8731240000000002
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.884708,
+   "end": 3.965708
+  },
+  {
+   "type": "word",
+   "text": "fifty-three",
+   "start": 3.977333,
+   "end": 4.521333
+  },
+  {
+   "type": "word",
+   "text": "others.",
+   "start": 4.532875,
+   "end": 4.926375
+  },
+  {
+   "type": "word",
+   "text": "Why",
+   "start": 5.258333,
+   "end": 5.466666
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 5.47825,
+   "end": 5.6981660000000005
+  },
+  {
+   "type": "word",
+   "text": "many?",
+   "start": 5.709708,
+   "end": 6.022208
+  }
+ ]
+}
