@@ -178,7 +178,7 @@ def overlay(t):
         a = fade(t, T6, T7); panel(d, (60, 312, 900, 420), a)
         ctext(d, 322, [("flat ", GOLD), ("→ it ", WH), ("rolls up", TEAL)], fB(56), a)
         bx, by, bz = case_base("A")
-        tag(d, t, (bx + SPOOL[0] - RC * 0.7, by - BW / 2, bz + SPOOL[1] + RC * 0.7), 60, 230, [("flat on the reel", GOLD)], fB(42), fade(t, T6 + 0.3, T7), GOLD)
+        tag(d, t, (bx + SPOOL[0] + RC * 0.55, by - BW / 2, bz + SPOOL[1] + RC * 0.55), -60, -170, [("flat on the reel", GOLD)], fB(42), fade(t, T6 + 0.3, T7), GOLD, ymin=470)
         e = ext(t, "A")
         if e > 0.02: tag(d, t, (bx + min(e, 0.05) * 0.6, by - BW / 2, bz + MOUTH_Z), -380, -230, [("curved outside", TEAL)], fB(42), fade(t, T_ROLLS - 0.1, T7), TEAL)
     elif t < T8:
