@@ -1,1 +1,24 @@
-{"firstCommentText": "Hint: a backwards clock runs at the right speed, just the wrong way. The real time and the clock move apart twice as fast… so how many times a day do they meet? ⏰"}
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "A stopped clock or a slow clock: which one is right more often? ⏰ Clock A has stopped. Clock B still runs, but loses 10 minutes a day.\n\nAnswer: the stopped clock. The real time passes its frozen hands twice a day, so it is right 2 × 365 = 730 times a year. The slow clock is only right again when it has fallen a full 12 hours behind, because the dial repeats every 12 hours (inside, gears turn the hour hand once for every 12 turns of the minute hand). 12 h = 720 min, and 720 ÷ 10 = 72 days, so it is right only about 5 times a year (365 ÷ 72 ≈ 5.1).\n\nAssumptions: 12-hour analogue dial; \"right\" = the hands show exactly the true time; clock B loses exactly 10 min every 24 h. Model notes: 3D model; time-lapses and the cutaway of the gears are labelled (tooth counts 12/36 and 10/40 are illustrative; the 12 : 1 ratio is real).\nLewis Carroll asked this puzzle in \"The Two Clocks\" (1898) — his slow clock lost 1 minute a day and was right \"only once in two years\".\n\nYour turn: how often is a clock that runs BACKWARDS right? 👇\n\nSources: Lewis Carroll, \"The Two Clocks\" (1898, Lit2Go / University of South Florida); \"Wheel train — motion work\" (Wikipedia); Horopedia — motion work.\nAI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).\n\nThank you for watching! ❤️ Like and follow @campusatlaseurope for a new everyday science puzzle every day.\n\n#Clock #Puzzle #Math #EverydayScience #CampusAtlasEurope",
+ "firstCommentText": "Hint: a backwards clock runs at the right speed, just the wrong way. The real time and the clock move apart twice as fast… so how many times a day do they meet? ⏰",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2026-12-30_IG-014/IG-014_stopped_or_slow_clock.mp4"
+ ],
+ "videoCoverMilliseconds": 1500,
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2026-12-30T15:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}

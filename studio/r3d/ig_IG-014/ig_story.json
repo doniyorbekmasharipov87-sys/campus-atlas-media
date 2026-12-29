@@ -1,0 +1,20 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2026-12-30_IG-014/IG-014_stopped_or_slow_clock.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2026-12-30T15:02:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "STORY",
+  "isAiGenerated": true
+ }
+}
