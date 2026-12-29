@@ -171,7 +171,8 @@ def overlay(t):
     elif k == 3:
         pt = pc(t, "t"); a = fade(t, S5, S6); panel(d, (60, 312, 900, 470), a)
         ctext(d, 322, [("height grows with ", WH), ("speed²", GOLD)], fB(50), a)
-        ctext(d, 398, [("2.65² ≈ ", WH), ("7.0", GOLD)], fB(52), fade(t, T_265 - 0.1, S6))
+        if t < T_265 - 0.1: ctext(d, 398, [("speed ×2.65 → height ×", WH), ("?", GOLD)], fB(46), a)
+        else: ctext(d, 398, [("2.65² ≈ ", WH), ("7.0", GOLD)], fB(52), fade(t, T_265 - 0.1, S6))
         if pt: ring(d, pt, pr(t, "t") + 16, GOLD, a, 6)
         if pt and t > T_ONE - 0.1: pill(d, 480, 1196, [("1 m down → ", WH), ("7 m up", GOLD)], fB(48), fade(t, T_ONE - 0.1, S6), center=True)
     elif k == 4:
