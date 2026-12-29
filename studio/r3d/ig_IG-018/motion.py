@@ -185,7 +185,7 @@ def disc_bounce(t):
     if t < SNAP_DEMO or t >= T6: return 0.0
     x = t - SNAP_DEMO - 0.03
     if x < 0: return 0.0
-    v0 = 0.9; z = v0 * x - 4.905 * x * x
+    v0 = 0.35; z = v0 * x - 4.905 * x * x
     if z > 0: return z
     x2 = x - 2 * v0 / 9.81; v1 = v0 * 0.3; z2 = v1 * x2 - 4.905 * x2 * x2
     return max(0.0, z2) if x2 < 2 * v1 / 9.81 else 0.0
@@ -205,7 +205,7 @@ def cam_raw(t):
     """(loc, target, lens, fstop) per shot"""
     if t < T1:      # exterior hook: push-in, small arc
         u = ramp(t, -0.8, T1 + 0.5, 0.6)
-        return (*orbit((0.0, 0.0, lerp(0.150, 0.155, u)), lerp(1.06, 0.92, u), lerp(-24, -14, u), lerp(14, 11, u), 50), 11)
+        return (*orbit((0.0, 0.0, lerp(0.150, 0.155, u)), lerp(1.10, 0.88, u), lerp(-32, -12, u), lerp(15, 10, u), 50), 11)
     if t < T2:      # A/B/C: handle side, slow arc
         u = ramp(t, T1, T2 + 0.4, 0.4)
         return (*orbit((0.010, 0.0, 0.148), lerp(0.96, 0.90, u), lerp(18, 30, u), lerp(9, 13, u), 50), 11)

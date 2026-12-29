@@ -363,6 +363,8 @@ def build(res, spp):
             o.data.vertices.foreach_set("co", co.ravel()); o.data.update()
         ddisc.set(snap_demo(t), disc_bounce(t))
         for o in Bn[1:3]: o.hide_render = not (bch and t < T_DOMED - 0.12)
+        for o in Bn:
+            if o.name.startswith("mk"): o.hide_render = not (bch and t < T_DOMED - 0.12)
         for o in [SEAT] + [o_ for o_, _, _ in ddisc.objs]: o.hide_render = not (bch and t >= T_DOMED - 0.12)
         (loc, tgt), lens, fs = cam_at(t)
         cam.data.lens = lens; cam.location = loc; cam.rotation_quaternion = aim(loc, tgt)
