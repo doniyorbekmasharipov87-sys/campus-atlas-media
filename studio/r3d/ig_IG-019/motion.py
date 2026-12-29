@@ -255,8 +255,18 @@ def cam_raw(t):
     k = ramp(t, T7, DUR, 0.8); return orbit((0.075, 0.0, 0.03), lerp(0.82, 0.78, k), lerp(77, 80, k), lerp(20, 18, k), 40)
 
 
+HOLD_FIX = [(4.95, 5.95, 1.2, 0.020), (T_CUT5 + 0.03, T_KINK1 - 0.07, 1.0, 0.020)]   # windows where nothing else moves: gentle C1 camera bump
+
+
 def cam_at(t):
-    (loc, tgt), lens = cam_raw(t); return (loc, tgt), lens, (64.0 if T2 <= t < T5 else 8.0)
+    (loc, tgt), lens = cam_raw(t)
+    for a, b, deg, eps in HOLD_FIX:
+        if a < t < b:
+            u = (t - a) / (b - a); sn, cs = math.sin(math.pi * u), math.cos(math.pi * u)
+            dl = math.radians(deg) * sn * sn; e = eps * sn * sn * cs
+            v = np.array(loc) - np.array(tgt); c_, s_ = math.cos(dl), math.sin(dl)
+            v = np.array([c_ * v[0] - s_ * v[1], s_ * v[0] + c_ * v[1], v[2]]) * (1 + e); loc = tuple(np.array(tgt) + v)
+    return (loc, tgt), lens, (64.0 if T2 <= t < T5 else 8.0)
 
 
 def project(t, p):

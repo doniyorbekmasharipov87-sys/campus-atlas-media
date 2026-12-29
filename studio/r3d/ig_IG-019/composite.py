@@ -125,10 +125,10 @@ def overlay(t):
     if t < T1:
         a = fade(t, 0, T_STAND - 0.1, 0.12) if t < T_STAND - 0.3 else fade(t, 0, T_STAND - 0.1)
         if t < 0.25: a = 1.0
-        panel(d, (440, 1060, 900, 1318), a)
+        panel(d, (420, 1060, 920, 1318), a)
         ctext(d, 1072, [("SAME ", WH), ("STEEL", GOLD), (".", WH)], fB(64), a, cx=670)
         ctext(d, 1158, [("one ", WH), ("STANDS", TEAL)], fB(50), a, cx=670)
-        ctext(d, 1230, [("one ", WH), ("FLOPS", RED)], fB(50), a, cx=670)
+        ctext(d, 1230, [("one ", WH), ("FLOPS", RED), (" · WHY?", GOLD)], fB(50), a, cx=670)
         tag(d, t, tip(t, "A"), -120, -190, [("STANDS", TEAL)], fB(48), fade(t, T_STAND - 0.1, T1 + 0.3), TEAL)
         tag(d, t, tip(t, "B"), 170, -420, [("FLOPS", RED)], fB(48), fade(t, T_FLOPS - 0.1, T1 + 0.3), RED, ymax=1170)
     elif t < T2:
