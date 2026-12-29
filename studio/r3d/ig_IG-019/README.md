@@ -8,7 +8,7 @@ Instagram Reel, producer run trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 (29 Dec 2026). 
 | Number | Value | Source / method |
 |---|---|---|
 | blade model | 25 mm wide, 0.15 mm thick, circular arc 3 mm deep (R = 27.5 mm) | MP brief O01 model values (ChatGPT master pack §41); labelled "model" on screen |
-| E, ρ steel | 200 GPa, 7850 kg/m³ | standard carbon-steel values (e.g. OpenStax University Physics Vol. 1, Table 12.1 Young's modulus of steel 20 × 10¹⁰ Pa) |
+| E, ρ steel | 200 GPa, 7850 kg/m³ | standard carbon-steel values (OpenStax College Physics, Table 5.3: steel E = 20 × 10¹⁰ Pa) |
 | I flat | w t³/12 = 0.0070 mm⁴ | computed |
 | I curved | 3.138 mm⁴ (numerical integration over the arc) | computed |
 | ratio | 446× → said "about four hundred and fifty", shown "≈ 450×" + exact "×446" in the note | computed |
