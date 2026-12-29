@@ -229,9 +229,9 @@ def overlay(t):
         ctext(d, 660, [("Like & follow for more puzzles", GR)], fB(34), fade(t, T_LIKE - 0.05, DUR + 1, 0.3))
     note = next((n for a_, b_, n in NOTES if a_ <= t < b_), None)
     if note:
-        f = fI(24); tw = d.textlength(note, font=f)
+        f = fI(28); tw = d.textlength(note, font=f)
         while tw > 830: f = fI(f.size - 1); tw = d.textlength(note, font=f)
-        d.rounded_rectangle([480 - tw / 2 - 18, 1452, 480 + tw / 2 + 18, 1490], radius=18, fill=INK + (180,)); ctext(d, 1456, [(note, GR)], f, 0.95)
+        d.rounded_rectangle([480 - tw / 2 - 18, 1448, 480 + tw / 2 + 18, 1494], radius=18, fill=INK + (180,)); ctext(d, 1456, [(note, GR)], f, 0.95)
     for ch in CHUNKS:
         if ch[0]["start"] - 0.05 <= t <= ch[-1]["end"] + 0.12:
             txt = " ".join(w["text"] for w in ch); f = fB(54); tw = d.textlength(txt, font=f)
