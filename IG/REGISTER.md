@@ -34,7 +34,7 @@ Rules for the Instagram producer runs
 | 16 | IG-016 | Two equal circles — why does one look bigger? | SCHEDULED 01.01 13:00 (Reel 491690402, Story 13:02 491690430; R3 schedule 09/11/13/15/17, 29–31.12 full (5 Reels each) → first free R3 slot) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 29.12 06:16–11:12 | videos/ig/2027-01-01_IG-016/IG-016_two_equal_cookies.mp4 · QA 97/100 · native 1080×1920 60 fps |
 | 17 | IG-017 | Wobbly shelf: why does one diagonal make it rigid? | IN_PROGRESS 29.12 07:55 (native full render 2378 fr = 39.63 s started 07:13, ~12 s/frame; 90-frame trial + native stills checked) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 29.12 06:55– | studio/r3d/ig_IG-017/ |
 | 18 | IG-018 | The kettle clicks off by itself — how does it know? | IN_PROGRESS 29.12 12:43 (native full render 2609 fr = 43.48 s started, ~5.5 s/frame; native stills + 90-frame trial checked) | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 29.12 12:15– | studio/r3d/ig_IG-018/ |
-| 19 | IG-019 | Why does a tape measure stand out straight in mid-air? | TODO | | |
+| 19 | IG-019 | Why does a tape measure stand out straight in mid-air? | CLAIMED 29.12 12:52 | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 29.12 12:52– | studio/r3d/ig_IG-019/ |
 | 20 | IG-020 | Why does a seat belt slide slowly but lock on a hard pull? | TODO | | |
 | 21 | IG-021 | The escalator climbs — why don't the steps tilt? | TODO | | |
 | 22 | IG-022 | 23 people: is a shared birthday more likely than not? | TODO | | |
