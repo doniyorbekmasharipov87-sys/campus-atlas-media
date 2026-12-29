@@ -103,7 +103,7 @@ def steam_src(t):
     if t < T2: out.append((SPOUT, boil(t), 0.6))
     if T7 <= t:
         lk = lid_k(t); out.append((SPOUT, boil(t) * (1 - lk), 0.6)); out.append((LIDGAP, boil(t) * lk, 1.6))
-    if cutaway(t) and boil(t) > 0.35: out.append(((-0.010, 0.002, Z_WATER + 0.004), (boil(t) - 0.35) / 0.65 * 0.7, 2.2))
+    if cutaway(t) and boil(t) > 0.35: out.append(((-0.010, 0.002, Z_WATER + 0.004), (boil(t) - 0.35) / 0.65 * 0.32, 2.2))
     return out
 
 

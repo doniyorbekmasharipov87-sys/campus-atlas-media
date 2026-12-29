@@ -1,0 +1,26 @@
+codec_name=h264
+profile=High
+width=1080
+height=1920
+pix_fmt=yuv420p
+r_frame_rate=60/1
+avg_frame_rate=60/1
+duration=43.483333
+nb_frames=2609
+codec_name=aac
+profile=LC
+sample_rate=48000
+channels=2
+r_frame_rate=0/0
+avg_frame_rate=0/0
+duration=43.483000
+nb_frames=2040
+duration=43.483333
+size=21919060
+nb_read_frames=2609
+    I:         -14.0 LUFS
+    LRA:         2.1 LU
+    Peak:       -1.5 dBFS
+freezedetect n=0.001 d=0.5:
+(end)
+f00ea06f9403ae87dee11bcb42495f6687809c114be4678e4cadea5e2e92dcf6  videos/ig/2027-01-03_IG-018/IG-018_kettle_steam_switch.mp4
