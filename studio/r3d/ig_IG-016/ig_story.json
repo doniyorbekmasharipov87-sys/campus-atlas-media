@@ -1,0 +1,23 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-01_IG-016/IG-016_two_equal_cookies.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-01T13:02:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "STORY",
+  "isAiGenerated": true
+ },
+ "shortener": false,
+ "hasNotReadNotes": false,
+ "descendants": []
+}
