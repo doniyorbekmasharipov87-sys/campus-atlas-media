@@ -79,7 +79,7 @@ R0, TW, WW = 0.0100, 0.0011, 0.048           # spool core radius, webbing thickn
 COIL0 = 1.55                                  # webbing on the roll at payout 0 (m)
 PLATE_Y = 0.0265                              # frame side plates at |y| 0.0255..0.0275
 GUIDE = (-0.0262, 0.0500)                     # top guide slot (x, z)
-LATCH_Z0 = 0.070                              # latch plate bottom z = LATCH_Z0 + payout
+LATCH_Z0 = 0.055                              # latch plate bottom z = LATCH_Z0 + payout
 NT = 20; PITCH = 2 * math.pi / NT; FACE0 = math.radians(4.0)
 RING_TIP, RING_ROOT, RING_OUT = 0.0186, 0.0216, 0.0262
 RING_Y = (-0.0340, -0.0288)
@@ -88,17 +88,17 @@ PAWL_Y = (-0.0338, -0.0314)
 PIV_R, PIV_C = 0.0115, 0.0                    # pawl pivot (spool frame): radius, clock angle
 PAWL_L = 0.0105
 A_REST, BETA_MAX = math.radians(-85), math.radians(38)   # arm direction from the pivot (u radial, v = +c tangential)
-DISC_R, DISC_TR, DISC_NT = 0.0124, 0.0138, 24
+DISC_R, DISC_TR, DISC_NT = 0.0104, 0.0117, 24
 DPITCH = 2 * math.pi / DISC_NT
 DISC_Y = (-0.0402, -0.0352)
 SPR_R, SPR_Y = 0.0158, -0.0374
-HUB_LUG, DISC_LUG = math.radians(150), math.radians(178)   # clock angles (spool / disc frame) of the spring ends
+HUB_LUG, DISC_LUG = math.radians(150), math.radians(190)   # clock angles (spool / disc frame) of the spring ends
 LAG_MAX = math.radians(11); LAG_FREE = 0.45 * LAG_MAX     # pin slot clearance before the pawl moves
 # vehicle sensor (ball in a cone cup + lever with an up-turned finger), in the disc plane, under the disc
 BALL_R, CONE = 0.0048, math.radians(35)
-BALL0 = (0.0060, -0.0240)                     # ball centre at rest
-LEV_PIV, LEV_L, LEV_TH, FINGER = (0.0130, -0.0205), 0.0160, 0.0014, 0.0003
-LEV_Y = (-0.0398, -0.0366)
+BALL0 = (0.0060, -0.0222)                     # ball centre at rest
+LEV_PIV, LEV_L, LEV_TH, FINGER = (0.0130, -0.0187), 0.0160, 0.0014, 0.0006
+LEV_Y = (-0.0433, -0.0417); FINGER_Y = (-0.0433, -0.0388); BALL_Y = -0.0425
 COVER = dict(x=(-0.046, 0.048), z=(-0.052, 0.056), y=(-0.052, 0.034))
 
 
@@ -170,7 +170,8 @@ def lever(u, trav=None):
     tip = (end[0] + nrm[0] * (FINGER + LEV_TH / 2), end[1] + nrm[1] * (FINGER + LEV_TH / 2)); return a, end, tip
 
 
-def _solve_travel(r_want=0.0130):
+def _solve_travel(r_want=None):
+    r_want = r_want or (DISC_R + 0.0005)
     lo, hi = 0.0, 0.008
     for _ in range(40):
         m = (lo + hi) / 2
@@ -187,7 +188,7 @@ def lever_tip_r(u): return math.hypot(*lever(u)[2])
 
 
 # ---------------- choreography -> per-frame state tables
-V_SLOW = 0.08
+V_SLOW = 0.06
 
 
 def _yank(p0, v0, a, th0=0.0):
@@ -323,7 +324,10 @@ def tip_world(t):
 
 def cam_raw(t):
     if t < T1:                       # hook: whole retractor + belt + latch plate, slow push in, tilt following the latch
-        k = ramp(t, 0.0, T1, 0.6); return orbit((-0.012, 0.0, lerp(0.150, 0.160, k)), lerp(0.80, 0.70, k), lerp(-24, -18, k), lerp(10, 12, k), 40)
+        # frame from the housing bottom to the top of the latch plate: the camera pulls back as the belt comes out
+        k = ramp(t, 0.0, T1, 0.6); tp = LATCH_Z0 + _hook_pay(t) + 0.050; lo = COVER["z"][0] - 0.012
+        H = (tp - lo) * 1.30 + 0.05; zc = (tp + lo) / 2 + 0.010
+        return orbit((-0.006, 0.0, zc), H / (2 * math.tan(math.radians(16.7))), lerp(-24, -19, k), lerp(9, 11, k), 40)
     if t < T_CUT2:                   # prediction: closer to the housing, belt winding back in
         k = ramp(t, T1, T_CUT2, 0.6); return orbit((-0.006, 0.0, lerp(0.10, 0.045, k)), lerp(0.60, 0.40, k), lerp(-18, -34, k), lerp(12, 20, k), 40)
     if t < T3:                       # cutaway overview
@@ -333,13 +337,20 @@ def cam_raw(t):
     if t < T5:                       # gentle pull: front view of the mechanism
         k = ramp(t, T4, T5, 0.5); return orbit((0.0, -0.034, 0.0), lerp(0.150, 0.140, k), lerp(-5, 1, k), lerp(7, 5, k), 40)
     if t < T6:                       # slow motion: push in towards the pawl tip at the lock
-        k = ramp(t, T5, T6, 0.8); tp = (-0.006, -0.034, 0.012)
+        k = ramp(t, T5, T6, 0.8); tp = TIP_CLICK
         tg = (lerp(0.0, tp[0], k), -0.034, lerp(0.0, tp[2], k)); return orbit(tg, lerp(0.150, 0.100, k), lerp(-3, -9, k), lerp(5, 8, k), 40)
     if t < T7:                       # rules: medium view, mechanism + belt
         k = ramp(t, T6, T7, 0.6); return orbit((-0.008, -0.018, lerp(0.028, 0.030, k)), lerp(0.36, 0.33, k), lerp(-26, -20, k), lerp(18, 16, k), 40)
     if t < T8:                       # vehicle sensor macro
         k = ramp(t, T7, T8, 0.6); return orbit((0.003, -0.037, lerp(-0.012, -0.014, k)), lerp(0.150, 0.125, k), lerp(-10, -4, k), lerp(5, 3, k), 40)
     k = ramp(t, T8, DUR, 0.8); return orbit((-0.006, -0.010, lerp(0.012, 0.020, k)), lerp(0.30, 0.34, k), lerp(-36, -26, k), lerp(22, 18, k), 40)
+
+
+def _hook_pay(t):
+    """payout the hook camera follows: smooth envelope (no jerk at the yank)"""
+    p_end = 0.030 + V_SLOW * T_YANK0 + EV["hook"][1] / 1000
+    p = 0.030 + V_SLOW * t
+    return min(p, p_end) if t < T_YANK0 + 0.6 else p_end
 
 
 def cam_at(t):
@@ -357,6 +368,9 @@ def project(t, p):
 
 
 def cover_on(t): return t < T_CUT2
+
+
+TIP_CLICK = tip_world(T_CLICK + 0.05)
 
 
 if __name__ == "__main__":
