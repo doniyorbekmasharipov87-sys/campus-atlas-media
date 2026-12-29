@@ -156,6 +156,13 @@ def overlay(t):
             s = 1 if v >= 0 else -1; aa = min(1.0, abs(v) / 0.0035) * a
             arrow(d, (p[0] - 70 * s, p[1]), (p[0] + 80 * s, p[1]), TEAL, aa, 10)
     elif t < T2:                                         # options
+        gb = smooth((t - GB_T + 0.05) / 0.30)
+        if gb > 0.001:                                   # tint the gold preview strap (AgX renders the emissive gold pale)
+            th = theta(t); x0, z0 = post_pt(XL, H0, th); x1, z1 = post_pt(XR, HTOP, th); L = math.hypot(x1 - x0, z1 - z0)
+            ux, uz = (x1 - x0) / L, (z1 - z0) / L; nx, nz = -uz * 0.018, ux * 0.018; yy = yF - 0.085 - 0.009
+            xe, ze = x0 + (x1 - x0) * gb, z0 + (z1 - z0) * gb
+            q = [project(t, (x0 + nx, yy, z0 + nz)), project(t, (xe + nx, yy, ze + nz)), project(t, (xe - nx, yy, ze - nz)), project(t, (x0 - nx, yy, z0 - nz))]
+            if all(q): d.polygon(q, fill=GOLD + (150,))
         a = fade(t, T1, T2); panel(d, (60, 312, 900, 470), a)
         ctext(d, 322, [("A", TEAL), (" · another shelf", WH)], fB(52), fade(t, T_A - 0.1, T2))
         ctext(d, 396, [("B", GOLD), (" · one diagonal", WH)], fB(52), fade(t, T_B - 0.1, T2))
