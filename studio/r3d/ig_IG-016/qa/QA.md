@@ -1,5 +1,5 @@
 # IG-016 QA — "Two equal cookies — why does one look bigger?" (from the real MP4)
-File: `videos/ig/2026-12-31_IG-016/IG-016_two_equal_cookies.mp4` — SHA-256 73c19348c690f8512629ef34800c2310e6241416c9a67497b9ea578a89ca41e2 (qa/ffprobe_loudness.txt). Checked 29.12.2026 11:15 Helsinki.
+File: `videos/ig/2027-01-01_IG-016/IG-016_two_equal_cookies.mp4` — SHA-256 73c19348c690f8512629ef34800c2310e6241416c9a67497b9ea578a89ca41e2 (qa/ffprobe_loudness.txt). Checked 29.12.2026 11:15 Helsinki.
 
 ## Native proof (owner visual standard ★)
 - Raw Cycles frames `$TC/fr/f_0000…f_2423.png`: 2424 frames, **all decode, all 1080×1920 PNG**, contiguous 0–2423, no extra (qa/native_frames_check.txt). 2424 = 60 × 40.40 s.
