@@ -74,20 +74,29 @@ def neighbours():
 NB = neighbours()
 
 
-def nb_offset(t, grp, k):
-    """radial offset (m) of a neighbour from its rest place: slides in at the start (already moving at frame 0), out at 'leave', back at 'Only'"""
-    n = N_BIG if grp == 1 else N_MINI; far = 0.46 if grp == 1 else 0.34
+def nb_offsets(t, grp, k):
+    """(radial intro offset, sideways exit offset) of a neighbour from its rest place (m). Intro: slides in along its radius, already moving
+    at frame 0. Exit at 'leave' and return at 'Only': each half of a ring slides sideways as one rigid block (left half left, right half
+    right) so no two cookies ever touch; minis go first, the big cookies follow."""
     st = 0.10 * k if grp == 1 else 0.06 * k
-    o_in = 0.040 if grp == 1 else 0.035
-    off = o_in * (1 - seg(t, -0.9 + st * 0.6, 1.25 + st * 0.6))              # intro: settles by ~1.5-1.9 s
-    if t >= T_LEAVE: off = far * seg(t, T_LEAVE + st * 0.5, T_LEAVE + 1.35 + st * 0.5)
-    if t >= T_RETURN0: off = far * (1 - seg(t, T_RETURN0 + st * 0.4, T_RETURN1 + st * 0.4))
-    return off
+    o_in = 0.022 if grp == 1 else 0.015
+    rad = o_in * (1 - seg(t, -0.9 + st * 0.6, 1.25 + st * 0.6))
+    far = 0.36 if grp == 1 else 0.30
+    lv = T_LEAVE + (0.45 if grp == 1 else 0.0); rt = T_RETURN0 + (0.0 if grp == 1 else 0.75)
+    side = 0.0
+    if t >= lv: side = far * seg(t, lv, lv + 1.3)
+    if t >= rt: side = far * (1 - seg(t, rt, rt + 1.45))
+    return rad, side
+
+
+def nb_offset(t, grp, k):
+    r, s = nb_offsets(t, grp, k); return r + s
 
 
 def nb_pose(t, grp, k, rx, ry, a):
-    off = nb_offset(t, grp, k)
-    return (rx + off * math.cos(a), ry + off * math.sin(a), 0.0)
+    rad, side = nb_offsets(t, grp, k); gx = G1[0] if grp == 1 else G2[0]
+    sx = -1.0 if rx < gx else 1.0
+    return (rx + rad * math.cos(a) + side * sx, ry + rad * math.sin(a), 0.0)
 
 
 def mover(t):

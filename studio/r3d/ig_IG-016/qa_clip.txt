@@ -1,0 +1,1 @@
+visible interpenetrations: 0 [] | min visible gap mm 6.0 (1.47, 11, 14)
