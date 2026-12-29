@@ -1,6 +1,6 @@
 # QA — IG-018 "The kettle clicks off by itself — how does it know?" (from the real MP4)
 
-File: videos/ig/2027-01-03_IG-018/IG-018_kettle_steam_switch.mp4 · SHA-256 f00ea06f9403ae87dee11bcb42495f6687809c114be4678e4cadea5e2e92dcf6
+File: videos/ig/2027-01-04_IG-018/IG-018_kettle_steam_switch.mp4 · SHA-256 f00ea06f9403ae87dee11bcb42495f6687809c114be4678e4cadea5e2e92dcf6
 
 ## Export evidence (qa/ffprobe_loudness.txt, qa/native_frames_check.txt)
 - ffprobe: h264 High, yuv420p, 1080×1920, r_frame_rate = avg_frame_rate = 60/1 (CFR), nb_read_frames 2609 = 43.483 s × 60; AAC LC 48 kHz stereo.
