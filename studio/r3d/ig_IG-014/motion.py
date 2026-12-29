@@ -139,9 +139,10 @@ def cam_at(t):
         (lt, ln) = frame_cam(ex, ZB + ez, lerp(12000, 13000, smooth(u)), (470, 900), phi=lerp(52, 40, u), el=lerp(-20, -12, u), tgt_y=CLK_Y + 0.009); fs = 16
     elif t < T6:     # clock B close again (day 30 -> 72)
         u = (t - T5) / (T6 - T5); (lt, ln) = frame_cam(0.0, ZB, lerp(2700, 2950, u), (470, 880), phi=lerp(3, 6, u), el=lerp(0, 2, u)); fs = 14
-    else:            # both clocks: pull back, slow continuous arc through the ending
+    else:            # both clocks: pull back, slow continuous arc through the ending (+ a livelier arc/push during the CTA, starts with zero speed)
         u = (t - T6) / (DUR - T6); cz = (ZA + ZB) / 2
-        (lt, ln) = frame_cam(0.0, cz, lerp(1640, 1540, smooth(min(1, (t - T6) / 3.0))) - 40 * max(0, (t - T6 - 3.0)) / max(1, DUR - T6 - 3.0), (400, 990), phi=lerp(6, -8, u), el=lerp(3, 5, u)); fs = 16
+        e = max(0.0, t - T7); ex = e * e / 1.6 if e < 0.8 else e - 0.4
+        (lt, ln) = frame_cam(0.0, cz, lerp(1640, 1540, smooth(min(1, (t - T6) / 3.0))) - 40 * max(0, (t - T6 - 3.0)) / max(1, DUR - T6 - 3.0) + 9.0 * ex, (400, 990), phi=lerp(6, -8, u) - 1.6 * ex, el=lerp(3, 5, u) + 0.35 * ex); fs = 16
     return lt, ln, fs
 
 
