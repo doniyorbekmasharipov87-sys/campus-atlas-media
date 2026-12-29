@@ -1,0 +1,14 @@
+Pull a seat belt slowly and it glides out. Yank it and it locks. How does it know? 🤔 A: speed, B: acceleration, C: friction?
+
+Answer: B — acceleration. Inside the retractor a small heavy disc rides on the belt spool, held by a light spring. Pull gently and the disc just turns along. Yank, and its inertia makes it lag behind — that lag flips a pawl into a ring of teeth: click, locked. A steady pull at 12 cm/s has zero acceleration, so it glides. A second sensor, a steel ball in a little cup, rolls forward when the car brakes hard and trips the same lock.
+
+The rules (UN Regulation No. 16, type 4 retractor): must NOT lock below 0.8 g of belt acceleration, MUST lock at 3 g, within 50 mm of belt; the vehicle sensor locks at 0.45 g braking. (US FMVSS 209: lock within 25 mm at 0.7 g.)
+Model (simplified, generic design): a 6 g yank locks after about 6 mm, in about 13 ms. Slow-motion scenes are labelled.
+Sources: UN Regulation No. 16 §6.2.5.3 (EU Decision 2018/629); 49 CFR 571.209 S4.3(j).
+
+So… can a fast but smooth pull slip through? 👇
+
+AI-generated 3D animation & AI narration (Blender Cycles, Edge TTS).
+Thank you for watching! ❤️ Like and follow for more everyday puzzles.
+
+#SeatBelt #EverydayScience #Physics #Engineering #CampusAtlasEurope

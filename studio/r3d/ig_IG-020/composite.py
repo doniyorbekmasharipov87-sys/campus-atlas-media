@@ -122,11 +122,11 @@ def overlay(t):
         f = fB(26); tw = d.textlength(lab, font=f); d.rounded_rectangle([60, 250, 60 + tw + 36, 296], radius=23, fill=INK + (205,)); d.text((78, 259), lab, font=f, fill=TEAL)
     if t < T1:
         a = 1.0 if t < 0.3 else fade(t, 0.0, T1 + 0.1)
-        panel(d, (90, 330, 870, 590), a)
-        ctext(d, 344, [("SLOW pull → it ", WH), ("GLIDES", TEAL)], fB(56), a)
-        ctext(d, 420, [("YANK → it ", WH), ("LOCKS", RED)], fB(56), a)
-        ctext(d, 500, [("HOW DOES IT ", WH), ("KNOW?", GOLD)], fB(56 if t < T_HOW else int(56 * (1 + 0.08 * max(0.0, 1 - (t - T_HOW) / 0.3)))), a)
-        if t >= HOOK_LOCK_T: stamp(d, t, HOOK_LOCK_T, "CLACK · LOCKED", 1150)
+        panel(d, (90, 960, 870, 1220), a)
+        ctext(d, 974, [("SLOW pull → it ", WH), ("GLIDES", TEAL)], fB(56), a)
+        ctext(d, 1050, [("YANK → it ", WH), ("LOCKS", RED)], fB(56), a)
+        ctext(d, 1130, [("HOW DOES IT ", WH), ("KNOW?", GOLD)], fB(56 if t < T_HOW else int(56 * (1 + 0.08 * max(0.0, 1 - (t - T_HOW) / 0.3)))), a)
+        if t >= HOOK_LOCK_T: stamp(d, t, HOOK_LOCK_T, "CLACK · LOCKED", 820)
     elif t < T_CUT2:
         a = fade(t, T1, T_CUT2 + 0.05); pill(d, 480, 880, [("What does it ", WH), ("sense", GOLD), ("?", WH)], fB(50), a, out=GOLD, center=True)
         for k, (tt, txt) in enumerate(((T_A, "speed"), (T_B, "acceleration"), (T_C, "friction"))):
