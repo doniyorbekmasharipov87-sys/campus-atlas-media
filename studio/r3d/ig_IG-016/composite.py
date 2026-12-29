@@ -124,7 +124,9 @@ def overlay(t):
     # ---- ending: follow-up question + thank-you
     if t >= T_MOON:
         a = fade(t, T_MOON + 0.05, DUR + 1, 0.3)
-        d.rounded_rectangle((110, 270, 830, 560), 36, fill=INK + (int(205 * a),), outline=GOLD + (int(200 * a),), width=3)
+        k = smooth((t - (T_MOONW - 0.45)) / 0.35)                       # panel grows from a small pill to the full question card
+        y1 = lerp(346, 560, k); x0, x1 = lerp(300, 110, k), lerp(640, 830, k)
+        d.rounded_rectangle((x0, 270, x1, y1), 36 if k > 0.3 else 24, fill=INK + (int(205 * a),), outline=GOLD + (int(200 * a),), width=3)
         ctext(d, 290, [("Next puzzle:", GR)], fB(38), a)
         ctext(d, 346, [("Why does the ", WH), ("MOON", GOLD)], fB(52), fade(t, T_MOONW - 0.3, DUR + 1, 0.3))
         ctext(d, 414, [("look huge near the", WH)], fB(48), fade(t, T_MOONW - 0.1, DUR + 1, 0.3))

@@ -1,0 +1,24 @@
+codec_name=h264
+profile=High
+width=1080
+height=1920
+pix_fmt=yuv420p
+color_space=bt709
+r_frame_rate=60/1
+avg_frame_rate=60/1
+duration=40.400000
+nb_read_frames=2424
+codec_name=aac
+profile=LC
+sample_rate=48000
+channels=2
+r_frame_rate=0/0
+avg_frame_rate=0/0
+duration=40.400000
+nb_read_frames=1894
+    I:         -14.0 LUFS
+    LRA:         2.1 LU
+    Peak:       -1.5 dBFS
+freezedetect(-60dB,1s)/blackdetect(0.3s) events:
+0
+73c19348c690f8512629ef34800c2310e6241416c9a67497b9ea578a89ca41e2  /home/claude/campus-atlas-media/videos/ig/2026-12-31_IG-016/IG-016_two_equal_cookies.mp4
