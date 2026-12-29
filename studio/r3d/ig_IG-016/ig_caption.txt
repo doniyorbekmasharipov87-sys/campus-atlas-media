@@ -1,0 +1,14 @@
+Which middle cookie is bigger: the top one or the bottom one? 🍪
+
+Answer: neither. Both butter cookies are exactly 60 mm across (the same 3D model, used twice). Lift one onto the other and the edges match perfectly. Only the neighbours change: next to 100 mm "giant" cookies the middle one looks small, next to 26 mm minis it looks big. This is the Ebbinghaus illusion (Hermann Ebbinghaus, 1850–1909; made famous by Edward Titchener in 1901). Your brain judges size by comparison, not by measuring.
+
+Everyday version: the same portion can look smaller on a big plate (28 cm vs 19 cm here) — the related Delboeuf illusion.
+
+Assumptions: 3D model; top-down and side views use an orthographic camera (no perspective, every object at one scale); illusion strength differs from person to person, so no percentage is claimed.
+Sources: Wikipedia "Ebbinghaus illusion" and "Delboeuf illusion"; Illusions Index "Ebbinghaus illusion".
+AI-generated 3D animation & AI narration (Blender Cycles, Edge TTS voice).
+
+Next puzzle: why does the moon look huge near the horizon? 🌕 Tell us in the comments!
+Thank you so much for watching — if you enjoyed it, a like and a follow mean a lot and bring you a new everyday puzzle every day. 💛
+
+#OpticalIllusion #EbbinghausIllusion #Perception #EverydayScience #CampusAtlasEurope
