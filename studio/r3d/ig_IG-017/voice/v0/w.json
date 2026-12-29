@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.319916
+  },
+  {
+   "type": "word",
+   "text": "shelf",
+   "start": 0.3315,
+   "end": 0.597708
+  },
+  {
+   "type": "word",
+   "text": "wobbles.",
+   "start": 0.60925,
+   "end": 1.095375
+  },
+  {
+   "type": "word",
+   "text": "Add",
+   "start": 1.427333,
+   "end": 1.624083
+  },
+  {
+   "type": "word",
+   "text": "ONE",
+   "start": 1.635666,
+   "end": 1.797707
+  },
+  {
+   "type": "word",
+   "text": "bar:",
+   "start": 1.80925,
+   "end": 2.098583
+  },
+  {
+   "type": "word",
+   "text": "which",
+   "start": 2.43425,
+   "end": 2.573125
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.584708,
+   "end": 2.712041
+  },
+  {
+   "type": "word",
+   "text": "stops",
+   "start": 2.723625,
+   "end": 3.059291
+  },
+  {
+   "type": "word",
+   "text": "it?",
+   "start": 3.070833,
+   "end": 3.1865829999999997
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Loose",
+   "start": 0.1,
+   "end": 0.435666
+  },
+  {
+   "type": "word",
+   "text": "screws",
+   "start": 0.447208,
+   "end": 0.759708
+  },
+  {
+   "type": "word",
+   "text": "act",
+   "start": 0.782875,
+   "end": 0.979625
+  },
+  {
+   "type": "word",
+   "text": "like",
+   "start": 0.991208,
+   "end": 1.130083
+  },
+  {
+   "type": "word",
+   "text": "hinges,",
+   "start": 1.141666,
+   "end": 1.5467490000000002
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 1.789833,
+   "end": 1.870833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.882416,
+   "end": 1.951874
+  },
+  {
+   "type": "word",
+   "text": "rectangle",
+   "start": 1.963416,
+   "end": 2.449541
+  },
+  {
+   "type": "word",
+   "text": "folds",
+   "start": 2.461125,
+   "end": 2.762041
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 2.773625,
+   "end": 2.993541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.005083,
+   "end": 3.074541
+  },
+  {
+   "type": "word",
+   "text": "parallelogram,",
+   "start": 3.086125,
+   "end": 3.919458
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.255083,
+   "end": 4.336083
+  },
+  {
+   "type": "word",
+   "text": "no",
+   "start": 4.347666,
+   "end": 4.532832
+  },
+  {
+   "type": "word",
+   "text": "side",
+   "start": 4.544458,
+   "end": 4.868541
+  },
+  {
+   "type": "word",
+   "text": "gets",
+   "start": 4.880083,
+   "end": 5.065249
+  },
+  {
+   "type": "word",
+   "text": "longer.",
+   "start": 5.076833,
+   "end": 5.505083
+  }
+ ]
+}

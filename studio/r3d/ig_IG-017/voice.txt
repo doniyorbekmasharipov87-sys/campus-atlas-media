@@ -1,0 +1,8 @@
+This shelf wobbles. Add ONE bar: which one stops it?
+A: another shelf, or B: one diagonal?
+Try A. It still sways: every shelf just stays parallel.
+Loose screws act like hinges, so the rectangle folds into a parallelogram, and no side gets longer.
+Now B. It holds! The diagonal makes two triangles, and a triangle can't change shape without changing a side.
+To sway ten centimetres, the diagonal must stretch four centimetres. Steel gives only about two millimetres.
+So B wins. Your turn: why do many shelves use two thin wires in an X?
+Thank you for watching! Like and follow for more everyday puzzles.

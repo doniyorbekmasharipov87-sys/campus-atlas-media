@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.3315
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 0.343041,
+   "end": 0.481916
+  },
+  {
+   "type": "word",
+   "text": "wins.",
+   "start": 0.4935,
+   "end": 0.910166
+  },
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 1.242125,
+   "end": 1.4272909999999999
+  },
+  {
+   "type": "word",
+   "text": "turn:",
+   "start": 1.438875,
+   "end": 1.7629579999999998
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.1565,
+   "end": 2.2722499999999997
+  },
+  {
+   "type": "word",
+   "text": "do",
+   "start": 2.283791,
+   "end": 2.353249
+  },
+  {
+   "type": "word",
+   "text": "many",
+   "start": 2.364833,
+   "end": 2.561583
+  },
+  {
+   "type": "word",
+   "text": "shelves",
+   "start": 2.573166,
+   "end": 2.897249
+  },
+  {
+   "type": "word",
+   "text": "use",
+   "start": 2.908791,
+   "end": 3.047666
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 3.05925,
+   "end": 3.2560000000000002
+  },
+  {
+   "type": "word",
+   "text": "thin",
+   "start": 3.267583,
+   "end": 3.4759160000000002
+  },
+  {
+   "type": "word",
+   "text": "wires",
+   "start": 3.4875,
+   "end": 3.8115829999999997
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 3.823166,
+   "end": 3.892624
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 3.904166,
+   "end": 3.973624
+  },
+  {
+   "type": "word",
+   "text": "X?",
+   "start": 3.985166,
+   "end": 4.332374
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "To",
+   "start": 0.1,
+   "end": 0.250458
+  },
+  {
+   "type": "word",
+   "text": "sway",
+   "start": 0.262041,
+   "end": 0.528249
+  },
+  {
+   "type": "word",
+   "text": "ten",
+   "start": 0.539833,
+   "end": 0.771333
+  },
+  {
+   "type": "word",
+   "text": "centimetres,",
+   "start": 0.782875,
+   "end": 1.431041
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.616208,
+   "end": 1.697208
+  },
+  {
+   "type": "word",
+   "text": "diagonal",
+   "start": 1.708791,
+   "end": 2.287499
+  },
+  {
+   "type": "word",
+   "text": "must",
+   "start": 2.299083,
+   "end": 2.530583
+  },
+  {
+   "type": "word",
+   "text": "stretch",
+   "start": 2.542125,
+   "end": 2.889333
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 2.900916,
+   "end": 3.109249
+  },
+  {
+   "type": "word",
+   "text": "centimetres.",
+   "start": 3.120833,
+   "end": 3.757416
+  },
+  {
+   "type": "word",
+   "text": "Steel",
+   "start": 4.089333,
+   "end": 4.448124
+  },
+  {
+   "type": "word",
+   "text": "gives",
+   "start": 4.459708,
+   "end": 4.6796240000000004
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 4.691208,
+   "end": 4.9458329999999995
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 4.957416,
+   "end": 5.188916
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 5.200458,
+   "end": 5.431958
+  },
+  {
+   "type": "word",
+   "text": "millimetres.",
+   "start": 5.4435,
+   "end": 6.080083
+  }
+ ]
+}

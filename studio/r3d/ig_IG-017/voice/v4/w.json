@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.377791
+  },
+  {
+   "type": "word",
+   "text": "B.",
+   "start": 0.389333,
+   "end": 0.620833
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.952791,
+   "end": 1.1032490000000001
+  },
+  {
+   "type": "word",
+   "text": "holds!",
+   "start": 1.114833,
+   "end": 1.635666
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.971291,
+   "end": 2.133332
+  },
+  {
+   "type": "word",
+   "text": "diagonal",
+   "start": 2.144916,
+   "end": 2.688916
+  },
+  {
+   "type": "word",
+   "text": "makes",
+   "start": 2.700458,
+   "end": 2.908791
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 2.920375,
+   "end": 3.105541
+  },
+  {
+   "type": "word",
+   "text": "triangles,",
+   "start": 3.117125,
+   "end": 3.811583
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.008333,
+   "end": 4.124083000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.135666,
+   "end": 4.181956899999999
+  },
+  {
+   "type": "word",
+   "text": "triangle",
+   "start": 4.1935,
+   "end": 4.70275
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 4.714333,
+   "end": 4.980541
+  },
+  {
+   "type": "word",
+   "text": "change",
+   "start": 4.992125,
+   "end": 5.269915999999999
+  },
+  {
+   "type": "word",
+   "text": "shape",
+   "start": 5.2815,
+   "end": 5.594
+  },
+  {
+   "type": "word",
+   "text": "without",
+   "start": 5.605541,
+   "end": 5.894874
+  },
+  {
+   "type": "word",
+   "text": "changing",
+   "start": 5.9065,
+   "end": 6.242166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 6.253708,
+   "end": 6.299998899999999
+  },
+  {
+   "type": "word",
+   "text": "side.",
+   "start": 6.311583,
+   "end": 6.728249
+  }
+ ]
+}

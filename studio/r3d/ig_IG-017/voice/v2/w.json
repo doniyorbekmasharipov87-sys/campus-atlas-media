@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Try",
+   "start": 0.1,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "A.",
+   "start": 0.424083,
+   "end": 0.586124
+  },
+  {
+   "type": "word",
+   "text": "It",
+   "start": 0.918041,
+   "end": 1.091666
+  },
+  {
+   "type": "word",
+   "text": "still",
+   "start": 1.10325,
+   "end": 1.323166
+  },
+  {
+   "type": "word",
+   "text": "sways:",
+   "start": 1.334708,
+   "end": 1.832374
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 2.214333,
+   "end": 2.3763739999999998
+  },
+  {
+   "type": "word",
+   "text": "shelf",
+   "start": 2.387958,
+   "end": 2.677291
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 2.688875,
+   "end": 2.885625
+  },
+  {
+   "type": "word",
+   "text": "stays",
+   "start": 2.897208,
+   "end": 3.128708
+  },
+  {
+   "type": "word",
+   "text": "parallel.",
+   "start": 3.140291,
+   "end": 3.637957
+  }
+ ]
+}

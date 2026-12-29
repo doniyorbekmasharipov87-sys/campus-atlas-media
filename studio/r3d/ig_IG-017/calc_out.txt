@@ -1,0 +1,12 @@
+diagonal L0 = 1969.8 mm
+sway 10 cm: post tilt 3.18 deg, top drops 2.8 mm
+diagonal A (stretched) = 2010.0 mm -> +40.2 mm (2.04 %)
+diagonal B (squeezed) = 1928.7 mm -> -41.0 mm
+steel yield strain 0.112 % -> elastic stretch of the diagonal before yield 2.20 mm
+ratio needed/available 18x
+rectangle: bars 4, joints 4, needed 2j-3 = 5 -> 1 free motion(s)
+rectangle + 1 diagonal: bars 5, joints 4, needed 2j-3 = 5 -> rigid
+triangle: bars 3, joints 3, needed 2j-3 = 3 -> rigid
+extra shelf at h = 0.6 m: length at 3.18 deg tilt = 800.0 mm (unchanged) -> sway still free
+extra shelf at h = 0.9 m: length at 3.18 deg tilt = 800.0 mm (unchanged) -> sway still free
+extra shelf at h = 1.2 m: length at 3.18 deg tilt = 800.0 mm (unchanged) -> sway still free

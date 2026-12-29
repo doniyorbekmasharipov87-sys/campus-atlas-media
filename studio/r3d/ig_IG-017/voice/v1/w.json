@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.481958
+  },
+  {
+   "type": "word",
+   "text": "another",
+   "start": 0.910166,
+   "end": 1.141666
+  },
+  {
+   "type": "word",
+   "text": "shelf,",
+   "start": 1.15325,
+   "end": 1.523625
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 1.85925,
+   "end": 1.917125
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.928708,
+   "end": 2.2296240000000003
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.646291,
+   "end": 2.7851660000000003
+  },
+  {
+   "type": "word",
+   "text": "diagonal?",
+   "start": 2.79675,
+   "end": 3.3522909999999997
+  }
+ ]
+}
