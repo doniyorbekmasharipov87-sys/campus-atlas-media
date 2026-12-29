@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Pull",
+   "start": 0.1,
+   "end": 0.29675
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.308333,
+   "end": 0.35462390000000005
+  },
+  {
+   "type": "word",
+   "text": "seat",
+   "start": 0.366208,
+   "end": 0.643999
+  },
+  {
+   "type": "word",
+   "text": "belt",
+   "start": 0.655541,
+   "end": 0.8291660000000001
+  },
+  {
+   "type": "word",
+   "text": "slowly,",
+   "start": 0.84075,
+   "end": 1.326875
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.604625,
+   "end": 1.697208
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.708791,
+   "end": 1.778249
+  },
+  {
+   "type": "word",
+   "text": "glides",
+   "start": 1.789833,
+   "end": 2.148624
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 2.160166,
+   "end": 2.380082
+  },
+  {
+   "type": "word",
+   "text": "Yank",
+   "start": 2.712041,
+   "end": 3.024541
+  },
+  {
+   "type": "word",
+   "text": "it,",
+   "start": 3.036125,
+   "end": 3.1402910000000004
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.429625,
+   "end": 3.4875000000000003
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.499083,
+   "end": 3.580083
+  },
+  {
+   "type": "word",
+   "text": "locks.",
+   "start": 3.591666,
+   "end": 4.019916
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 4.355541,
+   "end": 4.505999
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 4.517583,
+   "end": 4.633333
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.644916,
+   "end": 4.737499000000001
+  },
+  {
+   "type": "word",
+   "text": "know?",
+   "start": 4.749083,
+   "end": 5.026873999999999
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.562958
+  },
+  {
+   "type": "word",
+   "text": "speed.",
+   "start": 0.852333,
+   "end": 1.257416
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.589333,
+   "end": 1.901833
+  },
+  {
+   "type": "word",
+   "text": "acceleration.",
+   "start": 2.110166,
+   "end": 2.793041
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 3.128708,
+   "end": 3.510666
+  },
+  {
+   "type": "word",
+   "text": "friction.",
+   "start": 3.788416,
+   "end": 4.193499
+  }
+ ]
+}

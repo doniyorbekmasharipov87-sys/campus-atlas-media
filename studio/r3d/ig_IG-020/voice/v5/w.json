@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Yank,",
+   "start": 0.1,
+   "end": 0.5050830000000001
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 0.829166,
+   "end": 0.8754569
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.887041,
+   "end": 0.9680409999999999
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 0.979625,
+   "end": 1.211125
+  },
+  {
+   "type": "word",
+   "text": "lags",
+   "start": 1.222666,
+   "end": 1.4772910000000001
+  },
+  {
+   "type": "word",
+   "text": "behind.",
+   "start": 1.488875,
+   "end": 2.009708
+  },
+  {
+   "type": "word",
+   "text": "That",
+   "start": 2.341666,
+   "end": 2.549999
+  },
+  {
+   "type": "word",
+   "text": "lag",
+   "start": 2.561583,
+   "end": 2.804624
+  },
+  {
+   "type": "word",
+   "text": "flips",
+   "start": 2.816208,
+   "end": 3.070833
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.082416,
+   "end": 3.1287068999999996
+  },
+  {
+   "type": "word",
+   "text": "pawl",
+   "start": 3.140291,
+   "end": 3.441207
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 3.452791,
+   "end": 3.591666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.60325,
+   "end": 3.68425
+  },
+  {
+   "type": "word",
+   "text": "teeth.",
+   "start": 3.695833,
+   "end": 4.0777909999999995
+  },
+  {
+   "type": "word",
+   "text": "Click!",
+   "start": 4.413416,
+   "end": 4.795374
+  },
+  {
+   "type": "word",
+   "text": "Locked.",
+   "start": 5.131,
+   "end": 5.570833
+  }
+ ]
+}

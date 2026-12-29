@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "On",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.285166,
+   "end": 0.354624
+  },
+  {
+   "type": "word",
+   "text": "spool",
+   "start": 0.366208,
+   "end": 0.690291
+  },
+  {
+   "type": "word",
+   "text": "rides",
+   "start": 0.701833,
+   "end": 0.944874
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.9565,
+   "end": 0.979666
+  },
+  {
+   "type": "word",
+   "text": "heavy",
+   "start": 0.991208,
+   "end": 1.280541
+  },
+  {
+   "type": "word",
+   "text": "little",
+   "start": 1.292125,
+   "end": 1.488875
+  },
+  {
+   "type": "word",
+   "text": "disc,",
+   "start": 1.500458,
+   "end": 1.8592490000000002
+  },
+  {
+   "type": "word",
+   "text": "held",
+   "start": 2.09075,
+   "end": 2.264375
+  },
+  {
+   "type": "word",
+   "text": "by",
+   "start": 2.275916,
+   "end": 2.414791
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.426375,
+   "end": 2.4726659
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 2.48425,
+   "end": 2.704166
+  },
+  {
+   "type": "word",
+   "text": "spring.",
+   "start": 2.71575,
+   "end": 3.074541
+  }
+ ]
+}

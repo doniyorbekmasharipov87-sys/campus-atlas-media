@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "rule:",
+   "start": 0.285166,
+   "end": 0.586082
+  },
+  {
+   "type": "word",
+   "text": "below",
+   "start": 0.863875,
+   "end": 1.1185
+  },
+  {
+   "type": "word",
+   "text": "zero",
+   "start": 1.130083,
+   "end": 1.430999
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 1.442583,
+   "end": 1.789791
+  },
+  {
+   "type": "word",
+   "text": "eight",
+   "start": 1.801375,
+   "end": 1.917125
+  },
+  {
+   "type": "word",
+   "text": "g",
+   "start": 1.928708,
+   "end": 2.1023330000000002
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.113875,
+   "end": 2.206458
+  },
+  {
+   "type": "word",
+   "text": "pull,",
+   "start": 2.218041,
+   "end": 2.542124
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.854625,
+   "end": 2.9009158999999998
+  },
+  {
+   "type": "word",
+   "text": "must",
+   "start": 2.9125,
+   "end": 3.1092500000000003
+  },
+  {
+   "type": "word",
+   "text": "not",
+   "start": 3.120833,
+   "end": 3.282874
+  },
+  {
+   "type": "word",
+   "text": "lock.",
+   "start": 3.294458,
+   "end": 3.653249
+  },
+  {
+   "type": "word",
+   "text": "At",
+   "start": 3.985166,
+   "end": 4.193499
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 4.205083,
+   "end": 4.482874
+  },
+  {
+   "type": "word",
+   "text": "g,",
+   "start": 4.494458,
+   "end": 4.806958
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 5.084708,
+   "end": 5.154166
+  },
+  {
+   "type": "word",
+   "text": "must.",
+   "start": 5.16575,
+   "end": 5.489833
+  }
+ ]
+}

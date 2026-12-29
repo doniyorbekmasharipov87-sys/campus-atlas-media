@@ -1,0 +1,10 @@
+Pull a seat belt slowly, and it glides out. Yank it, and it locks. How does it know?
+A: speed. B: acceleration. C: friction.
+Look inside. The belt winds on a spool, inside a ring of teeth.
+On the spool rides a heavy little disc, held by a light spring.
+Pull gently, and the disc just turns along.
+Yank, and the disc lags behind. That lag flips a pawl into the teeth. Click! Locked.
+The rule: below zero point eight g of pull, it must not lock. At three g, it must.
+Hard braking works too: a steel ball rolls forward and trips it.
+Answer B: it feels acceleration, not speed. So can a fast but smooth pull slip through?
+Thanks for watching! Like and follow for more everyday puzzles.

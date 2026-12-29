@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Pull",
+   "start": 0.1,
+   "end": 0.3315
+  },
+  {
+   "type": "word",
+   "text": "gently,",
+   "start": 0.343041,
+   "end": 0.701832
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 0.968041,
+   "end": 1.0490410000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.060666,
+   "end": 1.141666
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 1.15325,
+   "end": 1.4078750000000002
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 1.431,
+   "end": 1.616166
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 1.627791,
+   "end": 1.859291
+  },
+  {
+   "type": "word",
+   "text": "along.",
+   "start": 1.870833,
+   "end": 2.275916
+  }
+ ]
+}

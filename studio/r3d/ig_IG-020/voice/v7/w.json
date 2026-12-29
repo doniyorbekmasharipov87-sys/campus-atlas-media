@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Hard",
+   "start": 0.1,
+   "end": 0.38933300000000004
+  },
+  {
+   "type": "word",
+   "text": "braking",
+   "start": 0.400916,
+   "end": 0.724999
+  },
+  {
+   "type": "word",
+   "text": "works",
+   "start": 0.736583,
+   "end": 1.002791
+  },
+  {
+   "type": "word",
+   "text": "too:",
+   "start": 1.014333,
+   "end": 1.280541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.500458,
+   "end": 1.535166
+  },
+  {
+   "type": "word",
+   "text": "steel",
+   "start": 1.54675,
+   "end": 1.882416
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 1.894,
+   "end": 2.1139159999999997
+  },
+  {
+   "type": "word",
+   "text": "rolls",
+   "start": 2.125458,
+   "end": 2.345374
+  },
+  {
+   "type": "word",
+   "text": "forward",
+   "start": 2.356958,
+   "end": 2.750458
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.785166,
+   "end": 2.8661659999999998
+  },
+  {
+   "type": "word",
+   "text": "trips",
+   "start": 2.877791,
+   "end": 3.1671240000000003
+  },
+  {
+   "type": "word",
+   "text": "it.",
+   "start": 3.178708,
+   "end": 3.329166
+  }
+ ]
+}

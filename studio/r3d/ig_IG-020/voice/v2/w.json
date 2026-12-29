@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.34304100000000004
+  },
+  {
+   "type": "word",
+   "text": "inside.",
+   "start": 0.354625,
+   "end": 0.852291
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.18425,
+   "end": 1.346291
+  },
+  {
+   "type": "word",
+   "text": "belt",
+   "start": 1.357875,
+   "end": 1.577791
+  },
+  {
+   "type": "word",
+   "text": "winds",
+   "start": 1.589333,
+   "end": 1.786083
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 1.797666,
+   "end": 1.890249
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.901833,
+   "end": 1.9481239000000001
+  },
+  {
+   "type": "word",
+   "text": "spool,",
+   "start": 1.959708,
+   "end": 2.3879580000000002
+  },
+  {
+   "type": "word",
+   "text": "inside",
+   "start": 2.631,
+   "end": 2.978208
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.989833,
+   "end": 3.0129989999999998
+  },
+  {
+   "type": "word",
+   "text": "ring",
+   "start": 3.024541,
+   "end": 3.2212910000000003
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 3.232875,
+   "end": 3.313875
+  },
+  {
+   "type": "word",
+   "text": "teeth.",
+   "start": 3.325458,
+   "end": 3.695833
+  }
+ ]
+}

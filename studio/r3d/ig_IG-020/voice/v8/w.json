@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer",
+   "start": 0.1,
+   "end": 0.49350000000000005
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 0.505083,
+   "end": 0.6671239999999999
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.92175,
+   "end": 0.991208
+  },
+  {
+   "type": "word",
+   "text": "feels",
+   "start": 1.002791,
+   "end": 1.257416
+  },
+  {
+   "type": "word",
+   "text": "acceleration,",
+   "start": 1.269,
+   "end": 1.9402909999999998
+  },
+  {
+   "type": "word",
+   "text": "not",
+   "start": 2.252791,
+   "end": 2.3916660000000003
+  },
+  {
+   "type": "word",
+   "text": "speed.",
+   "start": 2.40325,
+   "end": 2.785208
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 3.117125,
+   "end": 3.337041
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 3.348625,
+   "end": 3.4759580000000003
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.4875,
+   "end": 3.522208
+  },
+  {
+   "type": "word",
+   "text": "fast",
+   "start": 3.533791,
+   "end": 3.904166
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 3.91575,
+   "end": 4.0315
+  },
+  {
+   "type": "word",
+   "text": "smooth",
+   "start": 4.043041,
+   "end": 4.355541
+  },
+  {
+   "type": "word",
+   "text": "pull",
+   "start": 4.367125,
+   "end": 4.54075
+  },
+  {
+   "type": "word",
+   "text": "slip",
+   "start": 4.552333,
+   "end": 4.772249
+  },
+  {
+   "type": "word",
+   "text": "through?",
+   "start": 4.783791,
+   "end": 5.026832
+  }
+ ]
+}
