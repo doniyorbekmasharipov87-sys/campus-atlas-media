@@ -86,7 +86,7 @@ def strap(name, L, m, mk, holes=True):
 
 
 def build(res, spp):
-    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; sc.cycles.denoising_quality = "BALANCED"
+    sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = False; sc.cycles.denoising_quality = os.environ.get("DNQ", "BALANCED"); sc.cycles.denoising_prefilter = os.environ.get("DNP", "FAST")
     sc.cycles.max_bounces = 4; sc.cycles.glossy_bounces = 2; sc.cycles.diffuse_bounces = 2; sc.cycles.transmission_bounces = 1; sc.cycles.transparent_max_bounces = 4
     sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False; sc.cycles.seed = 0
     sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.05
@@ -98,7 +98,7 @@ def build(res, spp):
              glide=mat("glide", "#34495E", 0.0, 0.6), book1=mat("b1", "#34495E", 0.0, 0.62), book2=mat("b2", "#B94B42", 0.0, 0.62), book3=mat("b3", "#E8E8E3", 0.0, 0.6),
              book4=mat("b4", "#328F83", 0.0, 0.62), book5=mat("b5", "#D8A34A", 0.0, 0.62), pages=mat("pg", "#EFEADB", 0.0, 0.7), card=mat("card", "#B89466", 0.0, 0.7, bump=0.1, bscale=200),
              ceramic=mat("cer", "#C9CBC7", 0.0, 0.45), basket=mat("bask", "#A88A62", 0.0, 0.68, bump=0.4, bscale=60, bdist=0.002),
-             ghA=mat("ghA", "#328F83", 0.0, 0.5, alpha=0.85, emit=0.35), ghB=mat("ghB", "#D8A34A", 0.0, 0.5, alpha=0.9, emit=0.45))
+             ghA=mat("ghA", "#328F83", 0.0, 0.5, alpha=0.85, emit=0.35), ghB=mat("ghB", "#D8A34A", 0.0, 0.5, alpha=1.0, emit=0.6))
     # room
     bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 0, 0)); bpy.context.active_object.data.materials.append(M["floor"])
     bpy.ops.mesh.primitive_plane_add(size=12, location=(0, WALL_Y, 3.0), rotation=(math.pi / 2, 0, 0)); bpy.context.active_object.data.materials.append(M["wall"])

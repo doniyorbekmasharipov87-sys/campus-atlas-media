@@ -192,7 +192,7 @@ def overlay(t):
             d.line(r1 + [r1[0]], fill=INK + (int(170 * a),), width=14); d.line(r1 + [r1[0]], fill=TEAL + (int(255 * a),), width=8)
             for p in r1: d.ellipse([p[0] - 13, p[1] - 13, p[0] + 13, p[1] + 13], fill=GOLD + (int(255 * a),), outline=INK + (int(255 * a),), width=3)
             top = ((r1[2][0] + r1[3][0]) / 2, (r1[2][1] + r1[3][1]) / 2); left = ((r1[0][0] + r1[3][0]) / 2, (r1[0][1] + r1[3][1]) / 2)
-            pill(d, top[0], top[1] - 82, [("80 cm", GOLD)], fB(40), a, center=True)
+            pill(d, top[0], top[1] + 34, [("80 cm", GOLD)], fB(40), a, center=True)
             pill(d, left[0] + 26, left[1] - 26, [("180 cm", GOLD)], fB(40), a)
         panel(d, (60, 312, 900, 400), a)
         if t < T_FOLDS - 0.2: ctext(d, 322, [("4 sides · ", WH), ("4 hinges", TEAL)], fB(52), a)
