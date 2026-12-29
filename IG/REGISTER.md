@@ -32,7 +32,7 @@ Rules for the Instagram producer runs
 | 14 | IG-014 | A stopped clock or a slow clock — which is right more often? | SCHEDULED 30.12 15:00 (Reel 491395070, Story 15:02 491395086; first free owner R3 slot 09/11/13/15/17) | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 29.12 00:17–06:15 | videos/ig/2026-12-30_IG-014/IG-014_stopped_or_slow_clock.mp4 · QA 97/100 · native 1080×1920 60 fps |
 | 15 | IG-015 | A light ball on a heavy ball: can it bounce higher than it fell? | IN_PROGRESS 29.12 01:27 (native full render 2692 fr = 44.87 s started 01:23, ~10–15 s/frame; 15 native stills + overlays checked) | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run, 29.12 00:52– | studio/r3d/ig_IG-015/ |
 | 16 | IG-016 | Two equal circles — why does one look bigger? | CLAIMED 29.12 06:16 | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 29.12 06:16– | studio/r3d/ig_IG-016/ |
-| 17 | IG-017 | Wobbly shelf: why does one diagonal make it rigid? | IN_PROGRESS 29.12 07:40 (scene, motion, voice, composite; native stills checked) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 29.12 06:55– | studio/r3d/ig_IG-017/ |
+| 17 | IG-017 | Wobbly shelf: why does one diagonal make it rigid? | IN_PROGRESS 29.12 07:55 (native full render 2378 fr = 39.63 s started 07:13, ~12 s/frame; 90-frame trial + native stills checked) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 29.12 06:55– | studio/r3d/ig_IG-017/ |
 | 18 | IG-018 | The kettle clicks off by itself — how does it know? | TODO | | |
 | 19 | IG-019 | Why does a tape measure stand out straight in mid-air? | TODO | | |
 | 20 | IG-020 | Why does a seat belt slide slowly but lock on a hard pull? | TODO | | |
