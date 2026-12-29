@@ -229,9 +229,9 @@ def orbit(target, dist, az, el, lens):
 
 def cam_raw(t):
     if t < T1:          # hook: 3/4 front-right, slow push in
-        k = ramp(t, 0.0, T_FLOPS + 0.4, 0.8); return orbit((0.07, 0.0, lerp(0.07, 0.03, k)), lerp(0.56, 0.76, k), lerp(77, 72, k), lerp(19, 18, k), 40)
+        k = ramp(t, 0.0, T_FLOPS + 0.4, 0.8); return orbit((0.075, 0.0, lerp(0.07, 0.03, k)), lerp(0.56, 0.80, k), lerp(78, 77, k), lerp(19, 18, k), 40)
     if t < T2:          # prediction: slow orbit to a straighter side view
-        k = ramp(t, T1, T2, 0.6); return orbit((0.07, 0.0, 0.03), lerp(0.76, 0.72, k), lerp(72, 82, k), lerp(18, 15, k), 40)
+        k = ramp(t, T1, T2, 0.6); return orbit((0.075, 0.0, 0.03), lerp(0.80, 0.76, k), lerp(77, 84, k), lerp(18, 15, k), 40)
     if t < T3:          # slice: both cut ends, end-on
         k = ramp(t, T2, T3, 0.5); c = (BENCH_X - 0.004, BENCH_Y, (BENCH_Z[0] + BENCH_Z[1]) / 2 - 0.004)
         return _cam((c[0] + lerp(0.19, 0.16, k), c[1] - lerp(0.030, 0.010, k), c[2] + lerp(0.012, 0.006, k)), c, 50)
@@ -240,7 +240,7 @@ def cam_raw(t):
         return _cam((c[0] + lerp(0.11, 0.075, k), c[1] - lerp(0.010, 0.004, k), c[2] + lerp(0.004, 0.0025, k)), c, 50)
     if t < T5:          # curved end macro, slow pull back to see the depth
         k = ramp(t, T4, T5, 0.6); c = (BENCH_X - 0.004, BENCH_Y, BENCH_Z[1] - 0.0015)
-        return _cam((c[0] + lerp(0.075, 0.100, k), c[1] - lerp(0.004, 0.012, k), c[2] + lerp(0.003, 0.008, k)), c, 50)
+        return _cam((c[0] + lerp(0.098, 0.118, k), c[1] - lerp(0.004, 0.010, k), c[2] + lerp(0.004, 0.009, k)), c, 50)
     if t < T6:          # push too far: high behind-left of case A, looking along the blade
         k = ramp(t, T5, T6, 0.6)
         if t < T_CUT5:
@@ -252,7 +252,7 @@ def cam_raw(t):
     if t < T7:          # cutaway: side view of case A
         k = ramp(t, T6, T7, 0.5); c = (-0.022, YA, RISER_H + 0.034)
         return _cam((c[0] + lerp(0.010, 0.000, k), c[1] - lerp(0.30, 0.26, k), c[2] + lerp(0.030, 0.022, k)), c, 50)
-    k = ramp(t, T7, DUR, 0.8); return orbit((0.07, 0.0, 0.03), lerp(0.80, 0.76, k), lerp(74, 78, k), lerp(20, 18, k), 40)
+    k = ramp(t, T7, DUR, 0.8); return orbit((0.075, 0.0, 0.03), lerp(0.82, 0.78, k), lerp(77, 80, k), lerp(20, 18, k), 40)
 
 
 def cam_at(t):
