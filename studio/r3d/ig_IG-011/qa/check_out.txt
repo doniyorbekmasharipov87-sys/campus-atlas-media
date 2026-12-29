@@ -1,0 +1,9 @@
+raw PNG frames: 2606 expected 2606 contiguous: True
+decode errors: 0 sizes: {(1080, 1920)} identical (md5) groups: 0
+adjacent-frame mean abs diff (270x480 luma): min 0.056, p1 0.082, median 0.140, max 29.790; frames with diff < 0.02: 0
+video: h264 High yuv420p 1080x1920 r 60/1 avg 60/1 frames 2606
+audio: aac 48000 Hz 2 ch
+duration: 43.440000 s (timeline 43.44 )
+loudness: I:         -14.0 LUFS Peak:       -1.4 dBFS
+freeze events: 0 black events: 0
+min clearance ice -> glass inner wall: 9.4 mm; violations (< 1 mm): 0
