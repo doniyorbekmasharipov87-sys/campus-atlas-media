@@ -144,7 +144,8 @@ def overlay(t):
         panel(d, (60, 312, 900, 470), a)
         if t < T_FALL - 0.3:
             ctext(d, 322, [("BASKETBALL", (232, 150, 96)), (" hits first", WH)], fB(52), a)
-            ctext(d, 398, [("bounces up at ", WH), ("v", GOLD)], fB(46), fade(t, T_SPEED - 0.2, S5))
+            if t < T_SPEED - 0.2: ctext(d, 398, [("both falling at ", WH), ("v", TEAL)], fB(46), a)
+            else: ctext(d, 398, [("bounces up at ", WH), ("v", GOLD)], fB(46), fade(t, T_SPEED - 0.2, S5))
         elif t < T_BACK - 0.1:
             ctext(d, 322, [("TENNIS BALL", (196, 214, 96)), (" still falls at ", WH), ("v", TEAL)], fB(46), a)
             ctext(d, 398, [("they meet at ", WH), ("2v", GOLD)], fB(48), fade(t, T_2V - 0.15, S5))
@@ -163,7 +164,7 @@ def overlay(t):
                 if T_FALL - 0.3 < t: pill(d, xt - 150, pt[1] + 10, [("v", TEAL)], fB(46), fade(t, T_FALL - 0.2, S5))
             elif tau > TC1 - 0.0001:
                 arrow(d, xt, pt[1] + 30, pt[1] + 30 - PPV * vt, GOLD, fade(t, T_BACK - 0.2, S5)); pill(d, xt - 210, pt[1] - 80, [("2.65 v" if tau > TC1 + 0.0004 else f"{vt:.2f} v", GOLD)], fB(46), fade(t, T_BACK - 0.2, S5))
-            if T_SPEED - 0.2 < t < T_BACK - 0.1 and tau > TF1 - 0.0001: pill(d, xa + 30, pb[1] - 30, [("v", GOLD)], fB(46), fade(t, T_SPEED - 0.2, T_BACK))
+            if T_SPEED - 0.2 < t < T_BACK - 0.1 and tau > TF1 - 0.0001: pill(d, xa + 52, pb[1] - 30, [("v", GOLD)], fB(46), fade(t, T_SPEED - 0.2, T_BACK))
             if T_2V - 0.2 < t < T_BACK + 0.4:
                 g = fade(t, T_2V - 0.2, T_BACK + 0.4); my = (pb[1] - rb + pt[1] + rt) / 2
                 pill(d, pb[0] + rb + 140, my - 30, [("closing ", WH), ("2v", GOLD)], fB(42), g)
