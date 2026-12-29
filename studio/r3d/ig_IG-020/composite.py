@@ -145,7 +145,7 @@ def overlay(t):
         tp = tip_world(t)
         tag(d, t, tp, 60, 260, [("PAWL ", TEAL), ("stays in", WH)], fB(44), fade(t, T_TURNS - 0.3, T5), TEAL, ymax=1230)
     elif t < T6:
-        hot = t >= T_LAGS - 0.2
+        hot = True
         gauge(d, t, 330, 6.0, math.degrees(s["lag"]), fade(t, T5 + 0.05, T6 + 0.05), hot)
         tag(d, t, tip_world(t), -420, 280, [("PAWL ", TEAL), ("flips out", WH)], fB(44), fade(t, T_FLIPS - 0.1, T_CLICK - 0.05), TEAL, ymax=1230)
         if t >= T_CLICK: stamp(d, t, T_CLICK, "CLICK · LOCKED", 1150)
