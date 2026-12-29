@@ -1,0 +1,24 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "Same steel, same thickness — so why does one tape measure stand straight out while the other flops? 🤔 A: harder steel, B: a spring in the case, C: its shape?\n\nAnswer: C — the shape. A tape-measure blade is curved across its width, like a shallow gutter. Bending stiffness depends on how far the steel sits from the bend: the curve spreads the same steel 3 mm deep.\n\nNumbers (our model, calc in the video notes): 25 mm wide, 0.15 mm steel blade. Flat: I = 0.0070 mm⁴. Curved 3 mm deep: I ≈ 3.14 mm⁴ → about 450× stiffer, with no extra steel. Push it too far and the curve flattens at one spot — the tape folds. Inside the case it is flattened, so it rolls up.\nAssumptions: steel E = 200 GPa, blade weight only, circular-arc profile; fold position illustrative.\nSources: US Patent 10,712,142 B2 (tape blade profile and standout); Seffen & Pellegrino, Proc. R. Soc. A 455 (1999), tape springs; Walker & Aglietti, Proc. IMechE G 221 (2007).\n\nTry it: curve a paper strip into a gutter — how far can it reach? 📏\n\nAI-generated 3D animation & AI narration (Blender Cycles, Edge TTS).\nThank you for watching! ❤️ Like and follow for more everyday puzzles.\n\n#TapeMeasure #EverydayScience #Physics #Engineering #CampusAtlasEurope",
+ "firstCommentText": "Try it: curve a paper strip into a gutter. How far did yours reach before it folded? 👇",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-03_IG-019_tape_measure_stands_out.mp4"
+ ],
+ "videoCoverMilliseconds": 1000,
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-03T13:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}
