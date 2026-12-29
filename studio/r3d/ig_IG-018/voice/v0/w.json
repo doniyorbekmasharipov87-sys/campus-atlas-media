@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 0.1,
+   "end": 0.319916
+  },
+  {
+   "type": "word",
+   "text": "kettle",
+   "start": 0.3315,
+   "end": 0.574541
+  },
+  {
+   "type": "word",
+   "text": "switches",
+   "start": 0.586125,
+   "end": 0.979625
+  },
+  {
+   "type": "word",
+   "text": "off",
+   "start": 0.991208,
+   "end": 1.118541
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.130083,
+   "end": 1.1879579999999998
+  },
+  {
+   "type": "word",
+   "text": "moment",
+   "start": 1.199541,
+   "end": 1.488874
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.500458,
+   "end": 1.569916
+  },
+  {
+   "type": "word",
+   "text": "boils,",
+   "start": 1.5815,
+   "end": 1.9981659999999999
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 2.194916,
+   "end": 2.2990820000000003
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 2.310666,
+   "end": 2.437999
+  },
+  {
+   "type": "word",
+   "text": "switch",
+   "start": 2.449541,
+   "end": 2.7157489999999997
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 2.727333,
+   "end": 2.9819579999999997
+  },
+  {
+   "type": "word",
+   "text": "touches",
+   "start": 2.9935,
+   "end": 3.294416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.306,
+   "end": 3.375458
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 3.387041,
+   "end": 3.780541
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 4.1125,
+   "end": 4.262958
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 4.274541,
+   "end": 4.390291
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.401833,
+   "end": 4.494416
+  },
+  {
+   "type": "word",
+   "text": "know?",
+   "start": 4.506,
+   "end": 4.783791
+  }
+ ]
+}

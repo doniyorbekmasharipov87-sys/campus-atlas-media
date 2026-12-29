@@ -1,0 +1,130 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "When",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.273625,
+   "end": 0.343083
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 0.354625,
+   "end": 0.620833
+  },
+  {
+   "type": "word",
+   "text": "boils,",
+   "start": 0.632416,
+   "end": 0.944916
+  },
+  {
+   "type": "word",
+   "text": "hot",
+   "start": 1.095375,
+   "end": 1.245833
+  },
+  {
+   "type": "word",
+   "text": "steam",
+   "start": 1.257416,
+   "end": 1.5352070000000002
+  },
+  {
+   "type": "word",
+   "text": "rushes",
+   "start": 1.54675,
+   "end": 1.8013750000000002
+  },
+  {
+   "type": "word",
+   "text": "down",
+   "start": 1.812958,
+   "end": 2.032874
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.044458,
+   "end": 2.125458
+  },
+  {
+   "type": "word",
+   "text": "tube,",
+   "start": 2.137041,
+   "end": 2.4727069999999998
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.681,
+   "end": 2.773583
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 2.785166,
+   "end": 3.0282069999999996
+  },
+  {
+   "type": "word",
+   "text": "snaps,",
+   "start": 3.039833,
+   "end": 3.5027909999999998
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.73425,
+   "end": 3.768958
+  },
+  {
+   "type": "word",
+   "text": "rod",
+   "start": 3.780541,
+   "end": 4.0698739999999995
+  },
+  {
+   "type": "word",
+   "text": "pushes",
+   "start": 4.0815,
+   "end": 4.359291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.370833,
+   "end": 4.451833000000001
+  },
+  {
+   "type": "word",
+   "text": "contacts",
+   "start": 4.463416,
+   "end": 4.995832
+  },
+  {
+   "type": "word",
+   "text": "apart:",
+   "start": 5.007416,
+   "end": 5.366207
+  },
+  {
+   "type": "word",
+   "text": "power",
+   "start": 5.701833,
+   "end": 6.0374989999999995
+  },
+  {
+   "type": "word",
+   "text": "off.",
+   "start": 6.049083,
+   "end": 6.349999
+  }
+ ]
+}

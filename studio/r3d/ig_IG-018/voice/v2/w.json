@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Cut",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.285166,
+   "end": 0.377749
+  },
+  {
+   "type": "word",
+   "text": "open:",
+   "start": 0.389333,
+   "end": 0.7018329999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.060666,
+   "end": 1.0838320000000001
+  },
+  {
+   "type": "word",
+   "text": "hidden",
+   "start": 1.095375,
+   "end": 1.361583
+  },
+  {
+   "type": "word",
+   "text": "tube",
+   "start": 1.373166,
+   "end": 1.6162070000000002
+  },
+  {
+   "type": "word",
+   "text": "runs",
+   "start": 1.627791,
+   "end": 1.8361239999999999
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 1.847666,
+   "end": 1.9865410000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.998166,
+   "end": 2.0791660000000003
+  },
+  {
+   "type": "word",
+   "text": "top,",
+   "start": 2.09075,
+   "end": 2.4264159999999997
+  },
+  {
+   "type": "word",
+   "text": "down",
+   "start": 2.750458,
+   "end": 2.924083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.935666,
+   "end": 2.993541
+  },
+  {
+   "type": "word",
+   "text": "handle,",
+   "start": 3.005083,
+   "end": 3.398583
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 3.583791,
+   "end": 3.653249
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.664833,
+   "end": 3.734291
+  },
+  {
+   "type": "word",
+   "text": "switch.",
+   "start": 3.745833,
+   "end": 4.185666
+  }
+ ]
+}

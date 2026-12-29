@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "There",
+   "start": 0.1,
+   "end": 0.29675
+  },
+  {
+   "type": "word",
+   "text": "sits",
+   "start": 0.308333,
+   "end": 0.493499
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.505083,
+   "end": 0.5397909999999999
+  },
+  {
+   "type": "word",
+   "text": "small",
+   "start": 0.551375,
+   "end": 0.875458
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 0.887041,
+   "end": 1.164832
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.176375,
+   "end": 1.268958
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.280541,
+   "end": 1.500457
+  },
+  {
+   "type": "word",
+   "text": "metals,",
+   "start": 1.512041,
+   "end": 1.9865819999999998
+  },
+  {
+   "type": "word",
+   "text": "bonded",
+   "start": 2.102333,
+   "end": 2.414833
+  },
+  {
+   "type": "word",
+   "text": "together.",
+   "start": 2.426375,
+   "end": 2.8662080000000003
+  }
+ ]
+}

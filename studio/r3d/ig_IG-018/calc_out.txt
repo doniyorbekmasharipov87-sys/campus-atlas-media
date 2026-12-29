@@ -1,0 +1,3 @@
+brass dL = 76.0 um, steel dL = 48.0 um, difference 28.0 um
+strip 2 x 0.25 mm: curvature 0.806 1/m, radius 1.24 m, tip deflection of a 100 mm cantilever 4.03 mm
+display exaggeration for growth: x200 -> brass 15.2 mm, steel 9.6 mm on a 100 mm strip

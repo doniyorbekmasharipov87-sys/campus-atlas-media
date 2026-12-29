@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer",
+   "start": 0.1,
+   "end": 0.44720800000000005
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 0.458791,
+   "end": 0.771291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.014333,
+   "end": 1.083791
+  },
+  {
+   "type": "word",
+   "text": "steam.",
+   "start": 1.095375,
+   "end": 1.442583
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 1.774541,
+   "end": 2.0060409999999997
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.017583,
+   "end": 2.168041
+  },
+  {
+   "type": "word",
+   "text": "might",
+   "start": 2.179625,
+   "end": 2.3879580000000002
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.399541,
+   "end": 2.4458319
+  },
+  {
+   "type": "word",
+   "text": "kettle",
+   "start": 2.457416,
+   "end": 2.758332
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 2.769916,
+   "end": 2.8856659999999996
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 2.897208,
+   "end": 3.001374
+  },
+  {
+   "type": "word",
+   "text": "lid",
+   "start": 3.012958,
+   "end": 3.198124
+  },
+  {
+   "type": "word",
+   "text": "open",
+   "start": 3.209708,
+   "end": 3.475916
+  },
+  {
+   "type": "word",
+   "text": "keep",
+   "start": 3.4875,
+   "end": 3.719
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 3.730541,
+   "end": 3.8578740000000002
+  },
+  {
+   "type": "word",
+   "text": "boiling?",
+   "start": 3.869458,
+   "end": 4.274541
+  }
+ ]
+}

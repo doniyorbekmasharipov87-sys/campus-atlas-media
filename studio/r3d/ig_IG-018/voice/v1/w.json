@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.5050830000000001
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 0.898625,
+   "end": 1.130125
+  },
+  {
+   "type": "word",
+   "text": "temperature.",
+   "start": 1.141666,
+   "end": 1.639332
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.971291,
+   "end": 2.283791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.642583,
+   "end": 2.712041
+  },
+  {
+   "type": "word",
+   "text": "sound.",
+   "start": 2.723625,
+   "end": 3.1518750000000004
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 3.4875,
+   "end": 3.881
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.938875,
+   "end": 3.99675
+  },
+  {
+   "type": "word",
+   "text": "steam.",
+   "start": 4.008333,
+   "end": 4.390291
+  }
+ ]
+}

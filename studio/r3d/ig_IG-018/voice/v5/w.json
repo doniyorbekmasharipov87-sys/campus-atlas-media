@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Bonded,",
+   "start": 0.1,
+   "end": 0.52825
+  },
+  {
+   "type": "word",
+   "text": "they",
+   "start": 0.806,
+   "end": 0.8754580000000001
+  },
+  {
+   "type": "word",
+   "text": "must",
+   "start": 0.887041,
+   "end": 1.106957
+  },
+  {
+   "type": "word",
+   "text": "bend,",
+   "start": 1.1185,
+   "end": 1.431
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.708791,
+   "end": 1.812957
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.824541,
+   "end": 1.893999
+  },
+  {
+   "type": "word",
+   "text": "domed",
+   "start": 1.905541,
+   "end": 2.137041
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 2.148625,
+   "end": 2.368541
+  },
+  {
+   "type": "word",
+   "text": "snaps",
+   "start": 2.380083,
+   "end": 2.727291
+  },
+  {
+   "type": "word",
+   "text": "inside",
+   "start": 2.738875,
+   "end": 3.120833
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 3.132416,
+   "end": 3.363916
+  },
+  {
+   "type": "word",
+   "text": "Click!",
+   "start": 3.695833,
+   "end": 4.0777909999999995
+  }
+ ]
+}
