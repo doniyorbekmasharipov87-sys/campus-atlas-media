@@ -1,0 +1,15 @@
+A stopped clock or a slow clock: which one is right more often? ⏰ Clock A has stopped. Clock B still runs, but loses 10 minutes a day.
+
+Answer: the stopped clock. The real time passes its frozen hands twice a day, so it is right 2 × 365 = 730 times a year. The slow clock is only right again when it has fallen a full 12 hours behind, because the dial repeats every 12 hours (inside, gears turn the hour hand once for every 12 turns of the minute hand). 12 h = 720 min, and 720 ÷ 10 = 72 days, so it is right only about 5 times a year (365 ÷ 72 ≈ 5.1).
+
+Assumptions: 12-hour analogue dial; "right" = the hands show exactly the true time; clock B loses exactly 10 min every 24 h. Model notes: 3D model; time-lapses and the cutaway of the gears are labelled (tooth counts 12/36 and 10/40 are illustrative; the 12 : 1 ratio is real).
+Lewis Carroll asked this puzzle in "The Two Clocks" (1898) — his slow clock lost 1 minute a day and was right "only once in two years".
+
+Your turn: how often is a clock that runs BACKWARDS right? 👇
+
+Sources: Lewis Carroll, "The Two Clocks" (1898, Lit2Go / University of South Florida); "Wheel train — motion work" (Wikipedia); Horopedia — motion work.
+AI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).
+
+Thank you for watching! ❤️ Like and follow @campusatlaseurope for a new everyday science puzzle every day.
+
+#Clock #Puzzle #Math #EverydayScience #CampusAtlasEurope

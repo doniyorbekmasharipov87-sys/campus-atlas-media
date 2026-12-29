@@ -139,7 +139,7 @@ def overlay(t):
         ctext(d, 322, [("A", GOLD), (" · stopped at ", WH), ("10:10", RED)], fB(54), a)
         ctext(d, 396, [("right: ", WH), (f"{n}×", GOLD), (" in one day" if n == 2 else "", WH)], fB(50), a)
         for mt in (M1_T, M2_T):
-            fa = fade(t, mt - 0.05, mt + 0.9, 0.12)
+            fa = fade(t, mt - 0.05, mt + (0.55 if mt == M1_T else 0.9), 0.12)
             if fa > 0:
                 dial_ring(d, t, "A", R_DIAL + 0.004 + 0.006 * (t - mt + 0.05), GOLD, fa, 9)
                 c = project(t, dial_pt("A", 0.0, 0, 0.02))
