@@ -168,7 +168,7 @@ def overlay(t):
         pa_ = project(t, (MW_TAG[0], CLK_Y + 0.0125, ZB + MW_TAG[1])); pb_ = project(t, (HW_TAG[0], CLK_Y + 0.0085, ZB + HW_TAG[1]))
         ga = fade(t, T_GEARS - 0.1, T5)
         if pb_: pill(d, pb_[0] - 250, pb_[1] - 120, [("hour wheel · 40", GOLD)], fB(36), ga)
-        if pa_: pill(d, pa_[0] + 10, pa_[1] + 90, [("minute wheel · 36/10", WH)], fB(36), ga)
+        if pa_: pill(d, min(pa_[0] + 10, 882 - d.textlength("minute wheel · 36/10", font=fB(36))), pa_[1] + 90, [("minute wheel · 36/10", WH)], fB(36), ga)
     elif t < CTA:
         a = fade(t, T6, CTA); panel(d, (60, 252, 900, 360), fade(t, T_WINS - 0.15, CTA))
         ctext(d, 262, [("STOPPED", RED), (" clock wins", WH)], fB(56), fade(t, T_WINS - 0.15, CTA))
