@@ -190,7 +190,7 @@ def build(res, spp):
     G["elem_cut"].location.z = Z_PLATE - 0.0050
     # turn the ring (it was swept in the xy plane: rebuild in plane) -> simpler: a half torus
     bpy.data.objects.remove(G["elem_cut"])
-    G["elem_cut"] = lathe("elemc", [(0.050 + 0.0034 * math.cos(a), Z_PLATE - 0.0050 + 0.0034 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 18)[:-1]], M["element"], 72, *HALF, closed_prof=True)
+    G["elem_cut"] = lathe("elemc", [(0.030 + 0.0034 * math.cos(a), Z_PLATE - 0.0050 + 0.0034 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 18)[:-1]], M["element"], 72, *HALF, closed_prof=True)
     # ---------- water (cutaway only): half cylinder with a polar top surface (vertex ripple per frame)
     wprof = [(0.0, Z_PLATE + 0.0003), (R_IN - 0.0012, Z_PLATE + 0.0003)] + [(R_IN - 0.0012 - (R_IN - 0.0012) * k / 16, Z_WATER) for k in range(17)]
     G["water"] = lathe("water", wprof, M["water"], 72, *HALF, closed_prof=True)

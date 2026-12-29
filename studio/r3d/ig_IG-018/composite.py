@@ -86,10 +86,10 @@ def label(t):
     return ""
 
 
-NOTES = [(T2, T4, "model, simplified · switch unit after the Strix-type steam control"),
+NOTES = [(T3, T4, "model, simplified · switch unit after the Strix-type steam control"),
          (T4, T5, "brass α = 19 × 10⁻⁶ /K · steel α = 12 × 10⁻⁶ /K · 100 mm strips, +40 °C"),
          (T5, T_DOMED - 0.12, "real 2 × 0.25 mm strip, +40 °C: tip moves ≈ 4 mm (Timoshenko 1925)"),
-         (T6, T7, "steam reaches the disc through the tube only when the water boils")]
+         (T_SNAPS - 0.35, T7, "steam reaches the disc through the tube only when the water boils")]
 
 # ---- 2D steam: deterministic puffs rising from a projected source, blurred
 _rng = np.random.default_rng(181)
@@ -172,14 +172,13 @@ def overlay(t):
         a = fade(t, T_HIDDEN - 0.15, T3)
         tube_arrows(d, t, a)
         tag(d, t, tube_pt(0.35), 120, -150, [("steam tube", TEAL)], fB(40), a, TEAL)
-        tag(d, t, (DISC_C[0], 0.0, DISC_C[2]), -330, 130, [("switch", GOLD)], fB(40), fade(t, T_SWITCH - 0.15, T3), GOLD)
+        tag(d, t, (DISC_C[0], 0.0, DISC_C[2]), -380, -240, [("switch", GOLD)], fB(40), fade(t, T_SWITCH - 0.15, T3), GOLD)
     elif t < T4:
         a = fade(t, T3, T4)
         tag(d, t, (DISC_C[0] - 0.004, 0.0, DISC_C[2] + DISC_H + 0.0004), -320, -250, [("snap disc", GOLD)], fB(42), fade(t, T_DISC3 - 0.15, T4), GOLD)
         tag(d, t, (DISC_C[0] + 0.006, 0.0, DISC_C[2] + 0.0008), 150, -170, [("steel", WH)], fB(40), fade(t, T_TWO - 0.1, T4), GR)
         tag(d, t, (DISC_C[0] + 0.007, 0.0, DISC_C[2] - 0.0001), 170, 120, [("brass", GOLD)], fB(40), fade(t, T_TWO + 0.15, T4), GOLD)
         tag(d, t, (0.0525, 0.0, 0.0372), 140, -300, [("from the tube", TEAL)], fB(36), a * 0.95, TEAL)
-        tag(d, t, (0.047, 0.001, Z_PLATE - 0.0050), -330, -60, [("heater", RED)], fB(36), a * 0.95, RED)
     elif t < T5:
         g = grow(t)
         a = fade(t, T4, T5); panel(d, (60, 312, 900, 420), a)
