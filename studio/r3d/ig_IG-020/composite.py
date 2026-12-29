@@ -133,7 +133,7 @@ def overlay(t):
             pill(d, 480, 990 + k * 100, [("ABC"[k] + " · ", GOLD), (txt, WH)], fB(46), fade(t, tt - 0.1, T_CUT2 + 0.05), center=True)
     elif t < T3:
         th = s["th"]
-        tag(d, t, (-coil_r(s["pay"]) * 0.75, -WW / 2, coil_r(s["pay"]) * 0.55), -260, -230, [("BELT on a ", WH), ("SPOOL", TEAL)], fB(44), fade(t, T_SPOOL2 - 0.15, T3), TEAL)
+        tag(d, t, (-coil_r(s["pay"]) * 0.97, -0.006, 0.004), -200, -330, [("BELT on a ", WH), ("SPOOL", TEAL)], fB(44), fade(t, T_SPOOL2 - 0.15, T3), TEAL)
         tag(d, t, wpt(0.0225, math.radians(225), RING_Y[0]), -120, 330, [("ring of ", WH), ("TEETH", GOLD)], fB(44), fade(t, T_TEETH2 - 0.2, T3), GOLD, ymax=1230)
     elif t < T4:
         thd = s["th"] - s["lag"]
