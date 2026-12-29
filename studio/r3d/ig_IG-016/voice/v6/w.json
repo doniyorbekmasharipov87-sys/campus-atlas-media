@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.30833299999999997
+  },
+  {
+   "type": "word",
+   "text": "here's",
+   "start": 0.319916,
+   "end": 0.539832
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 0.551375,
+   "end": 0.6323749999999999
+  },
+  {
+   "type": "word",
+   "text": "next",
+   "start": 0.644,
+   "end": 0.852333
+  },
+  {
+   "type": "word",
+   "text": "puzzle:",
+   "start": 0.863875,
+   "end": 1.176375
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 1.512041,
+   "end": 1.593041
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 1.604625,
+   "end": 1.708791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.720375,
+   "end": 1.7782499999999999
+  },
+  {
+   "type": "word",
+   "text": "moon",
+   "start": 1.789833,
+   "end": 1.974999
+  },
+  {
+   "type": "word",
+   "text": "look",
+   "start": 1.986583,
+   "end": 2.125458
+  },
+  {
+   "type": "word",
+   "text": "huge",
+   "start": 2.137041,
+   "end": 2.461124
+  },
+  {
+   "type": "word",
+   "text": "near",
+   "start": 2.472666,
+   "end": 2.6347069999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.646291,
+   "end": 2.7041660000000003
+  },
+  {
+   "type": "word",
+   "text": "horizon?",
+   "start": 2.71575,
+   "end": 3.213416
+  }
+ ]
+}

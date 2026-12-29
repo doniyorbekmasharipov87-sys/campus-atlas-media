@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "It's",
+   "start": 0.1,
+   "end": 0.29675
+  },
+  {
+   "type": "word",
+   "text": "called",
+   "start": 0.308333,
+   "end": 0.551374
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.562958,
+   "end": 0.6439579999999999
+  },
+  {
+   "type": "word",
+   "text": "Ebbinghaus",
+   "start": 0.655541,
+   "end": 1.153207
+  },
+  {
+   "type": "word",
+   "text": "illusion,",
+   "start": 1.164833,
+   "end": 1.581499
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.905541,
+   "end": 1.9634159999999998
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.975,
+   "end": 2.044458
+  },
+  {
+   "type": "word",
+   "text": "follows",
+   "start": 2.056,
+   "end": 2.414791
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 2.426375,
+   "end": 2.4842500000000003
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 2.495833,
+   "end": 2.5421239
+  },
+  {
+   "type": "word",
+   "text": "dinner:",
+   "start": 2.553708,
+   "end": 2.900916
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.225,
+   "end": 3.306
+  },
+  {
+   "type": "word",
+   "text": "same",
+   "start": 3.317583,
+   "end": 3.5837909999999997
+  },
+  {
+   "type": "word",
+   "text": "portion",
+   "start": 3.595375,
+   "end": 3.9657500000000003
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 3.977333,
+   "end": 4.1740829999999995
+  },
+  {
+   "type": "word",
+   "text": "smaller",
+   "start": 4.185666,
+   "end": 4.648624
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 4.660166,
+   "end": 4.729624
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.741208,
+   "end": 4.7874989
+  },
+  {
+   "type": "word",
+   "text": "bigger",
+   "start": 4.799083,
+   "end": 5.0884160000000005
+  },
+  {
+   "type": "word",
+   "text": "plate.",
+   "start": 5.1,
+   "end": 5.4240829999999995
+  }
+ ]
+}

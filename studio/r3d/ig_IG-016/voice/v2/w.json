@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Without",
+   "start": 0.1,
+   "end": 0.470375
+  },
+  {
+   "type": "word",
+   "text": "them,",
+   "start": 0.481958,
+   "end": 0.690291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.92175,
+   "end": 1.014333
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.025916,
+   "end": 1.211082
+  },
+  {
+   "type": "word",
+   "text": "suddenly",
+   "start": 1.222666,
+   "end": 1.593041
+  },
+  {
+   "type": "word",
+   "text": "look",
+   "start": 1.604625,
+   "end": 1.7782499999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.789833,
+   "end": 1.859291
+  },
+  {
+   "type": "word",
+   "text": "same.",
+   "start": 1.870833,
+   "end": 2.206499
+  }
+ ]
+}

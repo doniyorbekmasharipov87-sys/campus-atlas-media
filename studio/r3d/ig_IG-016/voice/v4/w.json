@@ -1,0 +1,160 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "cookies",
+   "start": 0.273625,
+   "end": 0.609291
+  },
+  {
+   "type": "word",
+   "text": "never",
+   "start": 0.620833,
+   "end": 0.840749
+  },
+  {
+   "type": "word",
+   "text": "changed.",
+   "start": 0.852333,
+   "end": 1.338458
+  },
+  {
+   "type": "word",
+   "text": "Only",
+   "start": 1.670375,
+   "end": 1.959708
+  },
+  {
+   "type": "word",
+   "text": "their",
+   "start": 1.971291,
+   "end": 2.110166
+  },
+  {
+   "type": "word",
+   "text": "neighbours",
+   "start": 2.12175,
+   "end": 2.445833
+  },
+  {
+   "type": "word",
+   "text": "did.",
+   "start": 2.457416,
+   "end": 2.769916
+  },
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 3.105541,
+   "end": 3.2907070000000003
+  },
+  {
+   "type": "word",
+   "text": "brain",
+   "start": 3.302333,
+   "end": 3.545374
+  },
+  {
+   "type": "word",
+   "text": "judges",
+   "start": 3.556958,
+   "end": 3.8231659999999996
+  },
+  {
+   "type": "word",
+   "text": "size",
+   "start": 3.834708,
+   "end": 4.135624
+  },
+  {
+   "type": "word",
+   "text": "by",
+   "start": 4.147208,
+   "end": 4.297666
+  },
+  {
+   "type": "word",
+   "text": "comparison:",
+   "start": 4.30925,
+   "end": 4.899540999999999
+  },
+  {
+   "type": "word",
+   "text": "next",
+   "start": 5.269916,
+   "end": 5.466666
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 5.47825,
+   "end": 5.5245409
+  },
+  {
+   "type": "word",
+   "text": "giants,",
+   "start": 5.536125,
+   "end": 6.0222500000000005
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 6.242125,
+   "end": 6.311583
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 6.323166,
+   "end": 6.485207
+  },
+  {
+   "type": "word",
+   "text": "small.",
+   "start": 6.49675,
+   "end": 6.80925
+  },
+  {
+   "type": "word",
+   "text": "Next",
+   "start": 7.144916,
+   "end": 7.434249
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 7.445833,
+   "end": 7.5037080000000005
+  },
+  {
+   "type": "word",
+   "text": "minis,",
+   "start": 7.515291,
+   "end": 7.966666
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 8.186583,
+   "end": 8.267583
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 8.279166,
+   "end": 8.452791
+  },
+  {
+   "type": "word",
+   "text": "big.",
+   "start": 8.464333,
+   "end": 8.753665999999999
+  }
+ ]
+}

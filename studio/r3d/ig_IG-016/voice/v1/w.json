@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Lock",
+   "start": 0.1,
+   "end": 0.38933300000000004
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.400916,
+   "end": 0.470374
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 0.481958,
+   "end": 0.586124
+  },
+  {
+   "type": "word",
+   "text": "guess.",
+   "start": 0.597666,
+   "end": 0.991166
+  },
+  {
+   "type": "word",
+   "text": "To",
+   "start": 1.323166,
+   "end": 1.473624
+  },
+  {
+   "type": "word",
+   "text": "most",
+   "start": 1.485166,
+   "end": 1.751374
+  },
+  {
+   "type": "word",
+   "text": "people,",
+   "start": 1.762958,
+   "end": 2.121749
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.3185,
+   "end": 2.4110829999999996
+  },
+  {
+   "type": "word",
+   "text": "bottom",
+   "start": 2.422666,
+   "end": 2.746749
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.758333,
+   "end": 2.908791
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 2.920375,
+   "end": 3.082416
+  },
+  {
+   "type": "word",
+   "text": "bigger.",
+   "start": 3.094,
+   "end": 3.4875
+  },
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 3.823166,
+   "end": 4.066207
+  },
+  {
+   "type": "word",
+   "text": "watch",
+   "start": 4.077791,
+   "end": 4.297707000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.30925,
+   "end": 4.39025
+  },
+  {
+   "type": "word",
+   "text": "neighbours",
+   "start": 4.401833,
+   "end": 4.749041
+  },
+  {
+   "type": "word",
+   "text": "leave.",
+   "start": 4.760666,
+   "end": 5.0847489999999995
+  }
+ ]
+}

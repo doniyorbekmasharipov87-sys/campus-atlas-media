@@ -1,0 +1,5 @@
+centre cookies: diameter 60 mm both; area 2827.4 mm^2 both (identical mesh)
+big ring: gap to centre 12 mm; neighbour spacing 8.2 mm (no overlap)
+mini ring: gap to centre 6 mm; neighbour spacing 11.5 mm (no overlap)
+plates: 28 cm and 19 cm; cookie/plate diameter ratio 0.214 vs 0.316
+Hermann Ebbinghaus 1850-1909; Titchener 1901 textbook popularised it

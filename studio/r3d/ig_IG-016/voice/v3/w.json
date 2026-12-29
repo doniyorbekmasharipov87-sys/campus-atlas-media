@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Slide",
+   "start": 0.1,
+   "end": 0.49350000000000005
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.505083,
+   "end": 0.6555409999999999
+  },
+  {
+   "type": "word",
+   "text": "onto",
+   "start": 0.667125,
+   "end": 0.84075
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.852333,
+   "end": 0.968083
+  },
+  {
+   "type": "word",
+   "text": "other.",
+   "start": 0.979625,
+   "end": 1.315291
+  },
+  {
+   "type": "word",
+   "text": "Edge",
+   "start": 1.647208,
+   "end": 1.936541
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 1.948166,
+   "end": 2.017624
+  },
+  {
+   "type": "word",
+   "text": "edge,",
+   "start": 2.029166,
+   "end": 2.341666
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.631,
+   "end": 2.665708
+  },
+  {
+   "type": "word",
+   "text": "perfect",
+   "start": 2.677333,
+   "end": 3.047708
+  },
+  {
+   "type": "word",
+   "text": "match:",
+   "start": 3.05925,
+   "end": 3.418041
+  },
+  {
+   "type": "word",
+   "text": "both",
+   "start": 3.672666,
+   "end": 3.904166
+  },
+  {
+   "type": "word",
+   "text": "are",
+   "start": 3.91575,
+   "end": 4.008333
+  },
+  {
+   "type": "word",
+   "text": "sixty",
+   "start": 4.019916,
+   "end": 4.401874
+  },
+  {
+   "type": "word",
+   "text": "millimetres",
+   "start": 4.413416,
+   "end": 4.887957
+  },
+  {
+   "type": "word",
+   "text": "across.",
+   "start": 4.899541,
+   "end": 5.443541
+  }
+ ]
+}
