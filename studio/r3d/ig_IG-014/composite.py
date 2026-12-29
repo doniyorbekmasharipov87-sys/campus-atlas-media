@@ -161,7 +161,7 @@ def overlay(t):
         a = fade(t, T4, T5); panel(d, (60, 312, 900, 470), a)
         st = clock_B(t); m0 = hands(420.0)[1]; turns = (st["m_total"] - m0) / TWO_PI
         ctext(d, 322, [("minute hand: ", WH), (f"{int(math.floor(turns + 1e-6))}", TEAL), (" turns", WH)], fB(50), a)
-        ctext(d, 396, [("hour hand: ", WH), (f"{turns / 12:.2f}".rstrip("0").rstrip(".") if turns < 11.999 else "1", GOLD), (" turn", WH)], fB(50), a)
+        nt = int(math.floor(turns + 1e-6)); ctext(d, 396, [("hour hand: ", WH), (f"{nt}/12" if nt < 12 else "1", GOLD), (" turn", WH)], fB(50), a)
         fb_ = fade(t, T_TWELVE - 0.15, T5)
         if fb_ > 0: pill(d, 480, 1196, [("36/12 × 40/10 = ", WH), ("12 : 1", GOLD)], fB(46), fb_, center=True)
         # gear tags (projected): hour wheel rim and the minute wheel arbor
