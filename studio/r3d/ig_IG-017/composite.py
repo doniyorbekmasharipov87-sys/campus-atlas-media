@@ -220,7 +220,7 @@ def overlay(t):
         push_arrow(d, t, TP_B, TP_B + 0.9)
         stamp(d, "HOLDS", TEAL, t, TP_B + 0.35, T_TRI - 0.25)
     elif t < T6:                                         # +4 cm vs 2 mm
-        a = fade(t, T5, T6); panel(d, (60, 312, 900, 470), a)
+        a = fade(t, T5, T6); panel(d, (60, 312, 900, 470 if t >= T_STEEL - 0.1 else 400), a)
         ctext(d, 322, [("sway 10 cm → strap ", WH)] + ([("+4 cm", GOLD)] if t >= T_FOUR - 0.2 else [("?", GOLD)]), fB(50), a)
         ctext(d, 396, [("steel gives ", WH), ("≈ 2 mm", RED)], fB(50), fade(t, T_STEEL - 0.1, T6))
         ux, uz = W / math.hypot(W, H), H / math.hypot(W, H)
