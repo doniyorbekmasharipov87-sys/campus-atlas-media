@@ -1,0 +1,10 @@
+arc radius R = 27.54 mm, arc length 25.95 mm, centroid 1.01 mm below the crown (depth 3.0 mm)
+I_flat = 0.0070 mm^4   I_curved = 3.138 mm^4   ratio = 446x
+weight per metre q = 0.289 N/m  (29.4 g/m)
+curved, L = 0.10 m: small-deflection tip drop qL^4/(8EI) = 0.01 mm
+curved, L = 0.20 m: small-deflection tip drop qL^4/(8EI) = 0.09 mm
+curved, L = 0.25 m: small-deflection tip drop qL^4/(8EI) = 0.22 mm
+curved, L = 0.30 m: small-deflection tip drop qL^4/(8EI) = 0.47 mm
+curved, L = 1.00 m: small-deflection tip drop qL^4/(8EI) = 57.52 mm
+flat, L = 0.10 m (large deflection): tip angle 3.9 deg, tip drop 2.6 mm, reach 100.0 mm
+flat, L = 0.22 m (large deflection): tip angle 41.3 deg, tip drop 57.5 mm, reach 206.8 mm

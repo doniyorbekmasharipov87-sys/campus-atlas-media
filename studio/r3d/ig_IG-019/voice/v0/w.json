@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Same",
+   "start": 0.1,
+   "end": 0.435666
+  },
+  {
+   "type": "word",
+   "text": "steel,",
+   "start": 0.447208,
+   "end": 0.771291
+  },
+  {
+   "type": "word",
+   "text": "same",
+   "start": 1.083791,
+   "end": 1.303707
+  },
+  {
+   "type": "word",
+   "text": "thickness.",
+   "start": 1.315291,
+   "end": 1.812957
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.144916,
+   "end": 2.376416
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.387958,
+   "end": 2.5037079999999996
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.515291,
+   "end": 2.642624
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.654166,
+   "end": 2.827791
+  },
+  {
+   "type": "word",
+   "text": "tape",
+   "start": 2.839333,
+   "end": 3.047666
+  },
+  {
+   "type": "word",
+   "text": "stand",
+   "start": 3.05925,
+   "end": 3.3254580000000002
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 3.337041,
+   "end": 3.637957
+  },
+  {
+   "type": "word",
+   "text": "out,",
+   "start": 3.649541,
+   "end": 3.823166
+  },
+  {
+   "type": "word",
+   "text": "while",
+   "start": 4.089333,
+   "end": 4.205083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.216666,
+   "end": 4.320832
+  },
+  {
+   "type": "word",
+   "text": "other",
+   "start": 4.332416,
+   "end": 4.563916
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 4.575458,
+   "end": 4.6796240000000004
+  },
+  {
+   "type": "word",
+   "text": "flops?",
+   "start": 4.691208,
+   "end": 5.200457999999999
+  }
+ ]
+}

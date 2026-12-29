@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Slice",
+   "start": 0.1,
+   "end": 0.539833
+  },
+  {
+   "type": "word",
+   "text": "across",
+   "start": 0.551375,
+   "end": 0.840708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.852333,
+   "end": 0.933333
+  },
+  {
+   "type": "word",
+   "text": "blades.",
+   "start": 0.944916,
+   "end": 1.419457
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 1.751375,
+   "end": 1.959708
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 1.971291,
+   "end": 2.075457
+  },
+  {
+   "type": "word",
+   "text": "flat.",
+   "start": 2.087041,
+   "end": 2.480541
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 2.816208,
+   "end": 2.978249
+  },
+  {
+   "type": "word",
+   "text": "real",
+   "start": 2.989833,
+   "end": 3.221333
+  },
+  {
+   "type": "word",
+   "text": "tape",
+   "start": 3.232875,
+   "end": 3.452791
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.464333,
+   "end": 3.568499
+  },
+  {
+   "type": "word",
+   "text": "curved,",
+   "start": 3.580083,
+   "end": 4.019916
+  },
+  {
+   "type": "word",
+   "text": "like",
+   "start": 4.239833,
+   "end": 4.355583
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.367125,
+   "end": 4.4134158999999995
+  },
+  {
+   "type": "word",
+   "text": "gutter.",
+   "start": 4.425,
+   "end": 4.772208
+  }
+ ]
+}

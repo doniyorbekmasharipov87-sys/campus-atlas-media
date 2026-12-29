@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer",
+   "start": 0.1,
+   "end": 0.45879100000000006
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 0.470375,
+   "end": 0.771291
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.060666,
+   "end": 1.118541
+  },
+  {
+   "type": "word",
+   "text": "shape.",
+   "start": 1.130083,
+   "end": 1.523583
+  },
+  {
+   "type": "word",
+   "text": "Try",
+   "start": 1.855541,
+   "end": 2.179624
+  },
+  {
+   "type": "word",
+   "text": "it:",
+   "start": 2.191208,
+   "end": 2.318541
+  },
+  {
+   "type": "word",
+   "text": "curve",
+   "start": 2.619458,
+   "end": 2.839374
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.850916,
+   "end": 2.920374
+  },
+  {
+   "type": "word",
+   "text": "paper",
+   "start": 2.931958,
+   "end": 3.2560409999999997
+  },
+  {
+   "type": "word",
+   "text": "strip",
+   "start": 3.267583,
+   "end": 3.510624
+  },
+  {
+   "type": "word",
+   "text": "into",
+   "start": 3.522208,
+   "end": 3.707374
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.719,
+   "end": 3.776875
+  },
+  {
+   "type": "word",
+   "text": "gutter.",
+   "start": 3.788416,
+   "end": 4.135624
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 4.471291,
+   "end": 4.656457
+  },
+  {
+   "type": "word",
+   "text": "far",
+   "start": 4.668041,
+   "end": 4.876373999999999
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 4.887958,
+   "end": 5.0037080000000005
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 5.015291,
+   "end": 5.084749
+  },
+  {
+   "type": "word",
+   "text": "reach?",
+   "start": 5.096291,
+   "end": 5.431957
+  }
+ ]
+}

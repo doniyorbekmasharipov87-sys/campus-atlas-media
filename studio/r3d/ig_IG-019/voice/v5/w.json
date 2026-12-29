@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "But",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "push",
+   "start": 0.285166,
+   "end": 0.45879099999999995
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.470375,
+   "end": 0.551375
+  },
+  {
+   "type": "word",
+   "text": "too",
+   "start": 0.562958,
+   "end": 0.748124
+  },
+  {
+   "type": "word",
+   "text": "far:",
+   "start": 0.759708,
+   "end": 1.095374
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.384708,
+   "end": 1.465708
+  },
+  {
+   "type": "word",
+   "text": "curve",
+   "start": 1.477333,
+   "end": 1.778249
+  },
+  {
+   "type": "word",
+   "text": "flattens",
+   "start": 1.789833,
+   "end": 2.194916
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 2.2065,
+   "end": 2.299083
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.310666,
+   "end": 2.461124
+  },
+  {
+   "type": "word",
+   "text": "spot,",
+   "start": 2.472666,
+   "end": 2.843041
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.213416,
+   "end": 3.2597069
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.271291,
+   "end": 3.340749
+  },
+  {
+   "type": "word",
+   "text": "tape",
+   "start": 3.352333,
+   "end": 3.572249
+  },
+  {
+   "type": "word",
+   "text": "folds.",
+   "start": 3.583791,
+   "end": 4.012041
+  }
+ ]
+}

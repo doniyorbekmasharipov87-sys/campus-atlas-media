@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Bend",
+   "start": 0.1,
+   "end": 0.34304100000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.354625,
+   "end": 0.41250000000000003
+  },
+  {
+   "type": "word",
+   "text": "flat",
+   "start": 0.424083,
+   "end": 0.678708
+  },
+  {
+   "type": "word",
+   "text": "strip,",
+   "start": 0.690291,
+   "end": 1.014374
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.396291,
+   "end": 1.500457
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 1.512041,
+   "end": 1.616207
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 1.639333,
+   "end": 1.8476659999999998
+  },
+  {
+   "type": "word",
+   "text": "fight",
+   "start": 1.85925,
+   "end": 2.148583
+  },
+  {
+   "type": "word",
+   "text": "steel",
+   "start": 2.160166,
+   "end": 2.4610819999999998
+  },
+  {
+   "type": "word",
+   "text": "point",
+   "start": 2.472666,
+   "end": 2.738874
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.750458,
+   "end": 2.900916
+  },
+  {
+   "type": "word",
+   "text": "five",
+   "start": 2.9125,
+   "end": 3.2481660000000003
+  },
+  {
+   "type": "word",
+   "text": "millimetres",
+   "start": 3.259708,
+   "end": 3.803708
+  },
+  {
+   "type": "word",
+   "text": "thick.",
+   "start": 3.815291,
+   "end": 4.116207
+  }
+ ]
+}

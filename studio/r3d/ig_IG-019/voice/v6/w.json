@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "And",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "flattened,",
+   "start": 0.285166,
+   "end": 0.736541
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 0.991208,
+   "end": 1.072208
+  },
+  {
+   "type": "word",
+   "text": "rolls",
+   "start": 1.083791,
+   "end": 1.3615819999999998
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 1.373166,
+   "end": 1.477332
+  },
+  {
+   "type": "word",
+   "text": "neatly",
+   "start": 1.488875,
+   "end": 1.836083
+  },
+  {
+   "type": "word",
+   "text": "inside",
+   "start": 1.847666,
+   "end": 2.2296240000000003
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.241208,
+   "end": 2.310666
+  },
+  {
+   "type": "word",
+   "text": "case.",
+   "start": 2.322208,
+   "end": 2.773583
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.5050830000000001
+  },
+  {
+   "type": "word",
+   "text": "harder",
+   "start": 0.9565,
+   "end": 1.222708
+  },
+  {
+   "type": "word",
+   "text": "steel.",
+   "start": 1.23425,
+   "end": 1.581458
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.913416,
+   "end": 2.225916
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.538416,
+   "end": 2.573124
+  },
+  {
+   "type": "word",
+   "text": "spring",
+   "start": 2.584708,
+   "end": 2.885624
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.897208,
+   "end": 2.955083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.966666,
+   "end": 3.036124
+  },
+  {
+   "type": "word",
+   "text": "case.",
+   "start": 3.047666,
+   "end": 3.499041
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 3.834708,
+   "end": 4.181916
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 4.459708,
+   "end": 4.540708
+  },
+  {
+   "type": "word",
+   "text": "shape.",
+   "start": 4.552333,
+   "end": 4.911124
+  }
+ ]
+}

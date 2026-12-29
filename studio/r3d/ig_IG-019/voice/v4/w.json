@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "curve",
+   "start": 0.285166,
+   "end": 0.574499
+  },
+  {
+   "type": "word",
+   "text": "spreads",
+   "start": 0.586125,
+   "end": 0.933333
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 0.944916,
+   "end": 1.0606659999999999
+  },
+  {
+   "type": "word",
+   "text": "same",
+   "start": 1.072208,
+   "end": 1.349999
+  },
+  {
+   "type": "word",
+   "text": "steel",
+   "start": 1.361583,
+   "end": 1.720374
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 1.731958,
+   "end": 1.986583
+  },
+  {
+   "type": "word",
+   "text": "millimetres",
+   "start": 1.998166,
+   "end": 2.542166
+  },
+  {
+   "type": "word",
+   "text": "deep.",
+   "start": 2.553708,
+   "end": 2.866208
+  },
+  {
+   "type": "word",
+   "text": "In",
+   "start": 3.198166,
+   "end": 3.360207
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 3.37175,
+   "end": 3.545375
+  },
+  {
+   "type": "word",
+   "text": "model,",
+   "start": 3.556958,
+   "end": 3.8926239999999996
+  },
+  {
+   "type": "word",
+   "text": "that's",
+   "start": 3.99675,
+   "end": 4.135625
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 4.147208,
+   "end": 4.378708
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 4.390291,
+   "end": 4.691207
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 4.702791,
+   "end": 4.9921240000000004
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.003708,
+   "end": 5.073166
+  },
+  {
+   "type": "word",
+   "text": "fifty",
+   "start": 5.084708,
+   "end": 5.408791
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 5.420375,
+   "end": 5.709708
+  },
+  {
+   "type": "word",
+   "text": "stiffer!",
+   "start": 5.721291,
+   "end": 6.114791
+  }
+ ]
+}
