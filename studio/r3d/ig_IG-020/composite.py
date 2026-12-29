@@ -156,7 +156,7 @@ def overlay(t):
         ctext(d, 468, [("at ", WH), ("3 g", RED), (" → MUST lock", WH)], fB(44), fade(t, T_THREE6 - 0.15, T7 + 0.05))
         ctext(d, 538, [("within 50 mm of belt", GR)], fB(36), fade(t, T_THREE6 - 0.15, T7 + 0.05))
         g = s["acc"]; lk = bool(s["locked"])
-        if t < RULE_LOCK_T: pill(d, 480, 1170, [(f"{speed(t) * 100:.0f} cm/s", WH), (" · accel ", GR), (f"{g:.2f} g" if g < 0.1 else f"{g:.1f} g", RED if g > 1 else TEAL), (" · glides" if g < 1 else " · yank!", WH)], fB(44), fade(t, T6 + 0.2, T7), center=True)
+        if t < RULE_LOCK_T: pill(d, 480, 1170, [(f"{speed(t) * 100:.0f} cm/s", WH), (" · accel ", GR), (f"{g:.2f} g" if g < 0.1 else f"{g:.1f} g", RED if g > 1 else TEAL), ((" · glides" if speed(t) > 0.005 else " · at rest") if g < 1 else " · yank!", WH)], fB(44), fade(t, T6 + 0.2, T7), center=True)
         else: stamp(d, t, RULE_LOCK_T, f"LOCKED after {RULE_LOCK_MM:.0f} mm", 1160)
     elif t < T8:
         a = fade(t, T7 + 0.05, T8 + 0.05); pill(d, 480, 340, [("HARD BRAKING ", RED), ("≥ 0.45 g", GOLD)], fB(50), a, out=RED, center=True)
