@@ -350,7 +350,8 @@ def build(res, spp):
     for (cx, cy, s) in ((0.0, 0.0, 1.0), (MX, 0.0, 0.25)):
         alight(14 * s * s, 0.55 * s, (1.0, 0.95, 0.88), (cx - 0.30 * s, cy - 0.32 * s, 0.50 * s), (cx, cy, 0))
         alight(5 * s * s, 0.80 * s, (0.88, 0.93, 1.0), (cx + 0.42 * s, cy - 0.20 * s, 0.32 * s), (cx, cy, 0))
-        alight(8 * s * s, 0.40 * s, (1.0, 1.0, 1.0), (cx + 0.10 * s, cy + 0.45 * s, 0.35 * s), (cx, cy, 0))
+        rim = alight(8 * s * s, 0.40 * s, (1.0, 1.0, 1.0), (cx + 0.10 * s, cy + 0.45 * s, 0.35 * s), (cx, cy, 0))
+        rim.visible_glossy = False          # rim light: no large mirror glare on the cover glass
     cam = rk.camera(sc, (0, -1, 2), (0, 0, 0), 50); cam.rotation_mode = "QUATERNION"; cam.data.clip_start = 0.002
 
     def aim(loc, tgt): return (V(tgt) - V(loc)).to_track_quat("-Z", "Y")
