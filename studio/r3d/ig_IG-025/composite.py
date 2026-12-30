@@ -101,10 +101,9 @@ def overlay(t):
         pill(d, 470, 280, [("finger = ", WH), ("conductor", GOLD)], fB(46), fade(t, T_FINGER - 0.05, T_SIGNAL - 0.1), center=True)
         pill(d, 470, 280, [("signal ", WH), ("drops", RED)], fB(50), fade(t, T_SIGNAL - 0.1, T_SCAN), center=True, out=RED)
         la = a * (1 - fade(t, C_MACRO - 0.4, T_SCAN, 0.3))
-        for (p3, lbl, col, ox, oy) in (((MX - 0.006, M_CUT, Z0 + M_GLASS1 * 0.5), "glass", WH, -30, 120),
-                                       ((MX + P / 2 - 0.0008, M_CUT + 0.0015, Z0), "TX", TEAL, 10, 150),
-                                       ((MX + 0.0011, P / 2 - 0.0005, Z0), "RX", GOLD, 100, -140),
-                                       ((MX + 0.007, M_CUT, Z0 - 0.0005), "display", GR, 0, 130)):
+        for (p3, lbl, col, ox, oy) in (((MX - 0.0022, M_CUT, Z0 + 0.0005), "cover glass", WH, -200, -190),
+                                       ((MX + 0.0012, M_CUT + 0.001, Z0), "TX row", TEAL, -60, 110),
+                                       ((MX + 0.0011, P / 2 - 0.0005, Z0), "RX column", GOLD, -380, -90)):
             q = scr(t, p3); fa = la * fade(t, T_MACRO + 0.2, T_SCAN)
             if fa > 0.01 and 0 < q[0] < 1080:
                 lp = (max(60, min(900, q[0] + ox)), max(330, min(1300, q[1] + oy)))
@@ -120,7 +119,7 @@ def overlay(t):
             fh = h * s; col = TEAL if s > 0.95 else RED
             d.rectangle([x0, y0 + h - fh, x0 + 46, y0 + h], fill=col + (int(255 * ma),))
             ctext(d, y0 + h + 10, [(f"{100 * s:.0f}%", WH)], fB(30), ma, cx=x0 + 23)
-        note(d, ["model · field lines illustrative", "electrode thickness exaggerated"], a * fade(t, T_FIELD, T_SCAN), y=1290)
+        note(d, ["model · field lines illustrative", "electrode thickness exaggerated"], a * fade(t, T_FIELD, T_SCAN), y=372)
     # ---- scan view
     if sc == "scan":
         a = fade(t, T_SCAN, T_EXT2); r = scan_row(t)
