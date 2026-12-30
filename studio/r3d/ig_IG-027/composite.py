@@ -158,7 +158,7 @@ def overlay(t):
                 arrow(d, (c[0], c[1] + 70 + bob), (c[0], c[1] + 170 + bob), col, aa, 12)
     elif t < T_REP:                                      # pull the pin -> light side wins
         a = fade(t, T2, T_REP); panel(d, (60, 312, 900, 400), a)
-        ctext(d, 322, [("Pull the pin…", WH)] if t < T_WINS - 0.15 else [("the ", WH), ("light", TEAL), (" side wins!", WH)], fB(52), a)
+        ctext(d, 322, [("Pull the pin…", WH)] if t < T_REL1 + T_STOP1 else [("the ", WH), ("light", TEAL), (" side wins!", WH)], fB(52), a)
         pa = fade(t, T_PULL - 0.25, T_REL1 + 0.15, 0.12); pc = project(t, (0.022, -0.035 - pin_out(t), ZA - 0.009))
         if pc and pa > 0: arrow(d, (pc[0] + 10, pc[1] + 20), (pc[0] - 120, pc[1] + 110), GOLD, pa, 12); pill(d, pc[0] - 250, pc[1] + 120, [("PULL", GOLD)], fB(40), pa)
         tagH(fade(t, T2, T_REP)); tagL(fade(t, T2, T_REP))

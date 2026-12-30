@@ -1,0 +1,24 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "2 kg against 1 kg on the same beam. Which side goes down — A, the heavy side, or B, the light side? ⚖️\n\nAnswer: B, the light side. What turns a beam is not weight alone but weight × distance from the pivot (torque). The 2 kg hangs 10 cm from the pivot, the 1 kg hangs 30 cm away.\n\nThe numbers: 2 kg × 10 cm = 20 kg·cm (≈ 1.96 N·m) vs 1 kg × 30 cm = 30 kg·cm (≈ 2.94 N·m) → 30 beats 20, so the light side drops. Move the 1 kg in to 20 cm and the two sides balance exactly (2 × 10 = 1 × 20); a little farther out and the light side wins again.\n\nAssumptions: our 3D model — the beam pivots at its own centre (so its weight turns neither way), weights hang straight down, g = 9.81 m/s². Shots in real time except the replay, slowed ×4.\n\nYour turn: why is a door handle always far from the hinges? 👇\n\nSource: OpenStax College Physics 2e, §9.2 \"The Second Condition for Equilibrium\" (τ = rF sin θ; see-saw Example 9.1).\nAI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).\n\nThank you for watching! ❤️ Like and follow @campusatlaseurope for a new everyday science puzzle every day.\n\n#Physics #Torque #EverydayScience #STEM #CampusAtlasEurope",
+ "firstCommentText": "Hint: a door turns about its hinges just like this beam turns about its pivot. Push at the handle, then push near the hinges with the same force — which needs more effort? 🚪👇",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-05_IG-027/IG-027_lighter_weight_wins_seesaw.mp4"
+ ],
+ "videoCoverMilliseconds": 1500,
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-05T11:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}
