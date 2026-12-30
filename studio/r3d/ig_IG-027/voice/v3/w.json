@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "secret",
+   "start": 0.273625,
+   "end": 0.667125
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.678708,
+   "end": 0.771291
+  },
+  {
+   "type": "word",
+   "text": "distance.",
+   "start": 0.782875,
+   "end": 1.315291
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.647208,
+   "end": 1.797666
+  },
+  {
+   "type": "word",
+   "text": "heavy",
+   "start": 1.80925,
+   "end": 2.063875
+  },
+  {
+   "type": "word",
+   "text": "weight",
+   "start": 2.075458,
+   "end": 2.295374
+  },
+  {
+   "type": "word",
+   "text": "hangs",
+   "start": 2.306958,
+   "end": 2.619458
+  },
+  {
+   "type": "word",
+   "text": "10",
+   "start": 2.631,
+   "end": 2.8740409999999996
+  },
+  {
+   "type": "word",
+   "text": "centimetres",
+   "start": 2.885666,
+   "end": 3.429666
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 3.441208,
+   "end": 3.580083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.591666,
+   "end": 3.661124
+  },
+  {
+   "type": "word",
+   "text": "pivot,",
+   "start": 3.672666,
+   "end": 3.985166
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.286125,
+   "end": 4.355583
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 4.367125,
+   "end": 4.62175
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 4.633333,
+   "end": 4.772208
+  },
+  {
+   "type": "word",
+   "text": "30.",
+   "start": 4.783791,
+   "end": 5.084707
+  }
+ ]
+}

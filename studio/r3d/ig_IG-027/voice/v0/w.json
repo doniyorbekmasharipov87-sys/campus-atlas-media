@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "2",
+   "start": 0.1,
+   "end": 0.30833299999999997
+  },
+  {
+   "type": "word",
+   "text": "kilograms",
+   "start": 0.319916,
+   "end": 0.829166
+  },
+  {
+   "type": "word",
+   "text": "against",
+   "start": 0.84075,
+   "end": 1.164833
+  },
+  {
+   "type": "word",
+   "text": "1",
+   "start": 1.176375,
+   "end": 1.338416
+  },
+  {
+   "type": "word",
+   "text": "kilogram.",
+   "start": 1.35,
+   "end": 1.85925
+  },
+  {
+   "type": "word",
+   "text": "Which",
+   "start": 2.191208,
+   "end": 2.399541
+  },
+  {
+   "type": "word",
+   "text": "side",
+   "start": 2.411125,
+   "end": 2.6426250000000002
+  },
+  {
+   "type": "word",
+   "text": "goes",
+   "start": 2.654166,
+   "end": 2.874082
+  },
+  {
+   "type": "word",
+   "text": "down?",
+   "start": 2.885666,
+   "end": 3.209749
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "What",
+   "start": 0.1,
+   "end": 0.30833299999999997
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 0.319916,
+   "end": 0.586124
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.597666,
+   "end": 0.678666
+  },
+  {
+   "type": "word",
+   "text": "beam",
+   "start": 0.690291,
+   "end": 0.933332
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.9565,
+   "end": 1.07225
+  },
+  {
+   "type": "word",
+   "text": "weight",
+   "start": 1.083791,
+   "end": 1.303707
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 1.315291,
+   "end": 1.650957
+  },
+  {
+   "type": "word",
+   "text": "distance.",
+   "start": 1.6625,
+   "end": 2.183333
+  },
+  {
+   "type": "word",
+   "text": "2",
+   "start": 2.515291,
+   "end": 2.746791
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 2.758333,
+   "end": 3.093999
+  },
+  {
+   "type": "word",
+   "text": "10 is 20",
+   "start": 3.105541,
+   "end": 3.904166
+  },
+  {
+   "type": "word",
+   "text": "1",
+   "start": 4.239833,
+   "end": 4.482874
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 4.494458,
+   "end": 4.818541
+  },
+  {
+   "type": "word",
+   "text": "30 is 30",
+   "start": 4.830083,
+   "end": 5.744458
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 5.975916,
+   "end": 6.056916
+  },
+  {
+   "type": "word",
+   "text": "30",
+   "start": 6.0685,
+   "end": 6.438875
+  },
+  {
+   "type": "word",
+   "text": "beats",
+   "start": 6.450458,
+   "end": 6.681958
+  },
+  {
+   "type": "word",
+   "text": "20",
+   "start": 6.6935,
+   "end": 7.029166
+  }
+ ]
+}

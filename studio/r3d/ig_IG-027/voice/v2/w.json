@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Pull",
+   "start": 0.1,
+   "end": 0.30833299999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.319916,
+   "end": 0.389374
+  },
+  {
+   "type": "word",
+   "text": "pin,",
+   "start": 0.400916,
+   "end": 0.713416
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.060666,
+   "end": 1.1069569000000001
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.1185,
+   "end": 1.187958
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 1.199541,
+   "end": 1.384707
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.396291,
+   "end": 1.535166
+  },
+  {
+   "type": "word",
+   "text": "wins!",
+   "start": 1.54675,
+   "end": 1.928708
+  },
+  {
+   "type": "word",
+   "text": "Here",
+   "start": 2.260666,
+   "end": 2.422707
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.43425,
+   "end": 2.503708
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.515291,
+   "end": 2.596291
+  },
+  {
+   "type": "word",
+   "text": "again,",
+   "start": 2.607875,
+   "end": 2.966666
+  },
+  {
+   "type": "word",
+   "text": "four",
+   "start": 3.070833,
+   "end": 3.1865829999999997
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 3.198166,
+   "end": 3.4643740000000003
+  },
+  {
+   "type": "word",
+   "text": "slower.",
+   "start": 3.475916,
+   "end": 3.892582
+  }
+ ]
+}

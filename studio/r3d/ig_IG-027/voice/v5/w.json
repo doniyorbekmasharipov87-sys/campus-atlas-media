@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Move",
+   "start": 0.1,
+   "end": 0.366208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.377791,
+   "end": 0.447249
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 0.458791,
+   "end": 0.713416
+  },
+  {
+   "type": "word",
+   "text": "weight",
+   "start": 0.725,
+   "end": 0.933333
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.944916,
+   "end": 1.002791
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 1.014333,
+   "end": 1.0722079999999998
+  },
+  {
+   "type": "word",
+   "text": "20",
+   "start": 1.083791,
+   "end": 1.3615819999999998
+  },
+  {
+   "type": "word",
+   "text": "centimetres,",
+   "start": 1.373166,
+   "end": 2.044457
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.17175,
+   "end": 2.2643329999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.275916,
+   "end": 2.345374
+  },
+  {
+   "type": "word",
+   "text": "beam",
+   "start": 2.356958,
+   "end": 2.576874
+  },
+  {
+   "type": "word",
+   "text": "balances.",
+   "start": 2.588416,
+   "end": 3.178707
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 3.510666,
+   "end": 3.637999
+  },
+  {
+   "type": "word",
+   "text": "little",
+   "start": 3.649541,
+   "end": 3.892582
+  },
+  {
+   "type": "word",
+   "text": "farther",
+   "start": 3.904166,
+   "end": 4.216666
+  },
+  {
+   "type": "word",
+   "text": "out,",
+   "start": 4.22825,
+   "end": 4.436583
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.749083,
+   "end": 4.806958
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 4.8185,
+   "end": 4.887958
+  },
+  {
+   "type": "word",
+   "text": "wins",
+   "start": 4.899541,
+   "end": 5.0615820000000005
+  },
+  {
+   "type": "word",
+   "text": "again.",
+   "start": 5.073166,
+   "end": 5.3972489999999995
+  }
+ ]
+}

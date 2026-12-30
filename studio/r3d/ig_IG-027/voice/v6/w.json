@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.35462499999999997
+  },
+  {
+   "type": "word",
+   "text": "B,",
+   "start": 0.366208,
+   "end": 0.597708
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.829166,
+   "end": 0.9101659999999999
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 0.92175,
+   "end": 1.106916
+  },
+  {
+   "type": "word",
+   "text": "side.",
+   "start": 1.1185,
+   "end": 1.5235830000000001
+  },
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 1.855541,
+   "end": 2.0407070000000003
+  },
+  {
+   "type": "word",
+   "text": "turn:",
+   "start": 2.052333,
+   "end": 2.353249
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.758333,
+   "end": 2.885666
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.897208,
+   "end": 2.989791
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.001375,
+   "end": 3.070833
+  },
+  {
+   "type": "word",
+   "text": "door",
+   "start": 3.082416,
+   "end": 3.302332
+  },
+  {
+   "type": "word",
+   "text": "handle",
+   "start": 3.313875,
+   "end": 3.661083
+  },
+  {
+   "type": "word",
+   "text": "always",
+   "start": 3.68425,
+   "end": 4.054625
+  },
+  {
+   "type": "word",
+   "text": "far",
+   "start": 4.066208,
+   "end": 4.332415999999999
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 4.344,
+   "end": 4.482875
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.494458,
+   "end": 4.552333
+  },
+  {
+   "type": "word",
+   "text": "hinges?",
+   "start": 4.563875,
+   "end": 5.050000000000001
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+torque heavy 2 kg x 10 cm = 20 kg*cm = 1.9620 N*m
+torque light 1 kg x 30 cm = 30 kg*cm = 2.9430 N*m  -> light side wins, ratio 1.50
+balance distance for 1 kg: 20.0 cm
+beam mass 403 g, I_beam 0.0215, I_total 0.1315 kg m2, net torque 0.9810 N*m, alpha 7.46 rad/s2
+time to the 10 deg stop (real) 0.216 s; slowed x4 on screen 0.87 s
+1 kg at 22 cm: torque 2.1582 vs 1.9620, alpha 2.18, time to stop 0.40 s real
+2.0 kg body R 31 mm H 80 mm -> 2.03 kg brass (+ neck/knob)
+1.0 kg body R 25 mm H 64 mm -> 1.06 kg brass (+ neck/knob)

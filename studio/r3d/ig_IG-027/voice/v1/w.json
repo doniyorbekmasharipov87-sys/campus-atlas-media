@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.49350000000000005
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.92175,
+   "end": 0.991208
+  },
+  {
+   "type": "word",
+   "text": "heavy",
+   "start": 1.002791,
+   "end": 1.2111239999999999
+  },
+  {
+   "type": "word",
+   "text": "side,",
+   "start": 1.222666,
+   "end": 1.616166
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 1.986583,
+   "end": 2.056041
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 2.067583,
+   "end": 2.368499
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.762041,
+   "end": 2.831499
+  },
+  {
+   "type": "word",
+   "text": "light",
+   "start": 2.843041,
+   "end": 3.039791
+  },
+  {
+   "type": "word",
+   "text": "side?",
+   "start": 3.051375,
+   "end": 3.4217500000000003
+  }
+ ]
+}
