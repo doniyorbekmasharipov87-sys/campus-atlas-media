@@ -262,7 +262,29 @@ def orbit(tgt, az, el, dist):
     return (tgt[0] + dist * math.cos(el) * math.cos(az), tgt[1] + dist * math.cos(el) * math.sin(az), tgt[2] + dist * math.sin(el))
 
 
+# anti-hold camera trucks (QA 30.12: adjacent-frame check found near-frozen frames where the eased camera keys stop):
+# a sideways truck (target + camera move together) whose speed is non-zero exactly where the base camera stops.
+#   mid  : o = A sin^2(pi u), base key at u = 0.25   | start: o = A (1-u)^2 (cut hides o(0))   | end: o = A u^2
+TRUCKS = [("mid", VOICE[1] - 0.2 - 0.50, 2.0, 0.004), ("mid", T_ELEC + 0.2 - 0.30, 1.2, 0.003), ("mid", VOICE[2] + 0.4 - 0.25, 1.0, 0.003),
+          ("start", T_CUT, 0.5, 0.002), ("start", T_MACRO, 1.0, 0.0003), ("start", T_SCAN, 0.5, 0.0015), ("start", T_EXT2, 1.0, 0.004),
+          ("mid", T_RAIN - 0.3 - 0.30, 1.2, 0.003), ("mid", CTA - 0.30, 1.2, 0.003), ("end", DUR - 0.8, 0.8, 0.003)]
+
+
+def truck(t):
+    o = 0.0
+    for kind, a, L, A in TRUCKS:
+        u = (t - a) / L
+        if not (0 <= u <= 1): continue
+        o += A * (math.sin(math.pi * u) ** 2 if kind == "mid" else (1 - u) ** 2 if kind == "start" else u * u)
+    return o
+
+
 def camera(t):
+    (lx, ly, lz), (tx_, ty_, tz_), lens = camera0(t); o = truck(t)
+    return (lx + o, ly, lz), (tx_ + o, ty_, tz_), lens
+
+
+def camera0(t):
     sc = scene_of(t)
     if sc == "ext1":
         # hook push-in -> low side look (thin glass, no buttons) during A/B/C -> back up for the glove clue
