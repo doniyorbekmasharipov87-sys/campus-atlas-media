@@ -1,0 +1,130 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "pen",
+   "start": 0.273625,
+   "end": 0.5629580000000001
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 0.574541,
+   "end": 0.701874
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.713416,
+   "end": 0.7712910000000001
+  },
+  {
+   "type": "word",
+   "text": "tube",
+   "start": 0.782875,
+   "end": 1.0375
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 1.049083,
+   "end": 1.141666
+  },
+  {
+   "type": "word",
+   "text": "ink",
+   "start": 1.164833,
+   "end": 1.315291
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 1.326833,
+   "end": 1.430999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.442583,
+   "end": 1.477291
+  },
+  {
+   "type": "word",
+   "text": "hole",
+   "start": 1.488875,
+   "end": 1.847666
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 1.85925,
+   "end": 1.917125
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.928708,
+   "end": 1.998166
+  },
+  {
+   "type": "word",
+   "text": "tip.",
+   "start": 2.009708,
+   "end": 2.322208
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.654166,
+   "end": 2.897207
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 2.908791,
+   "end": 3.0245409999999997
+  },
+  {
+   "type": "word",
+   "text": "doesn't",
+   "start": 3.036125,
+   "end": 3.279166
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.29075,
+   "end": 3.360208
+  },
+  {
+   "type": "word",
+   "text": "leak,",
+   "start": 3.37175,
+   "end": 3.649541
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 3.950458,
+   "end": 3.9967488999999996
+  },
+  {
+   "type": "word",
+   "text": "dry",
+   "start": 4.008333,
+   "end": 4.274541
+  },
+  {
+   "type": "word",
+   "text": "out?",
+   "start": 4.286125,
+   "end": 4.506041
+  }
+ ]
+}

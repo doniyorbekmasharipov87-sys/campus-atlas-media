@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.562958
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.933333,
+   "end": 0.944916
+  },
+  {
+   "type": "word",
+   "text": "hidden",
+   "start": 0.9565,
+   "end": 1.222708
+  },
+  {
+   "type": "word",
+   "text": "valve",
+   "start": 1.23425,
+   "end": 1.4888750000000002
+  },
+  {
+   "type": "word",
+   "text": "inside.",
+   "start": 1.500458,
+   "end": 1.986583
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 2.3185,
+   "end": 2.631
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.897208,
+   "end": 2.978208
+  },
+  {
+   "type": "word",
+   "text": "tiny",
+   "start": 2.989833,
+   "end": 3.3254989999999998
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 3.337041,
+   "end": 3.603249
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.614833,
+   "end": 3.695833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.707416,
+   "end": 3.776874
+  },
+  {
+   "type": "word",
+   "text": "valve.",
+   "start": 3.788416,
+   "end": 4.135624
+  }
+ ]
+}

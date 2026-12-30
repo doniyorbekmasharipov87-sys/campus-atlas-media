@@ -1,0 +1,136 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.34304100000000004
+  },
+  {
+   "type": "word",
+   "text": "inside.",
+   "start": 0.354625,
+   "end": 0.852291
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 1.18425,
+   "end": 1.334708
+  },
+  {
+   "type": "word",
+   "text": "one-millimetre",
+   "start": 1.346291,
+   "end": 1.936582
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 1.948166,
+   "end": 2.1333320000000002
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.144916,
+   "end": 2.225916
+  },
+  {
+   "type": "word",
+   "text": "tungsten",
+   "start": 2.2375,
+   "end": 2.584708
+  },
+  {
+   "type": "word",
+   "text": "carbide",
+   "start": 2.596291,
+   "end": 3.070832
+  },
+  {
+   "type": "word",
+   "text": "sits",
+   "start": 3.082416,
+   "end": 3.3370409999999997
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 3.348625,
+   "end": 3.418083
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.429625,
+   "end": 3.4759159
+  },
+  {
+   "type": "word",
+   "text": "brass",
+   "start": 3.4875,
+   "end": 3.788416
+  },
+  {
+   "type": "word",
+   "text": "socket,",
+   "start": 3.8,
+   "end": 4.22825
+  },
+  {
+   "type": "word",
+   "text": "its",
+   "start": 4.494458,
+   "end": 4.621791
+  },
+  {
+   "type": "word",
+   "text": "rim",
+   "start": 4.633333,
+   "end": 4.864833
+  },
+  {
+   "type": "word",
+   "text": "rolled",
+   "start": 4.876375,
+   "end": 5.200458
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 5.212041,
+   "end": 5.2930410000000006
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 5.304625,
+   "end": 5.443499999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.455083,
+   "end": 5.5360830000000005
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 5.547666,
+   "end": 5.813874
+  },
+  {
+   "type": "word",
+   "text": "can't",
+   "start": 5.825458,
+   "end": 6.033791
+  },
+  {
+   "type": "word",
+   "text": "escape.",
+   "start": 6.045375,
+   "end": 6.49675
+  }
+ ]
+}

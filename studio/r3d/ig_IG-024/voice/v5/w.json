@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer:",
+   "start": 0.1,
+   "end": 0.5050830000000001
+  },
+  {
+   "type": "word",
+   "text": "B.",
+   "start": 0.852333,
+   "end": 1.141666
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 1.558333,
+   "end": 1.627791
+  },
+  {
+   "type": "word",
+   "text": "ball",
+   "start": 1.639333,
+   "end": 1.893958
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 1.905541,
+   "end": 1.986541
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.998166,
+   "end": 2.0444569
+  },
+  {
+   "type": "word",
+   "text": "rolling",
+   "start": 2.056,
+   "end": 2.4032080000000002
+  },
+  {
+   "type": "word",
+   "text": "valve.",
+   "start": 2.414833,
+   "end": 2.7504989999999996
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 3.082416,
+   "end": 3.3370409999999997
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 3.348625,
+   "end": 3.4875000000000003
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 3.499083,
+   "end": 3.6264160000000003
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.637958,
+   "end": 3.695833
+  },
+  {
+   "type": "word",
+   "text": "ballpoint",
+   "start": 3.707416,
+   "end": 4.158791
+  },
+  {
+   "type": "word",
+   "text": "quit",
+   "start": 4.170375,
+   "end": 4.4018749999999995
+  },
+  {
+   "type": "word",
+   "text": "when",
+   "start": 4.413416,
+   "end": 4.517582
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 4.529166,
+   "end": 4.656499
+  },
+  {
+   "type": "word",
+   "text": "write",
+   "start": 4.668041,
+   "end": 4.853206999999999
+  },
+  {
+   "type": "word",
+   "text": "upside",
+   "start": 4.864833,
+   "end": 5.188916
+  },
+  {
+   "type": "word",
+   "text": "down?",
+   "start": 5.200458,
+   "end": 5.512958
+  }
+ ]
+}
