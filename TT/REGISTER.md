@@ -5,7 +5,7 @@ Rules: TT/GUIDE.md. Claim like IG/REGISTER.md (CLAIMED <Helsinki time> <run>, co
 |---|---|---|---|---|---|---|
 | 01 | TT-001 | Helsinkida Yangi yil kechasi uyga qanday qaytasiz? (HSL extended metro, last departures) | TIME-SENSITIVE: must publish 31.12 09:00 or 16:00, never after the event; recheck hsl.fi + hel.fi on the day (brief R05) | IN_PROGRESS 30.12 18:35 (full native render started; preview stills studio/r3d/tt_TT-001/preview/) | trig_01AKMoadGkds88Xv7QHzeknf 18:13 run, 30.12 18:17– | |
 | 02 | TT-002 | HSL chiptasi yo'lda tugasa nima bo'ladi? (ticket validity when changing vehicles) | evergreen (brief R06; hsl.fi ticket-validity-and-interchanging) | IN_PROGRESS 31.12 00:40 (full native render started; preview stills studio/r3d/tt_TT-002/preview/) | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run | |
-| 03 | TT-003 | Finlyandiyada ish qidirishda 3 ta filtr (brief TT-20261228-01) | evergreen; Työmarkkinatori official | TODO | | |
+| 03 | TT-003 | Finlyandiyada ish qidirishda 3 ta filtr (brief TT-20261228-01) | evergreen; Työmarkkinatori official | CLAIMED 31.12 00:55 | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run (TikTok 01.01 09:00 empty; TT-001/TT-002 cover 31.12) | |
 | 04 | TT-004 | Ohjaamo: yoshlar uchun bepul maslahat (brief TT-20261228-02) | evergreen | TODO | | |
 | 05 | TT-005 | Nega Finlyandiyada derazalar ko'p qavatli? (brief TT-20261229-04) | evergreen, good for 3D cutaway | TODO | | |
 | 06 | TT-006 | Saunadagi löyly: bug' nega bunchalik issiq tuyuladi? (brief TT-20261229-05) | evergreen, 3D | TODO | | |
