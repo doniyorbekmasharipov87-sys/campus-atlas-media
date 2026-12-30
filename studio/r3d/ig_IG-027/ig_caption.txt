@@ -1,0 +1,16 @@
+2 kg against 1 kg on the same beam. Which side goes down — A, the heavy side, or B, the light side? ⚖️
+
+Answer: B, the light side. What turns a beam is not weight alone but weight × distance from the pivot (torque). The 2 kg hangs 10 cm from the pivot, the 1 kg hangs 30 cm away.
+
+The numbers: 2 kg × 10 cm = 20 kg·cm (≈ 1.96 N·m) vs 1 kg × 30 cm = 30 kg·cm (≈ 2.94 N·m) → 30 beats 20, so the light side drops. Move the 1 kg in to 20 cm and the two sides balance exactly (2 × 10 = 1 × 20); a little farther out and the light side wins again.
+
+Assumptions: our 3D model — the beam pivots at its own centre (so its weight turns neither way), weights hang straight down, g = 9.81 m/s². Shots in real time except the replay, slowed ×4.
+
+Your turn: why is a door handle always far from the hinges? 👇
+
+Source: OpenStax College Physics 2e, §9.2 "The Second Condition for Equilibrium" (τ = rF sin θ; see-saw Example 9.1).
+AI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).
+
+Thank you for watching! ❤️ Like and follow @campusatlaseurope for a new everyday science puzzle every day.
+
+#Physics #Torque #EverydayScience #STEM #CampusAtlasEurope
