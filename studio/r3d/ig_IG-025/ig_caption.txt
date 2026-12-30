@@ -1,0 +1,17 @@
+No button, no hole, you barely press — so how does your phone feel your finger through glass? 📱
+
+Answer: C — electricity! Your finger joins the circuit.
+
+Under the cover glass hides a see-through grid of electrodes, a few millimetres apart (typically 4–6 mm). Rows send tiny pulses, columns listen. At every crossing an electric field couples the two — and part of it leaks up through the glass. Your fingertip conducts (and is connected to your whole body), so it steals part of that field: the signal at the crossings under your finger drops. The phone checks every crossing over a hundred times a second (touch sampling is typically 120 Hz), finds the dip and works out its centre — even between two crossings.
+
+That's why a wool glove does nothing (it insulates and keeps your skin away), but a sausage works: salty and wet = a conductor. In the cold Korean winter of 2010, people really used snack sausages to tap their phones!
+
+Model notes: electrodes are transparent in reality (tinted in the video to show them), the field lines are an illustration, the scan is shown slowed down, and the size of the signal drop is illustrative.
+
+Sources: Microchip Capacitive Touch Sensor Design Guide (surface sensor design: rows/columns, pitch 4/6/10 mm); MIT 6.2000 touch-sensor notes (finger → apparent decrease in X–Y capacitance); TED-Ed "Why a sausage can do what your gloves cannot"; Beebom "Refresh rate vs touch sampling rate".
+
+AI-generated 3D animation (Blender Cycles) & AI narration.
+
+So why can rain drops make your screen tap by itself? Tell us in the comments 👇 Thank you so much for watching — like and follow for a new science puzzle every day! 💛
+
+#Touchscreen #Smartphone #EverydayScience #Physics #CampusAtlasEurope
