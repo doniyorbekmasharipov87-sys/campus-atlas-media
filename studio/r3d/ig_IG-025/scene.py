@@ -381,6 +381,9 @@ def build(res, spp):
         for nm in TOOLS: place(nm, t)
         for p_ in TOOLS["finger"][1]: p_.color = (ghost(t), 0, 0, 1)
         cover.location = (0, 0, glass_lift(t))
+        # exploded view: the lifted sheet gets a visible tint + stronger reflection so it reads as a glass plate
+        fk.inputs[1].default_value = 0.25 if scn != "cut" else 0.55
+        tr_.inputs[0].default_value = (0.96, 0.975, 0.98, 1) if scn != "cut" else (0.88, 0.94, 0.96, 1)
         b_disp.inputs["Emission Strength"].default_value = 1.5 * disp_level(t); b_app.inputs["Emission Strength"].default_value = 1.5 * disp_level(t)
         ao = app_open(t); app.hide_render = ao < 0.002
         if ao >= 0.002:
