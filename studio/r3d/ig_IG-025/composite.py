@@ -98,7 +98,8 @@ def overlay(t):
         Z0 = 0.0012
         pill(d, 470, 280, [("at every ", WH), ("crossing", GOLD)], fB(46), fade(t, T_CROSS - 0.1, T_FIELD - 0.1), center=True)
         pill(d, 470, 280, [("electric ", WH), ("field", TEAL), (" through the glass", WH)], fB(44), fade(t, T_FIELD - 0.1, T_FINGER - 0.1), center=True)
-        pill(d, 470, 280, [("finger = ", WH), ("conductor", GOLD)], fB(46), fade(t, T_FINGER - 0.05, T_SIGNAL - 0.1), center=True)
+        pill(d, 470, 280, [("finger = ", WH), ("conductor", GOLD)], fB(46), fade(t, T_FINGER - 0.05, T_STEAL - 0.1), center=True)
+        pill(d, 470, 280, [("it ", WH), ("steals", GOLD), (" field lines", WH)], fB(46), fade(t, T_STEAL - 0.1, T_SIGNAL - 0.1), center=True, out=GOLD)
         pill(d, 470, 280, [("signal ", WH), ("drops", RED)], fB(50), fade(t, T_SIGNAL - 0.1, T_SCAN), center=True, out=RED)
         la = a * (1 - fade(t, C_MACRO - 0.4, T_SCAN, 0.3))
         for (p3, lbl, col, ox, oy) in (((MX - 0.0022, M_CUT, Z0 + 0.0005), "cover glass", WH, -200, -190),
