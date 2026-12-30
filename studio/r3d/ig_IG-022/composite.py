@@ -95,7 +95,7 @@ def overlay(t):
         if t >= T_COUNTP - 0.1:
             k = pairs_done(t); big = t >= T_253 - 0.1
             pill(d, 470, 280, [("count PAIRS: ", WH), (f"{k}", GOLD if not big else GOLD)], fB(56 if big else 48), fade(t, T_COUNTP - 0.1, T_CAL), center=True, out=GOLD if big else None)
-            ctext(d, 372, [("23 × 22 ÷ 2 = ", WH), ("253", GOLD)], fB(42), fade(t, T_253 - 0.05, T_CAL))
+            if k == 253: ctext(d, 372, [("23 × 22 ÷ 2 = ", WH), ("253", GOLD)], fB(44), fade(t, T_253 - 0.05, T_CAL))
     # ---- calendar tray: people counter, newest date, live gauge value, match
     if is_cal(t):
         a = fade(t, T_CAL, T_BACK)
@@ -109,7 +109,7 @@ def overlay(t):
         pill(d, 470, 262, [("people: ", WH), (f"{n}", GOLD)], fB(46), a * (1 - fade(t, T_MACRO0 + 0.4, T_MACRO1 - 0.2)), center=True)
         if n > 0 and not (T_MACRO0 + 0.4 <= t < T_MACRO1 - 0.2):
             tip = scr(t, (G_X, G_Y0 + p * G_LEN, 0.022))
-            pill(d, tip[0] - 210, tip[1] - 26, [(f"{100 * p:.1f} %", GOLD)], fB(40), a)
+            pill(d, tip[0] - 210, min(1236, max(330, tip[1] - 26)), [(f"{100 * p:.1f} %", GOLD)], fB(40), a)
         h = scr(t, (G_X, G_Y0 + 0.5 * G_LEN, 0.02))
         pill(d, h[0] - 150, h[1] - 22, [("½", TEAL)], fB(36), fade(t, T_TAKEN - 0.1, T_MACRO0 + 0.3) * a)
         # newest marble's date (first 23 people)
@@ -127,12 +127,12 @@ def overlay(t):
             pill(d, 470, 262, [("23 people → ", WH), ("50.7 %", GOLD)], fB(52), fade(t, T_507 - 0.1, T_30 - 0.15), center=True, out=GOLD)
             pill(d, 470, 262, [("30 people → ", WH), ("70.6 %", GOLD)], fB(52), fade(t, T_30 - 0.1, T_50 - 0.15), center=True)
             pill(d, 470, 262, [("50 people → ", WH), ("97.0 %", GOLD)], fB(52), fade(t, T_50 - 0.1, T_BACK), center=True)
-        note = "model: 365 equally likely days, 29 Feb ignored  ·  marbles = one random example"
-        f = fI(26); tw = d.textlength(note, font=f)
-        while tw > 840: f = fI(f.size - 1); tw = d.textlength(note, font=f)
         na = fade(t, T_CAL + 0.2, T_BACK) * (1 - fade(t, T_MACRO0, T_MACRO1))
         if na > 0.01:
-            d.rounded_rectangle([470 - tw / 2 - 16, 1336, 470 + tw / 2 + 16, 1376], radius=18, fill=INK + (int(170 * na),)); ctext(d, 1340, [(note, GR)], f, 0.95 * na)
+            f = fI(30); l1, l2 = "model: 365 equally likely days, 29 Feb ignored", "marbles = one random example"
+            tw = max(d.textlength(l1, font=f), d.textlength(l2, font=f))
+            d.rounded_rectangle([470 - tw / 2 - 18, 1290, 470 + tw / 2 + 18, 1384], radius=20, fill=INK + (int(180 * na),))
+            ctext(d, 1296, [(l1, GR)], f, 0.95 * na); ctext(d, 1340, [(l2, GR)], f, 0.95 * na)
     # ---- back at the table: answer, your birthday, follow-up, thank-you
     if t >= T_BACK:
         a = fade(t, T_BACK, DUR + 1, 0.3)
