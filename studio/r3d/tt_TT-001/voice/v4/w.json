@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "To'g'ri",
+   "start": 0.125,
+   "end": 0.45
+  },
+  {
+   "type": "word",
+   "text": "javob",
+   "start": 0.4875,
+   "end": 0.8875
+  },
+  {
+   "type": "word",
+   "text": "C.",
+   "start": 0.925,
+   "end": 1.0
+  },
+  {
+   "type": "word",
+   "text": "Yangi",
+   "start": 1.025,
+   "end": 1.3875
+  },
+  {
+   "type": "word",
+   "text": "yil",
+   "start": 1.3875,
+   "end": 1.575
+  },
+  {
+   "type": "word",
+   "text": "kechasi",
+   "start": 1.5875,
+   "end": 2.0375
+  },
+  {
+   "type": "word",
+   "text": "metro",
+   "start": 2.0375,
+   "end": 2.4125
+  },
+  {
+   "type": "word",
+   "text": "odatdagidan",
+   "start": 2.45,
+   "end": 3.1625
+  },
+  {
+   "type": "word",
+   "text": "taxminan",
+   "start": 3.1875,
+   "end": 3.7125
+  },
+  {
+   "type": "word",
+   "text": "ikki",
+   "start": 3.7375,
+   "end": 4.0
+  },
+  {
+   "type": "word",
+   "text": "soat",
+   "start": 4.0,
+   "end": 4.3125
+  },
+  {
+   "type": "word",
+   "text": "uzoqroq",
+   "start": 4.325,
+   "end": 4.8375
+  },
+  {
+   "type": "word",
+   "text": "yuradi.",
+   "start": 4.8625,
+   "end": 5.225
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Yangi",
+   "start": 0.175,
+   "end": 0.4375
+  },
+  {
+   "type": "word",
+   "text": "yil",
+   "start": 0.5125,
+   "end": 0.7
+  },
+  {
+   "type": "word",
+   "text": "kechasi",
+   "start": 0.7125,
+   "end": 1.175
+  },
+  {
+   "type": "word",
+   "text": "Helsinkida",
+   "start": 1.175,
+   "end": 1.8
+  },
+  {
+   "type": "word",
+   "text": "uyga",
+   "start": 1.8125,
+   "end": 2.1
+  },
+  {
+   "type": "word",
+   "text": "qanday",
+   "start": 2.1125,
+   "end": 2.4875
+  },
+  {
+   "type": "word",
+   "text": "qaytasiz?",
+   "start": 2.4875,
+   "end": 3.0999999999999996
+  }
+ ]
+}

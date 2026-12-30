@@ -1,0 +1,34 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Metro",
+   "start": 0.1625,
+   "end": 0.4625
+  },
+  {
+   "type": "word",
+   "text": "yarim",
+   "start": 0.5375,
+   "end": 0.875
+  },
+  {
+   "type": "word",
+   "text": "tunda",
+   "start": 0.8875,
+   "end": 1.1875
+  },
+  {
+   "type": "word",
+   "text": "to'xtab",
+   "start": 1.1875,
+   "end": 1.5875
+  },
+  {
+   "type": "word",
+   "text": "qoladimi?",
+   "start": 1.6,
+   "end": 2.0875
+  }
+ ]
+}

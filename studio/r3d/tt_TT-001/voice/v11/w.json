@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Yo'lga",
+   "start": 0.175,
+   "end": 0.45
+  },
+  {
+   "type": "word",
+   "text": "chiqishdan",
+   "start": 0.525,
+   "end": 1.0375
+  },
+  {
+   "type": "word",
+   "text": "oldin",
+   "start": 1.075,
+   "end": 1.4249999999999998
+  },
+  {
+   "type": "word",
+   "text": "jadvalni",
+   "start": 1.425,
+   "end": 1.9625
+  },
+  {
+   "type": "word",
+   "text": "HSL",
+   "start": 1.9625,
+   "end": 2.225
+  },
+  {
+   "type": "word",
+   "text": "saytida",
+   "start": 2.2375,
+   "end": 2.675
+  },
+  {
+   "type": "word",
+   "text": "tekshiring.",
+   "start": 2.6875,
+   "end": 3.2125
+  }
+ ]
+}

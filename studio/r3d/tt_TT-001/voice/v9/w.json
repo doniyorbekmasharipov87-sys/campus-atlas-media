@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Helsinkidan",
+   "start": 0.15,
+   "end": 0.8125
+  },
+  {
+   "type": "word",
+   "text": "oxirgi",
+   "start": 0.9,
+   "end": 1.3125
+  },
+  {
+   "type": "word",
+   "text": "P",
+   "start": 1.3125,
+   "end": 1.3875
+  },
+  {
+   "type": "word",
+   "text": "poyezdi",
+   "start": 1.3875,
+   "end": 1.875
+  },
+  {
+   "type": "word",
+   "text": "tungi",
+   "start": 1.8875,
+   "end": 2.2
+  },
+  {
+   "type": "word",
+   "text": "uch-u",
+   "start": 2.2125,
+   "end": 2.425
+  },
+  {
+   "type": "word",
+   "text": "qirq",
+   "start": 2.4375,
+   "end": 2.6875
+  },
+  {
+   "type": "word",
+   "text": "sakkizda",
+   "start": 2.7,
+   "end": 3.2
+  },
+  {
+   "type": "word",
+   "text": "jo'naydi.",
+   "start": 3.2,
+   "end": 3.7375000000000003
+  }
+ ]
+}

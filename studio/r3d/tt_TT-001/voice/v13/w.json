@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Izohda",
+   "start": 0.175,
+   "end": 0.5375
+  },
+  {
+   "type": "word",
+   "text": "yozing",
+   "start": 0.6125,
+   "end": 1.05
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 1.05,
+   "end": 1.175
+  },
+  {
+   "type": "word",
+   "text": "bu",
+   "start": 1.1875,
+   "end": 1.3375
+  },
+  {
+   "type": "word",
+   "text": "videoni",
+   "start": 1.375,
+   "end": 1.8875
+  },
+  {
+   "type": "word",
+   "text": "do'stingizga",
+   "start": 1.9,
+   "end": 2.6125
+  },
+  {
+   "type": "word",
+   "text": "yuboring.",
+   "start": 2.6125,
+   "end": 3.0749999999999997
+  }
+ ]
+}

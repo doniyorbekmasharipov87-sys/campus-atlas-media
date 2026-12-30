@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Aeroportga",
+   "start": 0.15,
+   "end": 0.7125
+  },
+  {
+   "type": "word",
+   "text": "borsangiz,",
+   "start": 0.7625,
+   "end": 1.4125
+  },
+  {
+   "type": "word",
+   "text": "qo'shimcha",
+   "start": 1.5,
+   "end": 2.025
+  },
+  {
+   "type": "word",
+   "text": "I",
+   "start": 2.025,
+   "end": 2.1
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 2.125,
+   "end": 2.25
+  },
+  {
+   "type": "word",
+   "text": "P",
+   "start": 2.275,
+   "end": 2.35
+  },
+  {
+   "type": "word",
+   "text": "poyezdlari",
+   "start": 2.35,
+   "end": 2.9125
+  },
+  {
+   "type": "word",
+   "text": "bor.",
+   "start": 2.9125,
+   "end": 3.1875
+  }
+ ]
+}

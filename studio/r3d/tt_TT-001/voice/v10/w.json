@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Birinchi",
+   "start": 0.1625,
+   "end": 0.5
+  },
+  {
+   "type": "word",
+   "text": "yanvar",
+   "start": 0.5625,
+   "end": 0.9625
+  },
+  {
+   "type": "word",
+   "text": "kuni",
+   "start": 0.975,
+   "end": 1.1875
+  },
+  {
+   "type": "word",
+   "text": "esa",
+   "start": 1.1875,
+   "end": 1.4375
+  },
+  {
+   "type": "word",
+   "text": "transport",
+   "start": 1.45,
+   "end": 2.05
+  },
+  {
+   "type": "word",
+   "text": "yakshanba",
+   "start": 2.0625,
+   "end": 2.575
+  },
+  {
+   "type": "word",
+   "text": "jadvali",
+   "start": 2.5875,
+   "end": 3.0375
+  },
+  {
+   "type": "word",
+   "text": "bo'yicha",
+   "start": 3.05,
+   "end": 3.4375
+  },
+  {
+   "type": "word",
+   "text": "yuradi.",
+   "start": 3.4375,
+   "end": 3.825
+  }
+ ]
+}

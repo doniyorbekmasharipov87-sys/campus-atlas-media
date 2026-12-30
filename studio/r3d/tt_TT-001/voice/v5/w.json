@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Rautatientoridan",
+   "start": 0.1875,
+   "end": 1.075
+  },
+  {
+   "type": "word",
+   "text": "Kivenlahtiga",
+   "start": 1.175,
+   "end": 1.9500000000000002
+  },
+  {
+   "type": "word",
+   "text": "oxirgi",
+   "start": 1.975,
+   "end": 2.3875
+  },
+  {
+   "type": "word",
+   "text": "metro",
+   "start": 2.3875,
+   "end": 2.7625
+  },
+  {
+   "type": "word",
+   "text": "soat",
+   "start": 2.7875,
+   "end": 3.1375
+  },
+  {
+   "type": "word",
+   "text": "bir-u",
+   "start": 3.1375,
+   "end": 3.35
+  },
+  {
+   "type": "word",
+   "text": "o'ttiz",
+   "start": 3.4125,
+   "end": 3.775
+  },
+  {
+   "type": "word",
+   "text": "oltida",
+   "start": 3.8,
+   "end": 4.2
+  },
+  {
+   "type": "word",
+   "text": "jo'naydi.",
+   "start": 4.2,
+   "end": 4.75
+  }
+ ]
+}

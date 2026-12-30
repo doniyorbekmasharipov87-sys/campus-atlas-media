@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Mellunm\u00e4kiga",
+   "start": 0.1625,
+   "end": 0.8375
+  },
+  {
+   "type": "word",
+   "text": "bir-u",
+   "start": 1.05,
+   "end": 1.3250000000000002
+  },
+  {
+   "type": "word",
+   "text": "o'ttiz",
+   "start": 1.375,
+   "end": 1.75
+  },
+  {
+   "type": "word",
+   "text": "sakkizda,",
+   "start": 1.75,
+   "end": 2.25
+  },
+  {
+   "type": "word",
+   "text": "Vuosaariga",
+   "start": 2.3375,
+   "end": 3.0374999999999996
+  },
+  {
+   "type": "word",
+   "text": "bir-u",
+   "start": 3.175,
+   "end": 3.4375
+  },
+  {
+   "type": "word",
+   "text": "qirq",
+   "start": 3.4625,
+   "end": 3.7125
+  },
+  {
+   "type": "word",
+   "text": "oltida.",
+   "start": 3.7375,
+   "end": 4.1625
+  }
+ ]
+}

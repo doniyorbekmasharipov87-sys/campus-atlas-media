@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Topishmoq:",
+   "start": 0.1375,
+   "end": 0.675
+  },
+  {
+   "type": "word",
+   "text": "Yangi",
+   "start": 0.7875,
+   "end": 1.2
+  },
+  {
+   "type": "word",
+   "text": "yil",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "type": "word",
+   "text": "kechasi",
+   "start": 1.4125,
+   "end": 1.875
+  },
+  {
+   "type": "word",
+   "text": "oxirgi",
+   "start": 1.8875,
+   "end": 2.3
+  },
+  {
+   "type": "word",
+   "text": "metro",
+   "start": 2.3,
+   "end": 2.6374999999999997
+  },
+  {
+   "type": "word",
+   "text": "qachon",
+   "start": 2.6625,
+   "end": 3.025
+  },
+  {
+   "type": "word",
+   "text": "ketadi?",
+   "start": 3.0375,
+   "end": 3.4625
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.15,
+   "end": 0.15
+  },
+  {
+   "type": "word",
+   "text": "o'n",
+   "start": 0.35,
+   "end": 0.5625
+  },
+  {
+   "type": "word",
+   "text": "bir",
+   "start": 0.5875,
+   "end": 0.7375
+  },
+  {
+   "type": "word",
+   "text": "yarimda,",
+   "start": 0.75,
+   "end": 1.225
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 1.35,
+   "end": 1.4625000000000001
+  },
+  {
+   "type": "word",
+   "text": "yarim",
+   "start": 1.5625,
+   "end": 1.925
+  },
+  {
+   "type": "word",
+   "text": "tunda,",
+   "start": 1.9375,
+   "end": 2.2625
+  },
+  {
+   "type": "word",
+   "text": "C",
+   "start": 2.3875,
+   "end": 2.4875000000000003
+  },
+  {
+   "type": "word",
+   "text": "tungi",
+   "start": 2.5625,
+   "end": 2.8625
+  },
+  {
+   "type": "word",
+   "text": "birdan",
+   "start": 2.8625,
+   "end": 3.2375
+  },
+  {
+   "type": "word",
+   "text": "keyin.",
+   "start": 3.25,
+   "end": 3.6
+  }
+ ]
+}

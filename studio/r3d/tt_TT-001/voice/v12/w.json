@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Sizningcha,",
+   "start": 0.1625,
+   "end": 0.6749999999999999
+  },
+  {
+   "type": "word",
+   "text": "Yangi",
+   "start": 0.825,
+   "end": 1.1875
+  },
+  {
+   "type": "word",
+   "text": "yil",
+   "start": 1.1875,
+   "end": 1.3875
+  },
+  {
+   "type": "word",
+   "text": "kechasi",
+   "start": 1.4,
+   "end": 1.8624999999999998
+  },
+  {
+   "type": "word",
+   "text": "eng",
+   "start": 1.875,
+   "end": 2.1
+  },
+  {
+   "type": "word",
+   "text": "gavjum",
+   "start": 2.1,
+   "end": 2.5125
+  },
+  {
+   "type": "word",
+   "text": "bekat",
+   "start": 2.525,
+   "end": 2.85
+  },
+  {
+   "type": "word",
+   "text": "qaysi?",
+   "start": 2.875,
+   "end": 3.3
+  }
+ ]
+}
