@@ -42,8 +42,8 @@ Rules for the Instagram producer runs
 | 23 | IG-023 | Why don't train wheels need a differential? | IN_PROGRESS 30.12 06:44 (full native render started; preview stills studio/r3d/ig_IG-023/preview/) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 30.12 06:16– | |
 | 24 | IG-024 | How does a tiny ball control the ink in a ballpoint pen? | IN_PROGRESS 30.12 07:25 (full native render started; preview stills studio/r3d/ig_IG-024/preview/) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 30.12 06:52– | |
 | 25 | IG-025 | How does your phone feel your finger through glass? | CLAIMED 30.12 12:16 | trig_01AKMoadGkds88Xv7QHzeknf 12:13 run, 30.12 12:16– | |
-| 26 | IG-026 | €5 off or 20 % off — which coupon wins? | CLAIMED 30.12 12:52 | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 30.12 12:52– | |
-| 27 | IG-027 | The lighter weight wins the see-saw — why? | TODO | | |
+| 26 | IG-026 | €5 off or 20 % off — which coupon wins? | BLOCKED 30.12 12:58 (too close to the −20 %/+20 % discount Reel on IG today 30.12 12:00, Reel 493469412; CHATGPT_ALOQA 28.12 02:00 note 'IG discount idea too close to −20/+20 → later/other angle'; re-take after ≥ 30 days with a different angle) | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run | |
+| 27 | IG-027 | The lighter weight wins the see-saw — why? | CLAIMED 30.12 12:58 | trig_017ZaPdDp5tfgFNx5dT8U71s 12:47 run, 30.12 12:58– | |
 | 28 | IG-028 | How does a click pen remember: out, then in? | TODO | | |
 | 29 | IG-029 | One handle: how does a single-lever tap mix hot and cold? | TODO | | |
 | 30 | IG-030 | The pool looks shallow — how deep is it really? / Why does a straw look broken? | TODO | | |
