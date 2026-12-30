@@ -75,8 +75,11 @@ def heart(d, cx, cy, s, col):
     d.polygon([(cx + s * math.sin(u) ** 3, cy - s * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 16) for u in np.linspace(0, 2 * math.pi, 80)], fill=col)
 
 
-def note(d, lines, a, y=1296):
+def note(d, lines, a, y=1296, t=None):
     if a <= 0.01: return
+    if t is not None:
+        q, r = ball_px(t)
+        if q is not None and q[1] + r > y - 10 and q[1] - r < y + 100: y = int(min(1330, max(y, q[1] + r + 20))) if q[1] + r + 20 < 1330 else int(q[1] - r - 120)
     f = fI(30); tw = max(d.textlength(l, font=f) for l in lines)
     d.rounded_rectangle([470 - tw / 2 - 18, y, 470 + tw / 2 + 18, y + 10 + 44 * len(lines)], radius=20, fill=INK + (int(180 * a),))
     for k, l in enumerate(lines): ctext(d, y + 6 + 44 * k, [(l, GR)], f, 0.95 * a)
@@ -136,7 +139,7 @@ def overlay(t):
                         d.polygon(hd, fill=(230, 236, 242, int(230 * aa)))
                     d.line([(lip[0] - 20, lip[1] - 110), (lip[0] - 20, lip[1] + 110)], fill=RED + (int(255 * aa),), width=9)
         notes = ["cutaway model · ink film shown thicker", "teal dots = markers (illustrative)"]
-        note(d, notes, fade(t, T_LOOK + 1.0, T_ANS + 0.3) * (1 - fade(t, T_PLUG - 0.2, T_AIR + 0.6, 0.3) * 0))
+        note(d, notes, fade(t, T_LOOK + 1.0, T_ANS + 0.3), t=t)
     # ---- answer, follow-up, thank-you
     if t >= T_ANS - 0.1:
         pill(d, 470, 262, [("Answer: ", WH), ("B", GOLD), ("  the ball is a rolling valve", WH)], fB(42), fade(t, T_ANS - 0.1, T_SO - 0.1), center=True, out=GOLD)
@@ -156,6 +159,9 @@ def overlay(t):
             txt = " ".join(w["text"] for w in ch); f = fB(54); tw = d.textlength(txt, font=f)
             while tw > 800: f = fB(f.size - 2); tw = d.textlength(txt, font=f)
             x = 470 - tw / 2; y = 1414
+            q, r = ball_px(t)
+            if q is not None and r > 12 and abs(q[0] - 470) < tw / 2 + r + 30 and q[1] + r > y - 20 and q[1] - r < y + 82:
+                y = int(min(y, q[1] - r - 100)) if q[1] - r - 100 > 560 else int(max(y, q[1] + r + 24))
             d.rounded_rectangle([x - 22, y - 10, x + tw + 22, y + 72], radius=24, fill=INK + (206,))
             for w in ch: d.text((x, y), w["text"], font=f, fill=GOLD if w["start"] <= t <= w["end"] + 0.08 else WH); x += d.textlength(w["text"] + " ", font=f)
             break
