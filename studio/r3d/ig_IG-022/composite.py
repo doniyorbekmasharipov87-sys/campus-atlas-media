@@ -109,14 +109,14 @@ def overlay(t):
         pill(d, 470, 262, [("people: ", WH), (f"{n}", GOLD)], fB(46), a * (1 - fade(t, T_MACRO0 + 0.4, T_MACRO1 - 0.2)), center=True)
         if n > 0 and not (T_MACRO0 + 0.4 <= t < T_MACRO1 - 0.2):
             tip = scr(t, (G_X, G_Y0 + p * G_LEN, 0.022))
-            pill(d, tip[0] - 210, min(1236, max(330, tip[1] - 26)), [(f"{100 * p:.1f} %", GOLD)], fB(40), a)
+            if 200 < tip[0] < 1075 and 0 < tip[1] < 1900: pill(d, tip[0] - 210, min(1236, max(330, tip[1] - 26)), [(f"{100 * p:.1f} %", GOLD)], fB(40), a)
         h = scr(t, (G_X, G_Y0 + 0.5 * G_LEN, 0.02))
         pill(d, h[0] - 150, h[1] - 22, [("½", TEAL)], fB(36), fade(t, T_TAKEN - 0.1, T_MACRO0 + 0.3) * a)
         # newest marble's date (first 23 people)
         for k in range(min(n, 23) - 1, -1, -1):
             if t - LAND[k] < 0.55 and k != MATCH_B:
                 m_, d_ = DATES[k]; q = scr(t, (*cell_xy(m_, d_), 0.03))
-                pill(d, q[0] + 22, q[1] - 66, [(f"{MON[m_ - 1]} {d_}", WH)], fB(30), fade(t, LAND[k] - 0.02, LAND[k] + 0.55, 0.08))
+                pill(d, q[0] + 22, q[1] - 66 if q[1] - 66 < 1240 else q[1] - 66 - 2 * 0 - 0 + min(0, 1240 - (q[1] - 66)), [(f"{MON[m_ - 1]} {d_}", WH)], fB(30), fade(t, LAND[k] - 0.02, LAND[k] + 0.55, 0.08))
                 break
         if t >= LAND[MATCH_B] - 0.05:
             m_, d_ = DATES[MATCH_A]; c = cell_xy(m_, d_); ma = fade(t, LAND[MATCH_B], T_BACK)
