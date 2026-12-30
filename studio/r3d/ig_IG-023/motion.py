@@ -215,11 +215,11 @@ def cam_raw(t):
         return to_world(t, loc), to_world(t, tgt), lerp(30, 32, k)
     if t < T4:                       # macro of the outer (right) wheel: 3/4 exterior, swing behind (outside the wheel), slide into the section
         ka = ramp(t, T2, T_SWING0, 0.4); ks = smooth(ramp(t, T_SWING0, T_SWING1, 0.25)); kl = ramp(t, T_SWING1, T_SLIDE1, 0.3); kz = ramp(t, T_SLIDE1, T4, 0.5)
-        ext = (lerp(-0.80, -0.70, ka), -B - lerp(0.62, 0.56, ka), lerp(0.30, 0.26, ka)); ext_t = (0.0, -B, lerp(0.10, 0.07, ka))
+        ext = (lerp(-0.95, -0.85, ka), -B - lerp(0.78, 0.70, ka), lerp(0.24, 0.20, ka)); ext_t = (0.0, -B + 0.02, lerp(0.13, 0.10, ka))
         if t < T_SWING1:
             sec = (-SEC_D, -B - 0.30, 0.014); sec_t = (0.0, -B - 0.30, 0.014)
             loc = tuple(lerp(a_, b_, ks) for a_, b_ in zip(ext, sec)); tgt = tuple(lerp(a_, b_, ks) for a_, b_ in zip(ext_t, sec_t))
-            return to_world(t, loc), to_world(t, tgt), lerp(40, 55, ks)
+            return to_world(t, loc), to_world(t, tgt), lerp(35, 55, ks)
         yy = lerp(-B - 0.30, SEC_Y, kl)
         return to_world(t, (-SEC_D, yy, 0.014)), to_world(t, (0.0, yy, 0.014)), lerp(55, 58, kz)
     if t < T5:                       # behind, raised: both wheels + axle, radius lines
