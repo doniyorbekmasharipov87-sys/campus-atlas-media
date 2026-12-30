@@ -177,7 +177,7 @@ def overlay(t):
         if ax: pill(d, ax[0], ax[1] + 70, [("pivot", WH)], fB(36), fade(t, T_HEAVY - 0.1, T4), center=True)
         tagH(a); tagL(a)
     elif t < T5:                                         # weight x distance
-        a = fade(t, T4, T5); panel(d, (60, 312, 900, 548), a)
+        a = fade(t, T4, T5); panel(d, (60, 312, 900, 400 if t < T_2X - 0.1 else (474 if t < T_1X - 0.1 else 548)), a)
         ctext(d, 322, [("weight × distance", WH)], fB(52), fade(t, T_WD - 0.1, T5))
         ctext(d, 396, [("2 kg × 10 cm = ", WH), ("20", GOLD)], fB(52), fade(t, T_2X - 0.1, T5))
         ctext(d, 470, [("1 kg × 30 cm = ", WH), ("30", TEAL)], fB(52), fade(t, T_1X - 0.1, T5))
