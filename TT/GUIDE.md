@@ -1,0 +1,16 @@
+# TikTok @evropa_hayoti_2026 — production guide (owner order 30 Dec 2026 ~16:30–16:45, live chat)
+
+Owner's words: "kuniga 2 ta video, soat 9:00 da va 16:00 da, lekin oldingiday sifatsiz video keragi yo'q, o'zbekcha … tabiiy odamga o'xshab gapiradigan …" and "senariy ham qiziqarli va foydali bo'lsin, kadrdagi suratlar va harakatlar ham sifatli bo'lsin — bir so'z bilan aytsam oldingi videolardan juda katta farq bo'lsin; bugundan boshlab yuklashni tayyor bo'lgach" · voice: **"Madina, tezlik 0"**.
+
+## Fixed frame
+- **2 videos a day, slots 09:00 and 16:00 Helsinki** (Metricool brand 7574875, network tiktok). Earliest free slot ≥ 1 h ahead; never on top of a queued TikTok; empty slot is fine — never fill it with old/archive/weak videos (the 28.12 archive posts are never reposted).
+- **Voice: Edge TTS `uz-UZ-MadinaNeural`, rate +0 %** (owner approved the sample 30.12 ~16:45). Latin Uzbek script; check every number/word reads naturally (write numbers as words where Edge reads them badly). Captions in the video + caption say "AI ovoz" (AI narration); `isAigc: true`.
+- **Quality = the Instagram standard (IG/GUIDE.md ★ OWNER VISUAL STANDARD), and much better than the old TikToks:** real 3D Blender Cycles (realistic, detailed, matte 0.45–0.70, soft 3-point light), **native 1080×1920, 60 fps, every frame rendered**, continuous camera-like motion (never a slideshow / Ken Burns of stills), a new visual beat every 2–3 s, karaoke captions in the safe zone (y 250–1500, clear of the right 15 % and bottom 20 %), motion-synced natural SFX, **no music**, −14 LUFS, TP ≤ −1 dBTP. **50–60 s.**
+- **Script: interesting AND useful** for Uzbek speakers living in or moving to Finland / Europe: a concrete practical rule, money/time saver or "why is it like this in Finland?" with a hook in 0–2 s, a clear answer, one useful number or rule, and a share line ("do'stingizga yuboring …"). Every fact rechecked on an official source (hel.fi, hsl.fi, vero.fi, kela.fi, migri.fi, te-palvelut / Työmarkkinatori, etc.) on the day of production; sources in the README ledger and the caption.
+- No real people's likeness, no brand logos/app reproductions (generic phone UI only), no fake "real footage": 3D scenes are labelled as illustration where needed.
+- Before the full render: 2–3 preview stills of the real scene (studio/r3d/tt_<ID>/preview/, owner order 29.12 22:30), then a 60–120-frame trial, then the full render; QA from the real MP4 with the IG rubric (accuracy ≥ 24/25, 3D ≥ 24/25, hook ≥ 19/20, motion 15/15, voice 10/10, export 5/5, total ≥ 97, 0 critical) in studio/r3d/tt_<ID>/qa/QA.md.
+- Final file `videos/tiktok/<date>_<TT-ID>_<slug>.mp4`; Metricool post: providers tiktok, `tiktokData` {privacyOption PUBLIC_TO_EVERYONE, isAigc true, title = hook}, caption = hook question + answer + key rule/number + source names + "AI ovoz" + share line + ≤ 5 hashtags; `videoCoverMilliseconds` on a strong hook frame.
+- €0 (free tools only); register + git claim exactly as IG (TT/REGISTER.md).
+
+## Which run makes TikTok units
+Every producer run (all 7) checks first: **if the next 36 h have a TikTok slot (09:00 / 16:00) with no TikTok queued and TT/REGISTER.md has a TODO row, take the TikTok unit instead of an Instagram Reel.** Otherwise make the Instagram Reel as before.
