@@ -178,13 +178,15 @@ def build_train(prefix, yc, direction, ncar, car_l, cols, dest, dl=(4.2, 11.0, 1
                 ob.parent = root
             # colour band under the windows
             ob = boxes(f"{prefix}band{c}{side}", [(min(s * c * car_l, s * ((c + 1) * car_l - 0.7)), max(s * c * car_l, s * ((c + 1) * car_l - 0.7)), yy - 0.008, yy + 0.008, 1.35, 1.55)], mband); ob.parent = root
+            for dx in dl:   # doorway: lit cabin panel hidden behind the closed leaves, revealed when they slide open
+                dw_ = boxes(f"{prefix}dwy{c}{side}{dx}", [(s * (c * car_l + dx) - 0.64, s * (c * car_l + dx) + 0.64, yy + side * 0.004 - 0.002, yy + side * 0.004 + 0.002, 1.0, 3.0)], mw); dw_.parent = root
             for dx in dl:   # doors: two leaves, with a window each
                 for sg in (-1, +1):
                     bx = s * (c * car_l + dx) + sg * 0.33
                     lf = boxes(f"{prefix}d{c}{side}{dx}{sg}", [(bx - 0.32, bx + 0.32, yy - 0.02 * side, yy + 0.03 * side, 1.0, 3.0)], mdoor)
                     wv = boxes(f"{prefix}dw{c}{side}{dx}{sg}", [(bx - 0.24, bx + 0.24, yy + 0.031 * side - 0.004, yy + 0.031 * side + 0.004, 1.85, 2.75)], mw)
                     wv.parent = lf; lf.parent = root
-                    if side == +1: doors.append((lf, bx, sg))
+                    doors.append((lf, bx, sg))
         # skirt + bogies + roof gear + bellows
         sk = boxes(f"{prefix}sk{c}", [(x0, x1, -1.45, 1.45, 0.55, 0.97)], mskirt); sk.parent = root
         bg = []
