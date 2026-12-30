@@ -29,10 +29,11 @@ DUR = round(VOICE[-1] + VLEN[-1] + 0.55, 2)
 NF = int(round(DUR * FPS)); DUR = NF / FPS
 
 
-def wt(sec, word, nth=0, default=None):
+def wt(sec, word, nth=0, default=None, exact=False):
     k = 0
     for w in (WJ[sec] or []):
-        if w["text"].lower().strip('.,!?:;').startswith(word.lower()):
+        tx = w["text"].lower().strip('.,!?:;')
+        if (tx == word.lower()) if exact else tx.startswith(word.lower()):
             if k == nth: return VOICE[sec] + w["start"]
             k += 1
     if default is not None: return VOICE[sec] + default
@@ -42,14 +43,14 @@ def wt(sec, word, nth=0, default=None):
 T1, T2, T3, T4, T5, T6, T7, T8 = (VOICE[k] - 0.08 for k in range(1, 9))
 T_AXLE = wt(0, "axle", default=2.1); T_HOW = wt(0, "how", default=3.1)
 T_OUTER1, T_LONGER = wt(1, "outer", default=1.6), wt(1, "longer", default=3.5)
-T_A, T_B, T_C = wt(1, "A", default=4.3), wt(1, "B", default=5.8), wt(1, "C", default=7.6)
-T_CYL, T_CONE, T_ONE2, T_FAT = wt(2, "cylinder", default=1.3), wt(2, "cone", default=2.3), wt(2, "One", default=3.0), wt(2, "fatter", default=3.8)
+T_A, T_B, T_C = wt(1, "A", 2, default=4.3, exact=True), wt(1, "B", default=5.8, exact=True), wt(1, "C", default=7.6, exact=True)
+T_CYL, T_CONE, T_ONE2, T_FAT = wt(2, "cylinder", default=1.3), wt(2, "cone", default=2.3), wt(2, "One", default=3.0, exact=True), wt(2, "fatter", default=3.8)
 T_DRIFT, T_SEVEN = wt(3, "drifts", default=1.4), wt(3, "seven", default=2.3)
-T_OUT4, T_INNER4, T_NOSLIP = wt(4, "outer", default=0.5), wt(4, "inner", default=4.5), wt(4, "No", default=7.0)
+T_OUT4, T_INNER4, T_NOSLIP = wt(4, "outer", default=0.5), wt(4, "inner", default=4.5), wt(4, "No", default=7.0, exact=True)
 T_STEER = wt(5, "steer", default=1.9)
 T_TIGHT, T_FLANGE6 = wt(6, "tight", default=0.6), wt(6, "flanges", default=1.4)
-T_ANS, T_SO = wt(7, "Answer", default=0.1), wt(7, "So", default=2.0)
-T_THANK, T_LIKE = wt(8, "Thanks", default=0.1), wt(8, "Like", default=1.2)
+T_ANS, T_SO = wt(7, "Answer", default=0.1), wt(7, "So", default=2.0, exact=True)
+T_THANK, T_LIKE = wt(8, "Thanks", default=0.1), wt(8, "Like", default=1.2, exact=True)
 HARD = [T2, T4, T5, T6, T7]                 # hard cuts (straight cuts on the voice line starts)
 
 smooth = lambda u: (lambda v: v * v * (3 - 2 * v))(max(0.0, min(1.0, u)))
