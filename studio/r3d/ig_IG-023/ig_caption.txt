@@ -1,0 +1,14 @@
+Both wheels of a train are fixed to ONE solid axle, so they must turn together. How do they take a curve without slipping? 🤔 A: the wheels slip, B: the flanges push, C: the wheel shape?
+
+Answer: C — the wheel shape. The treads aren't cylinders, they're cones (classic slope 1 in 20), fatter near the flange. In a curve the wheelset drifts a few millimetres outward: the outer wheel now rolls on a slightly bigger circle, the inner on a smaller one, so the outer wheel covers more track per turn — exactly what the longer outer rail needs. On straight track the same cones steer the axle back to the centre.
+
+The numbers (ideal model): curve radius 1 000 m, wheel contacts 1.5 m apart → over 1 km of curve the outer rail is 1.5 m longer. With 460 mm wheels and 1:20 cones, a 6.9 mm shift gives rolling radii of 460.3 mm and 459.7 mm (2.8924 m vs 2.8881 m per turn) — no slip.
+Assumptions: ideal cones on rails canted 1:20, pure rolling, no creep or suspension; real wheels have curved profiles. On tight curves the cone runs out (here ≈ 10 mm of shift), the flange touches the rail and there is some slip. The straight-track path is drawn ×20.
+Sources: Wikipedia "Wheelset (rail transport)" and "Hunting oscillation" (Klingel); The Contact Patch, rail chapter "Hunting"; Practical Engineering, "Why Are Rails Shaped Like That?" (2023).
+
+So… what if the cones pointed the other way round? 👇
+
+AI-generated 3D animation & AI narration (Blender Cycles, Edge TTS).
+Thank you for watching! ❤️ Like and follow for more everyday puzzles.
+
+#Trains #Railway #EverydayScience #Physics #CampusAtlasEurope

@@ -217,9 +217,14 @@ def build(res, spp):
             base = sum(len(a) for a in SV); SV.append(Vv.reshape(-1, 3))
             SF.append((np.arange(m)[:, None, None] * 12 + base + np.array(ico_f)[None]).reshape(-1, 3))
     Vall = np.concatenate(SV); Fall = np.concatenate(SF)
-    me = bpy.data.meshes.new("stones"); me.vertices.add(len(Vall)); me.vertices.foreach_set("co", Vall.astype(np.float32).ravel())
-    me.loops.add(len(Fall) * 3); me.polygons.add(len(Fall)); me.polygons.foreach_set("loop_start", np.arange(0, len(Fall) * 3, 3)); me.polygons.foreach_set("vertices", Fall.astype(np.int32).ravel())
-    me.update(); st = link(bpy.data.objects.new("stones", me)); st.data.materials.append(stonem)
+    # stones in ~6 m chunks
+    sc.cycles.use_distance_cull = False   # tested: no speed gain, so no culling (no far-stone pop)
+    cen = Vall.reshape(-1, 12, 3).mean(1); key = np.floor(cen[:, 0] / 6.0).astype(int) * 1000 + np.floor(cen[:, 1] / 6.0).astype(int)
+    for kk in np.unique(key):
+        idx = np.nonzero(key == kk)[0]; vv = Vall.reshape(-1, 12, 3)[idx].reshape(-1, 3); ff = (np.arange(len(idx))[:, None, None] * 12 + np.array(ico_f)[None]).reshape(-1, 3)
+        me = bpy.data.meshes.new(f"stones{kk}"); me.vertices.add(len(vv)); me.vertices.foreach_set("co", vv.astype(np.float32).ravel())
+        me.loops.add(len(ff) * 3); me.polygons.add(len(ff)); me.polygons.foreach_set("loop_start", np.arange(0, len(ff) * 3, 3)); me.polygons.foreach_set("vertices", ff.astype(np.int32).ravel())
+        me.update(); st = link(bpy.data.objects.new(f"stones{kk}", me)); st.data.materials.append(stonem); st.cycles.use_distance_cull = True
     bpy.ops.mesh.primitive_plane_add(size=1400, location=(150, 0, -0.62)); g = bpy.context.active_object; g.data.materials.append(earth)
 
     # sleepers every 0.6 m (B70-like: 2.6 m, trapezoid), rail pads, clips
