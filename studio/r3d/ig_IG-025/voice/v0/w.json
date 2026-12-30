@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "No",
+   "start": 0.1,
+   "end": 0.319916
+  },
+  {
+   "type": "word",
+   "text": "button,",
+   "start": 0.3315,
+   "end": 0.690291
+  },
+  {
+   "type": "word",
+   "text": "no",
+   "start": 1.002791,
+   "end": 1.106957
+  },
+  {
+   "type": "word",
+   "text": "hole,",
+   "start": 1.1185,
+   "end": 1.4078330000000001
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.674083,
+   "end": 1.743541
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 1.755083,
+   "end": 1.824541
+  },
+  {
+   "type": "word",
+   "text": "barely",
+   "start": 1.836125,
+   "end": 2.113916
+  },
+  {
+   "type": "word",
+   "text": "press.",
+   "start": 2.125458,
+   "end": 2.611583
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.9435,
+   "end": 3.175
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 3.186583,
+   "end": 3.3139160000000003
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 3.325458,
+   "end": 3.4412079999999996
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 3.452791,
+   "end": 3.533791
+  },
+  {
+   "type": "word",
+   "text": "phone",
+   "start": 3.545375,
+   "end": 3.8
+  },
+  {
+   "type": "word",
+   "text": "feel",
+   "start": 3.811583,
+   "end": 4.031499
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 4.043041,
+   "end": 4.135624
+  },
+  {
+   "type": "word",
+   "text": "finger?",
+   "start": 4.147208,
+   "end": 4.575458
+  }
+ ]
+}

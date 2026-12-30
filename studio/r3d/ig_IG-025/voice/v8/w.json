@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.3315
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 0.343041,
+   "end": 0.493499
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 0.505083,
+   "end": 0.6671239999999999
+  },
+  {
+   "type": "word",
+   "text": "rain",
+   "start": 0.678708,
+   "end": 0.863874
+  },
+  {
+   "type": "word",
+   "text": "drops",
+   "start": 0.875458,
+   "end": 1.187958
+  },
+  {
+   "type": "word",
+   "text": "make",
+   "start": 1.199541,
+   "end": 1.3615819999999998
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 1.373166,
+   "end": 1.4657490000000002
+  },
+  {
+   "type": "word",
+   "text": "screen",
+   "start": 1.477333,
+   "end": 1.778249
+  },
+  {
+   "type": "word",
+   "text": "tap",
+   "start": 1.789833,
+   "end": 2.021333
+  },
+  {
+   "type": "word",
+   "text": "by",
+   "start": 2.032875,
+   "end": 2.1717500000000003
+  },
+  {
+   "type": "word",
+   "text": "itself?",
+   "start": 2.183333,
+   "end": 2.6347080000000003
+  }
+ ]
+}

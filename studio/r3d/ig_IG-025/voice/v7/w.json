@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer",
+   "start": 0.1,
+   "end": 0.45879100000000006
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 0.470375,
+   "end": 0.759708
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 1.002791,
+   "end": 1.083791
+  },
+  {
+   "type": "word",
+   "text": "finger",
+   "start": 1.095375,
+   "end": 1.396291
+  },
+  {
+   "type": "word",
+   "text": "joins",
+   "start": 1.407875,
+   "end": 1.766666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.77825,
+   "end": 1.836125
+  },
+  {
+   "type": "word",
+   "text": "circuit.",
+   "start": 1.847666,
+   "end": 2.241166
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 2.573166,
+   "end": 2.735207
+  },
+  {
+   "type": "word",
+   "text": "glove",
+   "start": 2.74675,
+   "end": 3.024541
+  },
+  {
+   "type": "word",
+   "text": "blocks",
+   "start": 3.036125,
+   "end": 3.3833330000000004
+  },
+  {
+   "type": "word",
+   "text": "it,",
+   "start": 3.394916,
+   "end": 3.499082
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 3.823166,
+   "end": 3.938916
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.950458,
+   "end": 3.985166
+  },
+  {
+   "type": "word",
+   "text": "sausage",
+   "start": 3.99675,
+   "end": 4.425
+  },
+  {
+   "type": "word",
+   "text": "works!",
+   "start": 4.436583,
+   "end": 4.899540999999999
+  }
+ ]
+}

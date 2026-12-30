@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.250458
+  },
+  {
+   "type": "word",
+   "text": "phone",
+   "start": 0.262041,
+   "end": 0.505082
+  },
+  {
+   "type": "word",
+   "text": "checks",
+   "start": 0.516666,
+   "end": 0.829166
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 0.92175,
+   "end": 1.1185
+  },
+  {
+   "type": "word",
+   "text": "crossing",
+   "start": 1.130083,
+   "end": 1.627749
+  },
+  {
+   "type": "word",
+   "text": "over",
+   "start": 1.639333,
+   "end": 1.870833
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.882416,
+   "end": 1.917124
+  },
+  {
+   "type": "word",
+   "text": "hundred",
+   "start": 1.928708,
+   "end": 2.2412080000000003
+  },
+  {
+   "type": "word",
+   "text": "times",
+   "start": 2.252791,
+   "end": 2.518999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.530541,
+   "end": 2.565249
+  },
+  {
+   "type": "word",
+   "text": "second,",
+   "start": 2.576833,
+   "end": 2.993499
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.236583,
+   "end": 3.317583
+  },
+  {
+   "type": "word",
+   "text": "finds",
+   "start": 3.329166,
+   "end": 3.641666
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.65325,
+   "end": 3.722708
+  },
+  {
+   "type": "word",
+   "text": "dip.",
+   "start": 3.73425,
+   "end": 4.012041
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 0.1,
+   "end": 0.28516600000000003
+  },
+  {
+   "type": "word",
+   "text": "finger",
+   "start": 0.29675,
+   "end": 0.574541
+  },
+  {
+   "type": "word",
+   "text": "conducts,",
+   "start": 0.586125,
+   "end": 1.130125
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 1.396291,
+   "end": 1.500457
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.512041,
+   "end": 1.581499
+  },
+  {
+   "type": "word",
+   "text": "steals",
+   "start": 1.593041,
+   "end": 1.928707
+  },
+  {
+   "type": "word",
+   "text": "part",
+   "start": 1.940291,
+   "end": 2.194916
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.2065,
+   "end": 2.2643750000000002
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 2.275916,
+   "end": 2.414791
+  },
+  {
+   "type": "word",
+   "text": "field,",
+   "start": 2.426375,
+   "end": 2.7735830000000004
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 3.039833,
+   "end": 3.1208329999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.132416,
+   "end": 3.201874
+  },
+  {
+   "type": "word",
+   "text": "signal",
+   "start": 3.213416,
+   "end": 3.595374
+  },
+  {
+   "type": "word",
+   "text": "right",
+   "start": 3.606958,
+   "end": 3.757416
+  },
+  {
+   "type": "word",
+   "text": "there",
+   "start": 3.769,
+   "end": 3.88475
+  },
+  {
+   "type": "word",
+   "text": "drops.",
+   "start": 3.896291,
+   "end": 4.359249
+  }
+ ]
+}

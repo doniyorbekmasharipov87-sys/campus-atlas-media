@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Under",
+   "start": 0.1,
+   "end": 0.35462499999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.366208,
+   "end": 0.424083
+  },
+  {
+   "type": "word",
+   "text": "glass",
+   "start": 0.435666,
+   "end": 0.759749
+  },
+  {
+   "type": "word",
+   "text": "hides",
+   "start": 0.771291,
+   "end": 0.9564569999999999
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.968041,
+   "end": 1.0027490000000001
+  },
+  {
+   "type": "word",
+   "text": "see-through",
+   "start": 1.014333,
+   "end": 1.407833
+  },
+  {
+   "type": "word",
+   "text": "grid.",
+   "start": 1.419458,
+   "end": 1.7551240000000001
+  },
+  {
+   "type": "word",
+   "text": "Rows",
+   "start": 2.087041,
+   "end": 2.4342490000000003
+  },
+  {
+   "type": "word",
+   "text": "send",
+   "start": 2.445833,
+   "end": 2.630999
+  },
+  {
+   "type": "word",
+   "text": "tiny",
+   "start": 2.642583,
+   "end": 2.908791
+  },
+  {
+   "type": "word",
+   "text": "pulses,",
+   "start": 2.920375,
+   "end": 3.452791
+  },
+  {
+   "type": "word",
+   "text": "columns",
+   "start": 3.522208,
+   "end": 3.880999
+  },
+  {
+   "type": "word",
+   "text": "listen.",
+   "start": 3.892583,
+   "end": 4.205083
+  }
+ ]
+}

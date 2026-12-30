@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Clue:",
+   "start": 0.1,
+   "end": 0.435666
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 0.736583,
+   "end": 0.829166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.84075,
+   "end": 0.898625
+  },
+  {
+   "type": "word",
+   "text": "wool",
+   "start": 0.910166,
+   "end": 1.0722070000000001
+  },
+  {
+   "type": "word",
+   "text": "glove,",
+   "start": 1.083791,
+   "end": 1.442582
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.674083,
+   "end": 1.766666
+  },
+  {
+   "type": "word",
+   "text": "same",
+   "start": 1.77825,
+   "end": 2.067583
+  },
+  {
+   "type": "word",
+   "text": "tap",
+   "start": 2.079166,
+   "end": 2.3222069999999997
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 2.333791,
+   "end": 2.4726660000000003
+  },
+  {
+   "type": "word",
+   "text": "nothing.",
+   "start": 2.48425,
+   "end": 2.819916
+  }
+ ]
+}

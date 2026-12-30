@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "At",
+   "start": 0.1,
+   "end": 0.28516600000000003
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 0.29675,
+   "end": 0.481916
+  },
+  {
+   "type": "word",
+   "text": "crossing,",
+   "start": 0.4935,
+   "end": 1.025916
+  },
+  {
+   "type": "word",
+   "text": "an",
+   "start": 1.326833,
+   "end": 1.396291
+  },
+  {
+   "type": "word",
+   "text": "electric",
+   "start": 1.407875,
+   "end": 1.789833
+  },
+  {
+   "type": "word",
+   "text": "field",
+   "start": 1.801375,
+   "end": 2.125458
+  },
+  {
+   "type": "word",
+   "text": "leaks",
+   "start": 2.137041,
+   "end": 2.368541
+  },
+  {
+   "type": "word",
+   "text": "up",
+   "start": 2.380083,
+   "end": 2.461083
+  },
+  {
+   "type": "word",
+   "text": "through",
+   "start": 2.472666,
+   "end": 2.5652489999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.576833,
+   "end": 2.646291
+  },
+  {
+   "type": "word",
+   "text": "glass.",
+   "start": 2.657875,
+   "end": 3.1555410000000004
+  }
+ ]
+}

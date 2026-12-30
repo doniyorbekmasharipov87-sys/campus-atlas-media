@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.516666
+  },
+  {
+   "type": "word",
+   "text": "pressure.",
+   "start": 0.60925,
+   "end": 1.060625
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 1.392583,
+   "end": 1.6934989999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.994458,
+   "end": 2.052333
+  },
+  {
+   "type": "word",
+   "text": "heat",
+   "start": 2.063875,
+   "end": 2.225916
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 2.2375,
+   "end": 2.295375
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 2.306958,
+   "end": 2.3995409999999997
+  },
+  {
+   "type": "word",
+   "text": "skin.",
+   "start": 2.411125,
+   "end": 2.7815000000000003
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 3.117125,
+   "end": 3.545375
+  },
+  {
+   "type": "word",
+   "text": "electricity.",
+   "start": 3.776833,
+   "end": 4.401833
+  }
+ ]
+}
