@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "On",
+   "start": 0.1,
+   "end": 0.29675
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 0.308333,
+   "end": 0.574541
+  },
+  {
+   "type": "word",
+   "text": "track,",
+   "start": 0.586125,
+   "end": 1.002791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.176375,
+   "end": 1.268958
+  },
+  {
+   "type": "word",
+   "text": "same",
+   "start": 1.280541,
+   "end": 1.546749
+  },
+  {
+   "type": "word",
+   "text": "cones",
+   "start": 1.558333,
+   "end": 1.870833
+  },
+  {
+   "type": "word",
+   "text": "steer",
+   "start": 1.882416,
+   "end": 2.160207
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.17175,
+   "end": 2.229625
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 2.241208,
+   "end": 2.437958
+  },
+  {
+   "type": "word",
+   "text": "to",
+   "start": 2.449541,
+   "end": 2.507416
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.519,
+   "end": 2.588458
+  },
+  {
+   "type": "word",
+   "text": "centre.",
+   "start": 2.6,
+   "end": 2.9356660000000003
+  }
+ ]
+}

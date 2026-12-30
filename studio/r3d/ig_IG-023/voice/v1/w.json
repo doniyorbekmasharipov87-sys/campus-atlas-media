@@ -1,0 +1,154 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "On",
+   "start": 0.1,
+   "end": 0.273625
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.285166,
+   "end": 0.3314569
+  },
+  {
+   "type": "word",
+   "text": "one-kilometre",
+   "start": 0.343041,
+   "end": 0.979624
+  },
+  {
+   "type": "word",
+   "text": "curve,",
+   "start": 0.991208,
+   "end": 1.3731659999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.535166,
+   "end": 1.604624
+  },
+  {
+   "type": "word",
+   "text": "outer",
+   "start": 1.616208,
+   "end": 1.882416
+  },
+  {
+   "type": "word",
+   "text": "rail",
+   "start": 1.894,
+   "end": 2.1254999999999997
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.137041,
+   "end": 2.275916
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 2.2875,
+   "end": 2.646291
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.71575,
+   "end": 2.819916
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.8315,
+   "end": 2.854666
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 2.866208,
+   "end": 3.167124
+  },
+  {
+   "type": "word",
+   "text": "metres",
+   "start": 3.178708,
+   "end": 3.491208
+  },
+  {
+   "type": "word",
+   "text": "longer.",
+   "start": 3.502791,
+   "end": 3.9310410000000005
+  },
+  {
+   "type": "word",
+   "text": "A,",
+   "start": 4.262958,
+   "end": 4.714333
+  },
+  {
+   "type": "word",
+   "text": "they",
+   "start": 5.038416,
+   "end": 5.119416
+  },
+  {
+   "type": "word",
+   "text": "slip.",
+   "start": 5.131,
+   "end": 5.501375
+  },
+  {
+   "type": "word",
+   "text": "B,",
+   "start": 5.837041,
+   "end": 6.137957
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 6.346291,
+   "end": 6.427291
+  },
+  {
+   "type": "word",
+   "text": "flanges",
+   "start": 6.438875,
+   "end": 6.8092500000000005
+  },
+  {
+   "type": "word",
+   "text": "push.",
+   "start": 6.820833,
+   "end": 7.237499000000001
+  },
+  {
+   "type": "word",
+   "text": "C,",
+   "start": 7.573166,
+   "end": 7.908831999999999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 7.9435,
+   "end": 8.0245
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 8.036125,
+   "end": 8.186583
+  },
+  {
+   "type": "word",
+   "text": "shape.",
+   "start": 8.198166,
+   "end": 8.580124000000001
+  }
+ ]
+}

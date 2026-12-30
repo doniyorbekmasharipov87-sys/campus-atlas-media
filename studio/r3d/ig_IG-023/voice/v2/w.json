@@ -1,0 +1,106 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.319916
+  },
+  {
+   "type": "word",
+   "text": "at",
+   "start": 0.3315,
+   "end": 0.40095800000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.4125,
+   "end": 0.481958
+  },
+  {
+   "type": "word",
+   "text": "tread:",
+   "start": 0.4935,
+   "end": 0.840708
+  },
+  {
+   "type": "word",
+   "text": "not",
+   "start": 1.164833,
+   "end": 1.292166
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.303708,
+   "end": 1.338416
+  },
+  {
+   "type": "word",
+   "text": "cylinder,",
+   "start": 1.35,
+   "end": 1.836125
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 2.125458,
+   "end": 2.241208
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.252791,
+   "end": 2.3106660000000003
+  },
+  {
+   "type": "word",
+   "text": "cone.",
+   "start": 2.322208,
+   "end": 2.680999
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 3.012958,
+   "end": 3.221291
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 3.232875,
+   "end": 3.313875
+  },
+  {
+   "type": "word",
+   "text": "twenty,",
+   "start": 3.325458,
+   "end": 3.7305409999999997
+  },
+  {
+   "type": "word",
+   "text": "fatter",
+   "start": 3.846291,
+   "end": 4.112499
+  },
+  {
+   "type": "word",
+   "text": "near",
+   "start": 4.124083,
+   "end": 4.274541
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.286125,
+   "end": 4.355583
+  },
+  {
+   "type": "word",
+   "text": "flange.",
+   "start": 4.367125,
+   "end": 4.85325
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "In",
+   "start": 0.1,
+   "end": 0.26204099999999997
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.273625,
+   "end": 0.343083
+  },
+  {
+   "type": "word",
+   "text": "curve,",
+   "start": 0.354625,
+   "end": 0.794458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.898625,
+   "end": 0.991208
+  },
+  {
+   "type": "word",
+   "text": "axle",
+   "start": 1.014333,
+   "end": 1.361541
+  },
+  {
+   "type": "word",
+   "text": "drifts",
+   "start": 1.373166,
+   "end": 1.685666
+  },
+  {
+   "type": "word",
+   "text": "outward",
+   "start": 1.708791,
+   "end": 2.055999
+  },
+  {
+   "type": "word",
+   "text": "just",
+   "start": 2.067583,
+   "end": 2.299083
+  },
+  {
+   "type": "word",
+   "text": "seven",
+   "start": 2.310666,
+   "end": 2.599999
+  },
+  {
+   "type": "word",
+   "text": "millimetres.",
+   "start": 2.611583,
+   "end": 3.2712909999999997
+  }
+ ]
+}

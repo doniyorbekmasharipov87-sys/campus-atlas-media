@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer",
+   "start": 0.1,
+   "end": 0.45879100000000006
+  },
+  {
+   "type": "word",
+   "text": "C,",
+   "start": 0.470375,
+   "end": 0.782875
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.0375,
+   "end": 1.106958
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 1.1185,
+   "end": 1.268958
+  },
+  {
+   "type": "word",
+   "text": "shape.",
+   "start": 1.280541,
+   "end": 1.650916
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 1.982875,
+   "end": 2.214375
+  },
+  {
+   "type": "word",
+   "text": "what",
+   "start": 2.225916,
+   "end": 2.353249
+  },
+  {
+   "type": "word",
+   "text": "if",
+   "start": 2.364833,
+   "end": 2.445833
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.457416,
+   "end": 2.526874
+  },
+  {
+   "type": "word",
+   "text": "cones",
+   "start": 2.538416,
+   "end": 2.8046239999999996
+  },
+  {
+   "type": "word",
+   "text": "pointed",
+   "start": 2.816208,
+   "end": 3.093999
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.105541,
+   "end": 3.198124
+  },
+  {
+   "type": "word",
+   "text": "other",
+   "start": 3.209708,
+   "end": 3.418041
+  },
+  {
+   "type": "word",
+   "text": "way?",
+   "start": 3.429625,
+   "end": 3.6263750000000003
+  }
+ ]
+}

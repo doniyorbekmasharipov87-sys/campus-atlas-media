@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Only",
+   "start": 0.1,
+   "end": 0.424083
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 0.435666,
+   "end": 0.551416
+  },
+  {
+   "type": "word",
+   "text": "tight",
+   "start": 0.562958,
+   "end": 0.817583
+  },
+  {
+   "type": "word",
+   "text": "curves",
+   "start": 0.829166,
+   "end": 1.164832
+  },
+  {
+   "type": "word",
+   "text": "do",
+   "start": 1.176375,
+   "end": 1.292125
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.303708,
+   "end": 1.361583
+  },
+  {
+   "type": "word",
+   "text": "flanges",
+   "start": 1.373166,
+   "end": 1.8014160000000001
+  },
+  {
+   "type": "word",
+   "text": "help,",
+   "start": 1.812958,
+   "end": 2.090749
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 2.356958,
+   "end": 2.4842910000000002
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 2.495833,
+   "end": 2.5305410000000004
+  },
+  {
+   "type": "word",
+   "text": "little",
+   "start": 2.542125,
+   "end": 2.762041
+  },
+  {
+   "type": "word",
+   "text": "slip.",
+   "start": 2.773625,
+   "end": 3.144
+  }
+ ]
+}

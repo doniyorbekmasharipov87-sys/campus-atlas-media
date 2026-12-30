@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Now",
+   "start": 0.1,
+   "end": 0.34304100000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.354625,
+   "end": 0.44720800000000005
+  },
+  {
+   "type": "word",
+   "text": "outer",
+   "start": 0.458791,
+   "end": 0.748124
+  },
+  {
+   "type": "word",
+   "text": "wheel",
+   "start": 0.759708,
+   "end": 0.921749
+  },
+  {
+   "type": "word",
+   "text": "rolls",
+   "start": 0.933333,
+   "end": 1.199541
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 1.211125,
+   "end": 1.326875
+  },
+  {
+   "type": "word",
+   "text": "460.3",
+   "start": 1.338416,
+   "end": 2.993541
+  },
+  {
+   "type": "word",
+   "text": "millimetres",
+   "start": 3.005083,
+   "end": 3.525916
+  },
+  {
+   "type": "word",
+   "text": "of",
+   "start": 3.5375,
+   "end": 3.6185
+  },
+  {
+   "type": "word",
+   "text": "radius,",
+   "start": 3.630083,
+   "end": 4.243499
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.440291,
+   "end": 4.5328740000000005
+  },
+  {
+   "type": "word",
+   "text": "inner",
+   "start": 4.567583,
+   "end": 4.810624
+  },
+  {
+   "type": "word",
+   "text": "on",
+   "start": 4.822208,
+   "end": 4.914791
+  },
+  {
+   "type": "word",
+   "text": "459.7.",
+   "start": 4.926375,
+   "end": 6.812958
+  },
+  {
+   "type": "word",
+   "text": "No",
+   "start": 7.144916,
+   "end": 7.376416
+  },
+  {
+   "type": "word",
+   "text": "slip.",
+   "start": 7.387958,
+   "end": 7.746749
+  }
+ ]
+}
