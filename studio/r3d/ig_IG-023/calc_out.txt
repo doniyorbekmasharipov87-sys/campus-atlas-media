@@ -1,6 +1,6 @@
 outer rail - inner rail over 1000 m: 1.500 m
 needed ratio 1.0015011; radii 460.345 / 459.655 mm -> ratio 1.0015011; diff 0.690 mm; shift y = 6.90 mm
 wheel revolutions over the curve 346.0; outer travel/rev 2.89243 m, inner 2.88810 m
-with ~8 mm flange clearance: pure rolling only for R >= 862 m (ideal cones)
+with ~10 mm flange clearance: pure rolling only for R >= 704 m (ideal cones)
 Klingel kinematic wavelength on straight track: 16.5 m
 cylindrical wheels: 0.75 m of slip per wheel relative to the axle over the curve (outer slides back, inner forward)

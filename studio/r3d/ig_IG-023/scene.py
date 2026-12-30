@@ -30,7 +30,11 @@ def mix_mat(n, h1, h2, metal, r, scale, bump=0.2, bdist=0.002, coord="Object", v
     tc = nt.nodes.new("ShaderNodeTexCoord")
     if voronoi:
         tx = nt.nodes.new("ShaderNodeTexVoronoi"); tx.inputs["Scale"].default_value = scale; L(tc.outputs[coord], tx.inputs["Vector"])
-        fac = tx.outputs["Color"]; hgt = tx.outputs["Distance"]
+        fac = tx.outputs["Color"]
+        pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = 0.5; L(tx.outputs["Distance"], pw.inputs[0])
+        n2 = nt.nodes.new("ShaderNodeTexNoise"); n2.inputs["Scale"].default_value = scale * 6; n2.inputs["Detail"].default_value = 6; L(tc.outputs[coord], n2.inputs["Vector"])
+        ad = nt.nodes.new("ShaderNodeMath"); ad.operation = "MULTIPLY_ADD"; L(n2.outputs["Fac"], ad.inputs[0]); ad.inputs[1].default_value = 0.25; L(pw.outputs[0], ad.inputs[2])
+        hgt = ad.outputs[0]
         sep = nt.nodes.new("ShaderNodeSeparateColor"); L(fac, sep.inputs[0]); fac = sep.outputs[0]
     else:
         tx = nt.nodes.new("ShaderNodeTexNoise"); tx.inputs["Scale"].default_value = scale; tx.inputs["Detail"].default_value = 10; L(tc.outputs[coord], tx.inputs["Vector"])
@@ -171,7 +175,8 @@ def build(res, spp):
              dsteel=mat("dsteel", "#8B9196", 0.85, 0.50), white=mat("mark", "#E8E8E3", 0.0, 0.55), gold=mat("goldmark", "#D8A34A", 0.0, 0.52),
              clip=mat("clip", "#3A4148", 0.6, 0.55), pad=mat("pad", "#262C32", 0.0, 0.70))
     conc = mix_mat("concrete", "#C9CBC7", "#B4B6B1", 0.0, 0.72, 30, bump=0.25, bdist=0.0015)
-    ballast = mix_mat("ballast", "#9A9C99", "#6F7376", 0.0, 0.70, 22, bump=0.9, bdist=0.03, coord="Object", voronoi=True, r2=0.62)
+    ballast = mix_mat("ballast", "#A3A5A1", "#666A6D", 0.0, 0.70, 22, bump=1.0, bdist=0.045, coord="Object", voronoi=True, r2=0.62)
+    stonem = mix_mat("stone", "#A5A7A3", "#62666A", 0.0, 0.66, 9, bump=0.35, bdist=0.004, coord="Object", r2=0.74)
     earth = mix_mat("earth", "#A9A88C", "#958F76", 0.0, 0.75, 0.15, bump=0.2, bdist=0.05)
     rmat = sectionize(rail_mat(), "#BFC3C5"); wmat = sectionize(wheel_mat(), "#D8A34A")
     M["axle"] = sectionize(M["axle"], "#D8A34A")
@@ -189,6 +194,32 @@ def build(res, spp):
         sweep(f"rail{side}", prof, frames_at(side * B), rmat, closed=True, auto=35)
     bal = [(-2.6, -0.62), (-1.65, -0.27), (1.65, -0.27), (2.6, -0.62)][::-1]
     sweep("ballast", bal, frames_at(0.0, 4), ballast, closed=False)
+    # real ballast stones (low-poly, randomly scaled/rotated) on the ballast top where the camera comes close
+    rng = np.random.default_rng(23)
+    ico_v = np.array([(-1, 1.618, 0), (1, 1.618, 0), (-1, -1.618, 0), (1, -1.618, 0), (0, -1, 1.618), (0, 1, 1.618), (0, -1, -1.618), (0, 1, -1.618),
+                      (1.618, 0, -1), (1.618, 0, 1), (-1.618, 0, -1), (-1.618, 0, 1)], float); ico_v /= np.linalg.norm(ico_v[0])
+    ico_f = [(0, 11, 5), (0, 5, 1), (0, 1, 7), (0, 7, 10), (0, 10, 11), (1, 5, 9), (5, 11, 4), (11, 10, 2), (10, 7, 6), (7, 1, 8),
+             (3, 9, 4), (3, 4, 2), (3, 2, 6), (3, 6, 8), (3, 8, 9), (4, 9, 5), (2, 4, 11), (6, 2, 10), (8, 6, 7), (9, 8, 1)]
+    SV, SF = [], []
+    for (s0, s1) in ((-175.0, -105.0), (8.0, 178.0)):
+        n = int((s1 - s0) * 3.3 * 420)
+        sv = rng.uniform(s0, s1, n); uv_ = rng.uniform(-1.62, 1.62, n)
+        for chunk in range(0, n, 20000):
+            ss_c = sv[chunk:chunk + 20000]; uu = uv_[chunk:chunk + 20000]; m = len(ss_c)
+            C = np.array([np.r_[track(q)[0], track(q)[2]] for q in ss_c])
+            ctr = np.stack([C[:, 0] + C[:, 2] * uu, C[:, 1] + C[:, 3] * uu, -0.268 + rng.uniform(-0.012, 0.010, m)], 1)
+            sc3 = rng.uniform(0.018, 0.030, (m, 1)) * np.stack([rng.uniform(0.75, 1.3, m), rng.uniform(0.75, 1.3, m), rng.uniform(0.55, 0.85, m)], 1)
+            q = rng.normal(size=(m, 4)); q /= np.linalg.norm(q, axis=1)[:, None]; w, x, y, z = q.T
+            Rm = np.stack([np.stack([1 - 2 * (y * y + z * z), 2 * (x * y - z * w), 2 * (x * z + y * w)], 1), np.stack([2 * (x * y + z * w), 1 - 2 * (x * x + z * z), 2 * (y * z - x * w)], 1),
+                           np.stack([2 * (x * z - y * w), 2 * (y * z + x * w), 1 - 2 * (x * x + y * y)], 1)], 1)
+            jit = ico_v[None] * (1 + rng.uniform(-0.18, 0.18, (m, 12, 1)))
+            Vv = np.einsum("mij,mkj->mki", Rm, jit * sc3[:, None, :]) + ctr[:, None, :]
+            base = sum(len(a) for a in SV); SV.append(Vv.reshape(-1, 3))
+            SF.append((np.arange(m)[:, None, None] * 12 + base + np.array(ico_f)[None]).reshape(-1, 3))
+    Vall = np.concatenate(SV); Fall = np.concatenate(SF)
+    me = bpy.data.meshes.new("stones"); me.vertices.add(len(Vall)); me.vertices.foreach_set("co", Vall.astype(np.float32).ravel())
+    me.loops.add(len(Fall) * 3); me.polygons.add(len(Fall)); me.polygons.foreach_set("loop_start", np.arange(0, len(Fall) * 3, 3)); me.polygons.foreach_set("vertices", Fall.astype(np.int32).ravel())
+    me.update(); st = link(bpy.data.objects.new("stones", me)); st.data.materials.append(stonem)
     bpy.ops.mesh.primitive_plane_add(size=1400, location=(150, 0, -0.62)); g = bpy.context.active_object; g.data.materials.append(earth)
 
     # sleepers every 0.6 m (B70-like: 2.6 m, trapezoid), rail pads, clips

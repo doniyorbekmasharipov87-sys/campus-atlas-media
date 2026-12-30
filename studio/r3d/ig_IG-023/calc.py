@@ -14,7 +14,7 @@ ro, ri = r0 + gam * y, r0 - gam * y
 print(f"needed ratio {need:.7f}; radii {ro*1000:.3f} / {ri*1000:.3f} mm -> ratio {ro/ri:.7f}; diff {dr*1000:.3f} mm; shift y = {y*1000:.2f} mm")
 rev = L / (2 * math.pi * r0)
 print(f"wheel revolutions over the curve {rev:.1f}; outer travel/rev {2*math.pi*ro:.5f} m, inner {2*math.pi*ri:.5f} m")
-ymax = 0.008
+ymax = 0.0098   # flange meets the gauge corner at 9.8 mm in this model (motion.FLANGE_Y, 2D section check)
 print(f"with ~{ymax*1000:.0f} mm flange clearance: pure rolling only for R >= {r0*b/(gam*ymax):.0f} m (ideal cones)")
 lam = 2 * math.pi * math.sqrt(r0 * b / gam)
 print(f"Klingel kinematic wavelength on straight track: {lam:.1f} m")
