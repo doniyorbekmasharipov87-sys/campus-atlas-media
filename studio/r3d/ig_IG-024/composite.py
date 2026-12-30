@@ -27,6 +27,9 @@ for i, v0 in enumerate(VOICE):
     if cur: CHUNKS.append(cur)
 
 
+CUT_A, CUT_B = T_LOOK - 0.35, T_ANS + 1.2
+
+
 def fade(t, a, b, q=0.18): return 0.0 if t < a or t > b else max(0.0, min(1.0, (t - a) / q if a > 0 else 1.0, (b - t) / q))
 def tw_(d, parts, f): return sum(d.textlength(s, font=f) for s, _ in parts)
 
@@ -75,14 +78,11 @@ def heart(d, cx, cy, s, col):
     d.polygon([(cx + s * math.sin(u) ** 3, cy - s * (13 * math.cos(u) - 5 * math.cos(2 * u) - 2 * math.cos(3 * u) - math.cos(4 * u)) / 16) for u in np.linspace(0, 2 * math.pi, 80)], fill=col)
 
 
-def note(d, lines, a, y=1296, t=None):
+def note(d, lines, a, y=652, t=None):
     if a <= 0.01: return
-    if t is not None:
-        q, r = ball_px(t)
-        if q is not None and q[1] + r > y - 10 and q[1] - r < y + 100: y = int(min(1330, max(y, q[1] + r + 20))) if q[1] + r + 20 < 1330 else int(q[1] - r - 120)
-    f = fI(30); tw = max(d.textlength(l, font=f) for l in lines)
-    d.rounded_rectangle([470 - tw / 2 - 18, y, 470 + tw / 2 + 18, y + 10 + 44 * len(lines)], radius=20, fill=INK + (int(180 * a),))
-    for k, l in enumerate(lines): ctext(d, y + 6 + 44 * k, [(l, GR)], f, 0.95 * a)
+    f = fI(28); tw = max(d.textlength(l, font=f) for l in lines)
+    d.rounded_rectangle([470 - tw / 2 - 18, y, 470 + tw / 2 + 18, y + 10 + 40 * len(lines)], radius=20, fill=INK + (int(170 * a),))
+    for k, l in enumerate(lines): ctext(d, y + 6 + 40 * k, [(l, GR)], f, 0.95 * a)
 
 
 def overlay(t):
@@ -101,13 +101,13 @@ def overlay(t):
     if VOICE[2] - 0.05 <= t < T_ANS + 1.4:
         a = fade(t, T_LOOK + 0.9, T_ANS + 1.4)
         pill(d, 470, 262, [("CUTAWAY", TEAL), (" · front half removed", WH)], fB(38), fade(t, T_LOOK + 0.2, T_MM - 0.1), center=True)
-        callout(d, t, L2W((0, -0.5 * 0.0, 0.0)), [("1.0 mm ", GOLD), ("tungsten-carbide ball", WH)], fB(36), fade(t, T_MM - 0.1, T_BRASS - 0.1), 80, 1180)
-        callout(d, t, L2W((0.50, 0.0, 1.3)), [("brass ", GOLD), ("socket", WH)], fB(40), fade(t, T_BRASS - 0.1, T_RIM - 0.05), 560, 640)
+        callout(d, t, L2W((0, -0.5 * 0.0, 0.0)), [("1.0 mm ", GOLD), ("tungsten-carbide ball", WH)], fB(36), fade(t, T_MM - 0.1, T_BRASS - 0.1), 60, 800)
+        callout(d, t, L2W((0.50, 0.0, 1.3)), [("brass ", GOLD), ("socket", WH)], fB(40), fade(t, T_BRASS - 0.1, T_RIM - 0.05), 560, 800)
         if T_RIM - 0.1 <= t < T_THICK:
             ra = fade(t, T_RIM - 0.1, T_THICK)
-            callout(d, t, L2W((-LIP_RI - 0.02, 0.0, LIP_Z)), [("rim rolled in", GOLD)], fB(38), ra, 90, 420)
-            callout(d, t, L2W((LIP_RI + 0.02, 0.0, LIP_Z)), [("opening < ball", WH)], fB(34), ra * fade(t, T_RIM + 0.5, T_THICK), 560, 1180)
-        callout(d, t, L2W((0.0, 0.0, 1.35)), [("ink ", BLUE), ("paste", WH)], fB(40), fade(t, T_THICK + 0.05, T_WRITE - 0.1), 560, 430, col=BLUE)
+            callout(d, t, L2W((-LIP_RI - 0.02, 0.0, LIP_Z)), [("rim rolled in", GOLD)], fB(38), ra, 60, 800)
+            callout(d, t, L2W((LIP_RI + 0.02, 0.0, LIP_Z)), [("opening < ball", WH)], fB(34), ra * fade(t, T_RIM + 0.5, T_THICK), 600, 800)
+        callout(d, t, L2W((0.0, 0.0, 1.35)), [("ink ", BLUE), ("paste", WH)], fB(40), fade(t, T_THICK + 0.05, T_WRITE - 0.1), 600, 800, col=BLUE)
         # rolling: slowed tag + live counter
         if T_WRITE - 0.1 <= t < T_STOP + 1.2:
             ca = fade(t, T_WRITE - 0.1, T_STOP + 1.2)
@@ -119,7 +119,7 @@ def overlay(t):
         if T_FILM - 0.15 <= t < T_STOP:
             dv = last_dir(t); c = ball_center(t)
             p = (c[0] + 0.40 * dv[0], c[1] + 0.40 * dv[1] - 0.15, c[2] - 0.05)
-            callout(d, t, p, [("ink film", BLUE), (" → paper", WH)], fB(38), fade(t, T_FILM - 0.15, T_STOP), 560, 1150, col=BLUE)
+            callout(d, t, p, [("ink film", BLUE), (" → paper", WH)], fB(38), fade(t, T_FILM - 0.15, T_STOP), 560, 800, col=BLUE)
         # stop: plug, paste, air
         if T_STOP - 0.05 <= t < T_ANS:
             pill(d, 470, 352, [("STOP", RED)], fB(48), fade(t, T_STOP - 0.05, T_PLUG - 0.15), center=True)
@@ -158,10 +158,7 @@ def overlay(t):
         if ch[0]["start"] - 0.05 <= t <= ch[-1]["end"] + 0.12:
             txt = " ".join(w["text"] for w in ch); f = fB(54); tw = d.textlength(txt, font=f)
             while tw > 800: f = fB(f.size - 2); tw = d.textlength(txt, font=f)
-            x = 470 - tw / 2; y = 1414
-            q, r = ball_px(t)
-            if q is not None and r > 12 and abs(q[0] - 470) < tw / 2 + r + 30 and q[1] + r > y - 20 and q[1] - r < y + 82:
-                y = int(min(y, q[1] - r - 100)) if q[1] - r - 100 > 560 else int(max(y, q[1] + r + 24))
+            x = 470 - tw / 2; y = 560 if CUT_A <= ch[0]["start"] <= CUT_B else 1414     # macro cutaway: the ball fills the lower frame
             d.rounded_rectangle([x - 22, y - 10, x + tw + 22, y + 72], radius=24, fill=INK + (206,))
             for w in ch: d.text((x, y), w["text"], font=f, fill=GOLD if w["start"] <= t <= w["end"] + 0.08 else WH); x += d.textlength(w["text"] + " ", font=f)
             break
