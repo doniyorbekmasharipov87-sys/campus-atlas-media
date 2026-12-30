@@ -27,12 +27,12 @@ def mat(n, h, metal, r, bump=0.0, bscale=300.0, bdist=0.003):
     return m
 
 
-def lathe_half(name, prof, segs, a0, m, parent, smooth_side=True, mcut=None):
+def lathe_half(name, prof, segs, a0, m, parent, smooth_side=True, mcut=None, full=False):
     """surface of revolution of the CLOSED profile loop prof [(r, z), ...] over angles a0 .. a0 + pi (segs = steps for a full turn),
     closed by two cap faces in the cut plane (y = 0 in pen-local coordinates) -> a solid half for the cutaway"""
-    n = max(1, segs // 2); bm = bmesh.new(); rings = []
+    n = max(1, segs // 2) if not full else segs; bm = bmesh.new(); rings = []
     for k in range(n + 1):
-        a = a0 + math.pi * k / n
+        a = a0 + (2 * math.pi if full else math.pi) * k / n
         rings.append([bm.verts.new((r * math.cos(a), r * math.sin(a), z)) for r, z in prof])
     P = len(prof)
     for k in range(n):
@@ -44,12 +44,15 @@ def lathe_half(name, prof, segs, a0, m, parent, smooth_side=True, mcut=None):
             try: bm.faces.new(q)
             except ValueError: pass
     capf = []
-    for ring in (rings[0], rings[-1]):
+    for ring in ((rings[0], rings[-1]) if not full else ()):
         try: capf.append(bm.faces.new(ring))
         except ValueError: pass
     bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6)
     bm.faces.ensure_lookup_table()
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    for e in bm.edges:                         # cut-plane edges stay sharp (no shading seam where the halves meet)
+        fs = e.link_faces
+        if len(fs) == 2 and (abs(fs[0].normal.y) > 0.999) != (abs(fs[1].normal.y) > 0.999): e.smooth = False
     me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free()
     for p in me.polygons:
         p.use_smooth = smooth_side and abs(p.normal.y) < 0.999
@@ -82,7 +85,7 @@ def ink_profile():
 
 
 TUBE = [(0.80, 7.0), (1.50, 7.0), (1.50, 126.0), (0.80, 126.0)]
-CONE = [(1.20, 5.0), (3.25, 20.0), (1.60, 20.0), (1.60, 7.0), (1.17, 7.0), (1.17, 5.0)]
+CONE = [(1.75, 5.0), (3.25, 20.0), (1.60, 20.0), (1.60, 7.0), (1.17, 7.0), (1.17, 5.0)]
 BODY = [(3.70, 20.0), (3.70, 137.0), (1.60, 137.0), (1.60, 20.0)]
 PLUG = [(0.0, 126.5), (1.58, 126.5), (1.58, 137.0), (3.05, 137.0), (3.05, 141.5), (2.7, 142.6), (0.0, 142.8)]
 
@@ -153,10 +156,12 @@ def build(res, spp):
     CUT = {"brass": mat("brass_cut", "#C9A974", 1.0, 0.55, bump=0.12, bscale=40.0, bdist=0.004), "ink": mat("ink_cut", "#2A3B7C", 0.0, 0.40, bump=0.05, bscale=8.0, bdist=0.01),
            "tube": mat("tube_cut", "#EDECE6", 0.0, 0.62), "cone": mat("barrel_cut", "#4A6179", 0.0, 0.62), "body": None, "plug": mat("plug_cut", "#3A424A", 0.0, 0.62)}
     CUT["body"] = CUT["cone"]
+    HALVES, FULL = [], []
     for nm, prof, segs, m_ in parts:
         a0 = math.pi / 6 if segs == 6 else 0.0
-        lathe_half(nm + "_back", prof, segs, a0, m_, PEN, mcut=CUT[nm])
-        lathe_half(nm + "_front", prof, segs, a0 + math.pi, m_, FRONT, mcut=CUT[nm])
+        HALVES.append(lathe_half(nm + "_back", prof, segs, a0, m_, PEN, mcut=CUT[nm]))
+        HALVES.append(lathe_half(nm + "_front", prof, segs, a0 + math.pi, m_, FRONT, mcut=CUT[nm]))
+        if nm != "ink": FULL.append(lathe_half(nm + "_full", prof, segs, a0, m_, PEN, full=True))   # seamless pen while the cutaway is closed
 
     # ---- the ball: tungsten carbide, ink film on the leading side (world-aligned mask around BALLC), teal marker meridian
     BALLC = link(bpy.data.objects.new("BALLC", None))
@@ -206,6 +211,9 @@ def build(res, spp):
             for j in range(3): M[i][j] = Rm[i][j]
             M[i][3] = org[i]
         PEN.matrix_world = M; FRONT.location = front_offset(t)
+        closed = cut_open(t) < 1e-5
+        for o in HALVES: o.hide_render = closed
+        for o in FULL: o.hide_render = not closed
         i = fidx(t); q = Q_F[i]
         if t > T_LIFT0:   # the ball turns with the pen while it is lifted and flipped
             dR = rot_y(phi - PHI0); dq = Matrix([list(r) for r in dR]).to_quaternion(); q = tuple(dq @ Quaternion(q))

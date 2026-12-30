@@ -1,0 +1,15 @@
+A pen is a tube full of ink with a hole at the tip. So why doesn't it leak — or dry out? 🖊️
+
+Answer: the tiny ball IS the valve. A 1.0 mm tungsten-carbide ball sits in a brass socket whose rim is rolled in, so the opening is smaller than the ball. Thick, paste-like ink rests on the ball's back. When you write, the ball rolls and carries a thin film of ink down to the paper. When you stop, the ball plugs the hole: the paste is too thick to squeeze past, and air can't reach the ink to dry it.
+
+The numbers: one turn of a 1.0 mm ball lays π × 1 mm ≈ 3.14 mm of line → about 3.2 turns per centimetre.
+Assumptions: ball rolls without slipping; cutaway model (ink film drawn thicker, teal dots are markers); rolling shots slowed ×5. Ball sizes range from about 0.28 to 1.6 mm.
+
+Sources: Wikipedia "Ballpoint pen"; Wikipedia "Bic Cristal" (tungsten-carbide ball since 1961); HowStuffWorks "How Ballpoint Pens Work".
+
+AI-generated 3D animation & AI narration (Blender Cycles, AI voice).
+
+Your turn: so why does a ballpoint quit when you write upside down? 👇
+Thank you for watching — if you enjoyed it, a like and a follow mean a lot! 💛
+
+#ballpointpen #physics #engineering #everydayscience #campusatlaseurope
