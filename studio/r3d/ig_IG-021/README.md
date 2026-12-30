@@ -2,6 +2,8 @@
 
 Instagram Reel, producer run trig_01AKMoadGkds88Xv7QHzeknf 00:13 (30 Dec 2026). Real 3D Blender Cycles 5.3.1, NATIVE 1080×1920, 60 fps, every frame rendered (front views 1 spp, cutaway side views 2 spp — the fine tread ribs alias at grazing angles with 1 spp — both + OpenImageDenoise); Edge TTS en-US-AndrewNeural (+12 %); motion-synced SFX, no music.
 
+**Final:** videos/ig/2027-01-04_IG-021_escalator_steps_stay_level.mp4 — QA 97/100 (qa/QA.md).
+
 **Puzzle:** an escalator climbs at 30°, yet every step stays level (a mug of coffee rides up without spilling). What keeps them level? A a motor tilts each step · B two wheel pairs on two tracks · C gravity. **Answer: B.** Each step is a rigid body carried at two points: the step axle with its chain wheels (pulled by the step chain, teal track 1) and a pair of trailer wheels (gold track 2). On the slope the two tracks run parallel, so the wheel-to-wheel line of every step keeps the same direction → the step cannot rotate → the tread stays level. At the landings the tracks change their spacing (in this model the vertical gap of the two wheel lines goes from 17 cm on the slope to 0 on the flat) and the steps line up into a flat floor before the comb. Under the floor the steps turn around the drive sprocket and ride back upside down. Follow-up: why can't an escalator climb at 60°?
 
 ## Number ledger (calc.py → calc_out.txt)

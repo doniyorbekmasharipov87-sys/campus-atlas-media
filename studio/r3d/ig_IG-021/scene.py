@@ -233,11 +233,12 @@ def build(res, spp):
             if j % 2: o.scale = (1, 1.75, 1)
             for me_ in (rme, pme): o = link(bpy.data.objects.new("lr", me_)); o.parent = e
             links.append((j, s_, e))
-    spk = sprocket_mesh("spk").obj("sprocket", [Mt["dsteel"]]); sprs = []
+    spk = sprocket_mesh("spk").obj("sprocket", [Mt["dsteel"]]); sprs = []; near_spr = []
     for (cx, cz, nm) in ((XT1, H - RS, "top"), (XB0, -RS, "bot")):
         for s_ in (-1, 1):
             o = link(bpy.data.objects.new("spr_" + nm, spk)); o.location = (cx, s_ * 0.625, cz); sprs.append((nm, o))
             hub = link(bpy.data.objects.new("sprhub", cyl_mesh("sh", 0.09, -0.03, 0.03, 32))); hub.data.materials.append(Mt["steel"]); hub.location = (cx, s_ * 0.625, cz)
+            if s_ < 0: near_spr += [o, hub]
         sh = link(bpy.data.objects.new("shaft", cyl_mesh("shf", 0.045, -0.66, 0.66, 32))); sh.data.materials.append(Mt["steel"]); sh.location = (cx, 0, cz)
     # ---- balustrades, skirts, cladding, handrails (near side = y < 0)
     Pw, _ = locus(lambda s: chain(s)[0], COMB_B - XB0 - 0.25, WORK_L - (XT1 - COMB_T) + 0.25, 400)
@@ -322,6 +323,7 @@ def build(res, spp):
         cut = cutaway(t); sc.cycles.samples = SPP_SIDE if cut else 1     # side views 2 spp (fine tread ribs at grazing angles), front views 1 spp
         for o in near: o.hide_render = cut
         un.hide_render = cut
+        for o in near_spr: o.hide_render = floor_cut(t)          # near-side sprocket cut away in the turnaround shot (far one stays)
         for o in mugs: o.hide_render = not mug_on(t)
         (loc, tgt), lens = cam_at(t)
         cam.data.lens = lens; cam.location = loc; cam.rotation_quaternion = aim(loc, tgt)

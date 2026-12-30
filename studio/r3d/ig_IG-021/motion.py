@@ -223,7 +223,7 @@ def cam_raw(t):
         return _cam((f[0] - 0.04, lerp(-2.6, -2.45, k), f[2] + 0.45), (f[0] - 0.04, 0.0, f[2] + 0.02), 30)
     if t < T8:                       # under the floor: turnaround at the top, steps turn over
         k = ramp(t, T7, T8, 0.6)
-        return _cam((lerp(7.15, 7.05, k), lerp(-4.3, -4.1, k), lerp(2.55, 2.50, k)), (lerp(7.0, 6.95, k), 0.0, lerp(2.15, 2.10, k)), 30)
+        return _cam((lerp(7.55, 7.45, k), lerp(-3.9, -3.75, k), lerp(2.62, 2.57, k)), (lerp(7.45, 7.40, k), 0.0, lerp(2.47, 2.42, k)), 30)
     k = ramp(t, T8, DUR, 0.8)        # answer + thanks: wide 3/4 view up the escalator
     return _cam((lerp(-2.6, -2.9, k), lerp(-0.60, -0.50, k), lerp(2.1, 2.05, k)), (lerp(2.0, 1.9, k), 0.05, lerp(1.55, 1.5, k)), 26)
 
