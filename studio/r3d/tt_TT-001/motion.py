@@ -199,7 +199,7 @@ def cam(t):
     if s == 2:   # side view of the arriving train, slow lateral track with it
         return lerp3((8.0, 3.1, 1.95), (15.0, 2.9, 1.95), u), lerp3((14.0, -1.6, 2.1), (24.0, -1.6, 2.15), u), 22.0
     if s == 3:   # push-in to the hanging info screen
-        return lerp3((-9.9, 5.0, 3.1), (-7.5, 4.2, 3.4), u), lerp3((-4.5, 4.0, 3.42), (-4.5, 4.0, 3.42), u), 30.0
+        return lerp3((-8.75, 5.7, 3.05), (-8.2, 4.5, 3.3), u), lerp3((-4.5, 4.0, 3.42), (-4.5, 4.0, 3.42), u), lerp(24.0, 26.0, u)
     if s == 4:   # clock macro, train leaving behind (soft focus)
         return lerp3((2.6, 5.0, 3.0), (2.1, 4.75, 3.05), u), lerp3((4.0, 3.9, 3.88), (4.0, 3.9, 3.88), u), 40.0
     if s == 5:   # crane up over the canopy edge: commuter train on track B + skyline + fireworks

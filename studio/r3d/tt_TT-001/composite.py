@@ -90,11 +90,10 @@ def overlay(t):
         ctext(d, 432, [("metro ", GR), ("≈ 2 soat", GOLD), (" uzoqroq", GR)], fB(pop(t, T_IKKI, 50)), fade(t, T_IKKI - 0.15, TL[5] + 0.05))
     elif t < TL[7]:
         a = fade(t, TL[5], TL[7] + 0.05)
-        panel(d, (80, 330, 880, 720), a)
-        ctext(d, 344, [("Rautatientori → oxirgi metro", GR)], fB(40), a)
+        pill(d, 480, 330, [("Rautatientoridan ", WH), ("oxirgi metro", GOLD)], fB(42), a, center=True)
         for k, (tt, tm, dst) in enumerate(((T_136, "01.36", "Kivenlahti"), (T_MEL, "01.38", "Mellunmäki"), (T_VUO, "01.46", "Vuosaari"))):
             aa = fade(t, tt - 0.15, TL[7] + 0.05)
-            if aa > 0: ctext(d, 410 + k * 100, [(tm + "  ", GOLD), (dst, WH)], fB(pop(t, tt, 60)), aa)
+            pill(d, 480, 418 + k * 92, [(tm + "  ", GOLD), ("→ " + dst, WH)], fB(pop(t, tt, 52)), aa, out=GOLD, center=True)
     elif t < TL[8]:
         a = fade(t, TL[7], TL[8] + 0.05)
         panel(d, (130, 340, 830, 500), a, TEAL)
@@ -116,7 +115,8 @@ def overlay(t):
         pill(d, 480, 530, [("Yo'lga chiqishdan oldin: ", WH), ("hsl.fi", TEAL)], fB(40), fade(t, T_HSL - 0.4, TL[12] + 0.05), out=TEAL, center=True)
     else:
         a = fade(t, TL[12], DUR + 1, 0.3)
-        d.rounded_rectangle((70, 320, 890, 800), 40, fill=INK + (int(228 * a),), outline=GOLD + (int(220 * a),), width=3)
+        yb = 470 + 64 * smooth((t - T_IZOH + 0.1) / 0.3) + 266 * smooth((t - T_THANK + 0.05) / 0.3)
+        d.rounded_rectangle((70, 320, 890, yb), 40, fill=INK + (int(222 * a),), outline=GOLD + (int(220 * a),), width=3)
         ctext(d, 340, [("Oxirgi metro: ", GR), ("01.36–01.46", GOLD)], fB(44), a)
         ctext(d, 404, [("Eng gavjum bekat qaysi?", WH)], fB(48), a)
         ctext(d, 470, [("Izohda yozing · ", GR), ("do'stingizga yuboring", TEAL)], fB(34), fade(t, T_IZOH - 0.1, DUR + 1, 0.3))
@@ -198,7 +198,7 @@ def audio():
         xc = commuter_front(t); dxc = max(0.0, abs(loc[0] - (xc + CT_L / 2)) - CT_L / 2); lev[k] += 10 / (6 + math.hypot(dxc, loc[1] - YB)) * (1 if TL[8] < t < TL[10] else 0)
         bright[k] = v / V_IN
     env = np.interp(np.arange(n) / SR, tt, lev)
-    rum = sfx._noise(n / SR, lo=40, hi=1400)[:n]; rum /= np.max(np.abs(rum)); buf += rum * env * 0.9
+    rum = sfx._noise(n / SR, lo=40, hi=1400)[:n]; rum /= np.max(np.abs(rum)); buf += rum * env * 1.8
     # brake hiss near the stop, door thuds, a soft departure whoosh
     add(T_STOP - 2.5, lp(sfx._noise(2.6, lo=2500, hi=7000), 7000) * np.linspace(0, 1, int(SR * 2.6)) ** 2 * np.linspace(1, 0.2, int(SR * 2.6)), 0.05)
     add(T_STOP - 0.05, sfx.thud(0.8), 0.18)
