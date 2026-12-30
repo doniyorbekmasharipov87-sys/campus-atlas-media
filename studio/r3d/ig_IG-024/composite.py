@@ -27,7 +27,7 @@ for i, v0 in enumerate(VOICE):
     if cur: CHUNKS.append(cur)
 
 
-CUT_A, CUT_B = T_LOOK - 0.35, T_ANS + 1.2
+CUT_A, CUT_B = T_LOOK - 0.35, T_LIFT0 - 0.1
 
 
 def fade(t, a, b, q=0.18): return 0.0 if t < a or t > b else max(0.0, min(1.0, (t - a) / q if a > 0 else 1.0, (b - t) / q))
@@ -128,16 +128,16 @@ def overlay(t):
             pill(d, 470, 352, [("thick paste ", BLUE), ("can't squeeze past", WH)], fB(40), fade(t, T_PASTE - 0.1, T_AIR - 0.1), center=True)
             if t >= T_AIR - 0.1:
                 aa = fade(t, T_AIR - 0.1, T_ANS)
-                pill(d, 470, 352, [("air ", WH), ("✕", RED), (" can't reach the ink", WH)], fB(40), aa, center=True, out=RED)
+                pill(d, 470, 352, [("air ", WH), ("×", RED), (" can't reach the ink", WH)], fB(40), aa, center=True, out=RED)
                 # air arrows from outside towards the rim, stopped by the ball (red bar)
                 lip = project(t, L2W((-LIP_RO - 0.05, 0.0, LIP_Z + 0.05)))
                 if lip is not None and aa > 0.01:
                     for k, dy in enumerate((-70, 0, 70)):
-                        x0, y0 = lip[0] - 230, lip[1] + dy - 40; x1, y1 = lip[0] - 40, lip[1] + dy * 0.3
+                        x1, y1 = max(lip[0] - 40, 230), lip[1] + dy * 0.3; x0, y0 = x1 - 190, lip[1] + dy - 40
                         d.line([(x0, y0), (x1, y1)], fill=(230, 236, 242, int(230 * aa)), width=6)
                         ang = math.atan2(y1 - y0, x1 - x0); hd = [(x1, y1), (x1 - 22 * math.cos(ang - 0.45), y1 - 22 * math.sin(ang - 0.45)), (x1 - 22 * math.cos(ang + 0.45), y1 - 22 * math.sin(ang + 0.45))]
                         d.polygon(hd, fill=(230, 236, 242, int(230 * aa)))
-                    d.line([(lip[0] - 20, lip[1] - 110), (lip[0] - 20, lip[1] + 110)], fill=RED + (int(255 * aa),), width=9)
+                    d.line([(max(lip[0] - 20, 250), lip[1] - 110), (max(lip[0] - 20, 250), lip[1] + 110)], fill=RED + (int(255 * aa),), width=9)
         notes = ["cutaway model · ink film shown thicker", "teal dots = markers (illustrative)"]
         note(d, notes, fade(t, T_LOOK + 1.0, T_ANS + 0.3), t=t)
     # ---- answer, follow-up, thank-you
