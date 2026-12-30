@@ -40,7 +40,7 @@ Rules for the Instagram producer runs
 | 21 | IG-021 | The escalator climbs — why don't the steps tilt? | IN_PROGRESS 30.12 01:10 (full native render started; preview stills studio/r3d/ig_IG-021/preview/) | trig_01AKMoadGkds88Xv7QHzeknf 00:13 run, 30.12 00:15– | |
 | 22 | IG-022 | 23 people: is a shared birthday more likely than not? | SCHEDULED 04.01 17:00 (Reel 493455272, Story 17:02 493455427; R3 schedule 09/11/13/15/17, 30.12–03.01 full (5 Reels each), 04.01 had 09/11/13/15 → 17:00) | trig_01WTFQnEDep6hG1eo67e6TjQ 00:47 run, 30.12 00:53–06:45 | videos/ig/2027-01-04_IG-022_shared_birthday_23_people.mp4 · QA 97/100 · native 1080×1920 60 fps |
 | 23 | IG-023 | Why don't train wheels need a differential? | IN_PROGRESS 30.12 06:44 (full native render started; preview stills studio/r3d/ig_IG-023/preview/) | trig_01AKMoadGkds88Xv7QHzeknf 06:13 run, 30.12 06:16– | |
-| 24 | IG-024 | How does a tiny ball control the ink in a ballpoint pen? | IN_PROGRESS 30.12 08:05 (full native render started; preview stills studio/r3d/ig_IG-024/preview/) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 30.12 06:52– | |
+| 24 | IG-024 | How does a tiny ball control the ink in a ballpoint pen? | IN_PROGRESS 30.12 07:25 (full native render started; preview stills studio/r3d/ig_IG-024/preview/) | trig_01BdCmdRVcopdbFggLxMXYLE 06:47 run, 30.12 06:52– | |
 | 25 | IG-025 | How does your phone feel your finger through glass? | TODO | | |
 | 26 | IG-026 | €5 off or 20 % off — which coupon wins? | TODO | | |
 | 27 | IG-027 | The lighter weight wins the see-saw — why? | TODO | | |
