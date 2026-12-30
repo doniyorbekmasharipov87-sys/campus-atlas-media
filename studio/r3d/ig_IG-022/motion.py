@@ -148,6 +148,15 @@ def thread_grow(t, idx):
     return seg(t, s, s + 0.30)
 
 
+def thread_teal(t, idx):
+    """teal web: grows as in thread_grow; after the cut back to the table it is still complete, then retracts while the gold
+    'your' threads grow (a teal thread of pin 0 disappears the moment its gold twin starts, so they never overlap)"""
+    if t < T_BACK: return thread_grow(t, idx)
+    i, j = PAIRS[idx]
+    if i == YOU and t >= T_YOUR - 0.05: return 0.0
+    return 1.0 - seg(t, T_YOUR - 0.45, T_YOUR + 0.40)
+
+
 def pins_lit(t):
     """number of people counted 'one by one' while the voice says 'don't count people' (gold ring overlay)"""
     a = wt(2, "don't"); return int(clamp((t - a) / (T_PAIRSW - a)) * NP)
@@ -182,6 +191,8 @@ def cam_cal(t):
     k_in = seg(t, T_MACRO0, T_MACRO0 + 0.75) * (1 - seg(t, T_MACRO1, T_MACRO1 + 0.9))
     tgt = tuple(lerp(a, b, k_in) for a, b in zip(wide_t, (mx, my, 0.02)))
     dist = lerp(dist, 0.36, k_in); el = lerp(el, math.radians(52), k_in)
+    hold = clamp((t - T_MACRO0) / (T_MACRO1 + 0.9 - T_MACRO0))           # slow macro drift (no frozen hold): orbit 9 deg, push 0.36 -> 0.31 m
+    az += math.radians(9.0 * smooth(hold)) * k_in; dist -= 0.05 * smooth(hold) * k_in
     if t > T_MACRO1: az += math.radians(3 * seg(t, T_MACRO1, DUR))
     loc = (tgt[0] + dist * math.cos(el) * math.cos(az), tgt[1] + dist * math.cos(el) * math.sin(az), tgt[2] + dist * math.sin(el))
     return loc, tgt, 30.0

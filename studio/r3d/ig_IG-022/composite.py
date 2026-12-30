@@ -187,7 +187,7 @@ def audio():
     fr_ = band(rng.normal(0, 1, n), sr, 1500, 8000); fr_ /= np.max(np.abs(fr_))
     def growing(x):
         if is_cal(x): return 0.0
-        return min(1.0, sum(1 for k in range(253) if 0.02 < thread_grow(x, k) < 0.98) / 6.0)
+        return min(1.0, sum(1 for k in range(253) if 0.02 < thread_grow(x, k) < 0.98 or 0.02 < thread_teal(x, k) < 0.98) / 6.0)
     buf += fr_ * env(tt, growing) * 0.10
     # gauge bar slide: soft wood friction while the bar moves
     sl = band(rng.normal(0, 1, n), sr, 400, 3000); sl /= np.max(np.abs(sl))

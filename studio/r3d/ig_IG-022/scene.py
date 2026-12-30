@@ -215,8 +215,7 @@ def build(res, spp):
 
     def update(t, f):
         for (o, setname, idx, i, j, z) in TH:
-            g = thread_grow(t, idx) if ((setname == "g") == (t >= T_BACK)) else 0.0
-            if setname == "t" and t >= T_BACK: g = 0.0
+            g = thread_teal(t, idx) if setname == "t" else (thread_grow(t, idx) if t >= T_BACK else 0.0)
             if g < 0.002: o.hide_render = True; continue
             o.hide_render = False
             a, b = V((*PIN[i], z)), V((*PIN[j], z)); d = b - a; Lg = d.length * g
