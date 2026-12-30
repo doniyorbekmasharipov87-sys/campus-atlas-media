@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Finlyandiyada",
+   "start": 0.15,
+   "end": 0.875
+  },
+  {
+   "type": "word",
+   "text": "mos",
+   "start": 0.9375,
+   "end": 1.2
+  },
+  {
+   "type": "word",
+   "text": "ish",
+   "start": 1.225,
+   "end": 1.4000000000000001
+  },
+  {
+   "type": "word",
+   "text": "e'lonlari",
+   "start": 1.4125,
+   "end": 1.9125
+  },
+  {
+   "type": "word",
+   "text": "ro'yxatda",
+   "start": 1.925,
+   "end": 2.425
+  },
+  {
+   "type": "word",
+   "text": "yo'qolib",
+   "start": 2.425,
+   "end": 2.8625
+  },
+  {
+   "type": "word",
+   "text": "ketyaptimi?",
+   "start": 2.875,
+   "end": 3.525
+  }
+ ]
+}

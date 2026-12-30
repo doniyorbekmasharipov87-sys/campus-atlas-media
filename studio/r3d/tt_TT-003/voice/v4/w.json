@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Rasmiy",
+   "start": 0.1875,
+   "end": 0.5
+  },
+  {
+   "type": "word",
+   "text": "Ty\u00f6markkinatori",
+   "start": 0.5875,
+   "end": 1.4500000000000002
+  },
+  {
+   "type": "word",
+   "text": "saytida",
+   "start": 1.45,
+   "end": 1.9
+  },
+  {
+   "type": "word",
+   "text": "ish",
+   "start": 1.9125,
+   "end": 2.1125000000000003
+  },
+  {
+   "type": "word",
+   "text": "e'lonlarini",
+   "start": 2.1375,
+   "end": 2.75
+  },
+  {
+   "type": "word",
+   "text": "oching.",
+   "start": 2.775,
+   "end": 3.15
+  }
+ ]
+}

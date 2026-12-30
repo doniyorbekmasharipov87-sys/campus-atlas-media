@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Ikkinchisi",
+   "start": 0.1625,
+   "end": 0.6375
+  },
+  {
+   "type": "word",
+   "text": "kasb",
+   "start": 0.8,
+   "end": 1.1625
+  },
+  {
+   "type": "word",
+   "text": "guruhi,",
+   "start": 1.175,
+   "end": 1.55
+  },
+  {
+   "type": "word",
+   "text": "masalan,",
+   "start": 1.625,
+   "end": 2.1375
+  },
+  {
+   "type": "word",
+   "text": "tozalash",
+   "start": 2.2,
+   "end": 2.725
+  },
+  {
+   "type": "word",
+   "text": "ishi.",
+   "start": 2.7375,
+   "end": 3.025
+  }
+ ]
+}

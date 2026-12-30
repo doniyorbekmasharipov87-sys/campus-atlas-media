@@ -1,0 +1,34 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Layk",
+   "start": 0.15,
+   "end": 0.38749999999999996
+  },
+  {
+   "type": "word",
+   "text": "bosing",
+   "start": 0.45,
+   "end": 0.8375
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 0.8375,
+   "end": 0.9625
+  },
+  {
+   "type": "word",
+   "text": "obuna",
+   "start": 0.975,
+   "end": 1.3375
+  },
+  {
+   "type": "word",
+   "text": "bo'ling.",
+   "start": 1.3375,
+   "end": 1.7125
+  }
+ ]
+}

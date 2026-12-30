@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Uchinchisi",
+   "start": 0.15,
+   "end": 0.6375
+  },
+  {
+   "type": "word",
+   "text": "ishlash",
+   "start": 0.7875,
+   "end": 1.2
+  },
+  {
+   "type": "word",
+   "text": "tili,",
+   "start": 1.2,
+   "end": 1.45
+  },
+  {
+   "type": "word",
+   "text": "masalan,",
+   "start": 1.55,
+   "end": 2.0625
+  },
+  {
+   "type": "word",
+   "text": "ingliz",
+   "start": 2.125,
+   "end": 2.5625
+  },
+  {
+   "type": "word",
+   "text": "tili.",
+   "start": 2.575,
+   "end": 2.825
+  }
+ ]
+}

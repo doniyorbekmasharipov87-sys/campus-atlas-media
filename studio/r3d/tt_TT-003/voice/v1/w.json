@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Topishmoq:",
+   "start": 0.1375,
+   "end": 0.6625000000000001
+  },
+  {
+   "type": "word",
+   "text": "uchta",
+   "start": 0.75,
+   "end": 1.0625
+  },
+  {
+   "type": "word",
+   "text": "filtr",
+   "start": 1.075,
+   "end": 1.4625
+  },
+  {
+   "type": "word",
+   "text": "qo'ysangiz",
+   "start": 1.475,
+   "end": 2.075
+  },
+  {
+   "type": "word",
+   "text": "nima",
+   "start": 2.1,
+   "end": 2.3125
+  },
+  {
+   "type": "word",
+   "text": "bo'ladi?",
+   "start": 2.325,
+   "end": 2.7375000000000003
+  }
+ ]
+}

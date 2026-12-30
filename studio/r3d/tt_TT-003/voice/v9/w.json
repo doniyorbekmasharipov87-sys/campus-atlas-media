@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Lekin",
+   "start": 0.15,
+   "end": 0.42500000000000004
+  },
+  {
+   "type": "word",
+   "text": "ba'zi",
+   "start": 0.4875,
+   "end": 0.7875
+  },
+  {
+   "type": "word",
+   "text": "e'lonlarda",
+   "start": 0.7875,
+   "end": 1.3875
+  },
+  {
+   "type": "word",
+   "text": "bu",
+   "start": 1.4,
+   "end": 1.5625
+  },
+  {
+   "type": "word",
+   "text": "ma'lumot",
+   "start": 1.6125,
+   "end": 2.1
+  },
+  {
+   "type": "word",
+   "text": "bo'sh",
+   "start": 2.1,
+   "end": 2.325
+  },
+  {
+   "type": "word",
+   "text": "qolgan.",
+   "start": 2.325,
+   "end": 2.7625
+  }
+ ]
+}

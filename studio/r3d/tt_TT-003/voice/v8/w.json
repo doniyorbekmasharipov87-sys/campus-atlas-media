@@ -1,0 +1,34 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Ro'yxat",
+   "start": 0.15,
+   "end": 0.525
+  },
+  {
+   "type": "word",
+   "text": "qisqaradi,",
+   "start": 0.5875,
+   "end": 1.125
+  },
+  {
+   "type": "word",
+   "text": "mos",
+   "start": 1.2,
+   "end": 1.4625
+  },
+  {
+   "type": "word",
+   "text": "e'lonlar",
+   "start": 1.4875,
+   "end": 1.9500000000000002
+  },
+  {
+   "type": "word",
+   "text": "ko'rinadi.",
+   "start": 1.9625,
+   "end": 2.5125
+  }
+ ]
+}

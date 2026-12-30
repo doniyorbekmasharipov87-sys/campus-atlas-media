@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Maslahat:",
+   "start": 0.1625,
+   "end": 0.7
+  },
+  {
+   "type": "word",
+   "text": "yulduzcha",
+   "start": 0.8375,
+   "end": 1.4375
+  },
+  {
+   "type": "word",
+   "text": "qo'ying.",
+   "start": 1.4375,
+   "end": 1.8375
+  },
+  {
+   "type": "word",
+   "text": "\"Siivo\"",
+   "start": 2.8,
+   "end": 3.15
+  },
+  {
+   "type": "word",
+   "text": "yulduzcha",
+   "start": 3.3375,
+   "end": 3.8875
+  },
+  {
+   "type": "word",
+   "text": "\"siivooja\"",
+   "start": 3.95,
+   "end": 4.5375000000000005
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 4.6875,
+   "end": 4.8375
+  },
+  {
+   "type": "word",
+   "text": "siivous",
+   "start": 4.925,
+   "end": 5.475
+  },
+  {
+   "type": "word",
+   "text": "ni",
+   "start": 5.6125,
+   "end": 5.7375
+  },
+  {
+   "type": "word",
+   "text": "birga",
+   "start": 5.7375,
+   "end": 6.0249999999999995
+  },
+  {
+   "type": "word",
+   "text": "topadi",
+   "start": 6.025,
+   "end": 6.4625
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Shunda",
+   "start": 0.1375,
+   "end": 0.41250000000000003
+  },
+  {
+   "type": "word",
+   "text": "filtr",
+   "start": 0.475,
+   "end": 0.8875
+  },
+  {
+   "type": "word",
+   "text": "yaxshi",
+   "start": 0.8875,
+   "end": 1.2
+  },
+  {
+   "type": "word",
+   "text": "e'lonni",
+   "start": 1.2,
+   "end": 1.6124999999999998
+  },
+  {
+   "type": "word",
+   "text": "ham",
+   "start": 1.6125,
+   "end": 1.8625
+  },
+  {
+   "type": "word",
+   "text": "yashiradi.",
+   "start": 1.8875,
+   "end": 2.4375
+  },
+  {
+   "type": "word",
+   "text": "Filtr",
+   "start": 3.4125,
+   "end": 3.7625
+  },
+  {
+   "type": "word",
+   "text": "bilan",
+   "start": 3.8125,
+   "end": 4.0875
+  },
+  {
+   "type": "word",
+   "text": "ham,",
+   "start": 4.1,
+   "end": 4.3999999999999995
+  },
+  {
+   "type": "word",
+   "text": "filtrsiz",
+   "start": 4.4875,
+   "end": 5.0625
+  },
+  {
+   "type": "word",
+   "text": "ham",
+   "start": 5.075,
+   "end": 5.275
+  },
+  {
+   "type": "word",
+   "text": "qidiring.",
+   "start": 5.3,
+   "end": 5.725
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Birinchi",
+   "start": 0.15,
+   "end": 0.48750000000000004
+  },
+  {
+   "type": "word",
+   "text": "filtr",
+   "start": 0.5375,
+   "end": 0.95
+  },
+  {
+   "type": "word",
+   "text": "joylashuv,",
+   "start": 1.025,
+   "end": 1.6375
+  },
+  {
+   "type": "word",
+   "text": "masalan,",
+   "start": 1.6625,
+   "end": 2.175
+  },
+  {
+   "type": "word",
+   "text": "Helsinki.",
+   "start": 2.2375,
+   "end": 2.8874999999999997
+  }
+ ]
+}
