@@ -145,7 +145,11 @@ def pen_pose(t):
     mid0 = base + np.array(U) * 70.0
     mid = mid0 + np.array([0, 0, 38.0 * kl])
     phi = PHI0 + (math.pi - PHI0) * k
-    Rm = rot_y(phi); org = mid - Rm @ np.array([0, 0, 70.0])
+    spin = 0.0
+    if t > T_SPIN0:                      # 25 deg/s about the pen's own axis, eased in over 0.8 s
+        u = t - T_SPIN0; spin = math.radians(25.0) * (u - 0.8 * (1 - math.exp(-u / 0.8)) if True else u)
+    c, s_ = math.cos(spin), math.sin(spin); Rz = np.array([[c, -s_, 0], [s_, c, 0], [0, 0, 1]])
+    Rm = rot_y(phi) @ Rz; org = mid - Rm @ np.array([0, 0, 70.0])
     return org, Rm, phi
 
 
@@ -196,8 +200,38 @@ def _cam_params(t):
     a = KEYS[-1]; return list(a[1]), a[2], a[3], a[4], a[5]
 
 
+# keep the camera moving through every key (the smoother segments stop at each key): a local orbit drift
+# A * tau * (1 - (tau / w)^2)^2 around the key time (zero outside +-w) gives the azimuth a speed of A deg/s exactly at the key
+_DRIFT_KEYS = [(T_BALL1 - 0.1, 0.55), (T_LOOK + 1.3, 0.55), (T_RIM - 0.1, 0.55), (T_THICK + 0.2, 0.55), (T_WRITE, 0.75), (T_FILM, 0.55),
+               (T_STOP + 0.4, 0.55), (T_PLUG + 0.1, 0.55), (T_AIR - 0.2, 0.75), (T_ANS + 0.2, 0.55), (T_ANS + 2.2, 0.55), (T_LIFT1 + 0.2, 0.55)]
+DRIFT_A = 12.0
+
+
+def _drift(t):
+    out = 0.0
+    for tk, w in _DRIFT_KEYS:
+        tau = t - tk
+        if abs(tau) < w:
+            i = [k[0] for k in KEYS].index(tk) if tk in [k[0] for k in KEYS] else None
+            sg = 1.0
+            if i is not None and 0 < i < len(KEYS) - 1:
+                dz = KEYS[i + 1][3] - KEYS[i - 1][3]; sg = 1.0 if dz >= 0 else -1.0
+            out += sg * DRIFT_A * tau * (1 - (tau / w) ** 2) ** 2
+    return out
+
+
+def drift_windows():
+    return [(tk - w, tk + w) for tk, w in _DRIFT_KEYS]
+
+
+T_SPIN0 = T_LIFT1 + 0.2 - 0.55          # end shot: the pen turns slowly about its own axis (re-rendered part starts here)
+
+
 def camera(t):
     off, d, az, el, lens = _cam_params(t)
+    az += _drift(t)
+    if t > KEYS[-2][0]:                   # end shot keeps orbiting at the speed it has instead of easing to a stop
+        k0 = KEYS[-2][0]; az = KEYS[-2][3] + (KEYS[-1][3] - KEYS[-2][3]) * (t - k0) / (KEYS[-1][0] - k0) + _drift(t)
     if t >= T_LIFT0 - 0.0:
         # follow the pen's mid point once it lifts (smoothly blended from the ball-centred target)
         base0 = ball_center(T_LIFT0); mid = pen_pose(t)[0] + pen_pose(t)[1] @ np.array([0, 0, 70.0])

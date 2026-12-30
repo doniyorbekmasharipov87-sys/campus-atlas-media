@@ -215,8 +215,8 @@ def build(res, spp):
         for o in HALVES: o.hide_render = closed
         for o in FULL: o.hide_render = not closed
         i = fidx(t); q = Q_F[i]
-        if t > T_LIFT0:   # the ball turns with the pen while it is lifted and flipped
-            dR = rot_y(phi - PHI0); dq = Matrix([list(r) for r in dR]).to_quaternion(); q = tuple(dq @ Quaternion(q))
+        if t > T_LIFT0:   # the ball turns with the pen while it is lifted, flipped and spun
+            dR = Rm @ rot_y(PHI0).T; dq = Matrix([list(r) for r in dR]).to_quaternion(); q = tuple(dq @ Quaternion(q))
         ball.location = tuple(org); ball.rotation_quaternion = q
         BALLC.location = tuple(org)
         dvec = last_dir(t); vdir_n.inputs[0].default_value = float(dvec[0]); vdir_n.inputs[1].default_value = float(dvec[1]); vdir_n.inputs[2].default_value = 0.0
