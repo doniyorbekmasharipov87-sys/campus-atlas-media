@@ -1,0 +1,14 @@
+An escalator climbs at 30° — so why does every step stay perfectly level? 🤔 A: a motor tilts each step, B: two wheel pairs on two tracks, C: gravity?
+
+Answer: B — just two tracks. Every step rides on two pairs of wheels: one pair sits on the step axle and is pulled by the step chain along track 1; the other pair rolls freely on track 2. On the slope the two tracks run parallel, so the line between a step's two wheel pairs never changes direction — the step can't turn and stays level (that's why a coffee doesn't spill). At the top and bottom the tracks change their spacing, the steps line up into a flat floor before the comb, and under the floor they turn around the drive sprocket and ride back upside down.
+
+The numbers: each step is 40 cm long (step pitch), so at 30° it climbs 40 cm × sin 30° = 20 cm. EN 115-1 allows at most 30° (35° only for rises up to 6 m at ≤ 0.5 m/s), at least 2 flat steps at each landing; speed in the video 0.5 m/s.
+Model: simplified, generic escalator (no brand); real designs vary.
+Sources: KONE Escalator Planning Guide (EN 115-1 limits); HowStuffWorks "How Escalators Work".
+
+So… why can't an escalator climb at 60°? 👇
+
+AI-generated 3D animation & AI narration (Blender Cycles, Edge TTS).
+Thank you for watching! ❤️ Like and follow for more everyday puzzles.
+
+#Escalator #EverydayScience #Engineering #Physics #CampusAtlasEurope
