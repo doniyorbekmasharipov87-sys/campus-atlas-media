@@ -1,0 +1,20 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-04_IG-023_train_wheels_cones.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-04T15:02:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "STORY",
+  "isAiGenerated": true
+ }
+}
