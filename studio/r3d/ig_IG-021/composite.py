@@ -140,7 +140,11 @@ def overlay(t):
         tag(d, t, W3(k, t, (V[0], V[1] - WHR - 0.006), yc_t), 40, 40, [("track ", WH), ("2", GOLD)], fB(46), fade(t, T_SECOND3 - 0.15, T4), GOLD)
     elif t < T5:
         a = fade(t, T4 + 0.1, T5 + 0.05)
-        for j, k in enumerate(K_PAR): wline(d, t, W3(k, t, (0, 0), yc_l), W3(k, t, tuple(V), yc_t), GOLD, fade(t, T_PAR4 - 0.2 + 0.12 * j, T5 + 0.05))
+        for k in range(NSTEP):          # every level step in view: the bar between its two wheel centres (always horizontal)
+            if step_pts(k, t)[1] != 0.0: continue
+            ym = -(Y_CHAIN + Y_TRAIL) / 2; pa, pb = project(t, W3(k, t, (0, 0), ym)), project(t, W3(k, t, tuple(V), ym))
+            if pa and pb and all(60 < p[0] < 1020 and 300 < p[1] < 1290 for p in (pa, pb)):
+                wline(d, t, W3(k, t, (0, 0), ym), W3(k, t, tuple(V), ym), GOLD, fade(t, T_PAR4 - 0.2, T5 + 0.05))
         pill(d, 480, 340, [("2 tracks ", WH), ("PARALLEL", TEAL)], fB(52), fade(t, T_PAR4 - 0.15, T5 + 0.05), out=TEAL, center=True)
         pill(d, 480, 440, [("same wheel gap → ", GR), ("tilt 0°", GOLD)], fB(44), fade(t, T_TURN4 - 0.15, T5 + 0.05), center=True)
         if t > T_LEVEL4 - 0.1: pill(d, 480, 1210, [("the step stays ", WH), ("LEVEL", TEAL)], fB(48), fade(t, T_LEVEL4 - 0.1, T5 + 0.05), out=TEAL, center=True)
