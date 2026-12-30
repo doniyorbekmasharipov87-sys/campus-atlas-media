@@ -1,0 +1,24 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "text": "23 people in a room. Is a shared birthday more likely than not? 🎂\n\nAnswer: A — yes! The chance that at least two of 23 people share a birthday is 50.7 %.\n\nWhy? Don't count people, count pairs: 23 people make 23 × 22 ÷ 2 = 253 pairs, and every pair is a chance for a match. Add people one by one and each new birthday has to dodge all the ones already taken, so the chance of \"no match\" shrinks fast:\n• 23 people → 50.7 %\n• 30 people → 70.6 %\n• 50 people → 97.0 %\n• 57 people → 99 %\nBut for someone to share YOUR birthday with a 50 % chance, you need 253 other people — only the pairs that include you count.\n\nAssumptions: 365 equally likely, independent birthdays; 29 February and twins ignored (real birthdays are a little uneven, which only makes matches more likely). The marbles in the video are one random example; the gauge shows the exact chance.\n\nSources: Wikipedia \"Birthday problem\"; Scientific American \"Bring Science Home: The birthday paradox\"; Harvey Mudd College Math Fun Facts \"Birthday Problem\".\n\nAI-generated 3D animation (Blender Cycles) & AI narration.\n\nDid you guess A or B? Tell us in the comments 👇 Thank you so much for watching — like and follow for a new science puzzle every day! 💛\n\n#BirthdayParadox #Probability #MathPuzzle #EverydayScience #CampusAtlasEurope",
+ "firstCommentText": "",
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-04_IG-022_shared_birthday_23_people.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-04T17:00:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "videoCoverMilliseconds": 2700,
+ "instagramData": {
+  "type": "REEL",
+  "showReelOnFeed": true,
+  "isAiGenerated": true
+ }
+}
