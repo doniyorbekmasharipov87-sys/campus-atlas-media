@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Sizda",
+   "start": 0.1625,
+   "end": 0.42500000000000004
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 0.5,
+   "end": 0.8375
+  },
+  {
+   "type": "word",
+   "text": "yo'lda",
+   "start": 0.8375,
+   "end": 1.15
+  },
+  {
+   "type": "word",
+   "text": "tugaganmi?",
+   "start": 1.15,
+   "end": 1.8125
+  },
+  {
+   "type": "word",
+   "text": "Izohda",
+   "start": 2.825,
+   "end": 3.1750000000000003
+  },
+  {
+   "type": "word",
+   "text": "yozing",
+   "start": 3.25,
+   "end": 3.675
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 3.675,
+   "end": 3.775
+  },
+  {
+   "type": "word",
+   "text": "do'stingizga",
+   "start": 3.775,
+   "end": 4.5
+  },
+  {
+   "type": "word",
+   "text": "yuboring.",
+   "start": 4.5,
+   "end": 4.975
+  }
+ ]
+}

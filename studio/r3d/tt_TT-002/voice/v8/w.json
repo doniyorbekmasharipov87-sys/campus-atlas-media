@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Metro",
+   "start": 0.175,
+   "end": 0.5
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 0.5875,
+   "end": 0.7125
+  },
+  {
+   "type": "word",
+   "text": "poyezdda",
+   "start": 0.725,
+   "end": 1.2125
+  },
+  {
+   "type": "word",
+   "text": "esa",
+   "start": 1.2125,
+   "end": 1.4749999999999999
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 1.4875,
+   "end": 1.8125
+  },
+  {
+   "type": "word",
+   "text": "to'lov",
+   "start": 1.8125,
+   "end": 2.175
+  },
+  {
+   "type": "word",
+   "text": "hududiga",
+   "start": 2.175,
+   "end": 2.6125
+  },
+  {
+   "type": "word",
+   "text": "kirganingizda",
+   "start": 2.625,
+   "end": 3.4
+  },
+  {
+   "type": "word",
+   "text": "amal",
+   "start": 3.4125,
+   "end": 3.725
+  },
+  {
+   "type": "word",
+   "text": "qilishi",
+   "start": 3.7375,
+   "end": 4.0375
+  },
+  {
+   "type": "word",
+   "text": "kerak.",
+   "start": 4.0375,
+   "end": 4.4125
+  }
+ ]
+}

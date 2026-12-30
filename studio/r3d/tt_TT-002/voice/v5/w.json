@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "HSL",
+   "start": 0.15,
+   "end": 0.3
+  },
+  {
+   "type": "word",
+   "text": "qoidasi:",
+   "start": 0.375,
+   "end": 0.925
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 1.05,
+   "end": 1.3875000000000002
+  },
+  {
+   "type": "word",
+   "text": "oxirgi",
+   "start": 1.4,
+   "end": 1.8125
+  },
+  {
+   "type": "word",
+   "text": "transportga",
+   "start": 1.8125,
+   "end": 2.4875
+  },
+  {
+   "type": "word",
+   "text": "chiqqaningizda",
+   "start": 2.4875,
+   "end": 3.2375
+  },
+  {
+   "type": "word",
+   "text": "amal",
+   "start": 3.25,
+   "end": 3.5625
+  },
+  {
+   "type": "word",
+   "text": "qilsa,",
+   "start": 3.5875,
+   "end": 3.9125
+  },
+  {
+   "type": "word",
+   "text": "bas.",
+   "start": 3.975,
+   "end": 4.3
+  }
+ ]
+}

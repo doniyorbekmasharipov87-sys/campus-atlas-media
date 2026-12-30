@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Safar",
+   "start": 0.15,
+   "end": 0.475
+  },
+  {
+   "type": "word",
+   "text": "davomida",
+   "start": 0.525,
+   "end": 1.0
+  },
+  {
+   "type": "word",
+   "text": "vaqt",
+   "start": 1.0,
+   "end": 1.275
+  },
+  {
+   "type": "word",
+   "text": "tugasa",
+   "start": 1.275,
+   "end": 1.6624999999999999
+  },
+  {
+   "type": "word",
+   "text": "ham,",
+   "start": 1.6625,
+   "end": 1.925
+  },
+  {
+   "type": "word",
+   "text": "manzilgacha",
+   "start": 2.0,
+   "end": 2.675
+  },
+  {
+   "type": "word",
+   "text": "bemalol",
+   "start": 2.675,
+   "end": 3.15
+  },
+  {
+   "type": "word",
+   "text": "borasiz.",
+   "start": 3.1625,
+   "end": 3.6625
+  }
+ ]
+}

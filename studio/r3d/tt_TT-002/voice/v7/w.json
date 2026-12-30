@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Chipta",
+   "start": 0.15,
+   "end": 0.4125
+  },
+  {
+   "type": "word",
+   "text": "amal",
+   "start": 0.4625,
+   "end": 0.7625
+  },
+  {
+   "type": "word",
+   "text": "qilib",
+   "start": 0.775,
+   "end": 1.0375
+  },
+  {
+   "type": "word",
+   "text": "turganida,",
+   "start": 1.0375,
+   "end": 1.5750000000000002
+  },
+  {
+   "type": "word",
+   "text": "avtobusdan",
+   "start": 1.675,
+   "end": 2.3875
+  },
+  {
+   "type": "word",
+   "text": "tramvayga",
+   "start": 2.4,
+   "end": 3.0
+  },
+  {
+   "type": "word",
+   "text": "yoki",
+   "start": 3.0125,
+   "end": 3.3125
+  },
+  {
+   "type": "word",
+   "text": "metroga",
+   "start": 3.325,
+   "end": 3.8000000000000003
+  },
+  {
+   "type": "word",
+   "text": "o'tishingiz",
+   "start": 3.8125,
+   "end": 4.35
+  },
+  {
+   "type": "word",
+   "text": "mumkin.",
+   "start": 4.3625,
+   "end": 4.7625
+  }
+ ]
+}

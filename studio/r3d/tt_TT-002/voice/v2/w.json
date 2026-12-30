@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Siz",
+   "start": 0.15,
+   "end": 0.3375
+  },
+  {
+   "type": "word",
+   "text": "yetmish",
+   "start": 0.4,
+   "end": 0.825
+  },
+  {
+   "type": "word",
+   "text": "beshinchi",
+   "start": 0.825,
+   "end": 1.2999999999999998
+  },
+  {
+   "type": "word",
+   "text": "daqiqada",
+   "start": 1.3,
+   "end": 1.85
+  },
+  {
+   "type": "word",
+   "text": "tramvayga",
+   "start": 1.8875,
+   "end": 2.4875
+  },
+  {
+   "type": "word",
+   "text": "chiqdingiz,",
+   "start": 2.4875,
+   "end": 3.125
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 3.2625,
+   "end": 3.6
+  },
+  {
+   "type": "word",
+   "text": "esa",
+   "start": 3.6,
+   "end": 3.85
+  },
+  {
+   "type": "word",
+   "text": "yo'lda",
+   "start": 3.85,
+   "end": 4.175
+  },
+  {
+   "type": "word",
+   "text": "tugadi.",
+   "start": 4.175,
+   "end": 4.625
+  }
+ ]
+}

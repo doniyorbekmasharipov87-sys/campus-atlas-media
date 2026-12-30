@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Topishmoq:",
+   "start": 0.1375,
+   "end": 0.6625000000000001
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.7625,
+   "end": 0.8875
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 0.9375,
+   "end": 1.0625
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 1.0875,
+   "end": 1.1624999999999999
+  },
+  {
+   "type": "word",
+   "text": "zonalari",
+   "start": 1.1625,
+   "end": 1.6625
+  },
+  {
+   "type": "word",
+   "text": "chiptasi",
+   "start": 1.675,
+   "end": 2.125
+  },
+  {
+   "type": "word",
+   "text": "sakson",
+   "start": 2.1375,
+   "end": 2.575
+  },
+  {
+   "type": "word",
+   "text": "daqiqa",
+   "start": 2.5875,
+   "end": 2.9875
+  },
+  {
+   "type": "word",
+   "text": "amal",
+   "start": 3.0,
+   "end": 3.3
+  },
+  {
+   "type": "word",
+   "text": "qiladi.",
+   "start": 3.325,
+   "end": 3.6875
+  }
+ ]
+}

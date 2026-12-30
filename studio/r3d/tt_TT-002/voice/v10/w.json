@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Unda",
+   "start": 0.1625,
+   "end": 0.35
+  },
+  {
+   "type": "word",
+   "text": "chiqishdan",
+   "start": 0.4125,
+   "end": 0.9375
+  },
+  {
+   "type": "word",
+   "text": "oldin",
+   "start": 0.975,
+   "end": 1.3625
+  },
+  {
+   "type": "word",
+   "text": "yangi",
+   "start": 1.375,
+   "end": 1.7125
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 1.7125,
+   "end": 2.05
+  },
+  {
+   "type": "word",
+   "text": "oling.",
+   "start": 2.05,
+   "end": 2.375
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Lekin",
+   "start": 0.15,
+   "end": 0.44999999999999996
+  },
+  {
+   "type": "word",
+   "text": "keyingi",
+   "start": 0.5125,
+   "end": 0.9125
+  },
+  {
+   "type": "word",
+   "text": "tramvayga",
+   "start": 0.9125,
+   "end": 1.525
+  },
+  {
+   "type": "word",
+   "text": "sakson",
+   "start": 1.5375,
+   "end": 2.0
+  },
+  {
+   "type": "word",
+   "text": "ikkinchi",
+   "start": 2.025,
+   "end": 2.4625
+  },
+  {
+   "type": "word",
+   "text": "daqiqada",
+   "start": 2.4625,
+   "end": 2.9749999999999996
+  },
+  {
+   "type": "word",
+   "text": "chiqsangiz,",
+   "start": 2.9875,
+   "end": 3.65
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 3.7875,
+   "end": 4.1375
+  },
+  {
+   "type": "word",
+   "text": "allaqachon",
+   "start": 4.15,
+   "end": 4.7875000000000005
+  },
+  {
+   "type": "word",
+   "text": "tugagan.",
+   "start": 4.8125,
+   "end": 5.2875
+  }
+ ]
+}

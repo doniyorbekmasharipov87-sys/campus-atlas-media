@@ -1,0 +1,28 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Tomosha",
+   "start": 0.1375,
+   "end": 0.4875
+  },
+  {
+   "type": "word",
+   "text": "qilganingiz",
+   "start": 0.525,
+   "end": 1.175
+  },
+  {
+   "type": "word",
+   "text": "uchun",
+   "start": 1.2,
+   "end": 1.475
+  },
+  {
+   "type": "word",
+   "text": "rahmat!",
+   "start": 1.4875,
+   "end": 1.9500000000000002
+  }
+ ]
+}

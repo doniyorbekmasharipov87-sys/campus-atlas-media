@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Chiptangiz",
+   "start": 0.15,
+   "end": 0.65
+  },
+  {
+   "type": "word",
+   "text": "yo'lda",
+   "start": 0.7125,
+   "end": 1.0125
+  },
+  {
+   "type": "word",
+   "text": "tugab",
+   "start": 1.0125,
+   "end": 1.3624999999999998
+  },
+  {
+   "type": "word",
+   "text": "qolsa,",
+   "start": 1.375,
+   "end": 1.7375
+  },
+  {
+   "type": "word",
+   "text": "jarima",
+   "start": 1.8,
+   "end": 2.2
+  },
+  {
+   "type": "word",
+   "text": "olasizmi?",
+   "start": 2.2125,
+   "end": 2.775
+  }
+ ]
+}

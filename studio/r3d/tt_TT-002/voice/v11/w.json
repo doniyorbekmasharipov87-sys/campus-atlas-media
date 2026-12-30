@@ -1,0 +1,130 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Vaqt",
+   "start": 0.15,
+   "end": 0.4
+  },
+  {
+   "type": "word",
+   "text": "zonalarga",
+   "start": 0.45,
+   "end": 1.025
+  },
+  {
+   "type": "word",
+   "text": "bog'liq:",
+   "start": 1.025,
+   "end": 1.4625
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 1.55,
+   "end": 1.7
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 1.75,
+   "end": 1.8625
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 1.8875,
+   "end": 1.9625
+  },
+  {
+   "type": "word",
+   "text": "uchun",
+   "start": 1.9875,
+   "end": 2.25
+  },
+  {
+   "type": "word",
+   "text": "sakson,",
+   "start": 2.25,
+   "end": 2.7875
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 2.875,
+   "end": 3.0125
+  },
+  {
+   "type": "word",
+   "text": "dan",
+   "start": 3.05,
+   "end": 3.2874999999999996
+  },
+  {
+   "type": "word",
+   "text": "C",
+   "start": 3.3125,
+   "end": 3.375
+  },
+  {
+   "type": "word",
+   "text": "gacha",
+   "start": 3.3875,
+   "end": 3.6750000000000003
+  },
+  {
+   "type": "word",
+   "text": "to'qson,",
+   "start": 3.675,
+   "end": 4.1499999999999995
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 4.2375,
+   "end": 4.375
+  },
+  {
+   "type": "word",
+   "text": "dan",
+   "start": 4.4125,
+   "end": 4.6499999999999995
+  },
+  {
+   "type": "word",
+   "text": "D",
+   "start": 4.675,
+   "end": 4.725
+  },
+  {
+   "type": "word",
+   "text": "gacha",
+   "start": 4.7375,
+   "end": 5.0125
+  },
+  {
+   "type": "word",
+   "text": "bir",
+   "start": 5.0125,
+   "end": 5.2
+  },
+  {
+   "type": "word",
+   "text": "yuz",
+   "start": 5.2125,
+   "end": 5.4
+  },
+  {
+   "type": "word",
+   "text": "o'n",
+   "start": 5.425,
+   "end": 5.5874999999999995
+  },
+  {
+   "type": "word",
+   "text": "daqiqa.",
+   "start": 5.6,
+   "end": 6.0375
+  }
+ ]
+}

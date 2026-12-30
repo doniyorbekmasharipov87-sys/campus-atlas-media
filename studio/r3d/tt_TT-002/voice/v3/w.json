@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.1625,
+   "end": 0.1625
+  },
+  {
+   "type": "word",
+   "text": "jarima,",
+   "start": 0.3625,
+   "end": 0.875
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 0.975,
+   "end": 1.075
+  },
+  {
+   "type": "word",
+   "text": "hammasi",
+   "start": 1.175,
+   "end": 1.675
+  },
+  {
+   "type": "word",
+   "text": "joyida,",
+   "start": 1.675,
+   "end": 2.0875
+  },
+  {
+   "type": "word",
+   "text": "C",
+   "start": 2.225,
+   "end": 2.325
+  },
+  {
+   "type": "word",
+   "text": "tushib,",
+   "start": 2.4375,
+   "end": 2.7625
+  },
+  {
+   "type": "word",
+   "text": "yangi",
+   "start": 2.7875,
+   "end": 3.1375
+  },
+  {
+   "type": "word",
+   "text": "chipta",
+   "start": 3.1375,
+   "end": 3.4375
+  },
+  {
+   "type": "word",
+   "text": "olasiz.",
+   "start": 3.4375,
+   "end": 3.9125
+  }
+ ]
+}
