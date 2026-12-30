@@ -131,7 +131,7 @@ KEYS = {
 }
 
 
-def tool_s(name, t): return kf(t, KEYS[name])
+def tool_s(name, t): return 0.0 if (name == "finger" and scene_of(t) == "scan") else kf(t, KEYS[name])
 
 
 def tool_visible(name, t):
@@ -149,7 +149,7 @@ def contacts():
 
 def ghost(t):
     """x-ray ghosting of the fingertip in the scan view (0 = solid, 1 = nearly invisible)"""
-    return 0.0 if scene_of(t) != "scan" else 0.72 * seg(t, T_SCAN + 0.1, T_SCAN + 0.6)
+    return 0.0 if scene_of(t) != "scan" else 0.55 * seg(t, T_SCAN + 0.1, T_SCAN + 0.6)
 
 
 # ---------------- screen states
@@ -181,7 +181,7 @@ def app_open(t): return seg(t, C_SAUS + 0.02, C_SAUS + 0.42)
 def disp_level(t):
     """display brightness: dimmed while the electrodes are shown"""
     sc = scene_of(t)
-    return 0.22 if sc in ("cut", "scan") else 1.0
+    return 0.22 if sc == "cut" else (0.10 if sc == "scan" else 1.0)
 
 
 def glass_lift(t):
@@ -275,15 +275,15 @@ def camera(t):
     if sc == "cut":
         u = (t - T_CUT) / (T_MACRO - T_CUT)
         tgt = (C[0] + 0.001, C[1] - 0.004, Z_GRID + 0.004 * smooth(u * 2))
-        return orbit(tgt, lerp(-74, -58, smooth(u)), lerp(50, 40, smooth(u)), lerp(0.105, 0.088, smooth(u))), tgt, 50.0
+        return orbit(tgt, lerp(-78, -62, smooth(u)), lerp(42, 34, smooth(u)), lerp(0.165, 0.120, smooth(u))), tgt, 50.0
     if sc == "macro":
         u = (t - T_MACRO) / (T_SCAN - T_MACRO)
-        tgt = (MX, 0.0006, 0.0011)
-        return orbit(tgt, lerp(-104, -80, smooth(u)), lerp(20, 13, smooth(u)), lerp(0.050, 0.042, smooth(u))), tgt, 50.0
+        tgt = (MX, 0.0002, 0.0026)
+        return orbit(tgt, lerp(-102, -84, smooth(u)), lerp(22, 15, smooth(u)), lerp(0.036, 0.031, smooth(u))), tgt, 100.0
     if sc == "scan":
         u = (t - T_SCAN) / (T_EXT2 - T_SCAN)
         tgt = (C[0] + 0.0015, C[1] + 0.0005, Z_GRID)
-        return orbit(tgt, lerp(-96, -84, smooth(u)), lerp(66, 72, smooth(u)), lerp(0.080, 0.072, smooth(u))), tgt, 50.0
+        return orbit(tgt, lerp(-96, -84, smooth(u)), lerp(64, 70, smooth(u)), lerp(0.110, 0.098, smooth(u))), tgt, 50.0
     # ext2: answer + glove vs sausage, rain drops, thank-you
     az = kf(t, [(T_EXT2, -66), (T_RAIN - 0.3, -78), (CTA, -90), (DUR, -96)])
     el = kf(t, [(T_EXT2, 46), (T_RAIN - 0.3, 52), (CTA, 58), (DUR, 62)])
