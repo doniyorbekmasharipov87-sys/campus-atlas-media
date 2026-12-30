@@ -145,6 +145,7 @@ def overlay(t):
             pill(d, 470, 262, [("50 % needs ", WH), ("253 others", GOLD)], fB(50), fade(t, T_253B - 0.1, T_WHY - 0.15), center=True, out=GOLD)
             pill(d, 470, 262, [("Why so ", WH), ("many?", GOLD)], fB(58), fade(t, T_WHY - 0.1, CTA), center=True, out=GOLD)
         if t >= CTA - 0.1:
+            pill(d, 470, 498, [("Why so ", WH), ("many?", GOLD), ("  Tell us below", GR)], fB(40), fade(t, CTA + 0.05, DUR + 1, 0.3), center=True, out=GOLD)
             b = fade(t, T_THANK - 0.1, DUR + 1, 0.3)
             d.rounded_rectangle((170, 260, 770, 460), 32, fill=INK + (int(200 * b),))
             ctext(d, 276, [("Thank you for watching!", WH)], fB(42), b)
