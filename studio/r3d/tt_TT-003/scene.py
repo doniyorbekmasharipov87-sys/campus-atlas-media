@@ -392,7 +392,7 @@ def build(res, spp):
     return dict(sc=sc, cam=cam_, cards=S_cards, lamps=S_lamps, tiles=S_tiles, suf=S_suf, env=envr, scr=img, scrpath=scrpath)
 
 
-LAMPCOL = {"idle": ((0.9, 0.9, 0.88), 0.0), "on": ((1.0, 0.82, 0.55), 1.0), "ok": ((0.20, 0.85, 0.70), 1.0), "no": ((1.0, 0.25, 0.18), 1.0)}
+LAMPCOL = {"idle": ((0.9, 0.9, 0.88), 0.0), "on": ((1.0, 0.82, 0.55), 1.0), "ok": ((0.02, 0.62, 0.42), 0.8), "no": ((0.95, 0.06, 0.03), 0.45)}
 
 
 def update(S, t):
@@ -402,6 +402,7 @@ def update(S, t):
     for k, lb in enumerate(S["lamps"]):
         key, st = gate_lamp(k, t); col, on = LAMPCOL[key]
         lb.inputs["Emission Color"].default_value = (*col, 1); lb.inputs["Emission Strength"].default_value = on * st * 4.0
+        lb.inputs["Base Color"].default_value = (*col, 1) if key in ("ok", "no") else (0.9, 0.9, 0.88, 1)
     for j, o in enumerate(S["tiles"]):
         x, y, z, rz = tile_pos(j, t); o.location = (x, y, z); o.rotation_euler = (0, 0, rz)
         if j == 5:   # the star tile lifts away while a suffix is shown

@@ -191,13 +191,11 @@ def gate_x_cross(i, k):
 
 
 def gate_lamp(k, t):
-    """(colour key, strength): 'idle' until its line, then 'on'; flashes 'ok' / 'no' when a card crosses"""
-    if t < TL[5 + k] and not (TL[1] <= t < TL[4]): return "idle", 1.0
-    best = None
-    for i in LAUNCH[k]:
-        tc = gate_x_cross(i, k); d = t - tc
-        if 0 <= d < 0.22: best = ("ok" if passes(i, k) else "no", 1.0 + 3.0 * (1 - d / 0.22))
-    return best or ("on", 1.6)
+    """(colour key, strength): 'idle' until the puzzle, warm 'on' in the puzzle and before its own line, then a STEADY teal
+    'ok' from its own filter line on (no per-card flashing: no strobe)"""
+    if t < TL[1]: return "idle", 1.0
+    if t < TL[5 + k]: return "on", 1.0 if t >= TL[4] else 1.6
+    return "ok", 1.0 + 1.5 * max(0.0, 1 - (t - TL[5 + k]) / 0.6)
 
 
 # letter tiles: S I I V O * + O J A / U S (slide in on the asterisk line)
