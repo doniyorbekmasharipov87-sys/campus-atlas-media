@@ -92,7 +92,7 @@ def overlay(t):
     elif t < TL[4]:
         a = fade(t, TL[1], TL[4] + 0.05)
         pill(d, 480, 330, [("TOPISHMOQ", GOLD)], fB(40), a, out=GOLD, center=True)
-        panel(d, (80, 410, 880, 560), a)
+        panel(d, (80, 410, 880, 560), fade(t, T_80 - 0.3, TL[4] + 0.05))
         ctext(d, 424, [("AB chipta = ", WH), ("80 daqiqa", GOLD)], fB(pop(t, T_80, 56)), fade(t, T_80 - 0.3, TL[4] + 0.05))
         ctext(d, 492, [("75-daqiqa", TEAL), (": tramvayga chiqdingiz", WH)], fB(40), fade(t, T_75 - 0.1, TL[4] + 0.05))
         if TL[2] <= t < TL[3]:
@@ -116,7 +116,7 @@ def overlay(t):
     elif t < TL[9]:
         a = fade(t, TL[7], TL[9] + 0.05)
         if t < TL[8]:
-            panel(d, (80, 330, 880, 540), a)
+            panel(d, (80, 330, 880, 410 if t < T_AVT - 0.2 else 540), a)
             ctext(d, 344, [("Chipta amal qilib turganda", WH)], fB(44), a)
             ctext(d, 420, [("avtobus", GOLD), (" → ", GR), ("tramvay", TEAL), (" → ", GR), ("metro", GOLD)], fB(pop(t, T_TRAM, 50)), fade(t, T_AVT - 0.2, TL[9] + 0.05))
         else:
@@ -126,14 +126,15 @@ def overlay(t):
             ctext(d, 488, [("chipta amal qilishi kerak", GR)], fB(38), a)
     elif t < TL[11]:
         a = fade(t, TL[9], TL[11] + 0.05)
-        panel(d, (80, 330, 880, 540), fade(t, T_82 - 0.2, TL[11] + 0.05), RED)
+        panel(d, (80, 330, 880, 430 if t < T_TUGAGAN - 0.3 else 540), fade(t, T_82 - 0.2, TL[11] + 0.05), RED)
         ctext(d, 344, [("82-daqiqa ", RED), ("✗", RED)], fB(pop(t, T_82, 64)), fade(t, T_82 - 0.2, TL[11] + 0.05))
         ctext(d, 436, [("chipta allaqachon tugagan", WH)], fB(42), fade(t, T_TUGAGAN - 0.3, TL[11] + 0.05))
         if t >= TL[10]:
             pill(d, 480, 590, [("Chiqishdan ", WH), ("OLDIN", GOLD), (" yangi chipta", WH)], fB(pop(t, T_YANGI, 46)), fade(t, TL[10], TL[11] + 0.05), out=GOLD, center=True)
     elif t < TL[12]:
         a = fade(t, TL[11], TL[12] + 0.05)
-        panel(d, (130, 330, 830, 700), a)
+        nz = sum(1 for tt_ in (T_ZAB, T_ZAC, T_ZAD) if t >= tt_ - 0.25)
+        panel(d, (130, 330, 830, 400 + 92 * nz + (12 if nz else 0)), a)
         ctext(d, 344, [("Vaqt zonaga bog'liq", GR)], fB(40), a)
         for k, (tt, z, mn) in enumerate(((T_ZAB, "AB", "80"), (T_ZAC, "ABC", "90"), (T_ZAD, "ABCD", "110"))):
             aa = fade(t, tt - 0.25, TL[12] + 0.05)
