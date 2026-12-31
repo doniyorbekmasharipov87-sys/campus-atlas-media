@@ -420,6 +420,7 @@ def build(res, spp):
     for z_, fl in ((0.0031, False), (-0.0031, True)):
         V_ = [(0.0318 * math.cos(a), 0.0318 * math.sin(a), z_) for a in np.linspace(0, 2 * np.pi, 64, endpoint=False)]
         uvs = [(0.5 + 0.5 * math.cos(a), 0.5 + 0.5 * math.sin(a)) for a in np.linspace(0, 2 * np.pi, 64, endpoint=False)]
+        if fl: uvs = [(u_, 1.0 - v_) for u_, v_ in uvs]   # back face: mirrored v so it reads right after the half flip
         f_ = tuple(range(64)) if not fl else tuple(range(63, -1, -1)); uv_ = uvs if not fl else uvs[::-1]
         cf = mesh_obj(f"coinf{int(fl)}", V_, [f_], cm2, uvs=uv_); cf.parent = croot
     S["coin"] = croot
@@ -561,35 +562,35 @@ def update(S, t):
     for k, o in enumerate(S["plinth"]):
         rise, sink, glow = plinth_state(k, t); px, py = PLINTH[k]
         if rise <= 0.001: o.location = HIDE; continue
-        o.location = (px, py + 0.05 * sink, -0.062 * (1 - rise) - 0.07 * sink); o.scale = (1, 1, 1)
-        o.rotation_euler = (0.35 * sink, 0, 0)
+        o.location = (px, py + 0.30 * sink, 0.30 * max(0.0, 1 - rise) ** 2 + 0.03 * max(0.0, rise - 1) + 0.22 * sink); o.scale = (1, 1, 1)
+        o.rotation_euler = (-0.5 * sink, 0, 0.3 * (1 - min(1.0, rise)))
     S["cglow"].inputs["Emission Strength"].default_value = 2.5 * plinth_state(2, t)[2] * (1 + 0.15 * math.sin(t * 5))
     rise, ang = door_state(t)
-    S["door"].location = (DOOR[0], DOOR[1], -0.205 * (1 - rise)) if rise > 0.001 else HIDE
+    S["door"].location = (DOOR[0], DOOR[1], 0.40 * max(0.0, 1 - rise) ** 2) if rise > 0.001 else HIDE
     S["hinge"].rotation_euler = (0, 0, -ang)
     r_, b15, b29, band, a = age_state(t)
-    S["ruler"].location = (0, RULER_Y, -0.01 * (1 - r_)) if r_ > 0.001 else HIDE
+    S["ruler"].location = (0, RULER_Y, 0.30 * max(0.0, 1 - r_) ** 2) if r_ > 0.001 else HIDE
     S["ruler"].scale = (1, 1, 1)
     S["band"].scale = (1, 1, max(0.01, band)); S["bandm"].inputs["Emission Strength"].default_value = 1.2 * band
     for o, b, ag in ((S["ablk"][0], b15, 15), (S["ablk"][1], b29, 29)):
-        o.location = (age_x(ag), RULER_Y + 0.04, 0.12 * (1 - b) ** 2) if b > 0.001 else HIDE
+        o.location = (age_x(ag), RULER_Y + 0.04, 0.30 * max(0.0, 1 - b) ** 2) if b > 0.001 else HIDE
         o.rotation_euler = (0, 0, 0.5 * (1 - min(1, b)))
     pw = S["apawn"]
-    if b15 > 0.001: pw.location = (age_x(a), RULER_Y - 0.0, 0.006 + 0.006 * abs(math.sin((a - 15) * math.pi * 1.2)))
+    if b15 > 0.001: pw.location = (age_x(a), RULER_Y - 0.0, 0.006 + 0.006 * abs(math.sin((a - 15) * math.pi * 1.2)) + 0.30 * max(0.0, 1 - b15) ** 2)
     else: pw.location = HIDE
     cs = coin_state(t)
     if cs is None: S["coin"].location = HIDE
     else: S["coin"].location = (COIN[0], COIN[1], 0.0032 + cs[0]); S["coin"].rotation_euler = (cs[1], 0, math.pi + 0.3)
     for k, o in enumerate(S["plates"]):
         u = plate_rise(k, t); x, y = PLATES[k]
-        o.location = (x, y, 0.10 * (1 - u) ** 2) if u > 0.001 else HIDE; o.rotation_euler = (0, 0, 0.4 * (1 - min(1, u)) * (1 if k % 2 else -1))
+        o.location = (x, y, 0.30 * max(0.0, 1 - u) ** 2) if u > 0.001 else HIDE; o.rotation_euler = (0, 0, 0.4 * (1 - min(1, u)) * (1 if k % 2 else -1))
     sl, cov, card = passport_state(t)
     if sl <= 0.001: S["pass"].location = HIDE; S["rcard"].location = HIDE
     else:
-        S["pass"].location = (PASS[0] - 0.044 + 0.2 * (1 - sl), PASS[1], 0.0); S["pass"].rotation_euler = (0, 0, 0.12 * (1 - sl))
+        S["pass"].location = (PASS[0] - 0.044 + 0.45 * (1 - sl), PASS[1], 0.0); S["pass"].rotation_euler = (0, 0, 0.12 * (1 - sl))
         S["pcov"].rotation_euler = (0, -cov, 0)
         if card <= 0.001: S["rcard"].location = HIDE
-        else: S["rcard"].location = (PASS[0] + 0.12 - 0.076 * card, PASS[1] - 0.01 + 0.01 * card, 0.0055 + 0.03 * math.sin(math.pi * card)); S["rcard"].rotation_euler = (0, 0, 0.3 * (1 - card) - 0.06)
+        else: S["rcard"].location = (PASS[0] + 0.044, PASS[1], 0.0055 + 0.30 * (1 - card) ** 2); S["rcard"].rotation_euler = (0.4 * (1 - card), 0, 0.5 * (1 - card) - 0.06)
     for k, o in enumerate(S["bub"]):
         u = bubble_rise(k, t); x, y = BUBBLES[k]
         o.location = (x, y, 0.08 * (1 - min(u, 1.0)) + 0.004 * math.sin(t * 2.1 + k)) if u > 0.001 else HIDE
@@ -601,7 +602,7 @@ def update(S, t):
     S["train"].location = (lerp(x0, x1, u), lerp(y0, y1, u), 0.0125); S["train"].rotation_euler = (0, 0, math.atan2(y1 - y0, x1 - x0))
     for k, o in enumerate(S["city"]):
         u = city_rise(k, t); x, y = CITIES[k]
-        o.location = (x, y, -0.08 * (1 - u)) if u > 0.001 else HIDE
+        o.location = (x, y, 0.30 * max(0.0, 1 - u) ** 2) if u > 0.001 else HIDE
     hrs = clock_hours(t)
     S["hh"].rotation_euler = (0, math.radians(hrs * 30.0), 0); S["mh"].rotation_euler = (0, math.radians((hrs % 1.0) * 360.0), 0)
     for k, db in enumerate(S["days"]):

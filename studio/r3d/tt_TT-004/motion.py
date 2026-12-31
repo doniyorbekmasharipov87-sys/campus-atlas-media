@@ -154,11 +154,11 @@ def plinth_state(k, t):
     """(rise 0..1, sink 0..1, glow) for plinth A/B/C"""
     tt = TL[1] + 0.25 + 0.4 * k                      # all three are on the table while the question is asked
     rise = pop(t, tt, 0.4)
-    tw = (T_A, T_B, T_C)[k] - 0.1                    # each hops when its option is read
-    if t > tw: rise += 0.25 * math.sin(math.pi * min(1.0, (t - tw) / 0.35))
+    tw = (T_A, T_B, T_C)[k] - 0.1                    # each hops when its option is read (rise > 1 = lifted)
+    if t > tw: rise = max(rise, 1.0) + 0.6 * math.sin(math.pi * min(1.0, (t - tw) / 0.35))
     sink = 0.0
-    if k < 2: sink = smooth((t - (T_ANS - 0.05 + 0.12 * k)) / 0.5)
-    else: sink = smooth((t - (TL[4] - 0.3)) / 0.5)
+    if k < 2: sink = smooth((t - (T_ANS - 0.05 + 0.12 * k)) / 0.6)    # A, B lift off and fly away backwards
+    else: sink = smooth((t - (TL[4] - 0.3)) / 0.6)
     glow = 0.0
     if k == 2: glow = smooth((t - (T_ANS - 0.1)) / 0.3)
     return rise, sink, glow
@@ -186,13 +186,13 @@ def coin_state(t):
     t0 = T_BEPUL - 0.25
     if t < t0: return None
     x = t - t0
-    z = 0.11 * math.sin(math.pi * min(1.0, x / 0.75)) if x < 0.75 else 0.0
+    z = 0.30 * (1 - x / 0.75) ** 2 if x < 0.75 else 0.0     # falls in from above the frame, spinning
     flip = 2 * math.pi * 2 * smooth(min(1.0, x / 0.75))
     return z, flip
 
 
 # ---------------- specialists, passport, bubbles
-def plate_rise(k, t): return pop(t, T_P[k] - 0.12, 0.38)
+def plate_rise(k, t): return pop(t, min(T_P[k] - 0.12, TL[6] + 0.05 + 0.3 * k), 0.38)
 
 
 def passport_state(t):
@@ -207,7 +207,7 @@ def bubble_rise(k, t): return pop(t, T_L[k] - 0.12, 0.42)
 
 
 # ---------------- map
-def pin_z(t): return bounce_drop(t, T_ITIS - 0.45, 0.22, 0.40)
+def pin_z(t): return bounce_drop(t, T_ITIS - 0.5, 0.40, 0.45)
 
 
 def floor_glow(t): return smooth((t - (T_QAV - 0.15)) / 0.35)
