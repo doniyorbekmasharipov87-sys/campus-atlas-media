@@ -251,8 +251,9 @@ def cam(t):
         return lerp3((0.04, -0.62, 0.30), (0.12, -0.58, 0.27), u), lerp3((0.34, 0.0, 0.04), (0.42, 0.0, 0.04), u), 30.0
     if s == 9:   # letter tiles, low and close, sliding along
         return lerp3((-0.31, -0.60, 0.31), (-0.25, -0.63, 0.30), u), lerp3((-0.035, TILE_Y + 0.03, 0.0), (0.005, TILE_Y + 0.03, 0.0), u), 30.0
-    if s == 10:  # phone + envelope (job alert)
-        return lerp3((px - 0.30, py - 0.42, 0.20), (px - 0.25, py - 0.37, 0.19), u), lerp3((px - 0.03, py - 0.04, 0.10), (px - 0.05, py - 0.06, 0.11), u), 36.0
+    if s == 10:  # phone + envelope (job alert); half linear so the camera already moves on the first frame (no hold)
+        u = 0.5 * u + 0.5 * max(0.0, min(1.0, (t - a) / (b - a)))
+        return lerp3((px - 0.33, py - 0.45, 0.21), (px - 0.22, py - 0.33, 0.18), u), lerp3((px - 0.03, py - 0.04, 0.10), (px - 0.05, py - 0.06, 0.11), u), 36.0
     # finale: slow orbit around the desk, window and snow behind
     a0 = math.radians(-120 + 28 * u); r = 1.15
     return (0.0 + r * math.cos(a0), -0.05 + r * math.sin(a0), 0.46 + 0.06 * u), (0.0, 0.02, 0.10), 26.0

@@ -1,0 +1,2 @@
+frames expected 3580 (= 59.667 s x 60), decoded 3580, bad [], sizes {(1080, 1920)}
+adjacent-frame mean abs diff (216x384 luma): min 0.042 at 885, median 0.434, frames with diff < 0.05: 2 [225, 885]

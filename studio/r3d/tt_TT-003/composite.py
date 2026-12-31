@@ -109,14 +109,14 @@ def overlay(t):
         c1, c2, c3 = (max(LAUNCH[k].values()) + FLY for k in range(3))
         cnt = NC if t < c1 else (N1 if t < c2 else (N2 if t < c3 else N3))
         if t >= TL[8]: cnt = N3
-        pill(d, 480, 680, [("misol: ", GR), (f"{NC} e'lon → ", WH), (f"{cnt}", GOLD if cnt < NC else WH)], fB(pop(t, c1 if cnt == N1 else (c2 if cnt == N2 else c3), 44) if cnt < NC else 44), a, center=True)
+        pill(d, 480, 680, [("misol: ", GR), (f"{NC} e'lon", WH)] + ([(" → ", WH), (f"{cnt}", GOLD)] if cnt < NC else []), fB(pop(t, c1 if cnt == N1 else (c2 if cnt == N2 else c3), 44) if cnt < NC else 44), a, center=True)
         if t >= TL[8]:
             pill(d, 480, 780, [("ro'yxat qisqardi ", WH), ("✓", TEAL)], fB(44), fade(t, TL[8], TL[9] + 0.05), out=TEAL, center=True)
     elif t < TL[11]:
         a = fade(t, TL[9], TL[11] + 0.05)
         panel(d, (80, 330, 880, 540), a, RED)
         ctext(d, 346, [("Ba'zi e'lonlarda", WH)], fB(46), a)
-        ctext(d, 420, [("Til: ", WH), ("—", RED), ("  (bo'sh)", GR)], fB(pop(t, T_BOSH, 56)), fade(t, T_BOSH - 0.3, TL[11] + 0.05))
+        ctext(d, 420, [("Til: ", WH), ("—", RED), ("  (bo'sh)", GR)], fB(pop(t, TL[9] + 0.6, 56)), fade(t, TL[9] + 0.4, TL[11] + 0.05))
         if t >= TL[10]:
             pill(d, 480, 590, [("filtr ", WH), ("yaxshi e'lonni", GOLD), (" ham yashiradi", WH)], fB(pop(t, T_YASH, 40)), fade(t, TL[10], TL[11] + 0.05), out=RED, center=True)
             pill(d, 480, 690, [("filtr bilan ", WH), ("+", GOLD), (" filtrsiz qidiring ", WH), ("✓", TEAL)], fB(pop(t, T_FSIZ, 40)), fade(t, T_FSIZ - 0.2, TL[11] + 0.05), out=TEAL, center=True)
