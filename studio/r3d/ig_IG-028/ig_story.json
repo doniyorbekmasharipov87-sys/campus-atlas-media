@@ -1,0 +1,23 @@
+{
+ "autoPublish": true,
+ "draft": false,
+ "media": [
+  "https://raw.githubusercontent.com/doniyorbekmasharipov87-sys/campus-atlas-media/main/videos/ig/2027-01-06_IG-028_click_pen_remembers.mp4"
+ ],
+ "providers": [
+  {
+   "network": "instagram"
+  }
+ ],
+ "publicationDate": {
+  "dateTime": "2027-01-06T09:02:00",
+  "timezone": "Europe/Helsinki"
+ },
+ "instagramData": {
+  "type": "STORY",
+  "isAiGenerated": true
+ },
+ "shortener": false,
+ "descendants": [],
+ "hasNotReadNotes": false
+}
