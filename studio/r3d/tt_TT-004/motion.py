@@ -261,7 +261,8 @@ def cam(t):
         return lerp3((S2X - 0.12, -0.50, 0.15), (S2X - 0.02, -0.49, 0.14), u), (lerp(S2X - 0.07, ax + 0.02, u), RULER_Y + 0.03, 0.03), 32.0
     if s == 4:   # free + walk in: coin flips, then push in towards the opening door
         w_ = smooth((t - (T_KIRIB - 1.0)) / 1.1)
-        return lerp3((COIN[0] - 0.02 + 0.03 * u, COIN[1] - 0.26, 0.13), (DOOR[0] + 0.02, -0.30, 0.17), w_), lerp3((COIN[0], COIN[1], 0.035), (DOOR[0], DOOR[1], 0.09), w_), 32.0
+        A_ = (COIN[0] - 0.02 + 0.03 * u, COIN[1] - 0.26, 0.13); B_ = (DOOR[0] + 0.02, -0.30, 0.17); M_ = (-0.38, -0.55, 0.24)   # pull back between coin and door
+        return lerp3(lerp3(A_, M_, w_), lerp3(M_, B_, w_), w_), lerp3((COIN[0], COIN[1], 0.035), (DOOR[0], DOOR[1], 0.09), w_), 32.0
     if s == 5:   # specialists: truck along the name plates
         return lerp3((S3X - 0.16, -0.30, 0.12), (S3X - 0.06, -0.31, 0.11), u), lerp3((S3X - 0.10, -0.02, 0.025), (S3X + 0.05, -0.02, 0.025), u), 30.0
     if s == 6:   # passport opens, residence card slides out: top-down-ish macro
