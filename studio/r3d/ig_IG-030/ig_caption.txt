@@ -1,0 +1,18 @@
+This pool looks about 1.5 m deep. How deep is it really — A 1.5 m, B 2 m or C 1.2 m? 🏊
+
+Answer: B, 2 metres. Water bends the light coming up from the floor as it leaves the surface. Your brain traces that light back in a straight line, so the floor seems higher than it is — the stripes on the pole look squashed and the pole looks bent.
+
+The numbers: water's refractive index n = 1.333. Looking straight down, apparent depth = real depth ÷ 1.333 → 2.0 m looks like 1.5 m (25 % shallower). At a slant it gets worse: looking 60° from the vertical, the same 2 m pool looks only about 1.0 m deep (0.99 m).
+
+Assumptions: calm fresh water at 20 °C; the slanted value uses the textbook ray model for one line of sight (real eyes also see some blur), so it is "about". Our 3D pool is a model; the squashed stripes are real ray-traced refraction.
+
+Safety: never judge depth by eye — check the depth sign before you jump. 🚩
+
+Your turn: does a fish see you closer or farther than you really are? 👇
+
+Sources: OpenStax College Physics 2e §25.3 (Table 25.1, n = 1.333); LibreTexts — Tatum, Geometric Optics §1.4 "Real and Apparent Depth"; schoolphysics.co.uk "Swimming pool".
+AI-generated 3D animation & AI narration (Blender Cycles 3D, Edge TTS voice).
+
+Thank you for watching! ❤️ Like and follow @campusatlaseurope for a new everyday science puzzle every day.
+
+#Physics #Optics #EverydayScience #WaterSafety #CampusAtlasEurope
