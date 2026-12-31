@@ -1,0 +1,70 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "U",
+   "start": 0.15,
+   "end": 0.175
+  },
+  {
+   "type": "word",
+   "text": "yerda",
+   "start": 0.2875,
+   "end": 0.6375
+  },
+  {
+   "type": "word",
+   "text": "ish,",
+   "start": 0.65,
+   "end": 0.9125000000000001
+  },
+  {
+   "type": "word",
+   "text": "o'qish,",
+   "start": 0.975,
+   "end": 1.425
+  },
+  {
+   "type": "word",
+   "text": "ijtimoiy",
+   "start": 1.45,
+   "end": 2.0
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 2.0125,
+   "end": 2.1375
+  },
+  {
+   "type": "word",
+   "text": "qarz",
+   "start": 2.15,
+   "end": 2.475
+  },
+  {
+   "type": "word",
+   "text": "masalalari",
+   "start": 2.4875,
+   "end": 3.0374999999999996
+  },
+  {
+   "type": "word",
+   "text": "bo'yicha",
+   "start": 3.05,
+   "end": 3.425
+  },
+  {
+   "type": "word",
+   "text": "mutaxassislar",
+   "start": 3.425,
+   "end": 4.175
+  },
+  {
+   "type": "word",
+   "text": "bor.",
+   "start": 4.1875,
+   "end": 4.45
+  }
+ ]
+}

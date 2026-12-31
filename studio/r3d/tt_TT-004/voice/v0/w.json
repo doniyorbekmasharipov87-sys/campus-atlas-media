@@ -1,0 +1,28 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Finlyandiyada",
+   "start": 0.15,
+   "end": 0.875
+  },
+  {
+   "type": "word",
+   "text": "qayerdan",
+   "start": 0.9375,
+   "end": 1.475
+  },
+  {
+   "type": "word",
+   "text": "boshlashni",
+   "start": 1.475,
+   "end": 2.0
+  },
+  {
+   "type": "word",
+   "text": "bilmayapsizmi?",
+   "start": 2.0,
+   "end": 2.825
+  }
+ ]
+}

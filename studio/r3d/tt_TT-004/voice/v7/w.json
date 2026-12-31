@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Muhojirlarga",
+   "start": 0.175,
+   "end": 0.8875
+  },
+  {
+   "type": "word",
+   "text": "yashash",
+   "start": 0.9625,
+   "end": 1.35
+  },
+  {
+   "type": "word",
+   "text": "ruxsati",
+   "start": 1.3625,
+   "end": 1.8250000000000002
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 1.8375,
+   "end": 1.9625
+  },
+  {
+   "type": "word",
+   "text": "immigratsiya",
+   "start": 1.9875,
+   "end": 2.6875
+  },
+  {
+   "type": "word",
+   "text": "bo'yicha",
+   "start": 2.6875,
+   "end": 3.075
+  },
+  {
+   "type": "word",
+   "text": "ham",
+   "start": 3.075,
+   "end": 3.3000000000000003
+  },
+  {
+   "type": "word",
+   "text": "maslahat",
+   "start": 3.3125,
+   "end": 3.8375
+  },
+  {
+   "type": "word",
+   "text": "beriladi.",
+   "start": 3.85,
+   "end": 4.35
+  }
+ ]
+}

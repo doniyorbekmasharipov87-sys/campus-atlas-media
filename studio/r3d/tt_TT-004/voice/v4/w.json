@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Ohjaamo",
+   "start": 0.15,
+   "end": 0.6375
+  },
+  {
+   "type": "word",
+   "text": "o'n",
+   "start": 0.8125,
+   "end": 1.025
+  },
+  {
+   "type": "word",
+   "text": "besh",
+   "start": 1.05,
+   "end": 1.2875
+  },
+  {
+   "type": "word",
+   "text": "yoshdan",
+   "start": 1.2875,
+   "end": 1.7000000000000002
+  },
+  {
+   "type": "word",
+   "text": "yigirma",
+   "start": 1.7125,
+   "end": 2.125
+  },
+  {
+   "type": "word",
+   "text": "to'qqiz",
+   "start": 2.1375,
+   "end": 2.5625
+  },
+  {
+   "type": "word",
+   "text": "yoshgacha",
+   "start": 2.575,
+   "end": 3.0250000000000004
+  },
+  {
+   "type": "word",
+   "text": "bo'lgan",
+   "start": 3.025,
+   "end": 3.425
+  },
+  {
+   "type": "word",
+   "text": "yoshlar",
+   "start": 3.4375,
+   "end": 3.85
+  },
+  {
+   "type": "word",
+   "text": "uchun.",
+   "start": 3.875,
+   "end": 4.15
+  }
+ ]
+}

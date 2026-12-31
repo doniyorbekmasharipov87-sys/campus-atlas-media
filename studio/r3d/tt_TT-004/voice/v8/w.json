@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Fin,",
+   "start": 0.15,
+   "end": 0.38749999999999996
+  },
+  {
+   "type": "word",
+   "text": "shved",
+   "start": 0.5,
+   "end": 0.8375
+  },
+  {
+   "type": "word",
+   "text": "yoki",
+   "start": 0.85,
+   "end": 1.1625
+  },
+  {
+   "type": "word",
+   "text": "ingliz",
+   "start": 1.1625,
+   "end": 1.55
+  },
+  {
+   "type": "word",
+   "text": "tilida",
+   "start": 1.55,
+   "end": 1.9
+  },
+  {
+   "type": "word",
+   "text": "gaplashishingiz",
+   "start": 1.925,
+   "end": 2.675
+  },
+  {
+   "type": "word",
+   "text": "mumkin.",
+   "start": 2.6875,
+   "end": 3.1
+  }
+ ]
+}

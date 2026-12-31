@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Sizga",
+   "start": 0.1625,
+   "end": 0.42500000000000004
+  },
+  {
+   "type": "word",
+   "text": "qaysi",
+   "start": 0.5,
+   "end": 0.8625
+  },
+  {
+   "type": "word",
+   "text": "yordam",
+   "start": 0.8625,
+   "end": 1.2625000000000002
+  },
+  {
+   "type": "word",
+   "text": "kerak?",
+   "start": 1.275,
+   "end": 1.6375
+  },
+  {
+   "type": "word",
+   "text": "Izohda",
+   "start": 2.6125,
+   "end": 2.9749999999999996
+  },
+  {
+   "type": "word",
+   "text": "yozing,",
+   "start": 3.0375,
+   "end": 3.475
+  },
+  {
+   "type": "word",
+   "text": "do'stingizga",
+   "start": 3.5,
+   "end": 4.225
+  },
+  {
+   "type": "word",
+   "text": "yuboring.",
+   "start": 4.225,
+   "end": 4.7124999999999995
+  }
+ ]
+}

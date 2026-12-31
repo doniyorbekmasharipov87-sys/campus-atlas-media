@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Topishmoq:",
+   "start": 0.1375,
+   "end": 0.675
+  },
+  {
+   "type": "word",
+   "text": "bepul",
+   "start": 0.775,
+   "end": 1.1625
+  },
+  {
+   "type": "word",
+   "text": "maslahat",
+   "start": 1.1625,
+   "end": 1.6625
+  },
+  {
+   "type": "word",
+   "text": "olish",
+   "start": 1.6875,
+   "end": 1.975
+  },
+  {
+   "type": "word",
+   "text": "uchun",
+   "start": 1.975,
+   "end": 2.25
+  },
+  {
+   "type": "word",
+   "text": "nima",
+   "start": 2.25,
+   "end": 2.4625
+  },
+  {
+   "type": "word",
+   "text": "kerak?",
+   "start": 2.4625,
+   "end": 2.85
+  }
+ ]
+}

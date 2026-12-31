@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "To'g'ri",
+   "start": 0.1375,
+   "end": 0.4375
+  },
+  {
+   "type": "word",
+   "text": "javob",
+   "start": 0.475,
+   "end": 0.8625
+  },
+  {
+   "type": "word",
+   "text": "C.",
+   "start": 0.9,
+   "end": 0.9625
+  },
+  {
+   "type": "word",
+   "text": "Bu",
+   "start": 0.9875,
+   "end": 1.125
+  },
+  {
+   "type": "word",
+   "text": "joy",
+   "start": 1.1625,
+   "end": 1.4000000000000001
+  },
+  {
+   "type": "word",
+   "text": "Ohjaamo",
+   "start": 1.425,
+   "end": 1.9
+  },
+  {
+   "type": "word",
+   "text": "deb",
+   "start": 1.925,
+   "end": 2.1125
+  },
+  {
+   "type": "word",
+   "text": "ataladi.",
+   "start": 2.125,
+   "end": 2.6125
+  }
+ ]
+}

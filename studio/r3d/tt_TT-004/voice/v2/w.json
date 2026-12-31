@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A",
+   "start": 0.175,
+   "end": 0.19999999999999998
+  },
+  {
+   "type": "word",
+   "text": "yozilish.",
+   "start": 0.4625,
+   "end": 1.1125
+  },
+  {
+   "type": "word",
+   "text": "B",
+   "start": 2.0875,
+   "end": 2.1
+  },
+  {
+   "type": "word",
+   "text": "pul.",
+   "start": 2.2625,
+   "end": 2.5625
+  },
+  {
+   "type": "word",
+   "text": "C",
+   "start": 3.6,
+   "end": 3.6
+  },
+  {
+   "type": "word",
+   "text": "hech",
+   "start": 3.7875,
+   "end": 4.1
+  },
+  {
+   "type": "word",
+   "text": "narsa.",
+   "start": 4.1125,
+   "end": 4.4875
+  }
+ ]
+}

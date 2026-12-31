@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Helsinkida",
+   "start": 0.1375,
+   "end": 0.7625
+  },
+  {
+   "type": "word",
+   "text": "It\u00e4keskus",
+   "start": 0.9,
+   "end": 1.475
+  },
+  {
+   "type": "word",
+   "text": "metrosi",
+   "start": 1.5,
+   "end": 2.025
+  },
+  {
+   "type": "word",
+   "text": "yonidagi",
+   "start": 2.025,
+   "end": 2.525
+  },
+  {
+   "type": "word",
+   "text": "Itis",
+   "start": 2.525,
+   "end": 2.8125
+  },
+  {
+   "type": "word",
+   "text": "savdo",
+   "start": 2.8125,
+   "end": 3.1375
+  },
+  {
+   "type": "word",
+   "text": "markazi,",
+   "start": 3.175,
+   "end": 3.6875
+  },
+  {
+   "type": "word",
+   "text": "ikkinchi",
+   "start": 3.775,
+   "end": 4.225
+  },
+  {
+   "type": "word",
+   "text": "qavat.",
+   "start": 4.225,
+   "end": 4.637499999999999
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Vantaa,",
+   "start": 0.175,
+   "end": 0.5625
+  },
+  {
+   "type": "word",
+   "text": "Tampere",
+   "start": 0.7,
+   "end": 1.1625
+  },
+  {
+   "type": "word",
+   "text": "va",
+   "start": 1.1625,
+   "end": 1.2750000000000001
+  },
+  {
+   "type": "word",
+   "text": "Turkuda",
+   "start": 1.2875,
+   "end": 1.7125000000000001
+  },
+  {
+   "type": "word",
+   "text": "ham",
+   "start": 1.7125,
+   "end": 1.9249999999999998
+  },
+  {
+   "type": "word",
+   "text": "Ohjaamo",
+   "start": 1.9625,
+   "end": 2.4375
+  },
+  {
+   "type": "word",
+   "text": "bor.",
+   "start": 2.4625,
+   "end": 2.725
+  }
+ ]
+}

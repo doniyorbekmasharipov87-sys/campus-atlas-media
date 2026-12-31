@@ -1,0 +1,46 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Dushanbadan",
+   "start": 0.1625,
+   "end": 0.725
+  },
+  {
+   "type": "word",
+   "text": "jumagacha,",
+   "start": 0.7875,
+   "end": 1.375
+  },
+  {
+   "type": "word",
+   "text": "soat",
+   "start": 1.4875,
+   "end": 1.85
+  },
+  {
+   "type": "word",
+   "text": "o'n",
+   "start": 1.875,
+   "end": 2.05
+  },
+  {
+   "type": "word",
+   "text": "ikkidan",
+   "start": 2.075,
+   "end": 2.5
+  },
+  {
+   "type": "word",
+   "text": "to'rtgacha",
+   "start": 2.5125,
+   "end": 3.0125
+  },
+  {
+   "type": "word",
+   "text": "ochiq.",
+   "start": 3.025,
+   "end": 3.4
+  }
+ ]
+}
