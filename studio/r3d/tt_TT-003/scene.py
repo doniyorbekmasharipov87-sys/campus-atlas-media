@@ -367,7 +367,7 @@ def build(res, spp):
     def tile(name, ch):
         rt = link(bpy.data.objects.new(name, None))
         b_ = boxes(name + "b", [(-TILE_S / 2, TILE_S / 2, -TILE_S / 2, TILE_S / 2, 0.0, TILE_S * 0.24)], M["birch"], bevel=0.003, seg=3); b_.parent = rt
-        t_ = text_obj(name + "t", ch, TILE_S * (0.95 if ch == "*" else 0.66), M["ink"] if ch != "*" else M["red"], (0, -0.001 if ch != "*" else -0.008, TILE_S * 0.24 + 0.0006), (0, 0, 0), extrude=0.0008); t_.parent = rt
+        t_ = text_obj(name + "t", ch, TILE_S * (0.95 if ch == "*" else 0.66), M["ink"] if ch != "*" else M["red"], (0.0, -0.001 if ch != "*" else 0.0, TILE_S * 0.24 + 0.0006), (0, 0, -0.98), extrude=0.0008); t_.parent = rt
         return rt
     for j, ch in enumerate(TILES): S_tiles.append(tile(f"tile{j}", ch))
     S_suf = {"OJA": [tile(f"oja{j}", c) for j, c in enumerate("OJA")], "US": [tile(f"us{j}", c) for j, c in enumerate("US")]}
