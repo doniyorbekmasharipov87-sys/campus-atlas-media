@@ -96,12 +96,13 @@ def overlay(t):
     elif t < TL[5]:
         a = fade(t, TL[4], TL[5] + 0.05)
         panel(d, (80, 340, 880, 560), a, TEAL)
-        ctext(d, 352, [("15", GOLD if t >= T_15 - 0.1 else INK), (" – ", WH), ("29", GOLD if t >= T_29 - 0.1 else INK), (" yosh", WH)], fB(pop(t, T_29, 84)), a)
+        ctext(d, 352, [("15", GOLD if t >= T_15 - 0.1 else GR), (" – ", WH), ("29", GOLD if t >= T_29 - 0.1 else GR), (" yosh", WH)], fB(pop(t, T_29, 84)), a)
         ctext(d, 470, [("yoshlar uchun shahar xizmati", GR)], fB(36), a)
     elif t < TL[6]:
         a = fade(t, TL[5], TL[6] + 0.05)
-        panel(d, (80, 340, 880, 500), a, GOLD)
-        ctext(d, 356, [("0 €", GOLD), (" · BEPUL", WH)], fB(pop(t, T_BEPUL, 72)), a)
+        a0 = fade(t, TL[5], T_KIRIB - 0.25)          # the 0 EUR panel clears the doorway sign when the door opens
+        panel(d, (80, 340, 880, 500), a0, GOLD)
+        ctext(d, 356, [("0 €", GOLD), (" · BEPUL", WH)], fB(pop(t, T_BEPUL, 72)), a0)
         pill(d, 480, 550, [("yozilish ", WH), ("shart emas ✓", TEAL)], fB(pop(t, T_YOZ, 44)), fade(t, T_YOZ - 0.15, TL[6] + 0.05), out=TEAL, center=True)
         pill(d, 480, 646, [("shunchaki ", WH), ("kirib keling", GOLD)], fB(pop(t, T_KIRIB, 44)), fade(t, T_KIRIB - 0.15, TL[6] + 0.05), center=True)
     elif t < TL[7]:
@@ -280,7 +281,7 @@ def frame(i, src=None):
 
 def video(out):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W_}x{H_}", "-r", "60", "-i", "-", "-i", f"{D}/mix.wav", "-map", "0:v", "-map", "1:a",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", str(DUR), out], stdin=subprocess.PIPE)
     for i in range(NF): p.stdin.write(frame(i).tobytes())
     p.stdin.close(); p.wait(); print("done", out)

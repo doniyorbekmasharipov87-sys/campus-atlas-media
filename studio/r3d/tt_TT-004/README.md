@@ -5,6 +5,7 @@ Producer run trig_01AKMoadGkds88Xv7QHzeknf 06:13, 31.12.2026. Rules: TT/GUIDE.md
 S1 = City of Helsinki, "Ohjaamo Helsinki" service page, https://hel.fi/en/decision-making/ohjaamo-helsinki
 S2 = City of Helsinki youth services, "Ohjaamo Helsinki", https://nuorten.hel.fi/en/ohjaamo-helsinki
 S3 = City of Helsinki news, "Ohjaamo is the place to go when you don't know where to start", https://www.hel.fi/en/news/ohjaamo-is-the-place-to-go-when-you-dont-know-where-to-start
+S7 = Wikipedia, "Itis shopping centre" ("located next to … the Itäkeskus metro station"), https://en.wikipedia.org/wiki/Itis_shopping_centre
 S4 = Vantaa, "One-Stop Guidance Center Ohjaamo", https://www.vantaa.fi/en/services/unit/one-stop-guidance-center-ohjaamo · S5 = Tampere, "Ohjaamo Tampere – The One-Stop Guidance Center", https://tampere.fi/en/organisaatio/ohjaamo · S6 = Turku, "Ohjaamo Turku", https://www.turku.fi/en/ohjaamo-turku
 | Claim in video | Value / wording | Source |
 |---|---|---|
@@ -14,7 +15,7 @@ S4 = Vantaa, "One-Stop Guidance Center Ohjaamo", https://www.vantaa.fi/en/servic
 | Specialists: job seeking, study counselling, social worker, finance & debt advice | S2 day list: job seeking expert, study counsellor, social worker, financial and debt advisor (also vocational psychologist, entrepreneurship coach…); S3 social workers, employment specialists, debt advice | S2, S3 |
 | Residence permit / immigration advice | S2 "Kurvi instructor, on residence permits and immigration (Mon, Thu)"; S1 "Finnish Refugee Council's advising service for immigrants" | S1, S2 |
 | Languages Finnish, Swedish, English | S1 "Service language: Finnish, Swedish, English" | S1 |
-| Address: Itis shopping centre, Itäkatu 1–7, 2nd floor, Itäkeskus | S2 "located in Itis Shopping Centre (Itäkatu 1-7, 2nd floor)", new location opened 16.12.2026; S1 visiting address Itäkatu 1-7, Itis | S1, S2 |
+| Address: Itis shopping centre, Itäkatu 1–7, 2nd floor, next to Itäkeskus metro | S2 "located in Itis Shopping Centre (Itäkatu 1-7, 2nd floor)", new location opened 16.12.2026; S1 visiting address Itäkatu 1-7, Itis; S7 next to the Itäkeskus metro station | S1, S2, S7 |
 | Open Mon–Fri 12–16 | S1/S2 Mon–Fri 12.00–16.00 ("valid for the time being") | S1, S2 |
 | On-screen note: 31.12 12–15, closed 1.1 and 6.1 | S2 holiday hours | S2 |
 | Ohjaamo also in Vantaa, Tampere, Turku | municipal pages | S4, S5, S6 |
