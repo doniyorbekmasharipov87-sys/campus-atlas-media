@@ -69,15 +69,6 @@ def box(name, x0, x1, y0, y1, z0, z1, m, bevel=0.0):
     return o
 
 
-def water_side_mat():
-    """the water body's side/bottom faces sit 1 mm inside the tiles: pure pass-through (no refraction, no false total internal
-    reflection) that still carries the same absorption volume"""
-    m = bpy.data.materials.new("water_side"); m.use_nodes = True; nt = m.node_tree; out = nt.nodes["Material Output"]
-    tr = nt.nodes.new("ShaderNodeBsdfTransparent"); tr.inputs[0].default_value = (1, 1, 1, 1); nt.links.new(tr.outputs[0], out.inputs["Surface"])
-    va = nt.nodes.new("ShaderNodeVolumeAbsorption"); va.inputs["Color"].default_value = (0.50, 0.84, 0.86, 1); va.inputs["Density"].default_value = 0.22
-    nt.links.new(va.outputs[0], out.inputs["Volume"]); return m
-
-
 def water_mat(name, cut=False):
     """clear water (IOR 1.333, faint blue-green transmission tint); shadow and diffuse rays pass straight through so the tiles under
     the water are lit without (disabled) caustics"""
@@ -86,35 +77,48 @@ def water_mat(name, cut=False):
     b.inputs["Base Color"].default_value = (1, 1, 1, 1)
     lp = nt.nodes.new("ShaderNodeLightPath"); mx = nt.nodes.new("ShaderNodeMath"); mx.operation = "MAXIMUM"; L(lp.outputs["Is Shadow Ray"], mx.inputs[0]); L(lp.outputs["Is Diffuse Ray"], mx.inputs[1])
     tr = nt.nodes.new("ShaderNodeBsdfTransparent"); tr.inputs[0].default_value = (1, 1, 1, 1)
-    va = nt.nodes.new("ShaderNodeVolumeAbsorption"); va.inputs["Color"].default_value = (0.50, 0.84, 0.86, 1); va.inputs["Density"].default_value = 0.22
-    L(va.outputs[0], nt.nodes["Material Output"].inputs["Volume"])
+
     ms = nt.nodes.new("ShaderNodeMixShader"); out = nt.nodes["Material Output"]
     L(mx.outputs[0], ms.inputs[0]); L(b.outputs[0], ms.inputs[1]); L(tr.outputs[0], ms.inputs[2]); L(ms.outputs[0], out.inputs["Surface"])
     return m
 
 
 def surface_mesh(name, y0, nx=280, ny=None):
-    """closed water body: rippled top grid (vertices 0..NT-1, updated per frame) + flat sides/bottom 1 mm inside the tiles.
-    Material slot 0 = water surface, slot 1 = cut face (y = y0 side when y0 = 0)"""
+    """open rippled water surface (a single refracting interface; vertices updated per frame)"""
     ny = ny or max(4, int(round((Y1 - y0) / 0.025)))
-    e = 0.001; xa, xb, ya, yb, zb = X0 + e, X1 - e, (y0 + e if y0 < 0 else y0), Y1 - e, -DEPTH + e
-    xs = np.linspace(xa, xb, nx + 1); ys = np.linspace(ya, yb, ny + 1)
-    vv = [(x, y, 0.0) for y in ys for x in xs]; NT = len(vv)
-    vid = lambda i, j: j * (nx + 1) + i
-    ff = [(vid(i, j), vid(i + 1, j), vid(i + 1, j + 1), vid(i, j + 1)) for j in range(ny) for i in range(nx)]
-    b0 = NT; vv += [(xa, ya, zb), (xb, ya, zb), (xb, yb, zb), (xa, yb, zb)]
-    ff.append((b0 + 3, b0 + 2, b0 + 1, b0))                                               # bottom
-    ff.append(tuple([b0, b0 + 1] + [vid(i, 0) for i in range(nx, -1, -1)]))               # south (y = ya) side
-    ff.append(tuple([b0 + 2, b0 + 3] + [vid(i, ny) for i in range(nx + 1)]))               # north
-    ff.append(tuple([b0 + 1, b0 + 2] + [vid(nx, j) for j in range(ny, -1, -1)]))           # east
-    ff.append(tuple([b0 + 3, b0] + [vid(0, j) for j in range(ny + 1)]))                    # west
-    me = bpy.data.meshes.new(name); me.from_pydata(vv, [], ff); me.update()
-    bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
-    for k, p in enumerate(me.polygons):
-        p.use_smooth = k < nx * ny
-        p.material_index = 0 if k < nx * ny else (1 if (k == nx * ny + 1 and y0 >= 0) else 2)   # sides/bottom: pass-through
-    o = link(bpy.data.objects.new(name, me)); o["XY"] = [list(map(float, xs)), list(map(float, ys))]; o["NT"] = NT
+    xs = np.linspace(X0 - 0.002, X1 + 0.002, nx + 1); ys = np.linspace(y0, Y1 + 0.002, ny + 1)
+    me = bpy.data.meshes.new(name); vv = [(x, y, 0.0) for y in ys for x in xs]
+    ff = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]
+    me.from_pydata(vv, [], ff); me.update()
+    for p in me.polygons: p.use_smooth = True
+    o = link(bpy.data.objects.new(name, me)); o["XY"] = [list(map(float, xs)), list(map(float, ys))]
     return o
+
+
+ABS = (0.28, 0.085, 0.07)         # absorption per metre (model of the blue-green pool tint), applied on a 2 x depth light path
+
+
+def depth_tint(nt, col_out, target):
+    """multiply a colour by exp(-2 a d), d = depth below the mean water line: the look of light absorbed in the water on its way
+    down and back up (cheap stand-in for a volume; same model in hero and cutaway shots)"""
+    L = nt.links.new; geo = nt.nodes.new("ShaderNodeNewGeometry"); sp = nt.nodes.new("ShaderNodeSeparateXYZ"); L(geo.outputs["Position"], sp.inputs[0])
+    ng = nt.nodes.new("ShaderNodeMath"); ng.operation = "MULTIPLY"; ng.inputs[1].default_value = -1.0; L(sp.outputs[2], ng.inputs[0])
+    dp = nt.nodes.new("ShaderNodeMath"); dp.operation = "MAXIMUM"; dp.inputs[1].default_value = 0.0; L(ng.outputs[0], dp.inputs[0])
+    cb = nt.nodes.new("ShaderNodeCombineXYZ")
+    for i, a in enumerate(ABS):
+        m = nt.nodes.new("ShaderNodeMath"); m.operation = "MULTIPLY"; m.inputs[1].default_value = -2.0 * a; L(dp.outputs[0], m.inputs[0])
+        e = nt.nodes.new("ShaderNodeMath"); e.operation = "EXPONENT"; L(m.outputs[0], e.inputs[0]); L(e.outputs[0], cb.inputs[i])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"; mx.inputs[0].default_value = 1.0
+    L(col_out, mx.inputs[6]); L(cb.outputs[0], mx.inputs[7]); L(mx.outputs[2], target)
+
+
+def tinted(m):
+    """route a material's base colour (linked or constant) through depth_tint"""
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]; inp = b.inputs["Base Color"]
+    if inp.is_linked: src = inp.links[0].from_socket; nt.links.remove(inp.links[0])
+    else:
+        rgb = nt.nodes.new("ShaderNodeRGB"); rgb.outputs[0].default_value = tuple(inp.default_value); src = rgb.outputs[0]
+    depth_tint(nt, src, inp); return m
 
 
 def text_obj(txt, size, m, loc, rot=(0, 0, 0), extrude=0.002):
@@ -130,7 +134,7 @@ def build(res, spp):
     sc = rk.scene(res=res, samples=spp, fps=FPS); sc.cycles.use_light_tree = True
     sc.cycles.max_bounces = 8; sc.cycles.glossy_bounces = 2; sc.cycles.diffuse_bounces = 1; sc.cycles.transmission_bounces = 6; sc.cycles.transparent_max_bounces = 8; sc.cycles.volume_bounces = 0
     sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False; sc.cycles.seed = 0; sc.cycles.blur_glossy = 0.5
-    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.06; sc.cycles.denoising_quality = "BALANCED"; sc.cycles.denoising_use_gpu = False
+    sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.04; sc.cycles.denoising_quality = "BALANCED"; sc.cycles.denoising_use_gpu = False
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Base Contrast"
     wnt = sc.world.node_tree; bg = wnt.nodes["Background"]; bg.inputs[1].default_value = 0.95
     tcw = wnt.nodes.new("ShaderNodeTexCoord"); spw = wnt.nodes.new("ShaderNodeSeparateXYZ"); wnt.links.new(tcw.outputs["Generated"], spw.inputs[0])
@@ -157,6 +161,7 @@ def build(res, spp):
     mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.inputs[6].default_value = (*hexcol("#F2F1EC"), 1); mx.inputs[7].default_value = (*hexcol("#328F83"), 1); L(st.outputs[0], mx.inputs[0])
     L(mx.outputs[2], b.inputs["Base Color"]); b.inputs["Roughness"].default_value = 0.5
     CAP = mat("pole_cap", "#D8A34A", 0, 0.5)
+    for m_ in (WALL, LANE, BASE, POLE): tinted(m_)
     # ---- pool shell (tiled), lane line, walls thickness 0.25 m, coping, deck, soil (cutaway shows the section)
     def shell(tag, ymin):
         objs = []
@@ -182,9 +187,12 @@ def build(res, spp):
     sect += [box("cfW", X0 - 0.25, X0 - 0.002, -0.004, 0.0, -DEPTH - 0.30, ZD - 0.06, CONC), box("cfE", X1 + 0.002, X1 + 0.25, -0.004, 0.0, -DEPTH - 0.30, ZD - 0.06, CONC),
              box("cfB", X0 - 0.25, X1 + 0.25, -0.004, 0.0, -DEPTH - 0.30, -DEPTH - 0.002, CONC)]
     # water surfaces + cut face
-    surf = surface_mesh("water", Y0); surf.data.materials.append(WAT); surf.data.materials.append(WCUT); WS = water_side_mat(); surf.data.materials.append(WS)
-    surf_h = surface_mesh("water_h", 0.0); surf_h.data.materials.append(WAT); surf_h.data.materials.append(WCUT); surf_h.data.materials.append(WS)
-    cf = surf_h
+    surf = surface_mesh("water", Y0 - 0.002); surf.data.materials.append(WAT)
+    surf_h = surface_mesh("water_h", 0.0); surf_h.data.materials.append(WAT)
+    bpy.ops.mesh.primitive_plane_add(size=1); cf = bpy.context.active_object; cf.name = "water_cut"
+    cf.scale = (X1 - X0, DEPTH, 1); cf.rotation_euler = (math.radians(90), 0, 0); cf.location = (0, 0.0, -DEPTH / 2); cf.data.materials.append(WCUT)
+    bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
+    for p in cf.data.polygons: p.use_smooth = False
     # measuring pole on a weighted base
     bpy.ops.mesh.primitive_cylinder_add(radius=0.16, depth=0.025, vertices=64, location=(PX, PY, -DEPTH + 0.0125)); pb = bpy.context.active_object; pb.data.materials.append(BASE)
     bv = pb.modifiers.new("bv", "BEVEL"); bv.width = 0.006; bv.segments = 3
@@ -219,15 +227,14 @@ def build(res, spp):
 
     def set_surface(o, t):
         xs, ys = o["XY"]; X, Y = np.meshgrid(np.array(xs), np.array(ys)); Z = ripple(X, Y, t)
-        co = np.zeros(len(o.data.vertices) * 3, np.float32); o.data.vertices.foreach_get("co", co)
-        co[:o["NT"] * 3] = np.stack([X.ravel(), Y.ravel(), Z.ravel()], 1).astype(np.float32).ravel()
+        co = np.stack([X.ravel(), Y.ravel(), Z.ravel()], 1).astype(np.float32).ravel()
         o.data.vertices.foreach_set("co", co); o.data.update()
 
     def update(t, f):
         cm = cut_mode(t)
         for o in full: o.hide_render = cm
         for o in half + sect: o.hide_render = not cm
-        surf.hide_render = cm; surf_h.hide_render = not cm
+        surf.hide_render = cm; surf_h.hide_render = not cm; cf.hide_render = not cm
         set_surface(surf_h if cm else surf, t)
         loc, tgt, lens = cam_at(t)
         camo.data.lens = lens; camo.location = loc; camo.rotation_quaternion = aim(loc, tgt)

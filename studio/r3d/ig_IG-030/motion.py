@@ -66,10 +66,10 @@ def cam_at(t):
     if k == 1:   # options: slow arc to the right, the whole deep end in view
         return L3((-2.10, -1.70, 2.02), (-0.85, -2.25, 1.92), s), L3((-1.45, 0.30, -1.80), (-1.15, 0.40, -1.75), s), 19.0
     if k == 2:   # the pole at the water line: oblique, close
-        return L3((-2.55, -0.95, 0.62), (-2.45, -0.80, 0.52), u), L3((PX, PY, -0.55), (PX, PY, -0.60), u), 26.0
+        return L3((-3.05, -1.45, 0.80), (-2.92, -1.30, 0.74), u), L3((PX, PY, -0.10), (PX, PY, -0.16), u), 22.0
     if k in (3, 5, 7):   # cutaway: straight side view through the cut face, slow drift
-        x0 = -1.05 if k != 7 else -0.75
-        return L3((x0 - 0.10, -4.55, -0.80), (x0 + 0.10, -4.40, -0.80), u), L3((x0 - 0.10, 0.6, -0.80), (x0 + 0.10, 0.6, -0.80), u), 24.0
+        x0 = {3: -0.85, 5: -1.05, 7: -0.80}[k]
+        return L3((x0 - 0.10, -4.55, -1.10), (x0 + 0.10, -4.40, -1.10), u), L3((x0 - 0.10, 0.6, -1.10), (x0 + 0.10, 0.6, -1.10), u), 20.0
     if k == 4:   # straight down from above the pole (tiles look magnified and closer)
         return L3((PX + 0.05, PY - 0.30, 3.30), (PX + 0.05, PY - 0.20, 3.05), u), L3((PX + 0.05, PY + 0.02, -2.0), (PX + 0.05, PY + 0.05, -2.0), u), 22.0
     if k == 6:   # slant: low at the shallow end... eye 0.7 m above the water, looking along the pool
