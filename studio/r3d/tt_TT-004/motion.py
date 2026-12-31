@@ -280,4 +280,4 @@ def cam(t):
         sx, sy = STAIRS
         return lerp3((sx - 0.24, sy - 0.26, 0.11), (sx - 0.18, sy - 0.25, 0.10), u), lerp3((sx - 0.04, sy + 0.01, 0.035), (sx - 0.02, sy + 0.01, 0.035), u), 32.0
     # finale: slow orbit around the whole table, window and snow behind
-    return (lerp(-0.30, 0.25, u), -0.40, 0.90 + 0.04 * u), (lerp(-0.12, 0.12, u), 0.02, 0.0), 28.0
+    return (lerp(-0.42, 0.42, u), -0.70, 0.42 + 0.03 * u), (lerp(-0.36, 0.36, u), 0.02, 0.0), 30.0   # slow dolly along the whole table
