@@ -264,7 +264,13 @@ def audio():
     for i, v0 in enumerate(VOICE): inp += ["-i", f"{VD}/v{i}/voice.mp3"]; ms = int(v0 * 1000); fl += f"[{i}:a]aresample=48000,adelay={ms}|{ms}[a{i}];"; mix += f"[a{i}]"
     k = len(VOICE)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inp, "-i", f"{D}/sfx.wav", "-filter_complex", fl + f"{mix}amix=inputs={k}:duration=longest:normalize=0,apad=whole_dur={DUR}[v];"
-        f"[{k}:a]aresample=48000,volume=0.32[s];[v][s]amix=inputs=2:duration=first:normalize=0,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", f"{D}/mix.wav"], check=True); print("mix ok")
+        f"[{k}:a]aresample=48000,volume=0.32[s];[v][s]amix=inputs=2:duration=first:normalize=0,atrim=0:{DUR}", "-ar", "48000", "-ac", "2", f"{D}/mix_raw.wav"], check=True)
+    # two-pass loudnorm (linear) -> -14 LUFS, TP -1.5
+    import json as _j, re as _re
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{D}/mix_raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = _j.loads(r[r.rindex("{"):r.rindex("}") + 1])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{D}/mix_raw.wav", "-af", f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true",
+        "-ar", "48000", "-ac", "2", f"{D}/mix.wav"], check=True); print("mix ok")
 
 def frame(i, src=None):
     im = Image.open(src or f"{D}/fr/f_{i:04d}.png").convert("RGBA")
