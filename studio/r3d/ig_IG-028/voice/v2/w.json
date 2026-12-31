@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.338625
+  },
+  {
+   "type": "word",
+   "text": "inside.",
+   "start": 0.35,
+   "end": 0.838625
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 1.163625,
+   "end": 1.3113329999999999
+  },
+  {
+   "type": "word",
+   "text": "spring",
+   "start": 1.322708,
+   "end": 1.595416
+  },
+  {
+   "type": "word",
+   "text": "near",
+   "start": 1.606833,
+   "end": 1.720458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.731833,
+   "end": 1.799999
+  },
+  {
+   "type": "word",
+   "text": "tip",
+   "start": 1.811375,
+   "end": 2.027291
+  },
+  {
+   "type": "word",
+   "text": "pushes",
+   "start": 2.038625,
+   "end": 2.3454580000000003
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.356833,
+   "end": 2.436374
+  },
+  {
+   "type": "word",
+   "text": "refill",
+   "start": 2.447708,
+   "end": 2.811333
+  },
+  {
+   "type": "word",
+   "text": "up.",
+   "start": 2.822708,
+   "end": 3.027249
+  },
+  {
+   "type": "word",
+   "text": "Under",
+   "start": 3.356833,
+   "end": 3.640916
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.652291,
+   "end": 3.720457
+  },
+  {
+   "type": "word",
+   "text": "button",
+   "start": 3.731833,
+   "end": 4.027291
+  },
+  {
+   "type": "word",
+   "text": "sits",
+   "start": 4.038625,
+   "end": 4.2772499999999996
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.288625,
+   "end": 4.3227079999999996
+  },
+  {
+   "type": "word",
+   "text": "notched",
+   "start": 4.334083,
+   "end": 4.674999
+  },
+  {
+   "type": "word",
+   "text": "part:",
+   "start": 4.686375,
+   "end": 4.959083
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.254541,
+   "end": 5.322706999999999
+  },
+  {
+   "type": "word",
+   "text": "rotator.",
+   "start": 5.334083,
+   "end": 5.856790999999999
+  }
+ ]
+}

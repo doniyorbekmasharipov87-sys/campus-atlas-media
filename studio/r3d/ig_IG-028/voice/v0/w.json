@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Click:",
+   "start": 0.1,
+   "end": 0.49770800000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.804541,
+   "end": 0.8840819999999999
+  },
+  {
+   "type": "word",
+   "text": "tip",
+   "start": 0.895458,
+   "end": 1.065916
+  },
+  {
+   "type": "word",
+   "text": "pops",
+   "start": 1.077291,
+   "end": 1.384124
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 1.395458,
+   "end": 1.611374
+  },
+  {
+   "type": "word",
+   "text": "Click",
+   "start": 1.936375,
+   "end": 2.175
+  },
+  {
+   "type": "word",
+   "text": "again:",
+   "start": 2.186375,
+   "end": 2.481833
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 2.788625,
+   "end": 2.834083
+  },
+  {
+   "type": "word",
+   "text": "hides.",
+   "start": 2.845458,
+   "end": 3.265916
+  },
+  {
+   "type": "word",
+   "text": "Same",
+   "start": 3.595458,
+   "end": 3.890916
+  },
+  {
+   "type": "word",
+   "text": "push,",
+   "start": 3.902291,
+   "end": 4.209124
+  },
+  {
+   "type": "word",
+   "text": "opposite",
+   "start": 4.481833,
+   "end": 4.799999
+  },
+  {
+   "type": "word",
+   "text": "result.",
+   "start": 4.811375,
+   "end": 5.163666
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 5.493166,
+   "end": 5.709082
+  },
+  {
+   "type": "word",
+   "text": "how",
+   "start": 5.720458,
+   "end": 5.834083
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 5.845458,
+   "end": 5.970458
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 5.981833,
+   "end": 6.027291
+  },
+  {
+   "type": "word",
+   "text": "pen",
+   "start": 6.038625,
+   "end": 6.2431659999999995
+  },
+  {
+   "type": "word",
+   "text": "remember?",
+   "start": 6.254541,
+   "end": 6.652248999999999
+  }
+ ]
+}

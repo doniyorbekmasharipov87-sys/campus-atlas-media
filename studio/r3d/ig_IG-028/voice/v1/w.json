@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.509083
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.770458,
+   "end": 0.804541
+  },
+  {
+   "type": "word",
+   "text": "tiny",
+   "start": 0.815916,
+   "end": 1.145457
+  },
+  {
+   "type": "word",
+   "text": "latch",
+   "start": 1.156833,
+   "end": 1.452291
+  },
+  {
+   "type": "word",
+   "text": "flips",
+   "start": 1.463625,
+   "end": 1.725
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 1.736375,
+   "end": 2.054541
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 2.088625,
+   "end": 2.156791
+  },
+  {
+   "type": "word",
+   "text": "forth.",
+   "start": 2.168166,
+   "end": 2.554541
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 2.879541,
+   "end": 3.1977070000000003
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.481833,
+   "end": 3.493208
+  },
+  {
+   "type": "word",
+   "text": "hidden",
+   "start": 3.504541,
+   "end": 3.743166
+  },
+  {
+   "type": "word",
+   "text": "part",
+   "start": 3.754541,
+   "end": 4.027249
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 4.038625,
+   "end": 4.345458
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 4.356833,
+   "end": 4.493208
+  },
+  {
+   "type": "word",
+   "text": "every",
+   "start": 4.572708,
+   "end": 4.765874
+  },
+  {
+   "type": "word",
+   "text": "click.",
+   "start": 4.777291,
+   "end": 5.129582
+  }
+ ]
+}

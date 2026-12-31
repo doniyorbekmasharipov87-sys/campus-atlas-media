@@ -1,0 +1,154 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer:",
+   "start": 0.1,
+   "end": 0.520458
+  },
+  {
+   "type": "word",
+   "text": "B.",
+   "start": 0.861375,
+   "end": 1.12275
+  },
+  {
+   "type": "word",
+   "text": "A",
+   "start": 1.395458,
+   "end": 1.440916
+  },
+  {
+   "type": "word",
+   "text": "quarter",
+   "start": 1.452291,
+   "end": 1.759124
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 1.770458,
+   "end": 2.009083
+  },
+  {
+   "type": "word",
+   "text": "per",
+   "start": 2.020458,
+   "end": 2.1568330000000002
+  },
+  {
+   "type": "word",
+   "text": "click,",
+   "start": 2.168166,
+   "end": 2.520457
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 2.85,
+   "end": 2.940916
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 2.952291,
+   "end": 3.031832
+  },
+  {
+   "type": "word",
+   "text": "Parker's",
+   "start": 3.043166,
+   "end": 3.474999
+  },
+  {
+   "type": "word",
+   "text": "1953",
+   "start": 3.486375,
+   "end": 4.486374
+  },
+  {
+   "type": "word",
+   "text": "design.",
+   "start": 4.497708,
+   "end": 4.929541
+  },
+  {
+   "type": "word",
+   "text": "Four",
+   "start": 5.254541,
+   "end": 5.4590819999999995
+  },
+  {
+   "type": "word",
+   "text": "clicks,",
+   "start": 5.470458,
+   "end": 5.936374
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 6.061375,
+   "end": 6.231833
+  },
+  {
+   "type": "word",
+   "text": "full",
+   "start": 6.243166,
+   "end": 6.413624
+  },
+  {
+   "type": "word",
+   "text": "turn.",
+   "start": 6.425,
+   "end": 6.754541
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 7.084083,
+   "end": 7.254541
+  },
+  {
+   "type": "word",
+   "text": "many",
+   "start": 7.265916,
+   "end": 7.4590819999999995
+  },
+  {
+   "type": "word",
+   "text": "turns",
+   "start": 7.470458,
+   "end": 7.7886239999999995
+  },
+  {
+   "type": "word",
+   "text": "did",
+   "start": 7.8,
+   "end": 7.913625
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 7.925,
+   "end": 8.004541
+  },
+  {
+   "type": "word",
+   "text": "pen",
+   "start": 8.015916,
+   "end": 8.209082
+  },
+  {
+   "type": "word",
+   "text": "make",
+   "start": 8.220458,
+   "end": 8.368166
+  },
+  {
+   "type": "word",
+   "text": "today?",
+   "start": 8.379541,
+   "end": 8.709082
+  }
+ ]
+}

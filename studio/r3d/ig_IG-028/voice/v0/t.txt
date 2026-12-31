@@ -1,0 +1,1 @@
+Click: the tip pops out. Click again: it hides. Same push, opposite result. So how does a pen remember?
