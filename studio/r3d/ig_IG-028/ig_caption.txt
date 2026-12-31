@@ -1,0 +1,13 @@
+Same click, opposite result: how does a click pen remember whether its tip is out or in? 🖊️
+
+Answer: a hidden part turns. Under the button sits a notched rotator on top of the refill. When you press, the button's saw teeth twist it; when you let go, slopes inside the barrel twist it further. Its fins then land either on a short notch (tip stays out) or in a long channel (the spring pulls the tip in) — and the two alternate.
+
+Numbers: a quarter turn (90°) per click, as in Parker's 1953 patent (US3205863) → 4 clicks = 1 full turn, 100 clicks = 25 turns.
+Assumptions: generic model (not a specific brand); real pens differ in part shapes and in how the 90° is split; tip travel 3 mm in our model; slowed clicks marked.
+Sources: Parker Pen Co. patent US3205863A "Writing instrument" (filed 1953); Make: "How Does a Retractable Pen Work?"; Wikipedia "Parker Jotter" (1954, 750 million+ sold).
+
+Original 3D animation (Blender Cycles) · AI-generated 3D animation & AI narration.
+How many turns did your pen make today? 👇
+Thank you for watching — like and follow for more everyday puzzles! 💛
+
+#ClickPen #HowItWorks #Mechanism #EverydayScience #CampusAtlasEurope

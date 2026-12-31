@@ -1,0 +1,5 @@
+clicks per full turn: 4.0
+out-and-in cycle: 180.0 deg (patent: 'one-half a revolution' per cycle, '180 degrees' each time it is advanced)
+model tip travel OUT-IN (mm): 3.0 | button travel from IN / OUT (mm): 5.02 2.1
+twist split per click: teeth +45 deg (press), slopes +45 deg (release)
+100 clicks -> 25.0 turns
