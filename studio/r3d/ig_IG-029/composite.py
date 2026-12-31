@@ -93,12 +93,12 @@ def overlay(t):
     # ---- hook question + live readout
     if t < VOICE[1]:
         a = 1.0 if t < VOICE[1] - 0.25 else fade(t, 0, VOICE[1])
-        d.rounded_rectangle((150, 250, 790, 420), 30, fill=INK + (int(215 * a),))
-        ctext(d, 262, [("ONE HANDLE.", WH)], fB(64), a); ctext(d, 338, [("TWO ", GOLD), ("JOBS?", WH)], fB(64), a)
+        d.rounded_rectangle((170, 1040, 770, 1200), 30, fill=INK + (int(215 * a),))      # below lever and spout, so the moving handle stays visible
+        ctext(d, 1050, [("ONE HANDLE.", WH)], fB(60), a); ctext(d, 1122, [("TWO ", GOLD), ("JOBS?", WH)], fB(60), a)
     if t < T_LOOK + 0.4:
         ra = 1.0 if t < T_LOOK else fade(t, -1, T_LOOK + 0.4)
-        readout(d, t, ra, 1250, big=True)
-        pill(d, 470, 1186, [("model readout", GR)], fI(26), ra * 0.95, center=True, alpha=150)
+        readout(d, t, ra, 1222, big=True)
+        pill(d, 470, 1330, [("model readout", GR)], fI(24), ra * 0.95, center=True, alpha=150)
     # ---- A / B
     if VOICE[1] - 0.15 <= t < VOICE[2]:
         pill(d, 470, 280, [("A", GOLD), ("  two hidden valves", WH)], fB(46), fade(t, T_A - 0.15, VOICE[2]), center=True)
