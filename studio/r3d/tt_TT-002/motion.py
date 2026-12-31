@@ -202,7 +202,7 @@ def cam(t):
     if s == 2:   # platform, wide side view of the stopped tram, doors open, slow dolly along the platform
         return lerp3((-15.5, -3.25, 1.65), (-12.5, -3.15, 1.75), u), lerp3((2.0, -1.7, 1.45), (5.0, -1.7, 1.5), u), 22.0
     if s == 3:   # tracking alongside the leaving tram (car lane), then letting it pull away
-        xf = tram_front(t); return (xf - TRAM_L - 9.0 - 10.0 * u * u, -6.2 + 0.4 * u, 3.0 + 0.8 * u), (xf - 8.0, -1.4, 1.3), 26.0
+        xf = tram_front(t); return (xf - TRAM_L - 9.0 - 10.0 * u * u, -6.4 + 0.4 * u, 2.3 + 0.6 * u), (xf - 8.0, -1.0, 3.4 + 0.4 * u), 24.0
     if s == 4:   # high over the junction: bus arriving at its stop, a tram on track B passing
         return lerp3((-36.0, -11.5, 15.0), (-31.0, -11.0, 13.5), u), lerp3((-12.0, 2.5, 0.0), (-10.0, 2.0, 0.3), u), 24.0
     if s == 5:   # push-in towards the metro entrance pavilion
