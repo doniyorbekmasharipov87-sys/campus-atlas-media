@@ -134,7 +134,7 @@ def overlay(t):
         pill(d, 470, 262, [("90°", GOLD), (" per click", WH)], fB(56), fade(t, T_QUARTER - 0.1, T_FOUR - 0.9), center=True, out=GOLD)
         pill(d, 470, 470, [("Parker patent US3205863 (filed 1953)", GR)], fB(30), fade(t, T_PARKER - 0.1, T_FOUR - 0.9), center=True)
         if t >= T_FOUR - 0.95:
-            k = n_clicks_done(t, 6)
+            k = n_clicks_done(t, 8)
             pill(d, 470, 262, [("clicks ", WH), (f"{k}", GOLD), ("   turn ", WH), (f"{90 * k}°", TEAL)], fB(54), fade(t, T_FOUR - 0.95, T_HOW - 0.3), center=True)
             pill(d, 470, 470, [("4 clicks = ", WH), ("1 full turn", GOLD)], fB(44), fade(t, T_FULL - 0.2, T_HOW - 0.3), center=True, out=GOLD)
     # ---- follow-up and thank-you

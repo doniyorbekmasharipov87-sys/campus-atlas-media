@@ -87,6 +87,8 @@ CLICKS = [
     (T_HIDES - 0.20, 0.12, 0.05, 0.14),          # hides
     (T_SAME + 0.55, 0.12, 0.05, 0.13),           # out (seen at the top: button sinks)
     (T_OPP + 0.15, 0.12, 0.05, 0.14),            # in  (button rises)
+    (wt(1, "back") - 0.05, 0.12, 0.05, 0.13),     # 'flips back and forth': out ...
+    (wt(1, "forth") + 0.02, 0.12, 0.05, 0.14),    # ... and in again (state stays IN for the cutaway)
     (T_PUSH + 0.05, 1.75, 0.55, 1.75),           # slowed x~12: teeth twist, slopes twist -> notch (OUT)
     (T_NEXT - 0.05, 0.90, 0.25, 1.70),           # slowed: next click -> long channel (IN)
     (T_FOUR - 0.80, 0.11, 0.04, 0.13),           # four real-speed clicks = one full turn
