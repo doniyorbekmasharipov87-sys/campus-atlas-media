@@ -210,7 +210,7 @@ def cam(t):
     if s == 6:   # phone again (expired), the next tram arriving behind in soft focus; slow arc
         return lerp3((px + 0.34, py - 0.27, pz + 0.15), (px + 0.26, py - 0.22, pz + 0.13), u), lerp3((px - 0.66, py + 0.30, pz + 0.20), (px - 0.70, py + 0.36, pz + 0.22), u), 30.0
     if s == 7:   # crane up over the stop: the whole street, trams, bus, metro entrance
-        return lerp3((-14.0, -11.0, 5.0), (-22.0, -11.8, 21.0), u), lerp3((8.0, 0.0, 1.0), (22.0, 3.0, 0.0), u), 22.0
+        return lerp3((-6.0, -11.0, 5.0), (-14.0, -11.8, 21.0), u), lerp3((8.0, 0.0, 1.0), (22.0, 3.0, 0.0), u), 22.0
     # finale: low orbit around the shelter, tram 2 leaving, snowfall
     a0 = math.radians(-120 + 40 * u); r = 9.0
     return (r * math.cos(a0), -3.8 + r * math.sin(a0) * 0.9, 1.5 + 0.6 * u), (0.0, -3.4, 1.4), 24.0
