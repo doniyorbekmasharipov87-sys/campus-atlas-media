@@ -212,8 +212,7 @@ def cam(t):
     if s == 7:   # crane up over the stop: the whole street, trams, bus, metro entrance
         return lerp3((-6.0, -11.0, 5.0), (-14.0, -11.8, 21.0), u), lerp3((8.0, 0.0, 1.0), (22.0, 3.0, 0.0), u), 22.0
     # finale: low orbit around the shelter, tram 2 leaving, snowfall
-    a0 = math.radians(-120 + 40 * u); r = 9.0
-    return (r * math.cos(a0), -3.8 + r * math.sin(a0) * 0.9, 1.5 + 0.6 * u), (0.0, -3.4, 1.4), 24.0
+    return lerp3((10.0, -3.95, 1.75), (8.4, -4.15, 1.95), u), lerp3((-2.0, -4.45, 1.05), (-2.0, -4.0, 1.30), u), 24.0
 
 
 # tram 2 leaves in the finale
