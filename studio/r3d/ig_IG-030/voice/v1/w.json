@@ -1,0 +1,52 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.516666
+  },
+  {
+   "type": "word",
+   "text": "1.5",
+   "start": 0.910166,
+   "end": 1.639374
+  },
+  {
+   "type": "word",
+   "text": "metres.",
+   "start": 1.650916,
+   "end": 2.102291
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 2.43425,
+   "end": 2.735166
+  },
+  {
+   "type": "word",
+   "text": "2.",
+   "start": 3.151833,
+   "end": 3.452749
+  },
+  {
+   "type": "word",
+   "text": "Or",
+   "start": 3.788416,
+   "end": 3.892582
+  },
+  {
+   "type": "word",
+   "text": "C:",
+   "start": 3.904166,
+   "end": 4.262957
+  },
+  {
+   "type": "word",
+   "text": "1.2?",
+   "start": 4.633333,
+   "end": 5.339374
+  }
+ ]
+}

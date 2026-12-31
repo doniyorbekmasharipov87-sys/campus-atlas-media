@@ -1,0 +1,8 @@
+straight down: 2.0 m / 1.333 = 1.500 m  (looks 25 % closer)
+view  0 deg from vertical: angle in water   0.0 deg, apparent depth 1.500 m
+view 30 deg from vertical: angle in water  22.0 deg, apparent depth 1.402 m
+view 45 deg from vertical: angle in water  32.0 deg, apparent depth 1.252 m
+view 60 deg from vertical: angle in water  40.5 deg, apparent depth 0.987 m
+view 70 deg from vertical: angle in water  44.8 deg, apparent depth 0.724 m
+stripe 25 cm under water, straight down, looks 18.8 cm
+fish: object 1.0 m above water seen from below at near-vertical appears 1.333 m above (farther)

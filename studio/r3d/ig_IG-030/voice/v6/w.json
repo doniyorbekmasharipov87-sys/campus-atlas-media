@@ -1,0 +1,130 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "So",
+   "start": 0.1,
+   "end": 0.377791
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 0.389333,
+   "end": 0.597666
+  },
+  {
+   "type": "word",
+   "text": "2",
+   "start": 0.933333,
+   "end": 1.1069579999999999
+  },
+  {
+   "type": "word",
+   "text": "metres.",
+   "start": 1.1185,
+   "end": 1.593041
+  },
+  {
+   "type": "word",
+   "text": "Check",
+   "start": 1.925,
+   "end": 2.191208
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.202791,
+   "end": 2.295374
+  },
+  {
+   "type": "word",
+   "text": "depth",
+   "start": 2.306958,
+   "end": 2.526874
+  },
+  {
+   "type": "word",
+   "text": "sign",
+   "start": 2.538416,
+   "end": 2.827749
+  },
+  {
+   "type": "word",
+   "text": "before",
+   "start": 2.850916,
+   "end": 3.1171239999999996
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 3.128708,
+   "end": 3.209708
+  },
+  {
+   "type": "word",
+   "text": "jump!",
+   "start": 3.221291,
+   "end": 3.568499
+  },
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 3.904166,
+   "end": 4.112499
+  },
+  {
+   "type": "word",
+   "text": "turn:",
+   "start": 4.124083,
+   "end": 4.471291
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 4.85325,
+   "end": 4.980583
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 4.992125,
+   "end": 5.0384158999999995
+  },
+  {
+   "type": "word",
+   "text": "fish",
+   "start": 5.05,
+   "end": 5.2583329999999995
+  },
+  {
+   "type": "word",
+   "text": "see",
+   "start": 5.269916,
+   "end": 5.3856660000000005
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 5.397208,
+   "end": 5.501374
+  },
+  {
+   "type": "word",
+   "text": "closer,",
+   "start": 5.512958,
+   "end": 5.999083000000001
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 6.195833,
+   "end": 6.276833000000001
+  },
+  {
+   "type": "word",
+   "text": "farther?",
+   "start": 6.288416,
+   "end": 6.693499
+  }
+ ]
+}

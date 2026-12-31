@@ -1,0 +1,88 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "This",
+   "start": 0.1,
+   "end": 0.319916
+  },
+  {
+   "type": "word",
+   "text": "pool",
+   "start": 0.3315,
+   "end": 0.551416
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 0.562958,
+   "end": 0.748124
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 0.759708,
+   "end": 1.072208
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 1.222666,
+   "end": 1.3152490000000001
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.326833,
+   "end": 1.349999
+  },
+  {
+   "type": "word",
+   "text": "half",
+   "start": 1.361583,
+   "end": 1.674083
+  },
+  {
+   "type": "word",
+   "text": "metres",
+   "start": 1.685666,
+   "end": 2.021332
+  },
+  {
+   "type": "word",
+   "text": "deep.",
+   "start": 2.032875,
+   "end": 2.3222080000000003
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 2.654166,
+   "end": 2.827791
+  },
+  {
+   "type": "word",
+   "text": "deep",
+   "start": 2.839333,
+   "end": 3.047666
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.05925,
+   "end": 3.14025
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.151833,
+   "end": 3.2444159999999997
+  },
+  {
+   "type": "word",
+   "text": "really?",
+   "start": 3.256,
+   "end": 3.591666
+  }
+ ]
+}

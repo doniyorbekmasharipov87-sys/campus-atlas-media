@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "At",
+   "start": 0.1,
+   "end": 0.250458
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.262041,
+   "end": 0.30833190000000005
+  },
+  {
+   "type": "word",
+   "text": "slant,",
+   "start": 0.319916,
+   "end": 0.701874
+  },
+  {
+   "type": "word",
+   "text": "it's",
+   "start": 0.933333,
+   "end": 1.037499
+  },
+  {
+   "type": "word",
+   "text": "worse.",
+   "start": 1.049083,
+   "end": 1.546749
+  },
+  {
+   "type": "word",
+   "text": "At",
+   "start": 1.878708,
+   "end": 2.063874
+  },
+  {
+   "type": "word",
+   "text": "60 degrees",
+   "start": 2.075458,
+   "end": 2.9898328999999997
+  },
+  {
+   "type": "word",
+   "text": "this",
+   "start": 3.209708,
+   "end": 3.337041
+  },
+  {
+   "type": "word",
+   "text": "pool",
+   "start": 3.348625,
+   "end": 3.591666
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 3.60325,
+   "end": 3.83475
+  },
+  {
+   "type": "word",
+   "text": "only",
+   "start": 3.869458,
+   "end": 4.158791
+  },
+  {
+   "type": "word",
+   "text": "about",
+   "start": 4.170375,
+   "end": 4.425
+  },
+  {
+   "type": "word",
+   "text": "1",
+   "start": 4.436583,
+   "end": 4.610208
+  },
+  {
+   "type": "word",
+   "text": "metre",
+   "start": 4.62175,
+   "end": 4.8763749999999995
+  },
+  {
+   "type": "word",
+   "text": "deep",
+   "start": 4.887958,
+   "end": 5.200458
+  }
+ ]
+}

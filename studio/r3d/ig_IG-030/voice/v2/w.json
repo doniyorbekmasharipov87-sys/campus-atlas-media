@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Watch",
+   "start": 0.1,
+   "end": 0.377791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.389333,
+   "end": 0.470333
+  },
+  {
+   "type": "word",
+   "text": "striped",
+   "start": 0.481958,
+   "end": 0.817624
+  },
+  {
+   "type": "word",
+   "text": "pole.",
+   "start": 0.829166,
+   "end": 1.106957
+  },
+  {
+   "type": "word",
+   "text": "Each",
+   "start": 1.438875,
+   "end": 1.681916
+  },
+  {
+   "type": "word",
+   "text": "stripe",
+   "start": 1.6935,
+   "end": 2.040708
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 2.052333,
+   "end": 2.144916
+  },
+  {
+   "type": "word",
+   "text": "25",
+   "start": 2.1565,
+   "end": 2.7120409
+  },
+  {
+   "type": "word",
+   "text": "centimetres,",
+   "start": 2.723625,
+   "end": 3.371791
+  },
+  {
+   "type": "word",
+   "text": "but",
+   "start": 3.580083,
+   "end": 3.695833
+  },
+  {
+   "type": "word",
+   "text": "under",
+   "start": 3.707416,
+   "end": 3.915749
+  },
+  {
+   "type": "word",
+   "text": "water",
+   "start": 3.927333,
+   "end": 4.216666
+  },
+  {
+   "type": "word",
+   "text": "they",
+   "start": 4.22825,
+   "end": 4.320833
+  },
+  {
+   "type": "word",
+   "text": "look",
+   "start": 4.332416,
+   "end": 4.482874000000001
+  },
+  {
+   "type": "word",
+   "text": "squashed.",
+   "start": 4.494458,
+   "end": 4.980583
+  }
+ ]
+}

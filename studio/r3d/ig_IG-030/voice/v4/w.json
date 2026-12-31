@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Looking",
+   "start": 0.1,
+   "end": 0.424083
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 0.435666,
+   "end": 0.713457
+  },
+  {
+   "type": "word",
+   "text": "down,",
+   "start": 0.725,
+   "end": 1.025916
+  },
+  {
+   "type": "word",
+   "text": "you",
+   "start": 1.257416,
+   "end": 1.315291
+  },
+  {
+   "type": "word",
+   "text": "see",
+   "start": 1.326833,
+   "end": 1.5004579999999998
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.512041,
+   "end": 1.593041
+  },
+  {
+   "type": "word",
+   "text": "real",
+   "start": 1.604625,
+   "end": 1.8592499999999998
+  },
+  {
+   "type": "word",
+   "text": "depth",
+   "start": 1.870833,
+   "end": 2.102333
+  },
+  {
+   "type": "word",
+   "text": "divided",
+   "start": 2.113875,
+   "end": 2.518958
+  },
+  {
+   "type": "word",
+   "text": "by",
+   "start": 2.530541,
+   "end": 2.669416
+  },
+  {
+   "type": "word",
+   "text": "1.33.",
+   "start": 2.681,
+   "end": 3.815291
+  },
+  {
+   "type": "word",
+   "text": "2",
+   "start": 4.147208,
+   "end": 4.3671240000000004
+  },
+  {
+   "type": "word",
+   "text": "metres",
+   "start": 4.378708,
+   "end": 4.7027909999999995
+  },
+  {
+   "type": "word",
+   "text": "looks",
+   "start": 4.714333,
+   "end": 4.9226659999999995
+  },
+  {
+   "type": "word",
+   "text": "like",
+   "start": 4.93425,
+   "end": 5.073124999999999
+  },
+  {
+   "type": "word",
+   "text": "1.5.",
+   "start": 5.084708,
+   "end": 5.941208
+  }
+ ]
+}

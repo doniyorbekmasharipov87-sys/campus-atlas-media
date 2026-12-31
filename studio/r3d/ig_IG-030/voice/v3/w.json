@@ -1,0 +1,148 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Light",
+   "start": 0.1,
+   "end": 0.3315
+  },
+  {
+   "type": "word",
+   "text": "from",
+   "start": 0.343041,
+   "end": 0.481916
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 0.4935,
+   "end": 0.562958
+  },
+  {
+   "type": "word",
+   "text": "floor",
+   "start": 0.574541,
+   "end": 0.9217489999999999
+  },
+  {
+   "type": "word",
+   "text": "bends",
+   "start": 0.933333,
+   "end": 1.268999
+  },
+  {
+   "type": "word",
+   "text": "as",
+   "start": 1.280541,
+   "end": 1.373124
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 1.384708,
+   "end": 1.4772910000000001
+  },
+  {
+   "type": "word",
+   "text": "leaves",
+   "start": 1.488875,
+   "end": 1.708791
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 1.720375,
+   "end": 1.801375
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 1.812958,
+   "end": 2.206458
+  },
+  {
+   "type": "word",
+   "text": "Your",
+   "start": 2.538416,
+   "end": 2.735166
+  },
+  {
+   "type": "word",
+   "text": "brain",
+   "start": 2.74675,
+   "end": 3.047666
+  },
+  {
+   "type": "word",
+   "text": "traces",
+   "start": 3.05925,
+   "end": 3.429625
+  },
+  {
+   "type": "word",
+   "text": "it",
+   "start": 3.441208,
+   "end": 3.533791
+  },
+  {
+   "type": "word",
+   "text": "back",
+   "start": 3.545375,
+   "end": 3.823166
+  },
+  {
+   "type": "word",
+   "text": "in",
+   "start": 3.834708,
+   "end": 3.915708
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 3.927333,
+   "end": 3.9736238999999998
+  },
+  {
+   "type": "word",
+   "text": "straight",
+   "start": 3.985166,
+   "end": 4.2976659999999995
+  },
+  {
+   "type": "word",
+   "text": "line,",
+   "start": 4.30925,
+   "end": 4.62175
+  },
+  {
+   "type": "word",
+   "text": "so",
+   "start": 4.957416,
+   "end": 5.026874
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 5.038416,
+   "end": 5.107874
+  },
+  {
+   "type": "word",
+   "text": "floor",
+   "start": 5.119458,
+   "end": 5.385666
+  },
+  {
+   "type": "word",
+   "text": "seems",
+   "start": 5.397208,
+   "end": 5.640249
+  },
+  {
+   "type": "word",
+   "text": "higher.",
+   "start": 5.651833,
+   "end": 6.033791
+  }
+ ]
+}
