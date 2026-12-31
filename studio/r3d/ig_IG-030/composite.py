@@ -152,14 +152,14 @@ def overlay(t):
         f = fB(26); tw = d.textlength(lab, font=f); d.rounded_rectangle([60, 250, 60 + tw + 36, 296], radius=23, fill=INK + (205,)); d.text((78, 259), lab, font=f, fill=TEAL)
     if k == 0:                                          # hook
         a = 1.0 if t < T1 - 0.2 else fade(t, 0, T1)
-        panel(d, (60, 312, 900, 478), a)
-        ctext(d, 322, [("Looks ", WH), ("1.5 m", TEAL), (" deep…", WH)], fB(62), a)
-        ctext(d, 404, [("How deep is it ", WH), ("REALLY", GOLD), ("?", WH)], fB(52), fade(t, min(T_HOW - 0.15, 0.9), T1))
+        panel(d, (60, 1000, 900, 1166), a)          # below the pole (the pole top stays visible)
+        ctext(d, 1010, [("Looks ", WH), ("1.5 m", TEAL), (" deep…", WH)], fB(62), a)
+        ctext(d, 1092, [("How deep is it ", WH), ("REALLY", GOLD), ("?", WH)], fB(52), fade(t, min(T_HOW - 0.15, 0.9), T1))
     elif k == 1:                                        # options
-        a = fade(t, T1, T2); panel(d, (60, 312, 900, 548), a)
-        ctext(d, 322, [("A", GOLD), (" · 1.5 m", WH)], fB(58), fade(t, T_A - 0.1, T2))
-        ctext(d, 398, [("B", TEAL), (" · 2.0 m", WH)], fB(58), fade(t, T_B - 0.1, T2))
-        ctext(d, 474, [("C", RED), (" · 1.2 m", WH)], fB(58), fade(t, T_C - 0.1, T2))
+        a = fade(t, T1, T2); panel(d, (60, 960, 900, 1196), a)
+        ctext(d, 970, [("A", GOLD), (" · 1.5 m", WH)], fB(58), fade(t, T_A - 0.1, T2))
+        ctext(d, 1046, [("B", TEAL), (" · 2.0 m", WH)], fB(58), fade(t, T_B - 0.1, T2))
+        ctext(d, 1122, [("C", RED), (" · 1.2 m", WH)], fB(58), fade(t, T_C - 0.1, T2))
     elif k == 2:                                        # the pole
         a = fade(t, T2, T3); panel(d, (60, 312, 900, 400), a)
         ctext(d, 322, [("each stripe = ", WH), ("25 cm", GOLD)], fB(52), a)
