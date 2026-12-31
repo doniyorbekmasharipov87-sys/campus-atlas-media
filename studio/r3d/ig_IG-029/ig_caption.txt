@@ -1,0 +1,13 @@
+One handle, two jobs: how does a single-lever tap set BOTH how much water AND how hot? 🚰
+
+Answer: one plate, two motions. Inside the tap sits a cartridge with two ceramic discs. The bottom disc is fixed and has three holes: hot, cold and out. The top disc has a hollow underneath. Lift the lever and the top disc slides, so the hollow uncovers more of both inlet holes → more water. Turn the lever and the disc rotates, so the hollow covers more of the hot hole and less of the cold → hotter (or the other way → colder).
+
+Numbers: with hot water at 60 °C and cold at 10 °C, equal openings give (60 + 10) ÷ 2 = 35 °C. In our model a 25° turn opens 13.5 mm² of hot and 2.2 mm² of cold → about 53 °C.
+Assumptions: generic model cartridge (not a specific brand); equal supply pressures, flow proportional to the open area; hole shapes, lift and turn angles are model values; the slide is shown slowed; real cartridges differ.
+Sources: Zucchetti patent US4163460 (ceramic disc + sliding cavity, 1976); KWC patent US5341845 (fixed lower ceramic disc); BLANCO "Single-lever taps"; Victorian Plumbing "How a bathroom tap works"; HSE "Hot and cold water systems" (hot water stored ≥ 60 °C); Wikipedia "Pressure-balanced valve".
+
+AI-generated 3D animation & AI narration (original Blender Cycles scene).
+Why does your shower turn HOT when someone flushes? 👇
+Thank you for watching — like and follow for more everyday puzzles! 💛
+
+#HowItWorks #EverydayScience #Engineering #Plumbing #CampusAtlasEurope

@@ -255,7 +255,7 @@ def build(res, spp):
         if span is None or d["flow"] < 0.05 and span[0] < 0.01 and span[1] >= FALL_H and False: return 0.0
         if span is None: return 0.0
         q = max(d["flow"], 4.0) / A_FULL                                      # tail keeps its shape while it falls
-        r0 = 8.5 * math.sqrt(max(q, 0.45)); v0 = 900.0 * q                               # mm/s at the aerator (model)
+        r0 = 8.5 * math.sqrt(max(q, 0.45)); v0 = 900.0                               # mm/s at the aerator (model)
         top, bot = span; zs = np.linspace(top, bot, 40); vs, fs = [], []; segs = 32
         for z in zs:
             v = math.sqrt(v0 * v0 + 2 * G * z); r = r0 * math.sqrt(v0 / v) * (1.0 + 0.04 * math.sin(z * 0.21 + t * 40.0))
