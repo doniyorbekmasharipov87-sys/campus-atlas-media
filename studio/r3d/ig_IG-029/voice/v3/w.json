@@ -1,0 +1,142 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "The",
+   "start": 0.1,
+   "end": 0.2535
+  },
+  {
+   "type": "word",
+   "text": "top",
+   "start": 0.264458,
+   "end": 0.48374900000000004
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 0.49475,
+   "end": 0.746958
+  },
+  {
+   "type": "word",
+   "text": "has",
+   "start": 0.757875,
+   "end": 0.8785
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 0.889458,
+   "end": 0.922333
+  },
+  {
+   "type": "word",
+   "text": "hollow",
+   "start": 0.933333,
+   "end": 1.328083
+  },
+  {
+   "type": "word",
+   "text": "underneath.",
+   "start": 1.339041,
+   "end": 1.843416
+  },
+  {
+   "type": "word",
+   "text": "Lift",
+   "start": 2.15525,
+   "end": 2.407458
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 2.418416,
+   "end": 2.484207
+  },
+  {
+   "type": "word",
+   "text": "lever:",
+   "start": 2.495166,
+   "end": 2.7802490000000004
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 3.076333,
+   "end": 3.153083
+  },
+  {
+   "type": "word",
+   "text": "disc",
+   "start": 3.164041,
+   "end": 3.372374
+  },
+  {
+   "type": "word",
+   "text": "slides,",
+   "start": 3.383333,
+   "end": 3.8657909999999998
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.052208,
+   "end": 4.139916
+  },
+  {
+   "type": "word",
+   "text": "the",
+   "start": 4.150875,
+   "end": 4.2057080000000004
+  },
+  {
+   "type": "word",
+   "text": "hollow",
+   "start": 4.216666,
+   "end": 4.633332
+  },
+  {
+   "type": "word",
+   "text": "opens",
+   "start": 4.644291,
+   "end": 4.907457
+  },
+  {
+   "type": "word",
+   "text": "both",
+   "start": 4.918416,
+   "end": 5.1486659999999995
+  },
+  {
+   "type": "word",
+   "text": "inlets.",
+   "start": 5.159666,
+   "end": 5.642124
+  },
+  {
+   "type": "word",
+   "text": "More",
+   "start": 5.960083,
+   "end": 6.223249
+  },
+  {
+   "type": "word",
+   "text": "area,",
+   "start": 6.234208,
+   "end": 6.563166
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 6.826333,
+   "end": 6.979833
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 6.990791,
+   "end": 7.319749
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Look",
+   "start": 0.1,
+   "end": 0.319291
+  },
+  {
+   "type": "word",
+   "text": "inside:",
+   "start": 0.33025,
+   "end": 0.790791
+  },
+  {
+   "type": "word",
+   "text": "a",
+   "start": 1.11975,
+   "end": 1.1636250000000001
+  },
+  {
+   "type": "word",
+   "text": "cartridge",
+   "start": 1.174541,
+   "end": 1.602166
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 1.613166,
+   "end": 1.733791
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.74475,
+   "end": 1.931166
+  },
+  {
+   "type": "word",
+   "text": "ceramic",
+   "start": 1.942125,
+   "end": 2.3259160000000003
+  },
+  {
+   "type": "word",
+   "text": "discs.",
+   "start": 2.336833,
+   "end": 2.786374
+  },
+  {
+   "type": "word",
+   "text": "The",
+   "start": 3.09825,
+   "end": 3.240791
+  },
+  {
+   "type": "word",
+   "text": "bottom",
+   "start": 3.25175,
+   "end": 3.5368329999999997
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 3.547791,
+   "end": 3.679374
+  },
+  {
+   "type": "word",
+   "text": "is",
+   "start": 3.690333,
+   "end": 3.810958
+  },
+  {
+   "type": "word",
+   "text": "fixed,",
+   "start": 3.821916,
+   "end": 4.227624
+  },
+  {
+   "type": "word",
+   "text": "with",
+   "start": 4.446916,
+   "end": 4.567541
+  },
+  {
+   "type": "word",
+   "text": "three",
+   "start": 4.5785,
+   "end": 4.797791
+  },
+  {
+   "type": "word",
+   "text": "holes:",
+   "start": 4.808791,
+   "end": 5.203541
+  },
+  {
+   "type": "word",
+   "text": "hot,",
+   "start": 5.543416,
+   "end": 5.817540999999999
+  },
+  {
+   "type": "word",
+   "text": "cold,",
+   "start": 6.091666,
+   "end": 6.486416
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 6.716666,
+   "end": 6.8372910000000005
+  },
+  {
+   "type": "word",
+   "text": "out.",
+   "start": 6.84825,
+   "end": 7.067541
+  }
+ ]
+}

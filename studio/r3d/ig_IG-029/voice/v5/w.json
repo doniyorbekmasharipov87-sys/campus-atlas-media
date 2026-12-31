@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "Answer:",
+   "start": 0.1,
+   "end": 0.505708
+  },
+  {
+   "type": "word",
+   "text": "B.",
+   "start": 0.790791,
+   "end": 1.0100820000000001
+  },
+  {
+   "type": "word",
+   "text": "One",
+   "start": 1.295166,
+   "end": 1.426749
+  },
+  {
+   "type": "word",
+   "text": "plate,",
+   "start": 1.437708,
+   "end": 1.711833
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 1.887291,
+   "end": 2.040791
+  },
+  {
+   "type": "word",
+   "text": "motions.",
+   "start": 2.05175,
+   "end": 2.556125
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 2.868,
+   "end": 3.131166
+  },
+  {
+   "type": "word",
+   "text": "why",
+   "start": 3.142125,
+   "end": 3.284666
+  },
+  {
+   "type": "word",
+   "text": "does",
+   "start": 3.295625,
+   "end": 3.394291
+  },
+  {
+   "type": "word",
+   "text": "your",
+   "start": 3.40525,
+   "end": 3.4929580000000002
+  },
+  {
+   "type": "word",
+   "text": "shower",
+   "start": 3.503958,
+   "end": 3.810958
+  },
+  {
+   "type": "word",
+   "text": "turn",
+   "start": 3.821916,
+   "end": 4.041207
+  },
+  {
+   "type": "word",
+   "text": "hot",
+   "start": 4.052208,
+   "end": 4.326333
+  },
+  {
+   "type": "word",
+   "text": "when",
+   "start": 4.337291,
+   "end": 4.435956999999999
+  },
+  {
+   "type": "word",
+   "text": "someone",
+   "start": 4.446916,
+   "end": 4.721041
+  },
+  {
+   "type": "word",
+   "text": "flushes?",
+   "start": 4.732,
+   "end": 5.313125
+  }
+ ]
+}

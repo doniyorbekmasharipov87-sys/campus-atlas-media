@@ -1,0 +1,112 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "One",
+   "start": 0.1,
+   "end": 0.297375
+  },
+  {
+   "type": "word",
+   "text": "handle.",
+   "start": 0.308333,
+   "end": 0.637291
+  },
+  {
+   "type": "word",
+   "text": "Lift",
+   "start": 0.949125,
+   "end": 1.267125
+  },
+  {
+   "type": "word",
+   "text": "it:",
+   "start": 1.278083,
+   "end": 1.365791
+  },
+  {
+   "type": "word",
+   "text": "more",
+   "start": 1.705708,
+   "end": 1.859208
+  },
+  {
+   "type": "word",
+   "text": "water.",
+   "start": 1.870166,
+   "end": 2.210082
+  },
+  {
+   "type": "word",
+   "text": "Turn",
+   "start": 2.528083,
+   "end": 2.8241240000000003
+  },
+  {
+   "type": "word",
+   "text": "it:",
+   "start": 2.835083,
+   "end": 2.933749
+  },
+  {
+   "type": "word",
+   "text": "hotter",
+   "start": 3.273666,
+   "end": 3.580666
+  },
+  {
+   "type": "word",
+   "text": "or",
+   "start": 3.668416,
+   "end": 3.7561240000000002
+  },
+  {
+   "type": "word",
+   "text": "colder.",
+   "start": 3.767125,
+   "end": 4.161875
+  },
+  {
+   "type": "word",
+   "text": "How",
+   "start": 4.479833,
+   "end": 4.655291
+  },
+  {
+   "type": "word",
+   "text": "can",
+   "start": 4.666208,
+   "end": 4.786833000000001
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 4.797791,
+   "end": 4.951291
+  },
+  {
+   "type": "word",
+   "text": "lever",
+   "start": 4.962291,
+   "end": 5.126748999999999
+  },
+  {
+   "type": "word",
+   "text": "do",
+   "start": 5.137708,
+   "end": 5.225416
+  },
+  {
+   "type": "word",
+   "text": "both",
+   "start": 5.236416,
+   "end": 5.488624
+  },
+  {
+   "type": "word",
+   "text": "jobs?",
+   "start": 5.499541,
+   "end": 6.003916
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "type": "word",
+   "text": "A:",
+   "start": 0.1,
+   "end": 0.527625
+  },
+  {
+   "type": "word",
+   "text": "two",
+   "start": 0.681125,
+   "end": 0.845583
+  },
+  {
+   "type": "word",
+   "text": "hidden",
+   "start": 0.856583,
+   "end": 1.064916
+  },
+  {
+   "type": "word",
+   "text": "valves,",
+   "start": 1.075875,
+   "end": 1.459666
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 1.646041,
+   "end": 1.777624
+  },
+  {
+   "type": "word",
+   "text": "for",
+   "start": 1.788583,
+   "end": 1.909208
+  },
+  {
+   "type": "word",
+   "text": "each",
+   "start": 1.920166,
+   "end": 2.0736660000000002
+  },
+  {
+   "type": "word",
+   "text": "job.",
+   "start": 2.084666,
+   "end": 2.424582
+  },
+  {
+   "type": "word",
+   "text": "B:",
+   "start": 2.736416,
+   "end": 3.0214990000000004
+  },
+  {
+   "type": "word",
+   "text": "one",
+   "start": 3.372375,
+   "end": 3.525875
+  },
+  {
+   "type": "word",
+   "text": "plate",
+   "start": 3.536833,
+   "end": 3.789041
+  },
+  {
+   "type": "word",
+   "text": "that",
+   "start": 3.8,
+   "end": 3.9096659999999996
+  },
+  {
+   "type": "word",
+   "text": "slides",
+   "start": 3.920625,
+   "end": 4.326333
+  },
+  {
+   "type": "word",
+   "text": "and",
+   "start": 4.337291,
+   "end": 4.446956999999999
+  },
+  {
+   "type": "word",
+   "text": "turns.",
+   "start": 4.457875,
+   "end": 4.907416
+  }
+ ]
+}
