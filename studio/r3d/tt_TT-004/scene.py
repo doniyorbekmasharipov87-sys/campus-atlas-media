@@ -562,7 +562,7 @@ def update(S, t):
     for k, o in enumerate(S["plinth"]):
         rise, sink, glow = plinth_state(k, t); px, py = PLINTH[k]
         if rise <= 0.001: o.location = HIDE; continue
-        o.location = (px, py + 0.30 * sink, 0.30 * max(0.0, 1 - rise) ** 2 + 0.03 * max(0.0, rise - 1) + 0.22 * sink); o.scale = (1, 1, 1)
+        o.location = (px, py + 0.40 * sink, 0.30 * max(0.0, 1 - rise) ** 2 + 0.03 * max(0.0, rise - 1) + 0.80 * sink); o.scale = (1, 1, 1)
         o.rotation_euler = (-0.5 * sink, 0, 0.3 * (1 - min(1.0, rise)))
     S["cglow"].inputs["Emission Strength"].default_value = 2.5 * plinth_state(2, t)[2] * (1 + 0.15 * math.sin(t * 5))
     rise, ang = door_state(t)
